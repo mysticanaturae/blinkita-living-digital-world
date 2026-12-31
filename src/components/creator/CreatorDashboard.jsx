@@ -1836,57 +1836,78 @@ export default function WorldBuilderHome() {
                 <div className="creator-inner-intelligence-heading">
                     <span className="creator-eyebrow">THE INNER BLUEPRINT</span>
                     <h2 id="creator-inner-intelligence-title">Your inner intelligence.</h2>
-                    <p>A private space to understand what guides you, preserve what matters and recognise the patterns shaping your creative life.</p>
+                    <p>Your personal notes stay here and are also preserved in your Living Journal. Open a space only when you want to add or revisit something.</p>
                 </div>
 
                 <div className="creator-inner-intelligence-grid">
-                    <article className="creator-inner-intelligence-card">
-                        <div className="creator-inner-card-index">01</div>
-                        <span className="world-builder-card-label">WHO I AM</span>
-                        <h3>Beyond the introduction.</h3>
-                        <p>What feels essential about who you are at this point in your life?</p>
-                        <textarea
-                            value={whoAmI}
-                            onChange={event => setWhoAmI(event.target.value)}
-                            placeholder="I am someone who..."
-                            rows="5"
-                        />
-                        <button type="button" className="world-builder-button" onClick={handleSaveWhoAmI}>
-                            {whoAmISaved ? "SAVED ✓" : "SAVE MY REFLECTION"}
-                        </button>
-                    </article>
+                    <details className="creator-inner-intelligence-card">
+                        <summary className="creator-inner-intelligence-summary">
+                            <span className="creator-inner-card-index">01</span>
+                            <span className="creator-inner-summary-copy">
+                                <span className="world-builder-card-label">WHO I AM</span>
+                                <strong>Beyond the introduction.</strong>
+                                <span>{whoAmI ? whoAmI.slice(0, 110) + (whoAmI.length > 110 ? "…" : "") : "What feels essential about who you are at this point in your life?"}</span>
+                            </span>
+                            <span className="creator-inner-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-inner-intelligence-editor">
+                            <textarea
+                                value={whoAmI}
+                                onChange={event => setWhoAmI(event.target.value)}
+                                placeholder="I am someone who..."
+                                rows="5"
+                            />
+                            <button type="button" className="world-builder-button" onClick={handleSaveWhoAmI}>
+                                {whoAmISaved ? "SAVED ✓" : "SAVE MY REFLECTION"}
+                            </button>
+                        </div>
+                    </details>
 
-                    <article className="creator-inner-intelligence-card">
-                        <div className="creator-inner-card-index">02</div>
-                        <span className="world-builder-card-label">LIVING INTELLIGENCE</span>
-                        <h3>Notice how you know.</h3>
-                        <p>Record insights, recurring patterns, questions and connections you want to explore further.</p>
-                        <textarea
-                            value={livingIntelligence}
-                            onChange={event => setLivingIntelligence(event.target.value)}
-                            placeholder="What are you beginning to understand about the way you think, sense, decide or create?"
-                            rows="5"
-                        />
-                        <button type="button" className="world-builder-button" onClick={handleSaveLivingIntelligence}>
-                            {intelligenceSaved ? "SAVED ✓" : "SAVE TO LIVING INTELLIGENCE"}
-                        </button>
-                    </article>
+                    <details className="creator-inner-intelligence-card">
+                        <summary className="creator-inner-intelligence-summary">
+                            <span className="creator-inner-card-index">02</span>
+                            <span className="creator-inner-summary-copy">
+                                <span className="world-builder-card-label">LIVING INTELLIGENCE</span>
+                                <strong>Notice how you know.</strong>
+                                <span>{livingIntelligence ? livingIntelligence.slice(0, 110) + (livingIntelligence.length > 110 ? "…" : "") : "Insights, recurring patterns, questions and connections you want to explore."}</span>
+                            </span>
+                            <span className="creator-inner-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-inner-intelligence-editor">
+                            <textarea
+                                value={livingIntelligence}
+                                onChange={event => setLivingIntelligence(event.target.value)}
+                                placeholder="What are you beginning to understand about the way you think, sense, decide or create?"
+                                rows="5"
+                            />
+                            <button type="button" className="world-builder-button" onClick={handleSaveLivingIntelligence}>
+                                {intelligenceSaved ? "SAVED ✓" : "SAVE TO LIVING INTELLIGENCE"}
+                            </button>
+                        </div>
+                    </details>
 
-                    <article className="creator-inner-intelligence-card creator-inner-memory-card">
-                        <div className="creator-inner-card-index">03</div>
-                        <span className="world-builder-card-label">CREATOR MEMORY</span>
-                        <h3>Keep what matters alive.</h3>
-                        <p>Preserve a meaningful moment, a lesson, a turning point or something you do not want to lose from this chapter.</p>
-                        <textarea
-                            value={creatorMemory}
-                            onChange={event => setCreatorMemory(event.target.value)}
-                            placeholder="What do you want your future self to remember?"
-                            rows="5"
-                        />
-                        <button type="button" className="world-builder-button" onClick={handleSaveCreatorMemory}>
-                            {memorySaved ? "SAVED ✓" : "SAVE TO CREATOR MEMORY"}
-                        </button>
-                    </article>
+                    <details className="creator-inner-intelligence-card">
+                        <summary className="creator-inner-intelligence-summary">
+                            <span className="creator-inner-card-index">03</span>
+                            <span className="creator-inner-summary-copy">
+                                <span className="world-builder-card-label">CREATOR MEMORY</span>
+                                <strong>Keep what matters alive.</strong>
+                                <span>{creatorMemory ? creatorMemory.slice(0, 110) + (creatorMemory.length > 110 ? "…" : "") : "Preserve an experience, a turning point or something you want to remember."}</span>
+                            </span>
+                            <span className="creator-inner-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-inner-intelligence-editor">
+                            <textarea
+                                value={creatorMemory}
+                                onChange={event => setCreatorMemory(event.target.value)}
+                                placeholder="What do you want your future self to remember?"
+                                rows="5"
+                            />
+                            <button type="button" className="world-builder-button" onClick={handleSaveCreatorMemory}>
+                                {memorySaved ? "SAVED ✓" : "SAVE TO CREATOR MEMORY"}
+                            </button>
+                        </div>
+                    </details>
                 </div>
             </section>
 
