@@ -212,8 +212,8 @@ export default function BlinkitaAcademy() {
         <section className="academy-domains" aria-labelledby="academy-domains-title">
           <div className="academy-domains-heading">
             <span className="academy-curriculum-eyebrow">THE BLINKITA KNOWLEDGE &amp; EXPERIENCE ACADEMY</span>
-            <h3 id="academy-domains-title">Seven learning domains. Two ways to learn.</h3>
-            <p>Explore the five foundational BLINKITA pillars alongside two applied domains: DIGITAL and BUSINESS. Knowledge Academy builds understanding. Experience Academy brings learning into practice.</p>
+            <h3 id="academy-domains-title">Nine learning domains. Two ways to learn.</h3>
+            <p>Explore the nine BLINKITA learning domains: BODY, MIND, SOUL, SPIRIT, TIME, LIFE, DIGITAL, BUSINESS and CIRCLE. Each domain offers a Knowledge Academy for understanding and an Experience Academy for practical learning.</p>
           </div>
           <div className="academy-domains-grid">
             {academyDomains.map((domain) => (
