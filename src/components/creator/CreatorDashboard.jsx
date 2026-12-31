@@ -601,18 +601,43 @@ export default function WorldBuilderHome() {
     ====================================================
     */
 
+    const dailyQuestionDay = Math.floor(
+        Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()) / 86400000
+    );
+
     const dailyQuestion =
         creatorQuestions[
-            (
-                todayTzolkin.signIndex +
-                todayTzolkin.tone
-            ) %
-            creatorQuestions.length
+            dailyQuestionDay % creatorQuestions.length
         ];
 
     const creatorQuestionHistory = Array.isArray(identity.creatorQuestionHistory)
-        ? identity.creatorQuestionHistory.slice(-3).reverse()
+        ? identity.creatorQuestionHistory
         : [];
+
+    const savedJournalEvents = Array.isArray(worldState.memory?.events)
+        ? worldState.memory.events.filter(event => event?.type === "CREATOR_JOURNAL_ENTRY")
+        : [];
+
+    const legacyJournalEntries = creatorQuestionHistory
+        .filter(entry => !savedJournalEvents.some(saved =>
+            saved.date === entry.date || saved.createdAt === entry.date
+        ))
+        .map((entry, index) => ({
+            id: `legacy-reflection-${entry.date || index}`,
+            source: "DAILY_REFLECTION",
+            title: entry.question || "Daily reflection",
+            content: entry.answer || "",
+            date: entry.date,
+            kin: entry.kin,
+            sign: entry.sign
+        }));
+
+    const creatorJournalEntries = [
+        ...savedJournalEvents,
+        ...legacyJournalEntries
+    ]
+        .sort((a, b) => new Date(b.date || b.createdAt || 0) - new Date(a.date || a.createdAt || 0))
+        .slice(0, 8);
 
 
     /*
@@ -628,6 +653,47 @@ export default function WorldBuilderHome() {
                 selectedAvatar
         ) ||
         creatorSymbols[0];
+
+
+    /*
+    ====================================================
+    CREATOR JOURNAL
+    Every saved reflection is preserved as its own entry.
+    ====================================================
+    */
+
+    function appendCreatorJournalEntry({ source, title, content, metadata = {} }) {
+        const cleanContent = String(content || "").trim();
+        if (!cleanContent) return;
+
+        const currentState = getWorldState() || {};
+        const currentEvents = Array.isArray(currentState.memory?.events)
+            ? currentState.memory.events
+            : [];
+
+        const date = new Date().toISOString();
+
+        updateWorldState({
+            memory: {
+                ...(currentState.memory || {}),
+                events: [
+                    ...currentEvents,
+                    {
+                        id: `creator-${Date.now()}-${source.toLowerCase()}`,
+                        type: "CREATOR_JOURNAL_ENTRY",
+                        source,
+                        title,
+                        content: cleanContent,
+                        date,
+                        kin: todayTzolkin.kin,
+                        sign: todayTzolkin.sign.classic,
+                        tone: todayTzolkin.tone,
+                        ...metadata
+                    }
+                ]
+            }
+        });
+    }
 
 
     /*
@@ -667,6 +733,16 @@ export default function WorldBuilderHome() {
         updateWorldState({
             creator:
                 updatedCreator
+        });
+
+        appendCreatorJournalEntry({
+            source: "IDENTITY",
+            title: "My Creator Identity",
+            content: [
+                name.trim() && `Name: ${name.trim()}`,
+                selectedAvatarData.name && `Archetype: ${selectedAvatarData.name}`,
+                description.trim() && `Description: ${description.trim()}`
+            ].filter(Boolean).join("\n\n")
         });
 
         setSaved(true);
@@ -710,6 +786,12 @@ export default function WorldBuilderHome() {
                 updatedCreator
         });
 
+        appendCreatorJournalEntry({
+            source: "WHO_I_AM",
+            title: "Who I Am",
+            content: whoAmI
+        });
+
         setWhoAmISaved(true);
 
         setTimeout(
@@ -751,6 +833,12 @@ export default function WorldBuilderHome() {
                 updatedCreator
         });
 
+        appendCreatorJournalEntry({
+            source: "CREATOR_MEMORY",
+            title: "Creator Memory",
+            content: creatorMemory
+        });
+
         setMemorySaved(true);
 
         setTimeout(
@@ -790,6 +878,12 @@ export default function WorldBuilderHome() {
         updateWorldState({
             creator:
                 updatedCreator
+        });
+
+        appendCreatorJournalEntry({
+            source: "LIVING_INTELLIGENCE",
+            title: "Living Intelligence",
+            content: livingIntelligence
         });
 
         setIntelligenceSaved(true);
@@ -860,6 +954,17 @@ export default function WorldBuilderHome() {
         updateWorldState({
             creator:
                 updatedCreator
+        });
+
+        appendCreatorJournalEntry({
+            source: "DAILY_REFLECTION",
+            title: dailyQuestion,
+            content: dailyAnswer,
+            metadata: {
+                kin: todayTzolkin.kin,
+                sign: todayTzolkin.sign.classic,
+                tone: todayTzolkin.tone
+            }
         });
 
         setDailyAnswer("");
@@ -1049,6 +1154,13 @@ export default function WorldBuilderHome() {
         updateWorldState({
             creator:
                 updatedCreator
+        });
+
+        appendCreatorJournalEntry({
+            source: "BIRTH_MATRIX",
+            title: "My Birth Matrix",
+            content: `${calculatedBirthMatrix.tone} ${calculatedBirthMatrix.sign} · Kin ${calculatedBirthMatrix.kin}`,
+            metadata: { birthDate: calculatedBirthMatrix.date }
         });
     }
 
@@ -1793,22 +1905,23 @@ export default function WorldBuilderHome() {
                     <button type="button" className="world-builder-button" onClick={handleSaveDailyAnswer}>SAVE TO MY PERSONAL JOURNEY</button>
                 </div>
             </section>
-            {creatorQuestionHistory.length > 0 && (
+            {creatorJournalEntries.length > 0 && (
                 <section className="creator-reflection-history" aria-labelledby="creator-reflection-history-title">
                     <div className="creator-reflection-history-heading">
                         <span className="creator-eyebrow">YOUR PERSONAL JOURNEY</span>
-                        <h2 id="creator-reflection-history-title">Reflections worth returning to.</h2>
-                        <p>Your recent answers, kept together so you can notice what is changing over time.</p>
+                        <h2 id="creator-reflection-history-title">Your living journal.</h2>
+                        <p>Your saved reflections, insights and personal discoveries, gathered in one place.</p>
                     </div>
                     <div className="creator-reflection-history-list">
-                        {creatorQuestionHistory.map((entry, index) => (
-                            <article className="creator-reflection-history-entry" key={entry.date || `${entry.kin || "reflection"}-${index}`}>
+                        {creatorJournalEntries.map((entry, index) => (
+                            <article className="creator-reflection-history-entry" key={entry.id || entry.date || `journal-${index}`}>
                                 <div className="creator-reflection-history-meta">
-                                    <span>{entry.date ? new Date(entry.date).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved reflection"}</span>
+                                    <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
+                                    <span>{String(entry.source || "REFLECTION").replaceAll("_", " ")}</span>
                                     {entry.kin != null && <span>Kin {entry.kin}{entry.sign ? ` · ${entry.sign}` : ""}</span>}
                                 </div>
-                                <h3>{entry.question}</h3>
-                                <p>{entry.answer}</p>
+                                <h3>{entry.title || entry.question || "Personal reflection"}</h3>
+                                <p>{entry.content || entry.answer}</p>
                             </article>
                         ))}
                     </div>
