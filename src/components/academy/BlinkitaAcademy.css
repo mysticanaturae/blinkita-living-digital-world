@@ -1006,3 +1006,99 @@
     text-align: left;
   }
 }
+
+
+/* Haab' 365-day calendar lesson. */
+.blinkita-academy .academy-haab-math {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 22px 0;
+  padding: 17px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 14px;
+  background: rgba(255,255,255,.58);
+}
+.blinkita-academy .academy-haab-math > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+}
+.blinkita-academy .academy-haab-math strong {
+  color: #19483f;
+  font: 400 1.8rem/1 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-haab-math span {
+  color: #687f74;
+  font-size: .62rem;
+  text-align: center;
+}
+.blinkita-academy .academy-haab-math > b {
+  color: #a8752e;
+  font-size: .9rem;
+  font-weight: 500;
+}
+.blinkita-academy .academy-haab-math .academy-haab-total strong {
+  color: #a8752e;
+}
+.blinkita-academy .academy-haab-months {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 20px 0;
+}
+.blinkita-academy .academy-haab-months > div {
+  display: grid;
+  grid-template-columns: 25px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 8px;
+  row-gap: 2px;
+  padding: 10px 11px;
+  border: 1px solid rgba(53,111,91,.11);
+  border-radius: 9px;
+  background: rgba(255,255,255,.58);
+}
+.blinkita-academy .academy-haab-months > div > span {
+  grid-row: span 2;
+  color: #a8752e;
+  font-size: .62rem;
+  font-weight: 800;
+}
+.blinkita-academy .academy-haab-months strong {
+  color: #19483f;
+  font-size: .79rem;
+}
+.blinkita-academy .academy-haab-months small {
+  color: #71857b;
+  font-size: .61rem;
+}
+.blinkita-academy .academy-haab-months .academy-haab-wayeb {
+  border-color: rgba(168,117,46,.3);
+  background: rgba(190,151,82,.09);
+}
+.blinkita-academy .academy-haab-months .academy-haab-wayeb strong {
+  color: #9b6e2d;
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-haab-math {
+    gap: 5px;
+    padding: 12px 8px;
+  }
+  .blinkita-academy .academy-haab-math strong {
+    font-size: 1.35rem;
+  }
+  .blinkita-academy .academy-haab-math span {
+    font-size: .56rem;
+  }
+  .blinkita-academy .academy-haab-months {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .blinkita-academy .academy-haab-months > div {
+    padding: 9px;
+  }
+}
