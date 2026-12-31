@@ -474,6 +474,10 @@ export default function BlinkitaAcademy() {
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <figure className="academy-calendar-round-figure">
+              <img src="/Slike-Maya/maya-calendar.png" alt="Contemporary visual representation of the Maya calendar system" loading="lazy" />
+              <figcaption>A contemporary calendar illustration used as a visual introduction. It is not presented as a photograph of an ancient artefact or as a universal Maya calendar design.</figcaption>
+            </figure>
             <p className="academy-article-lead">Alongside the 260-day Tzolk'in, Maya communities used a 365-day count called Haab' in Yucatec Maya. It is often described as a solar calendar because its length approximates the seasonal year. Its structure is different from the Tzolk'in: the Haab' is organised into eighteen periods of twenty days, followed by a final period of five days known as Wayeb'.</p>
 
             <h3>The structure: 18 × 20 + 5</h3>
