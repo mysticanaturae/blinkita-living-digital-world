@@ -230,3 +230,227 @@ main[class*="world-builder"] {
 .world-builder-time-divider {
   background: linear-gradient(transparent, rgba(43,91,77,.22), transparent) !important;
 }
+
+
+/* Supporting spaces: dashboard, return portal and lifecycle */
+.blinkita-premium-page {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: clamp(34px, 5vw, 68px) 0 88px;
+  color: var(--blinkita-ink);
+}
+
+.blinkita-premium-page > .living-header {
+  width: min(820px, 100%);
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.blinkita-premium-page > .living-header h1 {
+  margin: 12px 0 14px;
+  color: var(--blinkita-ink) !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 4.4vw, 3.5rem);
+  font-weight: 400;
+  letter-spacing: -.035em;
+  line-height: 1.08;
+}
+
+.blinkita-premium-page > .living-header p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--blinkita-ink-soft) !important;
+  line-height: 1.7;
+}
+
+.blinkita-premium-page > .living-header .living-button {
+  margin-top: 22px;
+}
+
+.living-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0 0 18px;
+}
+
+.living-dashboard-stats > .living-card,
+.living-lifecycle-current {
+  min-width: 0;
+  padding: 22px 24px;
+  border: 1px solid var(--blinkita-line);
+  border-radius: 20px;
+  background: var(--blinkita-surface);
+  box-shadow: var(--blinkita-shadow), inset 0 1px 0 rgba(255,255,255,.95);
+}
+
+.living-dashboard-stats > .living-card {
+  display: grid;
+  gap: 8px;
+}
+
+.living-dashboard-stats > .living-card span,
+.living-lifecycle-current > span {
+  color: #a87932;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .17em;
+}
+
+.living-dashboard-stats > .living-card strong {
+  color: var(--blinkita-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+
+.living-dashboard-sections {
+  display: grid;
+  gap: 14px;
+}
+
+.living-dashboard-sections .living-disclosure p,
+.living-lifecycle-disclosure .living-disclosure-content p {
+  margin: 14px 0 0;
+  color: var(--blinkita-ink-soft);
+  line-height: 1.65;
+}
+
+.living-dashboard-sections .living-disclosure p strong,
+.living-lifecycle-disclosure .living-disclosure-content strong {
+  color: var(--blinkita-ink);
+}
+
+.living-dashboard-sections .living-button,
+.living-lifecycle-disclosure .living-button {
+  margin-top: 20px;
+}
+
+.living-lifecycle-current {
+  margin: 0 0 16px;
+}
+
+.living-lifecycle-current h2 {
+  margin: 10px 0;
+  color: var(--blinkita-ink) !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-weight: 400;
+}
+
+.living-lifecycle-current p {
+  color: var(--blinkita-ink-soft) !important;
+  line-height: 1.7;
+}
+
+.living-lifecycle-progress {
+  height: 7px;
+  margin: 22px 0 9px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(43,91,77,.10);
+}
+
+.living-lifecycle-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #4a9e9a, #c69743);
+  transition: width .25s ease;
+}
+
+.living-lifecycle-current small {
+  color: var(--blinkita-muted);
+  font-size: .76rem;
+}
+
+.living-lifecycle-stages {
+  display: grid;
+  gap: 0;
+}
+
+.living-lifecycle-stage {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 14px;
+  padding: 19px 0;
+  border-bottom: 1px solid var(--blinkita-line);
+}
+
+.living-lifecycle-stage:last-child {
+  border-bottom: 0;
+}
+
+.living-lifecycle-stage-number {
+  color: #a87932;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  padding-top: 4px;
+}
+
+.living-lifecycle-stage h3 {
+  margin: 0 0 5px;
+  color: var(--blinkita-ink) !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.18rem;
+  font-weight: 400;
+}
+
+.living-lifecycle-stage p {
+  margin: 0 !important;
+}
+
+.living-lifecycle-stage.is-current {
+  margin-inline: -12px;
+  padding-inline: 12px;
+  border-radius: 13px;
+  background: rgba(74,158,154,.075);
+}
+
+.living-lifecycle-current-label {
+  align-self: center;
+  color: #28796d;
+  font-size: .61rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+@media (max-width: 680px) {
+  .blinkita-premium-page {
+    width: min(100% - 30px, 1120px);
+    padding-top: 28px;
+    padding-bottom: 58px;
+  }
+
+  .living-dashboard-stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .living-dashboard-stats > .living-card {
+    padding: 17px 19px;
+  }
+
+  .living-lifecycle-current {
+    padding: 19px;
+  }
+
+  .living-lifecycle-stage {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .living-lifecycle-current-label {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .living-lifecycle-progress span {
+    transition: none;
+  }
+}
