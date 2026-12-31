@@ -233,6 +233,23 @@ const BUILDING_LAYERS = [
 ];
 
 
+const WORLD_BUILDER_STAGE_DETAILS = [
+    { id: "seed", icon: "🌱", label: "SEED" },
+    { id: "growing", icon: "🌿", label: "GROWING" },
+    { id: "living", icon: "✦", label: "LIVING" },
+    { id: "thriving", icon: "∞", label: "THRIVING" },
+    { id: "legacy", icon: "◈", label: "LEGACY" }
+];
+
+function getCanonicalWorldStage(world) {
+    const rawStage = world?.evolution?.stage || world?.lifecycle?.id ||
+        world?.record?.status || world?.status || "seed";
+    const normalized = String(rawStage).toLowerCase();
+    const aliases = { beginning: "seed", alive: "living", evolving: "thriving", completed: "legacy" };
+    const stage = aliases[normalized] || normalized;
+    return WORLD_BUILDER_STAGE_DETAILS.some(item => item.id === stage) ? stage : "seed";
+}
+
 const DEFAULT_WORLD_BUILDER = {
     answers: {},
     worldName: "",
@@ -447,14 +464,6 @@ export default function WorldBuilderHome() {
                 stored.completed
             )
         );
-
-
-    const [search, setSearch] =
-        useState("");
-
-
-    const [statusFilter, setStatusFilter] =
-        useState("all");
 
 
     const currentQuestion =
@@ -721,7 +730,7 @@ export default function WorldBuilderHome() {
                     new Date().toISOString()
             });
 
-            navigate("/living-worlds");
+            navigate("/world/living-worlds");
         } catch (error) {
             console.error("Living World creation failed:", error);
             setCreationError(
@@ -731,40 +740,11 @@ export default function WorldBuilderHome() {
     }
 
 
-    const visibleStatusFilters = [
-
-        {
-            id: "seed",
-            icon: "🌱",
-            label: "SEED"
-        },
-
-        {
-            id: "growing",
-            icon: "🌿",
-            label: "GROWING"
-        },
-
-        {
-            id: "living",
-            icon: "🌎",
-            label: "LIVING"
-        },
-
-        {
-            id: "completed",
-            icon: "✦",
-            label: "COMPLETED"
-        },
-
-        {
-            id: "all",
-            icon: "🌀",
-            label: "ALL WORLDS"
-        }
-
-    ];
-
+    const registeredWorlds = WorldRegistry.getWorlds();
+    const worldStageCounts = WORLD_BUILDER_STAGE_DETAILS.reduce((counts, stage) => {
+        counts[stage.id] = registeredWorlds.filter(world => getCanonicalWorldStage(world) === stage.id).length;
+        return counts;
+    }, {});
 
     function openWorldBuilderExperience() {
         const disclosure = document.getElementById("world-builder-experience-disclosure");
@@ -1498,125 +1478,37 @@ export default function WorldBuilderHome() {
                 </div>
 
 
-                <div
-                    className="
-                        world-builder-world-search
-                    "
-                >
-
-                    <span>
-                        ◯
-                    </span>
-
-                    <input
-                        type="search"
-                        value={search}
-                        onChange={
-                            event =>
-                                setSearch(
-                                    event.target.value
-                                )
-                        }
-                        placeholder="Search your Living Worlds"
-                    />
-
-                </div>
-
-
-                <div
-                    className="
-                        world-builder-status-filters
-                    "
-                >
-
-                    {visibleStatusFilters.map(
-                        filter => (
-
-                            <button
-                                key={
-                                    filter.id
-                                }
-                                type="button"
-                                className={
-                                    statusFilter ===
-                                    filter.id
-                                        ? "is-active"
-                                        : ""
-                                }
-                                onClick={() =>
-                                    setStatusFilter(
-                                        filter.id
-                                    )
-                                }
-                            >
-
-                                <span>
-                                    {
-                                        filter.icon
-                                    }
-                                </span>
-
-                                <strong>
-                                    {
-                                        filter.label
-                                    }
-                                </strong>
-
-                                <small>
-                                    0
-                                </small>
-
-                            </button>
-
-                        )
-                    )}
-
-                </div>
-
-
-                <div
-                    className="
-                        world-builder-empty-worlds
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-empty-worlds-symbol
-                        "
-                    >
-                        ◌
+                <div className="world-builder-world-overview">
+                    <div className="world-builder-world-overview-total">
+                        <span>YOUR WORLDS</span>
+                        <strong>{registeredWorlds.length}</strong>
                     </div>
-
-                    <h3>
-                        No Living Worlds yet.
-                    </h3>
-
-                    <p>
-                        Your first Living World will appear
-                        here when you begin creating.
-                    </p>
-
-
-                    <button
-                        type="button"
-                        className="
-                            world-builder-primary-button
-                        "
-                        onClick={
-                            () =>
-                                openWorldBuilderExperience()
-                        }
-                    >
-                        Begin Your World
-                        <span>
-                            →
-                        </span>
+                    <div className="world-builder-world-stage-counts">
+                        {WORLD_BUILDER_STAGE_DETAILS.map(stage => (
+                            <div className="world-builder-world-stage-count" key={stage.id}>
+                                <span aria-hidden="true">{stage.icon}</span>
+                                <strong>{worldStageCounts[stage.id] || 0}</strong>
+                                <small>{stage.label}</small>
+                            </div>
+                        ))}
+                    </div>
+                    <button type="button" className="world-builder-primary-button" onClick={() => navigate("/world/living-worlds")}>
+                        OPEN YOUR LIVING WORLDS <span>→</span>
                     </button>
-
                 </div>
 
-            </section>
+
+                {registeredWorlds.length === 0 && (
+                    <div className="world-builder-empty-worlds">
+                        <div className="world-builder-empty-worlds-symbol">◌</div>
+                        <h3>No Living Worlds yet.</h3>
+                        <p>Your first Living World will appear here when you create it.</p>
+                        <button type="button" className="world-builder-primary-button" onClick={openWorldBuilderExperience}>
+                            BEGIN YOUR WORLD <span>→</span>
+                        </button>
+                    </div>
+                )}
+                </section>
             </ExpandableSection>
 
             <ExpandableSection
