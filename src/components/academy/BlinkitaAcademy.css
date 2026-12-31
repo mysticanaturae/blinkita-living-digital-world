@@ -1949,3 +1949,84 @@
     padding: 14px 12px;
   }
 }
+
+
+/* Thirteen-space ecosystem lesson */
+.blinkita-academy .academy-thirteen-spaces-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 28px;
+}
+.blinkita-academy .academy-thirteen-spaces-grid > div {
+  position: relative;
+  min-width: 0;
+  padding: 17px 18px 18px;
+  border: 1px solid rgba(94, 132, 111, 0.19);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, 0.97), rgba(237, 244, 235, 0.9));
+}
+.blinkita-academy .academy-thirteen-spaces-grid > div > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #a1844b;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+.blinkita-academy .academy-thirteen-spaces-grid strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #356b54;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+}
+.blinkita-academy .academy-thirteen-spaces-grid p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-ecosystem-flow {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 22px 0 25px;
+}
+.blinkita-academy .academy-ecosystem-flow > div {
+  min-width: 0;
+  padding: 14px 12px;
+  border: 1px solid rgba(174, 143, 76, 0.25);
+  border-radius: 12px;
+  background: rgba(248, 245, 232, 0.72);
+}
+.blinkita-academy .academy-ecosystem-flow strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #8b7547;
+  font-size: 0.69rem;
+  letter-spacing: 0.1em;
+}
+.blinkita-academy .academy-ecosystem-flow span {
+  display: block;
+  color: #56665c;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  .blinkita-academy .academy-ecosystem-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .blinkita-academy .academy-ecosystem-flow > div:last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 560px) {
+  .blinkita-academy .academy-thirteen-spaces-grid {
+    grid-template-columns: 1fr;
+  }
+  .blinkita-academy .academy-thirteen-spaces-grid > div {
+    padding: 15px 16px;
+  }
+}
