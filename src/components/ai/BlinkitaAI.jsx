@@ -1,4 +1,4 @@
-﻿import React, { useRef, useState } from "react";
+﻿import React, { useEffect, useRef, useState } from "react";
 import "./BlinkitaAI.css";
 import { LivingIntelligenceConversation } from "../../core/intelligence/LivingIntelligenceConversation";
 import { getWorldState } from "../../core/state/WorldState";
@@ -74,8 +74,36 @@ export default function BlinkitaAI() {
   const [error, setError] = useState("");
 
   const [worldState, setWorldState] = useState(() => getWorldState());
+  const [serviceStatus, setServiceStatus] = useState("checking");
 
   const questionSectionRef = useRef(null);
+
+  useEffect(() => {
+    let mounted = true;
+
+    fetch("/api/living-intelligence")
+      .then((response) => response.json())
+      .then((data) => {
+        if (mounted) {
+          setServiceStatus(
+            data?.available === true
+              ? "ready"
+              : "not_configured"
+          );
+        }
+      })
+      .catch(() => {
+        if (mounted) {
+          setServiceStatus("not_configured");
+        }
+      });
+
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
+  const serviceReady = serviceStatus === "ready";
 
 
   const selectedMode =
@@ -112,6 +140,13 @@ export default function BlinkitaAI() {
 
       return;
 
+    }
+
+    if (!serviceReady) {
+      setError(
+        "The Living World context is ready, but no AI provider is connected. Your question has not been sent."
+      );
+      return;
     }
 
     setError("");
@@ -177,9 +212,21 @@ export default function BlinkitaAI() {
         </h1>
 
         <p>
-          You do not have to know the answer before you begin.
-          Blinkita AI helps you discover, develop and create.
+          {serviceReady
+            ? "You do not have to know the answer before you begin. Blinkita AI helps you discover, develop and create."
+            : "Your Living World context is prepared. The AI provider is not connected yet, so no generated answer is available."}
         </p>
+
+        <div
+          className={
+            serviceReady
+              ? "ai-service-status is-connected"
+              : "ai-service-status is-disconnected"
+          }
+        >
+          <span className="ai-service-status-dot" />
+          {serviceReady ? "AI CONNECTED" : serviceStatus === "checking" ? "CHECKING AI SERVICE" : "AI NOT CONNECTED"}
+        </div>
 
       </section>
 
@@ -215,11 +262,13 @@ export default function BlinkitaAI() {
           type="button"
           className="ai-start-button"
           onClick={sendMessage}
-          disabled={loading}
+          disabled={loading || !serviceReady}
         >
           {loading
             ? "LIVING INTELLIGENCE IS LISTENING..."
-            : selectedMode.button}
+            : serviceReady
+              ? selectedMode.button
+              : "AI SERVICE NOT CONNECTED"}
         </button>
 
         {error && (
