@@ -797,109 +797,6 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson academy-article-destination" id="academy-article-linear-cyclic-time" aria-labelledby="academy-linear-cyclic-title">
-        <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 01 · LESSON 02</span>
-          <h2 id="academy-linear-cyclic-title">Linear Time, Cycles and Recurring Patterns</h2>
-          <p>Explore two ways of organising time, and discover how sequence and recurrence can exist together.</p>
-        </div>
-        <details className="academy-article" open>
-          <summary>
-            <span>READ THE LESSON</span>
-            <span className="academy-article-toggle" aria-hidden="true">+</span>
-          </summary>
-          <article className="academy-article-body">
-            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
-
-            <p className="academy-article-lead">A birthday happens once in a person's life, yet the date returns every year. A sunrise follows a sunset, and another sunrise follows it. A historical event belongs to a particular moment in the past, while the seasons return in a repeating pattern. These examples reveal an important distinction: time can be organised as a sequence of events, as recurring cycles, or through both perspectives at once.</p>
-
-            <h3>What do we mean by linear time?</h3>
-            <p>Linear time is a way of describing time as a sequence that moves from an earlier point to a later one. Events can be placed in chronological order: first this happened, then that happened, and later something else followed.</p>
-            <p>This perspective is especially useful for history, biographies, project records and the measurement of elapsed time. It helps answer questions such as: What happened first? How much time passed? Which event came before or after another?</p>
-            <div className="academy-time-linear-visual" role="img" aria-label="A simple timeline showing past, present and future in sequence">
-              <div><span>PAST</span><strong>Earlier events</strong></div>
-              <i aria-hidden="true">→</i>
-              <div className="academy-time-now"><span>PRESENT</span><strong>This moment</strong></div>
-              <i aria-hidden="true">→</i>
-              <div><span>FUTURE</span><strong>What comes next</strong></div>
-            </div>
-            <p>A timeline is a useful representation of this perspective. It places dates or events along a line so that their order and intervals can be examined. The line is a diagram, however, not proof that time itself is literally a straight object.</p>
-
-            <h3>What do we mean by cyclical time?</h3>
-            <p>Cyclical time is a way of organising time through patterns that recur. A cycle has a sequence of phases or positions that returns to a recognisable starting point after a defined interval.</p>
-            <p>Examples include the day-and-night cycle, the phases of the Moon, the annual cycle of seasons and recurring social or ceremonial observances. The exact conditions are never perfectly identical: each sunrise occurs on a different date and each season unfolds within a changing world. What recurs is the pattern or position within a recognised cycle.</p>
-            <div className="academy-time-cycle-visual" role="img" aria-label="A four-part cycle showing recurring phases">
-              <div className="academy-cycle-node"><span>01</span><strong>BEGIN</strong></div>
-              <div className="academy-cycle-node"><span>02</span><strong>DEVELOP</strong></div>
-              <div className="academy-cycle-node"><span>03</span><strong>TRANSFORM</strong></div>
-              <div className="academy-cycle-node"><span>04</span><strong>RETURN</strong></div>
-              <p>One phase follows another, and the sequence begins again.</p>
-            </div>
-            <p>A cycle is not necessarily a perfect circle in nature. The circular diagram is a teaching aid that helps us see recurrence. Real cycles can change in length, overlap with other cycles or be influenced by conditions around them.</p>
-
-            <h3>Sequence and recurrence are not opposites</h3>
-            <p>It is tempting to imagine that linear time and cyclical time describe two entirely separate worlds. In practice, they are two useful ways of looking at temporal patterns.</p>
-            <div className="academy-time-two-perspectives">
-              <div><span>SEQUENCE</span><strong>What happened, and when?</strong><p>Follow events in chronological order. Notice beginnings, intervals, transitions and outcomes.</p></div>
-              <div><span>RECURRENCE</span><strong>What returns, and in what pattern?</strong><p>Observe repetitions, phases, intervals and the relationships between recurring positions.</p></div>
-              <div className="academy-time-combined"><span>TOGETHER</span><strong>Where are we in the sequence, and where are we in the cycle?</strong><p>A date can belong to a unique historical sequence while also occupying a position in a repeating calendar cycle.</p></div>
-            </div>
-            <p>Consider a person's life. The events of that life form a unique chronology: birth, learning, relationships, work and change. At the same time, the person experiences recurring patterns such as days, weeks, birthdays and seasons. The sequence is unique; the cycles provide recurring frames within which life unfolds.</p>
-
-            <h3>How do calendars use these perspectives?</h3>
-            <p>Calendar systems can combine chronological counting with recurring cycles. Some are primarily designed to keep dates aligned with a seasonal year. Others organise months around lunar phases. Some combine more than one cycle, while systems of longer chronological counting make it possible to locate events across extended spans of time.</p>
-            <div className="academy-time-calendar-examples">
-              <div><span>RECURRING CYCLE</span><strong>Tzolk'in</strong><p>The 260-day count combines a sequence of thirteen numbers with a sequence of twenty day names. The combinations progress and then repeat.</p></div>
-              <div><span>RECURRING CYCLE</span><strong>Haab'</strong><p>The 365-day count organises a year-like sequence into eighteen periods of twenty days and a final five-day period.</p></div>
-              <div><span>INTERLOCKING CYCLES</span><strong>Calendar Round</strong><p>The Tzolk'in and Haab' advance together. Their complete date combination returns after 18,980 days, equivalent to 52 Haab' years.</p></div>
-              <div><span>CHRONOLOGICAL COUNT</span><strong>Long Count</strong><p>The Long Count records accumulated days from a defined starting point, allowing dates to be placed within a much longer chronology.</p></div>
-            </div>
-            <p>This is why it is misleading to describe Maya time simply as cyclical while describing other traditions simply as linear. The Maya Long Count provides chronological sequence, while cyclical counts organise recurring combinations. Scholars continue to examine how these dimensions related to historical memory, ritual, politics and community life.</p>
-
-            <h3>Recurring does not mean identical</h3>
-            <p>When a calendar combination returns, it does not mean that everything happening in the world repeats in exactly the same way. A date may return within a cycle, but the people, circumstances, decisions and historical conditions surrounding it have changed.</p>
-            <p>This distinction matters whenever we interpret a calendar. A repeating pattern can provide a framework for observation or cultural practice. It does not, by itself, prove that a particular event must happen again or that every person will experience a date in the same way.</p>
-            <p>Historical evidence can tell us how a calendar was structured and used in a particular context. Contemporary Maya communities and practitioners may also hold living knowledge and practices. Personal reflection is another layer. These forms of knowledge can be explored in conversation, but they should not be treated as interchangeable evidence.</p>
-
-            <h3>A practical way to observe both</h3>
-            <p>Choose one recurring pattern in your own life, such as the beginning of a week, a monthly work review or a seasonal change. Observe it over several repetitions.</p>
-            <ol className="academy-time-observation-steps">
-              <li><strong>Record the sequence.</strong> Write down the dates and what actually happened each time.</li>
-              <li><strong>Identify the recurring pattern.</strong> Notice what returns and how long the interval lasts.</li>
-              <li><strong>Notice what changes.</strong> Compare the circumstances, choices and outcomes across repetitions.</li>
-              <li><strong>Separate observation from interpretation.</strong> First describe what you can verify; then write what meaning you personally make of it.</li>
-            </ol>
-            <p>This simple practice develops a useful habit: recognising patterns without forcing every experience into a predetermined explanation.</p>
-
-            <div className="academy-calendar-keypoint">
-              <strong>Chronology tells us where an event sits in a sequence. A cycle tells us how a recurring pattern is organised.</strong>
-              <p>Both perspectives can be used at the same time. Understanding their relationship helps us read calendars with greater clarity and care.</p>
-            </div>
-
-            <div className="academy-reflection">
-              <span>CHECK YOUR UNDERSTANDING</span>
-              <ol>
-                <li>What is the difference between chronological sequence and a recurring cycle?</li>
-                <li>Can the same calendar date or cycle position return while historical circumstances change?</li>
-                <li>Why is it inaccurate to say that Maya time was only cyclical?</li>
-                <li>Which Maya calendar count provides a longer chronological sequence?</li>
-                <li>How do the Tzolk'in and Haab' work together in the Calendar Round?</li>
-                <li>Choose a pattern from everyday life. What repeats, and what changes each time?</li>
-              </ol>
-            </div>
-
-            <div className="academy-lesson-sources">
-              <span>FURTHER READING · TIME &amp; MAYA CALENDARS</span>
-              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Living Maya Time, Smithsonian National Museum of the American Indian</a></p>
-              <p><a href="https://wolfhumanities.upenn.edu/events/time-among-maya" target="_blank" rel="noreferrer">Time Among the Maya · Wolf Humanities Center, University of Pennsylvania</a></p>
-              <p><a href="https://academic.oup.com/florida-scholarship-online/book/58442" target="_blank" rel="noreferrer">The Materialization of Time in the Ancient Maya World · University Press of Florida</a></p>
-              <p><a href="https://www.wayeb.org/download/Kettunen_Helmke_2020_Introduction_to_Maya_Hieroglyphs_17th_ed.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Harri Kettunen and Christophe Helmke</a></p>
-            </div>
-            <p className="academy-article-editorial-note">Interpretive note: “Linear” and “cyclical” are analytical terms used to describe aspects of timekeeping. They should not be turned into a simple division between entire cultures or peoples. Maya communities, historical periods and calendar practices are diverse, and scholarly interpretations continue to develop.</p>
-          </article>
-        </details>
-      </section>
-
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-calendar-basics" aria-labelledby="academy-calendar-basics-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 01 · LESSON 01</span>
@@ -1000,6 +897,109 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.famsi.org/research/calendrics/" target="_blank" rel="noreferrer">Calendrics · Foundation for the Advancement of Mesoamerican Studies</a></p>
             </div>
             <p className="academy-article-editorial-note">Terminology note: Tzolk'in is a Yucatec term; Chol Q'ij is used in K'iche'. Names, spellings and contemporary practices vary across Maya languages and communities. This introduction describes broad calendar structures and does not replace learning from specific Maya communities and practitioners.</p>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-linear-cyclic-time" aria-labelledby="academy-linear-cyclic-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 01 · LESSON 02</span>
+          <h2 id="academy-linear-cyclic-title">Linear Time, Cycles and Recurring Patterns</h2>
+          <p>Explore two ways of organising time, and discover how sequence and recurrence can exist together.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+
+            <p className="academy-article-lead">A birthday happens once in a person's life, yet the date returns every year. A sunrise follows a sunset, and another sunrise follows it. A historical event belongs to a particular moment in the past, while the seasons return in a repeating pattern. These examples reveal an important distinction: time can be organised as a sequence of events, as recurring cycles, or through both perspectives at once.</p>
+
+            <h3>What do we mean by linear time?</h3>
+            <p>Linear time is a way of describing time as a sequence that moves from an earlier point to a later one. Events can be placed in chronological order: first this happened, then that happened, and later something else followed.</p>
+            <p>This perspective is especially useful for history, biographies, project records and the measurement of elapsed time. It helps answer questions such as: What happened first? How much time passed? Which event came before or after another?</p>
+            <div className="academy-time-linear-visual" role="img" aria-label="A simple timeline showing past, present and future in sequence">
+              <div><span>PAST</span><strong>Earlier events</strong></div>
+              <i aria-hidden="true">→</i>
+              <div className="academy-time-now"><span>PRESENT</span><strong>This moment</strong></div>
+              <i aria-hidden="true">→</i>
+              <div><span>FUTURE</span><strong>What comes next</strong></div>
+            </div>
+            <p>A timeline is a useful representation of this perspective. It places dates or events along a line so that their order and intervals can be examined. The line is a diagram, however, not proof that time itself is literally a straight object.</p>
+
+            <h3>What do we mean by cyclical time?</h3>
+            <p>Cyclical time is a way of organising time through patterns that recur. A cycle has a sequence of phases or positions that returns to a recognisable starting point after a defined interval.</p>
+            <p>Examples include the day-and-night cycle, the phases of the Moon, the annual cycle of seasons and recurring social or ceremonial observances. The exact conditions are never perfectly identical: each sunrise occurs on a different date and each season unfolds within a changing world. What recurs is the pattern or position within a recognised cycle.</p>
+            <div className="academy-time-cycle-visual" role="img" aria-label="A four-part cycle showing recurring phases">
+              <div className="academy-cycle-node"><span>01</span><strong>BEGIN</strong></div>
+              <div className="academy-cycle-node"><span>02</span><strong>DEVELOP</strong></div>
+              <div className="academy-cycle-node"><span>03</span><strong>TRANSFORM</strong></div>
+              <div className="academy-cycle-node"><span>04</span><strong>RETURN</strong></div>
+              <p>One phase follows another, and the sequence begins again.</p>
+            </div>
+            <p>A cycle is not necessarily a perfect circle in nature. The circular diagram is a teaching aid that helps us see recurrence. Real cycles can change in length, overlap with other cycles or be influenced by conditions around them.</p>
+
+            <h3>Sequence and recurrence are not opposites</h3>
+            <p>It is tempting to imagine that linear time and cyclical time describe two entirely separate worlds. In practice, they are two useful ways of looking at temporal patterns.</p>
+            <div className="academy-time-two-perspectives">
+              <div><span>SEQUENCE</span><strong>What happened, and when?</strong><p>Follow events in chronological order. Notice beginnings, intervals, transitions and outcomes.</p></div>
+              <div><span>RECURRENCE</span><strong>What returns, and in what pattern?</strong><p>Observe repetitions, phases, intervals and the relationships between recurring positions.</p></div>
+              <div className="academy-time-combined"><span>TOGETHER</span><strong>Where are we in the sequence, and where are we in the cycle?</strong><p>A date can belong to a unique historical sequence while also occupying a position in a repeating calendar cycle.</p></div>
+            </div>
+            <p>Consider a person's life. The events of that life form a unique chronology: birth, learning, relationships, work and change. At the same time, the person experiences recurring patterns such as days, weeks, birthdays and seasons. The sequence is unique; the cycles provide recurring frames within which life unfolds.</p>
+
+            <h3>How do calendars use these perspectives?</h3>
+            <p>Calendar systems can combine chronological counting with recurring cycles. Some are primarily designed to keep dates aligned with a seasonal year. Others organise months around lunar phases. Some combine more than one cycle, while systems of longer chronological counting make it possible to locate events across extended spans of time.</p>
+            <div className="academy-time-calendar-examples">
+              <div><span>RECURRING CYCLE</span><strong>Tzolk'in</strong><p>The 260-day count combines a sequence of thirteen numbers with a sequence of twenty day names. The combinations progress and then repeat.</p></div>
+              <div><span>RECURRING CYCLE</span><strong>Haab'</strong><p>The 365-day count organises a year-like sequence into eighteen periods of twenty days and a final five-day period.</p></div>
+              <div><span>INTERLOCKING CYCLES</span><strong>Calendar Round</strong><p>The Tzolk'in and Haab' advance together. Their complete date combination returns after 18,980 days, equivalent to 52 Haab' years.</p></div>
+              <div><span>CHRONOLOGICAL COUNT</span><strong>Long Count</strong><p>The Long Count records accumulated days from a defined starting point, allowing dates to be placed within a much longer chronology.</p></div>
+            </div>
+            <p>This is why it is misleading to describe Maya time simply as cyclical while describing other traditions simply as linear. The Maya Long Count provides chronological sequence, while cyclical counts organise recurring combinations. Scholars continue to examine how these dimensions related to historical memory, ritual, politics and community life.</p>
+
+            <h3>Recurring does not mean identical</h3>
+            <p>When a calendar combination returns, it does not mean that everything happening in the world repeats in exactly the same way. A date may return within a cycle, but the people, circumstances, decisions and historical conditions surrounding it have changed.</p>
+            <p>This distinction matters whenever we interpret a calendar. A repeating pattern can provide a framework for observation or cultural practice. It does not, by itself, prove that a particular event must happen again or that every person will experience a date in the same way.</p>
+            <p>Historical evidence can tell us how a calendar was structured and used in a particular context. Contemporary Maya communities and practitioners may also hold living knowledge and practices. Personal reflection is another layer. These forms of knowledge can be explored in conversation, but they should not be treated as interchangeable evidence.</p>
+
+            <h3>A practical way to observe both</h3>
+            <p>Choose one recurring pattern in your own life, such as the beginning of a week, a monthly work review or a seasonal change. Observe it over several repetitions.</p>
+            <ol className="academy-time-observation-steps">
+              <li><strong>Record the sequence.</strong> Write down the dates and what actually happened each time.</li>
+              <li><strong>Identify the recurring pattern.</strong> Notice what returns and how long the interval lasts.</li>
+              <li><strong>Notice what changes.</strong> Compare the circumstances, choices and outcomes across repetitions.</li>
+              <li><strong>Separate observation from interpretation.</strong> First describe what you can verify; then write what meaning you personally make of it.</li>
+            </ol>
+            <p>This simple practice develops a useful habit: recognising patterns without forcing every experience into a predetermined explanation.</p>
+
+            <div className="academy-calendar-keypoint">
+              <strong>Chronology tells us where an event sits in a sequence. A cycle tells us how a recurring pattern is organised.</strong>
+              <p>Both perspectives can be used at the same time. Understanding their relationship helps us read calendars with greater clarity and care.</p>
+            </div>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What is the difference between chronological sequence and a recurring cycle?</li>
+                <li>Can the same calendar date or cycle position return while historical circumstances change?</li>
+                <li>Why is it inaccurate to say that Maya time was only cyclical?</li>
+                <li>Which Maya calendar count provides a longer chronological sequence?</li>
+                <li>How do the Tzolk'in and Haab' work together in the Calendar Round?</li>
+                <li>Choose a pattern from everyday life. What repeats, and what changes each time?</li>
+              </ol>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · TIME &amp; MAYA CALENDARS</span>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Living Maya Time, Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://wolfhumanities.upenn.edu/events/time-among-maya" target="_blank" rel="noreferrer">Time Among the Maya · Wolf Humanities Center, University of Pennsylvania</a></p>
+              <p><a href="https://academic.oup.com/florida-scholarship-online/book/58442" target="_blank" rel="noreferrer">The Materialization of Time in the Ancient Maya World · University Press of Florida</a></p>
+              <p><a href="https://www.wayeb.org/download/Kettunen_Helmke_2020_Introduction_to_Maya_Hieroglyphs_17th_ed.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Harri Kettunen and Christophe Helmke</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Interpretive note: “Linear” and “cyclical” are analytical terms used to describe aspects of timekeeping. They should not be turned into a simple division between entire cultures or peoples. Maya communities, historical periods and calendar practices are diverse, and scholarly interpretations continue to develop.</p>
           </article>
         </details>
       </section>
