@@ -596,6 +596,10 @@ export default function WorldBuilderHome() {
             creatorQuestions.length
         ];
 
+    const creatorQuestionHistory = Array.isArray(identity.creatorQuestionHistory)
+        ? identity.creatorQuestionHistory.slice(-3).reverse()
+        : [];
+
 
     /*
     ====================================================
@@ -1987,206 +1991,8 @@ export default function WorldBuilderHome() {
             </div>
 
 
-            {/* =================================================
-                ROW 2
-                MY ACHIEVEMENTS
-                MY CREATOR ESSENCE
-                WHERE ARE YOU CREATING FROM?
-            ================================================= */}
-
-            <div
-                className="
-                    world-builder-row
-                    world-builder-row-three
-                    world-builder-row-secondary
-                "
-            >
-
-                {/* MY ACHIEVEMENTS */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-achievements
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY ACHIEVEMENTS
-                    </div>
-
-                    <div
-                        className="
-                            world-builder-secondary-content
-                        "
-                    >
-
-                        <div
-                            className="
-                                world-builder-achievement-symbol
-                            "
-                        >
-                            ✦
-                        </div>
-
-                        <div>
-
-                            <h2>
-                                Your milestones
-                            </h2>
-
-                            <p>
-                                Your meaningful steps and completed milestones will gather here as your
-                                Creator Space takes shape.
-                            </p>
-
-                        </div>
-
-                        <div
-                            className="
-                                world-builder-achievement-count
-                            "
-                        >
-                            0
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                {/* MY CREATOR ESSENCE */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-essence
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY CREATOR ESSENCE
-                    </div>
-
-                    <div
-                        className="
-                            world-builder-essence-content
-                        "
-                    >
-
-                        <div
-                            className="
-                                world-builder-memory-visual
-                            "
-                        >
-                            <span />
-                            <span />
-                            <span />
-                            <span />
-                            <span />
-                        </div>
-
-                        <div>
-
-                            <h2>
-                                The qualities you create from
-                            </h2>
-
-                            <p>
-                                Your chosen archetype is a starting point. Let it remind you of the qualities
-                                you want to bring into what you make.
-                            </p>
-
-                        </div>
-
-                        <div
-                            className="
-                                world-builder-essence-line
-                            "
-                        >
-                            {selectedAvatarData.name}
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                {/* WHERE ARE YOU CREATING FROM? */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-creation
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        WHERE ARE YOU CREATING FROM?
-                    </div>
-
-                    <div
-                        className="
-                            world-builder-creation-content
-                        "
-                    >
-
-                        <div
-                            className="
-                                world-builder-path-symbol
-                            "
-                        >
-                            ➜
-                        </div>
-
-                        <div>
-
-                            <h2>
-                                Your current chapter
-                            </h2>
-
-                            <p>
-                                A simple marker of where you are now, and where your creative work may lead next.
-                            </p>
-
-                        </div>
-
-                        <div
-                            className="
-                                world-builder-path-stage
-                            "
-                        >
-
-                            <span>
-                                CURRENT STAGE
-                            </span>
-
-                            <strong>
-                                {
-                                    evolution.stage ||
-                                    "Beginning"
-                                }
-                            </strong>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-            </div>
+            {/* Empty milestone and duplicate essence cards removed.
+                Personal reflection history is shown below when entries exist. */}
 
 
             {/* =================================================
@@ -2331,6 +2137,28 @@ export default function WorldBuilderHome() {
 
             </div>
 
+
+            {creatorQuestionHistory.length > 0 && (
+                <section className="creator-reflection-history" aria-labelledby="creator-reflection-history-title">
+                    <div className="creator-reflection-history-heading">
+                        <span className="creator-eyebrow">YOUR PERSONAL JOURNEY</span>
+                        <h2 id="creator-reflection-history-title">Reflections worth returning to.</h2>
+                        <p>Your recent answers, kept together so you can notice what is changing over time.</p>
+                    </div>
+                    <div className="creator-reflection-history-list">
+                        {creatorQuestionHistory.map((entry, index) => (
+                            <article className="creator-reflection-history-entry" key={entry.date || `${entry.kin || "reflection"}-${index}`}>
+                                <div className="creator-reflection-history-meta">
+                                    <span>{entry.date ? new Date(entry.date).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved reflection"}</span>
+                                    {entry.kin != null && <span>Kin {entry.kin}{entry.sign ? ` · ${entry.sign}` : ""}</span>}
+                                </div>
+                                <h3>{entry.question}</h3>
+                                <p>{entry.answer}</p>
+                            </article>
+                        ))}
+                    </div>
+                </section>
+            )}
 
             {/* =================================================
                 BLINKITA LIVING TIME ORACLE
