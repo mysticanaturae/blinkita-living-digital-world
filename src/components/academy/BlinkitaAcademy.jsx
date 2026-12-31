@@ -532,6 +532,85 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-calendar-round-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 06</span>
+          <h2 id="academy-calendar-round-title">The Calendar Round: How Tzolk'in and Haab' Work Together</h2>
+          <p>Two different cycles move together. Their meeting creates a larger pattern of 18,980 days.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <figure className="academy-calendar-round-figure">
+              <img src="/Slike-Maya/maya-calendar.png" alt="Contemporary visual representation of a Maya calendar" loading="lazy" />
+              <figcaption>A contemporary calendar image from the BLINKITA Maya image collection. For historical interpretation, compare calendar representations with the Smithsonian and specialist epigraphic sources linked below.</figcaption>
+            </figure>
+
+            <p className="academy-article-lead">The Tzolk'in and the Haab' do not measure time in the same way. The Tzolk'in moves through 260 combinations of thirteen numbers and twenty day names. The Haab' moves through a 365-day count of eighteen twenty-day periods and five additional days. In the Calendar Round, both counts advance together, and each day can be identified by its position in both cycles.</p>
+
+            <h3>Two cycles, one date</h3>
+            <p>A Calendar Round date combines a Tzolk'in date with a Haab' date. The first part identifies the day in the 260-day cycle; the second identifies the day and period in the 365-day cycle. Neither part replaces the other. Together they provide a more specific date within the repeating Calendar Round.</p>
+            <div className="academy-round-diagram" role="img" aria-label="The 260-day Tzolk'in and 365-day Haab' cycles interweave to form an 18,980-day Calendar Round">
+              <div className="academy-round-cycle academy-round-tzolkin">
+                <span>THE TZOLK'IN</span>
+                <strong>260</strong>
+                <small>day cycle</small>
+              </div>
+              <div className="academy-round-interweave">+</div>
+              <div className="academy-round-cycle academy-round-haab">
+                <span>THE HAAB'</span>
+                <strong>365</strong>
+                <small>day count</small>
+              </div>
+              <div className="academy-round-equals">↓</div>
+              <div className="academy-round-result">
+                <span>THE CALENDAR ROUND</span>
+                <strong>18,980 days</strong>
+                <small>52 Haab' counts · 73 Tzolk'in cycles</small>
+              </div>
+            </div>
+
+            <h3>Why 18,980 days?</h3>
+            <p>The two cycles have different lengths: 260 and 365 days. Their first shared date combination repeats when both counts have completed a whole number of cycles. Mathematically, this is the least common multiple of 260 and 365.</p>
+            <div className="academy-round-equation">
+              <div><strong>260 × 73</strong><span>73 complete Tzolk'in cycles</span></div>
+              <div><strong>365 × 52</strong><span>52 complete Haab' counts</span></div>
+              <div className="academy-round-total"><strong>= 18,980</strong><span>days until the same pairing returns</span></div>
+            </div>
+            <p>Because 260 and 365 share a common factor of 5, the combined cycle is 18,980 days, not 260 multiplied by 365. That is 73 Tzolk'in cycles and 52 Haab' counts. The same pairing of a Tzolk'in date and a Haab' date returns after this interval.</p>
+
+            <h3>What does “52 years” mean here?</h3>
+            <p>The Calendar Round is often described as a 52-year cycle. More precisely, it is 52 Haab' counts of 365 days each, or 18,980 days. It is not exactly 52 modern tropical years, because a Haab' count is 365 days while the tropical year is slightly longer.</p>
+            <p>Within this cycle, a Calendar Round date identifies a day uniquely. To place dates across longer spans of history, Maya scribes also used the Long Count, which records elapsed time in a larger count of days.</p>
+
+            <h3>A living calendar tradition</h3>
+            <p>The Calendar Round is not simply a mathematical curiosity. The Smithsonian's Living Maya Time project describes the interweaving of the Tzolk'in and Haab' and documents how Maya calendar knowledge continues in living communities. Contemporary practice is diverse: names, languages, ceremonial contexts and ways of teaching the calendar are not identical everywhere.</p>
+            <p>When studying the Calendar Round, it helps to keep three things distinct: the mathematical structure of the cycles, the historical evidence preserved in inscriptions and manuscripts, and the knowledge and practices maintained by living Maya communities.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What does the Tzolk'in count, and how many days are in its full cycle?</li>
+                <li>What does the Haab' count, and how many days are in its cycle?</li>
+                <li>Why is the Calendar Round 18,980 days rather than 260 × 365 days?</li>
+                <li>How many complete Tzolk'in cycles and Haab' counts fit into one Calendar Round?</li>
+                <li>Why is the Long Count useful for dates across periods longer than one Calendar Round?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCES</span>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian educational resource</a></p>
+              <p><a href="https://old.maa.org/press/periodicals/convergence/maya-calendar-conversions-the-maya-and-their-calendars" target="_blank" rel="noreferrer">Maya Calendar Conversions: The Maya and Their Calendars · Mathematical Association of America</a></p>
+              <p><a href="https://wayeb.org/download/Kettunen_Helmke_2020_Introduction_to_Maya_Hieroglyphs_17th_ed.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
