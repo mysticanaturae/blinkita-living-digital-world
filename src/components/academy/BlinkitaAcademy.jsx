@@ -2069,9 +2069,9 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-writing-system" aria-labelledby="academy-writing-system-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 10</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 05</span>
           <h2 id="academy-writing-system-title">The Maya Writing System: Understanding Hieroglyphs</h2>
-          <p>Discover how Maya scribes recorded language, dates, dynasties, ceremonies and knowledge through a sophisticated hieroglyphic script.</p>
+          <p>Explore how Maya scribes recorded language, history, dates and knowledge, and learn what scholars can and cannot yet read.</p>
         </div>
         <details className="academy-article" open>
           <summary>
@@ -2080,71 +2080,114 @@ export default function BlinkitaAcademy() {
           </summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
-            <p className="academy-article-lead">Maya hieroglyphs are not simply decorative symbols. They form a writing system capable of recording spoken language. Through inscriptions on monuments, buildings, ceramics and manuscripts, Maya scribes preserved names, dates, political histories, rituals and astronomical knowledge.</p>
+            <p className="academy-article-lead">Maya hieroglyphs are a writing system, not simply a collection of decorative pictures. They record language through combinations of signs that can represent words and syllables. Across monuments, buildings, ceramics, objects and books, Maya scribes preserved histories, names, dates, ritual information and observations of the world around them. Learning to approach these texts means paying attention to both their language and their historical setting.</p>
 
-            <h3>1. A logosyllabic writing system</h3>
-            <p>Maya hieroglyphic writing is commonly described as logosyllabic. It combines two main kinds of signs. Logograms represent whole words or meaningful concepts. Syllabograms represent syllables, often consonant-vowel combinations. Scribes could combine these signs in different ways to write a word, and phonetic signs could help clarify how a logogram should be read.</p>
+            <h3>1. A writing system that combines words and sounds</h3>
+            <p>Maya hieroglyphic writing is described as <em>logosyllabic</em>. It combines logograms, which represent whole words, with syllabic signs, which represent syllables or sound sequences. A scribe could write a word with a logogram, spell it with syllabic signs, or combine the two. A phonetic complement could be added to clarify the pronunciation or reading of a logogram.</p>
             <div className="academy-writing-types">
               <div className="academy-writing-type">
                 <span className="academy-writing-type-label">LOGOGRAM</span>
                 <strong>A sign represents a word</strong>
-                <p>One sign can stand for a complete word or concept, such as “jaguar”.</p>
+                <p>A logogram can represent a complete word. The word for mountain, often transcribed as <em>witz</em>, is one example discussed in epigraphic teaching materials.</p>
               </div>
               <div className="academy-writing-type">
                 <span className="academy-writing-type-label">SYLLABOGRAM</span>
                 <strong>A sign represents a syllable</strong>
-                <p>A sequence of syllabic signs can spell a word through its sounds.</p>
+                <p>Syllabic signs can spell a word through its sounds. They are not individual alphabet letters; each sign generally represents a consonant-vowel syllable or a related phonetic value.</p>
+              </div>
+              <div className="academy-writing-type">
+                <span className="academy-writing-type-label">PHONETIC COMPLEMENT</span>
+                <strong>A sound helps clarify a word</strong>
+                <p>A syllabic sign may accompany a logogram, indicating part of its pronunciation and helping readers identify the intended reading.</p>
               </div>
             </div>
-            <p>The same word could sometimes be written in more than one way. This flexibility is one reason Maya writing is both linguistically rich and visually varied. The signs are not an alphabet in which each symbol corresponds to one individual letter.</p>
+            <p>The same word can appear with different spellings or graphic forms. Signs can have variants, and some signs share the same phonetic value. This flexibility means that identifying a picture-like shape is not enough to read a text. Epigraphers compare sign forms, sound values, grammar, context and parallel examples.</p>
 
-            <h3>2. How glyph blocks are arranged</h3>
-            <p>Many monumental inscriptions are arranged in paired columns of glyph blocks. A common reading sequence moves from left to right across a pair of columns, then continues with the next pair below. The layout and direction can vary by text and medium, so readers study the structure of each inscription rather than assuming every text follows one simple rule.</p>
-            <div className="academy-glyph-reading-diagram" role="img" aria-label="Simplified diagram of a common Maya inscription reading order: A1, A2, B1, B2, then the next pair of columns">
-              <span className="academy-glyph-reading-title">A SIMPLIFIED READING SEQUENCE</span>
+            <h3>2. A glyph, a glyph block and a text are not the same thing</h3>
+            <p>A <em>glyph</em> is an individual written sign. Several signs can be arranged together in a <em>glyph block</em>, often forming a compact unit that represents a word or part of a phrase. Many blocks are built from a main sign with smaller elements placed around it, including prefixes, suffixes or infixes. A whole inscription consists of many blocks arranged in a reading sequence.</p>
+            <div className="academy-glyph-structure-visual" role="group" aria-label="Conceptual diagram distinguishing a sign, a glyph block and a longer text">
+              <div><span>ONE SIGN</span><strong>GLYPH</strong><small>An individual written unit</small></div>
+              <div className="academy-glyph-structure-arrow" aria-hidden="true">→</div>
+              <div><span>SEVERAL SIGNS</span><strong>GLYPH BLOCK</strong><small>Signs arranged as a reading unit</small></div>
+              <div className="academy-glyph-structure-arrow" aria-hidden="true">→</div>
+              <div><span>MANY BLOCKS</span><strong>INSCRIPTION</strong><small>A connected written text</small></div>
+            </div>
+            <p>This is a simplified learning model. Actual Maya inscriptions vary: one block may contain one sign or several, and the relationship between a block and a spoken word is not always one-to-one.</p>
+
+            <h3>3. How many inscriptions are read</h3>
+            <p>A common layout on monumental inscriptions uses paired columns of glyph blocks. The reader generally moves from left to right across a pair of columns, then continues down to the next pair. This is a useful starting rule, not an absolute formula: the layout can change with the shape of the monument, the available space and the design of the text.</p>
+            <div className="academy-glyph-reading-diagram" role="img" aria-label="Simplified reading order across paired columns: A1, B1, A2, B2, followed by the next pair below">
+              <span className="academy-glyph-reading-title">A COMMON PAIRED-COLUMN READING ORDER</span>
               <div className="academy-glyph-reading-grid">
                 <span>A1</span><span>B1</span>
                 <span>A2</span><span>B2</span>
                 <span>A3</span><span>B3</span>
                 <span>A4</span><span>B4</span>
               </div>
-              <p>Read across each paired block, then continue down to the next row.</p>
+              <p>Across the pair first, then down to the next row. Real texts may use other layouts.</p>
             </div>
 
-            <h3>3. Where Maya writing appears</h3>
-            <p>Maya texts were recorded on stone monuments and architectural elements, painted walls, ceramic vessels and other objects. Scribes also produced folded books known as codices, made from bark-paper material and coated to create a writing surface. The surviving evidence shows that writing was integrated into public life, rulership, ritual, timekeeping and specialist knowledge.</p>
-            <p>Inscriptions on stelae and buildings often record dynastic histories: the births, accessions, marriages, alliances, warfare and deaths of rulers, alongside dates and ceremonies. Other texts preserve astronomical observations, calendar calculations and ritual almanacs.</p>
+            <h3>4. What Maya texts recorded</h3>
+            <p>Maya writing appears on stone stelae, lintels, stairways, building façades, painted walls, ceramic vessels, bone, shell, jade and other materials. Different media served different purposes. Monumental inscriptions often recorded dynastic histories, royal names, accessions, alliances, ceremonies, warfare and dates. Ceramic texts could identify vessels, owners, makers or the contents associated with them. Codices preserved almanacs, ritual information, calendrical material and astronomical tables.</p>
+            <p>The surviving written record is uneven. Stone monuments are durable, but they often reflect the public and political concerns of rulers and elite institutions. Organic materials, including bark-paper books, are much more vulnerable to tropical conditions. What survives cannot be treated as a complete picture of everything Maya people wrote, read or knew.</p>
 
-            <h3>4. The surviving Maya codices</h3>
-            <p>Only a small number of pre-Columbian Maya books survived the colonial destruction of Indigenous manuscripts. Four codices are now generally recognized: the Dresden, Madrid, Paris and Maya Codex of Mexico, formerly known as the Grolier Codex. They are not a complete library of Maya knowledge. Their surviving pages preserve only a fraction of the books and written traditions that once existed.</p>
-            <p>The Dresden Codex is especially well known for its astronomical and calendrical tables. The Madrid Codex includes almanacs and ritual material, while the Paris Codex preserves historical and calendrical content. Each manuscript needs to be studied in its own historical and cultural context.</p>
+            <h3>5. The surviving Maya codices</h3>
+            <p>Four pre-Columbian Maya screenfold books are generally recognised in current specialist literature: the Dresden, Madrid, Paris and the Maya Codex of Mexico, formerly called the Grolier Codex. The fourth manuscript's authenticity was debated for decades; recent specialist research and scientific dating have strengthened its acceptance. It is still important to explain that history rather than presenting the scholarly discussion as if it never existed.</p>
+            <div className="academy-codex-overview">
+              <div><strong>DRESDEN CODEX</strong><span>Known for detailed calendrical and astronomical tables, including Venus-related material.</span></div>
+              <div><strong>MADRID CODEX</strong><span>Contains numerous almanacs, ritual scenes and information associated with divination and daily activities.</span></div>
+              <div><strong>PARIS CODEX</strong><span>Preserves calendrical and historical material, including sections associated with period endings.</span></div>
+              <div><strong>MAYA CODEX OF MEXICO</strong><span>Formerly called the Grolier Codex; a short manuscript associated especially with Venus cycles.</span></div>
+            </div>
+            <p>These books were made from bark-paper material, prepared and coated to create a surface for painting, then folded in screenfold format. They are later than the great majority of surviving Classic-period stone inscriptions. They are not a complete library: many books and written traditions have been lost, and much of the surviving material has a specialised calendrical or ritual focus.</p>
 
-            <h3>5. Decipherment: learning to read the signs</h3>
-            <p>For a long time, many scholars misunderstood Maya hieroglyphs as purely symbolic or religious pictures. Decipherment advanced through the work of many researchers, including the recognition that signs could record sounds and grammatical elements. Today, a substantial portion of the known script can be read, although some signs and passages remain uncertain or disputed.</p>
-            <p>Reading a glyph is not the same as simply identifying what an image resembles. Epigraphers compare sign forms, spelling patterns, grammar, historical context and related texts. A responsible reading distinguishes between a secure reading, a proposed interpretation and a sign whose meaning is still unknown.</p>
+            <h3>6. Decipherment: how scholars learned to read</h3>
+            <p>The decipherment of Maya writing was a long, collaborative process involving researchers from different periods and disciplines. Early scholars made important observations, but some influential approaches treated the signs as mainly symbolic or attempted to force them into an alphabetic model. The recognition that syllabic signs recorded sounds became a major step toward reading the script as language.</p>
+            <p>Yuri Knorozov's work on the phonetic value of signs helped establish a method for understanding syllabic spellings. Later advances in epigraphy, linguistics, archaeology and the study of historical inscriptions made it possible to read many personal names, dates, titles and historical statements. The process was not the work of one person alone, and decipherment continues as new evidence and interpretations are examined.</p>
+            <p>A substantial portion of the known script can now be read, but not every sign, text or passage is fully understood. A responsible scholar distinguishes a secure reading from a proposed reading, an uncertain sign and an interpretation that remains debated. A confident-looking translation on a website is not automatically reliable.</p>
 
-            <h3>6. Why writing matters when studying time</h3>
-            <p>Calendar dates appear throughout Maya inscriptions. They can anchor historical events, record accessions and ceremonies, and connect human lives with larger cycles. The Long Count, Tzolk'in and Haab' were not isolated calculations: they could appear together in written records and form part of a broader account of history and ritual.</p>
-            <p>For BLINKITA, studying hieroglyphs adds another layer to learning about living time. It reminds us that the calendar is connected to language, historical memory, political life, astronomy and the communities who continue to carry Maya knowledge today. Modern reflection systems should be clearly distinguished from direct translations of ancient inscriptions.</p>
+            <h3>7. Script and language: an important distinction</h3>
+            <p>A writing system is not the same thing as a language. The Classic-period inscriptions are commonly understood to record a form of Ch'olan language, often called Classic Mayan or Classic Ch'olti'an in specialist discussion. The codices are associated with languages of the Yucatecan branch. The script itself could be used to write language, but its signs should not be treated as if they were a universal dictionary for every contemporary Mayan language.</p>
+            <p>Today, Maya languages continue to be spoken and written, commonly using alphabetic orthographies adapted to each language. Contemporary Maya language educators, writers, researchers and communities are active participants in the ongoing work of language transmission and revitalisation. Ancient hieroglyphic literacy and present-day language knowledge are connected areas of study, but they are not interchangeable skills.</p>
+
+            <h3>8. Why hieroglyphs matter when studying living time</h3>
+            <p>Calendar dates appear throughout Maya inscriptions. They can locate a ceremony in historical time, mark a ruler's accession, record a period ending or connect an event with a wider sequence of cycles. The Long Count, Tzolk'in and Haab' could appear together in written records. Their use was part of a wider intellectual and social world involving language, political history, ritual practice and observation of celestial cycles.</p>
+            <p>For BLINKITA, studying hieroglyphs adds depth to the exploration of living time. It helps us distinguish a date that can be read from an inscription from a modern interpretation of that date. A contemporary reflection may be meaningful, but it should not be presented as a direct translation of an ancient glyph or as a teaching shared by every Maya community.</p>
+
+            <h3>9. A careful first approach to an inscription</h3>
+            <div className="academy-glyph-practice">
+              <ol>
+                <li>Identify the object, material and archaeological or collection context, if known.</li>
+                <li>Find a photograph or drawing with enough detail to see the individual glyph blocks.</li>
+                <li>Establish the reading order, while checking for unusual layout or damage.</li>
+                <li>Separate visible sign identification from the proposed phonetic reading.</li>
+                <li>Check the transcription and translation against specialist publications or a recognised epigraphic resource.</li>
+                <li>Note damaged, eroded or uncertain signs instead of silently filling in missing information.</li>
+                <li>Record who produced the reading and whether other scholars agree or offer a different interpretation.</li>
+              </ol>
+            </div>
 
             <div className="academy-reflection">
               <span>CHECK YOUR UNDERSTANDING</span>
               <ol>
                 <li>What is the difference between a logogram and a syllabogram?</li>
                 <li>Why is Maya writing described as logosyllabic rather than alphabetic?</li>
-                <li>What kinds of information can appear on Maya monuments?</li>
-                <li>Why do the surviving codices represent only a small part of the original written tradition?</li>
-                <li>Why should a proposed glyph reading be distinguished from a confirmed reading?</li>
+                <li>How is an individual glyph different from a glyph block?</li>
+                <li>Why should the surviving codices not be treated as a complete record of Maya knowledge?</li>
+                <li>What is the difference between a secure reading and a proposed interpretation?</li>
+                <li>Why should the language of an inscription be identified rather than assumed to represent every Mayan language?</li>
               </ol>
             </div>
             <div className="academy-lesson-sources">
               <span>FURTHER READING · MUSEUMS AND EPIGRAPHIC RESEARCH</span>
-              <p><a href="https://artsandculture.google.com/story/untangling-maya-glyphs-the-british-museum/9AVhlqaqtBwwIw" target="_blank" rel="noreferrer">Untangling Maya Glyphs · British Museum</a></p>
-              <p><a href="https://classicmayan.org/portal/doc/168?lang=en" target="_blank" rel="noreferrer">Sign Classes and Catalogues · ClassicMayan Portal</a></p>
-              <p><a href="https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/origin" target="_blank" rel="noreferrer">The Origin of the Dresden Maya Codex · SLUB Dresden</a></p>
+              <p><a href="https://www.wayeb.org/wp-content/uploads/2025/11/Kettunen_Helmke_2025_WH_English_20th_ed.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Harri Kettunen and Christophe Helmke, 20th edition (2025)</a></p>
+              <p><a href="https://artsandculture.google.com/story/untangling-maya-glyphs/9AVhlqaqtBwwIw" target="_blank" rel="noreferrer">Untangling Maya Glyphs · British Museum</a></p>
               <p><a href="https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/deciphering" target="_blank" rel="noreferrer">Deciphering Maya Hieroglyphs · SLUB Dresden</a></p>
-              <p><a href="https://www.mesoweb.com/resources/handbook/" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen and Helmke</a></p>
+              <p><a href="https://www.cambridge.org/core/journals/antiquity/article/abs/phonetic-decipherment-of-mayan-glyphs/83AA8C4D4CA77A0F2085F6B59D2D7071" target="_blank" rel="noreferrer">The Phonetic Decipherment of Mayan Glyphs · Stephen D. Houston, Antiquity</a></p>
+              <p><a href="https://www.cambridge.org/core/journals/radiocarbon/article/abs/ams-14c-dating-of-the-mayan-codex-of-mexico-revisited/476DEA751C1A75B274507450758D9537" target="_blank" rel="noreferrer">AMS 14C Dating of the Mayan Codex of Mexico Revisited · Radiocarbon</a></p>
+              <p><a href="https://www.mesoweb.com/resources/handbook/" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing: An Introduction · Mesoweb resources</a></p>
             </div>
+            <p className="academy-article-editorial-note">Editorial note: This lesson introduces the principles of Maya hieroglyphic writing; it is not a glyph-reading manual. Specific readings should be checked against current epigraphic research. Spellings and linguistic classifications may vary between scholarly sources.</p>
           </article>
         </details>
       </section>
