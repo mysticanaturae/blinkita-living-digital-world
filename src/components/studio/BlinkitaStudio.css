@@ -981,3 +981,37 @@
   .studio-chapter-editor { padding: 15px; }
   .studio-manuscript-field textarea { min-height: 280px; }
 }
+
+
+/* Keep the Studio entry windows in two columns on narrow screens. */
+@media (max-width: 620px) {
+  .studio-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .studio-action-card {
+    min-width: 0;
+    min-height: 150px;
+    padding: 15px;
+  }
+
+  .studio-action-icon {
+    margin-bottom: 11px;
+    font-size: 1.45rem;
+  }
+
+  .studio-action-title {
+    font-size: .68rem;
+    line-height: 1.35;
+  }
+
+  .studio-action-description {
+    font-size: .73rem;
+    line-height: 1.45;
+  }
+
+  .studio-type-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
