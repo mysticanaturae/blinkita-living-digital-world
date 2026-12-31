@@ -4876,3 +4876,40 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 12px 14px;
   }
 }
+
+
+/* Identity & Evolution — one compact expandable section */
+.world-builder-page .creator-identity-expand {
+  display: block;
+  width: 100%;
+}
+.world-builder-page .creator-identity-expand-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.world-builder-page .creator-identity-expand-summary::-webkit-details-marker {
+  display: none;
+}
+.world-builder-page .creator-identity-expand-summary::marker {
+  content: "";
+}
+.world-builder-page .creator-identity-expand-content {
+  padding-top: 16px;
+}
+.world-builder-page .creator-identity-expand[open] .creator-journal-archive-toggle {
+  font-size: 0;
+  background: rgba(174,145,91,.1);
+}
+.world-builder-page .creator-identity-expand[open] .creator-journal-archive-toggle::after {
+  content: "−";
+  font-size: 1.3rem;
+}
+.world-builder-page .creator-identity-expand-summary:focus-visible {
+  outline: 2px solid rgba(174,145,91,.7);
+  outline-offset: 5px;
+  border-radius: 8px;
+}
