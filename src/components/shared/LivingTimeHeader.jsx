@@ -6,6 +6,10 @@ import {
 } from "../../core/state/WorldState";
 
 import {
+    getSignImage
+} from "../../core/tzolkin/TzolkinImages";
+
+import {
     calculateTzolkin as calculateCoreTzolkin,
     calculateLivingTime as calculateCoreLivingTime
 } from "../../core/tzolkin/TzolkinCalculator";
@@ -36,6 +40,20 @@ function calculateTzolkin(year, month, day) {
     };
 }
 
+
+
+function TzolkinSignVisual({ sign }) {
+    if (!sign) return null;
+
+    return (
+        <span className="tzolkin-sign-visual">
+            <img
+                src={getSignImage(sign.classic)}
+                alt={`${sign.classic} Tzolk'in sign`}
+            />
+        </span>
+    );
+}
 
 export default function LivingTimeHeader() {
 
@@ -102,6 +120,9 @@ export default function LivingTimeHeader() {
         <section className="world-builder-day-energy living-time-compact-window">
             <details className="living-time-detail">
                 <summary className="living-time-summary">
+                    <span className="living-time-summary-symbol">
+                        <TzolkinSignVisual sign={todayTzolkin.sign} />
+                    </span>
                     <span className="living-time-summary-copy">
                         <span className="living-time-summary-label">TODAY'S LIVING TIME</span>
                         <strong>{todayTzolkin.tone} {todayTzolkin.sign?.classic || ""}</strong>
@@ -128,6 +149,9 @@ export default function LivingTimeHeader() {
 
             <details className="living-time-detail">
                 <summary className="living-time-summary">
+                    <span className="living-time-summary-symbol">
+                        {livingTimeToday && <TzolkinSignVisual sign={livingTimeToday.sign} />}
+                    </span>
                     <span className="living-time-summary-copy">
                         <span className="living-time-summary-label">MY LIVING TIME TODAY</span>
                         <strong>
