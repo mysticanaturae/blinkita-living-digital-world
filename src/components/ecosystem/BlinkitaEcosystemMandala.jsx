@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 
 import "./BlinkitaEcosystemMandala.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const worlds = [
   { id: "method", name: "BLINKITA METHOD™", icon: "blinkita_method_the_way.png", description: "The principles and living method behind the ecosystem.", accent: "#e8a83e", category: "THE FOUNDATION" },
@@ -32,26 +33,33 @@ export default function BlinkitaEcosystemMandala() {
         <p>Every portal opens a different part of the experience. Choose where you want to begin.</p>
       </header>
 
-      <section className="ecosystem-world-grid" aria-label="BLINKITA portals">
-        {worlds.map((world, index) => (
-          <button
-            type="button"
-            key={world.id}
-            className="ecosystem-world-card"
-            style={{ "--portal-accent": world.accent, "--portal-index": index }}
-            onClick={() => navigate(`/world/${world.id}`)}
-            aria-label={`Enter ${world.name}`}
-          >
-            <span className="ecosystem-card-topline">
-              <span className="ecosystem-card-category">{world.category}</span>
-              <span className="ecosystem-card-number">{String(index + 1).padStart(2, "0")}</span>
-            </span>
-            <span className="ecosystem-card-name">{world.name}</span>
-            <span className="ecosystem-card-description">{world.description}</span>
-            <span className="ecosystem-card-enter">ENTER WORLD <span aria-hidden="true">↗</span></span>
-          </button>
-        ))}
-      </section>
+      <ExpandableSection
+        className="ecosystem-portals-disclosure"
+        eyebrow="13 PORTALS · ONE ECOSYSTEM"
+        title="Choose the world you want to enter"
+        description="Each portal opens a different part of BLINKITA. Your next step begins with the space that calls for your attention."
+      >
+        <section className="ecosystem-world-grid" aria-label="BLINKITA portals">
+          {worlds.map((world, index) => (
+            <button
+              type="button"
+              key={world.id}
+              className="ecosystem-world-card"
+              style={{ "--portal-accent": world.accent, "--portal-index": index }}
+              onClick={() => navigate(`/world/${world.id}`)}
+              aria-label={`Enter ${world.name}`}
+            >
+              <span className="ecosystem-card-topline">
+                <span className="ecosystem-card-category">{world.category}</span>
+                <span className="ecosystem-card-number">{String(index + 1).padStart(2, "0")}</span>
+              </span>
+              <span className="ecosystem-card-name">{world.name}</span>
+              <span className="ecosystem-card-description">{world.description}</span>
+              <span className="ecosystem-card-enter">ENTER WORLD <span aria-hidden="true">↗</span></span>
+            </button>
+          ))}
+        </section>
+      </ExpandableSection>
 
       <footer className="ecosystem-footer">
         <span className="ecosystem-footer-mark">✺</span>
