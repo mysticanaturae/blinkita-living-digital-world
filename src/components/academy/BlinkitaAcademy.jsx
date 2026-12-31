@@ -235,6 +235,88 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-day-signs-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 02</span>
+          <h2 id="academy-day-signs-title">The 20 Day Signs: Names, Languages and Cultural Context</h2>
+          <p>Explore the Yucatec day-name sequence and its corresponding names in the K'iche' Chol Q'ij tradition.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">The twenty day signs form one of the two interlocking sequences of the 260-day calendar. Each day name has a place in a continuous cycle. The names are not simply twenty personality labels: they belong to calendrical traditions with their own languages, histories, ceremonies and ways of understanding time.</p>
+
+            <h3>One calendar cycle, different language traditions</h3>
+            <p>Tzolk'in is the name commonly used for the sacred 260-day calendar in Yucatec Maya. Chol Q'ij is the K'iche' name used in Guatemala. Both combine thirteen numbers with twenty named days, but the day names differ because they come from distinct Maya languages and traditions.</p>
+            <p>The table below follows the familiar Yucatec sequence used in this course. The corresponding K'iche' names are shown alongside it for comparison. This is a language reference, not a claim that every community uses identical pronunciation, spelling or interpretation.</p>
+
+            <div className="academy-day-sign-table-wrap">
+              <table className="academy-day-sign-table">
+                <thead>
+                  <tr><th>NO.</th><th>YUCATEC · TZOLK'IN</th><th>K'ICHE' · CHOL Q'IJ</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>01</td><td>Imix'</td><td>Imox</td></tr>
+                  <tr><td>02</td><td>Ik'</td><td>Iq'</td></tr>
+                  <tr><td>03</td><td>Ak'b'al</td><td>Aq'ab'al</td></tr>
+                  <tr><td>04</td><td>K'an</td><td>K'at</td></tr>
+                  <tr><td>05</td><td>Chikchan</td><td>Kan</td></tr>
+                  <tr><td>06</td><td>Kimi</td><td>Kame</td></tr>
+                  <tr><td>07</td><td>Manik'</td><td>Kej</td></tr>
+                  <tr><td>08</td><td>Lamat</td><td>Q'anil</td></tr>
+                  <tr><td>09</td><td>Muluk</td><td>Toj</td></tr>
+                  <tr><td>10</td><td>Ok</td><td>Tz'i'</td></tr>
+                  <tr><td>11</td><td>Chuwen</td><td>B'atz'</td></tr>
+                  <tr><td>12</td><td>Eb'</td><td>E</td></tr>
+                  <tr><td>13</td><td>Ben</td><td>Aj</td></tr>
+                  <tr><td>14</td><td>Ix</td><td>I'x</td></tr>
+                  <tr><td>15</td><td>Men</td><td>Tz'ikin</td></tr>
+                  <tr><td>16</td><td>K'ib'</td><td>Ajmaq</td></tr>
+                  <tr><td>17</td><td>Kab'an</td><td>No'j</td></tr>
+                  <tr><td>18</td><td>Etz'nab'</td><td>Tijax</td></tr>
+                  <tr><td>19</td><td>Kawak</td><td>Kawoq</td></tr>
+                  <tr><td>20</td><td>Ajaw</td><td>Ajpu'</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Why names and spellings vary</h3>
+            <p>Maya is a language family, not one single language. Yucatec, K'iche', Kaqchikel, Mam and other Maya languages have their own sound systems and writing conventions. A name written in one language may have a related form in another, but the forms should not be mixed as if they were interchangeable spellings of one universal list.</p>
+            <p>Modern publications also use different orthographic conventions. You may encounter apostrophes, glottalised consonants, accents or simplified spellings. When working with a specific community, source or daykeeper, retain that tradition's own spelling and pronunciation.</p>
+
+            <h3>What does each day sign mean?</h3>
+            <p>Many day signs are associated with images from the natural and cultural worlds: water, wind, night, maize, serpent, deer, star, water, dog, monkey, road, reed, jaguar, eagle, owl, earth, flint, storm and lord or sun. These associations provide useful starting points for study, but they are not a universal dictionary of fixed meanings.</p>
+            <p>Interpretations can differ between communities, historical sources and contemporary practitioners. For example, a day sign may have a linguistic meaning, a glyphic representation, a ceremonial role and a divinatory interpretation. These are related layers of knowledge, but they are not identical.</p>
+
+            <h3>Learning from living Maya knowledge</h3>
+            <p>The calendar is not only an archaeological subject. The Chol Q'ij continues to be used by Maya daykeepers and communities in Guatemala. The Smithsonian's Maya educational resources include material prepared with the participation of K'iche' calendar keepers and describe ceremonies, community practice and the role of Ajq'ijab'. Their voices are essential when studying the living tradition.</p>
+            <p>For this reason, this course distinguishes between the Yucatec names used to present the sequence, K'iche' names used in the Chol Q'ij, historical research and the interpretations developed within BLINKITA. The aim is to make connections without erasing the origins of the knowledge.</p>
+
+            <h3>How to study the twenty signs</h3>
+            <p>Begin by learning the order and recognising the names. Then explore the language and cultural context of each sign. Only after that should you compare symbolic interpretations from different sources. Keep a note of where an interpretation comes from: a community, a historical text, an academic study or a modern personal system.</p>
+            <p>That simple habit makes your learning more precise. It also allows different traditions to be respected without forcing them into one interpretation.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What is the difference between the terms Yucatec Tzolk'in and K'iche' Chol Q'ij?</li>
+                <li>Can you identify three corresponding names in the two language traditions?</li>
+                <li>Why should a linguistic meaning, a glyph and a contemporary interpretation be treated as different kinds of information?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCES</span>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/Significado%20de%20los%20dias%20del%20calendario%20sagrado%20maya.pdf" target="_blank" rel="noreferrer">The Meaning of the Days in the Sacred Maya Calendar · Komon Tohil Timekeepers, Zunil</a></p>
+              <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
