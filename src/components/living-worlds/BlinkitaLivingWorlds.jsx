@@ -2,6 +2,7 @@
 import { useNavigate } from "react-router-dom";
 import "./BlinkitaLivingWorlds.css";
 import LivingIntelligencePanel from "../intelligence/LivingIntelligencePanel";
+import ExpandableSection from "../shared/ExpandableSection";
 
 import { WorldRegistry } from "../../core/registry/WorldRegistry";
 import { getWorldState } from "../../core/state/WorldState";
@@ -219,16 +220,29 @@ export default function BlinkitaLivingWorlds() {
           WORLDS THAT LIVE
         </h1>
 
-        <p>
-          A living world is more than a collection of pages.
-          It is a space that can evolve, remember, respond and grow.
-        </p>
+        <ExpandableSection
+          className="living-worlds-intro-disclosure"
+          eyebrow="THE LIVING WORLD PRINCIPLE"
+          title="More than a collection of pages"
+          description="A space that can evolve, remember, respond and grow."
+        >
+          <p className="living-worlds-intro-copy">
+            A Living World™ gives an idea a place to develop, gather meaning,
+            connect with people and continue evolving over time.
+          </p>
+        </ExpandableSection>
 
       </section>
 
 
       {/* QUICK ENTRY */}
 
+      <ExpandableSection
+        className="living-worlds-quick-disclosure"
+        eyebrow="START WITH AN IDEA"
+        title="Create a Living World"
+        description="Give your idea a place to become."
+      >
       <section className="living-worlds-quick-entry">
 
         <button
@@ -266,31 +280,32 @@ export default function BlinkitaLivingWorlds() {
         </button>
 
       </section>
-
+      </ExpandableSection>
 
 
       {/* LIVING INTELLIGENCE */}
 
-      <LivingIntelligencePanel />
+      <ExpandableSection
+        className="living-worlds-intelligence-disclosure"
+        eyebrow="LIVING INTELLIGENCE™"
+        title="Talk to your world"
+        description="Explore how context, memory and intelligence can support a Living World."
+      >
+        <LivingIntelligencePanel />
+      </ExpandableSection>
 
 
       {/* GALLERY */}
 
+      <ExpandableSection
+        className="living-worlds-gallery-disclosure"
+        eyebrow="YOUR LIVING WORLDS"
+        title="World Gallery"
+        description="Return to your worlds, explore their current stage and continue where you left off."
+      >
       <section className="living-worlds-library">
 
         <div className="living-worlds-library-header">
-
-          <div>
-
-            <div className="living-worlds-section-label">
-              YOUR LIVING WORLDS
-            </div>
-
-            <h2>
-              WORLD GALLERY
-            </h2>
-
-          </div>
 
           <div className="living-worlds-library-actions">
             <button
@@ -599,10 +614,17 @@ export default function BlinkitaLivingWorlds() {
         )}
 
       </section>
+      </ExpandableSection>
 
 
       {/* WORLD BUILDER */}
 
+      <ExpandableSection
+        className="living-worlds-create-disclosure"
+        eyebrow="SHAPE A NEW WORLD"
+        title="Your world can begin with an idea."
+        description="Start with a thought, a vision, a story or a question. Then give it a place to live."
+      >
       <section className="living-worlds-create">
 
         <div className="living-worlds-create-label">
@@ -629,22 +651,22 @@ export default function BlinkitaLivingWorlds() {
         </button>
 
       </section>
+      </ExpandableSection>
 
 
       {/* PRINCIPLE */}
 
-      <section className="living-worlds-principle">
-
-        <div className="living-worlds-principle-label">
-          THE BLINKITA LIVING WORLD PRINCIPLE
-        </div>
-
-        <p>
-          A living world is not finished when it is published.
-          It begins to live when someone enters it.
+      <ExpandableSection
+        className="living-worlds-principle-disclosure"
+        eyebrow="THE BLINKITA LIVING WORLD PRINCIPLE"
+        title="A world begins to live when someone enters it."
+        description="Publishing is a beginning. Participation gives a Living World™ its life."
+      >
+        <p className="living-worlds-principle-copy">
+          A living world is not finished when it is published. It continues
+          through the people who enter, contribute, remember and help it evolve.
         </p>
-
-      </section>
+      </ExpandableSection>
 
     </main>
   );
