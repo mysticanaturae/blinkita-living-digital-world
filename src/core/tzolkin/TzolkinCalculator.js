@@ -29,7 +29,7 @@ import {
 
 }
 
-from "./TzolkinData";
+from "./TzolkinData.js";
 
 
 
