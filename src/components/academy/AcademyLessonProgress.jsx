@@ -1,4 +1,5 @@
 import React from "react";
+import { addAcademyLearningRecord } from "./academyLearningRecords";
 
 export const ACADEMY_LESSON_PROGRESS_KEY = "blinkita_academy_completed_lessons_v1";
 export const ACADEMY_PROGRESS_EVENT = "blinkita-academy-progress-change";
@@ -31,6 +32,7 @@ export default function AcademyLessonProgress({ lessonId, lessonTitle }) {
     }
     setCompleted(next.includes(lessonId));
     window.dispatchEvent(new Event(ACADEMY_PROGRESS_EVENT));
+    addAcademyLearningRecord({ type: next.includes(lessonId) ? "lesson_completed" : "lesson_reopened", title: lessonTitle, detail: next.includes(lessonId) ? "Marked as complete." : "Completion status changed back to incomplete." });
   };
 
   return (
