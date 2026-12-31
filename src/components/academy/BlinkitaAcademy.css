@@ -1659,3 +1659,85 @@
     font-size: 0.68rem;
   }
 }
+
+
+/* Maya cosmovision lesson: contemporary Ceiba learning diagram */
+.academy-cosmovision-diagram {
+  max-width: 620px;
+  margin: 28px auto;
+  padding: 22px;
+  border: 1px solid rgba(91, 123, 100, 0.2);
+  border-radius: 20px;
+  background: linear-gradient(155deg, #fbfaf4, #edf3e9);
+  text-align: center;
+}
+.academy-cosmovision-diagram-label {
+  display: block;
+  margin-bottom: 18px;
+  color: #987b43;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+.academy-cosmos-layer {
+  display: grid;
+  gap: 5px;
+  padding: 14px 10px;
+  border: 1px solid rgba(91, 123, 100, 0.17);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.78);
+}
+.academy-cosmos-layer strong {
+  color: #315d4c;
+  font-size: 0.84rem;
+  letter-spacing: 0.12em;
+}
+.academy-cosmos-layer span {
+  color: #68776b;
+  font-size: 0.84rem;
+}
+.academy-cosmos-sky {
+  background: linear-gradient(90deg, rgba(220,235,233,0.75), rgba(255,255,255,0.85));
+}
+.academy-cosmos-earth {
+  background: linear-gradient(90deg, rgba(235,241,218,0.8), rgba(255,255,255,0.85));
+}
+.academy-cosmos-underworld {
+  background: linear-gradient(90deg, rgba(228,224,212,0.8), rgba(255,255,255,0.85));
+}
+.academy-cosmos-trunk {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 13px 8px;
+  color: #987b43;
+}
+.academy-cosmos-tree-name {
+  color: #315d4c;
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.academy-cosmos-canopy,
+.academy-cosmos-roots {
+  color: #6c9277;
+  font-size: 1.65rem;
+  line-height: 1;
+}
+.academy-cosmovision-diagram > p {
+  margin: 14px 0 0;
+  color: #778579;
+  font-size: 0.77rem;
+}
+@media (max-width: 480px) {
+  .academy-cosmovision-diagram {
+    padding: 17px 12px;
+  }
+  .academy-cosmos-layer {
+    padding: 12px 8px;
+  }
+  .academy-cosmos-layer span {
+    font-size: 0.78rem;
+  }
+}
