@@ -54,7 +54,7 @@ const academyLessonLinks = {
   "The Long Count: understanding Maya historical time": "academy-article-long-count",
   "The Calendar Round: how Tzolk'in and Haab' work together": "academy-article-calendar-round",
   "Maya calendar traditions: history, diversity and living knowledge": "academy-article-living-traditions",
-  "The Keepers of Time: the Maya Ajq'ij and my initiation as Saq I'x": "academy-article-daykeepers",
+  "The Keepers of Time: the Maya Ajq'ijab' and my initiation as Saq I'x": "academy-article-daykeepers",
   "The Maya writing system: understanding hieroglyphs": "academy-article-writing-system",
   "Maya astronomy: Venus, the Sun and celestial cycles": "academy-article-astronomy",
   "Maya cosmovision: the Ceiba tree, the three worlds and the living universe": "academy-article-cosmovision",
