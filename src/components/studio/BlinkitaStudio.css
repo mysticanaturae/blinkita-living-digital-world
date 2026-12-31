@@ -1039,3 +1039,40 @@
     padding-inline: 8px;
   }
 }
+
+
+/* General project workspaces */
+.studio-project-workspace {
+  width: min(1180px, 100%); margin: 0 auto; padding: 25px;
+  border: 1px solid rgba(53,111,91,.14); border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255,255,250,.97), rgba(234,243,234,.92));
+  box-shadow: 0 9px 26px rgba(37,82,66,.05);
+}
+.studio-project-workspace-topbar {
+  display:flex; align-items:flex-start; justify-content:space-between; gap:22px;
+  padding-bottom:22px; border-bottom:1px solid rgba(53,111,91,.13);
+}
+.studio-project-workspace-topbar h2 {
+  margin:8px 0 0; color:#19483f;
+  font:400 clamp(1.7rem,3vw,2.35rem)/1.1 Georgia,"Times New Roman",serif;
+}
+.studio-project-workspace-topbar p { max-width:650px; margin:9px 0 0; color:#71847a; font-size:.82rem; line-height:1.65; }
+.studio-workspace-stage-panel { margin:20px 0; padding:17px; border:1px solid rgba(53,111,91,.12); border-radius:14px; background:rgba(255,255,252,.6); }
+.studio-workspace-stage-list { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:7px; margin-top:13px; }
+.studio-workspace-stage { display:grid; gap:7px; min-width:0; padding:12px 8px; border:1px solid rgba(53,111,91,.13); border-radius:10px; text-align:left; color:#668075; background:rgba(255,255,252,.6); cursor:pointer; }
+.studio-workspace-stage span { color:#b18b50; font-size:.6rem; font-weight:800; }
+.studio-workspace-stage strong { font-size:.63rem; letter-spacing:.06em; }
+.studio-workspace-stage.is-active { border-color:rgba(39,129,111,.5); background:rgba(220,239,228,.78); color:#245b4d; }
+.studio-workspace-stage-hint { margin:11px 0 0; color:#89968d; font-size:.68rem; }
+.studio-workspace-grid { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(260px,.8fr); gap:16px; }
+.studio-workspace-main,.studio-workspace-side { display:grid; align-content:start; gap:16px; min-width:0; }
+.studio-workspace-section { display:grid; align-content:start; gap:14px; padding:20px; border:1px solid rgba(53,111,91,.12); border-radius:14px; background:rgba(255,255,252,.7); }
+.studio-workspace-section h3 { margin:0; color:#315e50; font:400 1.5rem Georgia,"Times New Roman",serif; }
+.studio-workspace-save { display:flex; align-items:center; gap:8px; padding:5px 2px; color:#7c9084; font-size:.58rem; font-weight:800; letter-spacing:.09em; }
+@media(max-width:760px) {
+  .studio-project-workspace { padding:17px; }
+  .studio-project-workspace-topbar { flex-direction:column; }
+  .studio-workspace-stage-list { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .studio-workspace-grid { grid-template-columns:1fr; }
+}
+@media(max-width:460px) { .studio-workspace-stage-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
