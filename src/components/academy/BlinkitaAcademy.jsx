@@ -52,6 +52,7 @@ const academyLessonLinks = {
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
+  "Emotional vocabulary and naming experience": "academy-article-soul-emotional-vocabulary",
   "Body awareness and interoception": "academy-article-body-awareness-interoception",
   "The body as a source of information": "academy-article-body-as-information",
   "What is a Living Digital World?": "academy-article-living-digital-world",
@@ -5129,6 +5130,107 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-soul-emotion-types" />
           <AcademyLessonProgress lessonId="academy-article-soul-emotion-types" lessonTitle="Primary, complex and mixed emotions" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-soul-lesson" id="academy-article-soul-emotional-vocabulary" aria-labelledby="academy-soul-emotional-vocabulary-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SOUL · EMOTIONAL INTELLIGENCE · MODULE 01 · LESSON 04</span>
+          <h2 id="academy-soul-emotional-vocabulary-title">Emotional Vocabulary and Naming Experience</h2>
+          <p>Build a more precise and compassionate language for what you feel, without turning emotion labels into fixed identities or unquestionable truths.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">“I feel bad” can mean many different things. You might be disappointed, lonely, embarrassed, worried, exhausted, resentful or simply unsure. When we have only a few words for emotional experience, it can be difficult to understand what is happening or explain it to another person. A richer emotional vocabulary gives us more ways to notice nuance. It does not make every feeling easy to understand, and it does not require finding the perfect word.</p>
+
+            <h3>1. Why naming an emotion can help</h3>
+            <p>Putting an experience into words can help organise attention, support reflection and make communication more specific. Research on emotion differentiation explores how precisely people distinguish between their emotional experiences, rather than describing many different moments with the same broad label. This is an area of ongoing research; a vocabulary exercise is not a treatment or a guarantee that an emotion will become easier.</p>
+            <p>Compare “I feel bad” with “I feel disappointed because I expected a different outcome.” The second statement offers more information: a possible emotion and the expectation connected with it. It still may not tell the whole story, but it gives you a clearer place to begin.</p>
+
+            <div className="academy-soul-vocabulary-map" role="img" aria-label="A practical emotional vocabulary ladder moving from a broad feeling word to a more specific label, context, intensity and possible need">
+              <span className="academy-soul-vocabulary-label">FROM A BROAD LABEL TO A CLEARER DESCRIPTION</span>
+              <div className="academy-soul-vocabulary-steps">
+                <div><span>01 · NOTICE</span><strong>“Something feels difficult.”</strong><small>Start with the experience you can recognise.</small></div>
+                <div><span>02 · EXPLORE</span><strong>“Is it sadness, fear, anger, shame or something else?”</strong><small>Try several words without forcing a choice.</small></div>
+                <div><span>03 · REFINE</span><strong>“I feel disappointed and uncertain.”</strong><small>Allow more than one feeling to be present.</small></div>
+                <div><span>04 · CONTEXTUALISE</span><strong>“I expected support and did not ask for it clearly.”</strong><small>Connect the feeling with what happened and what matters.</small></div>
+                <div><span>05 · CHOOSE</span><strong>“I can ask for clarity.”</strong><small>Decide what response may be useful and respectful.</small></div>
+              </div>
+              <p>This is a reflection aid, not a diagnostic scale or a mandatory sequence. You can stop at any step, use your own words or decide that you do not know yet.</p>
+            </div>
+
+            <h3>2. A practical vocabulary for everyday experience</h3>
+            <p>The examples below are invitations, not strict definitions. Words overlap, and their meaning can vary across people, languages and situations.</p>
+            <div className="academy-soul-vocabulary-groups">
+              <div><strong>When something feels uncertain</strong><p>Uneasy · apprehensive · worried · doubtful · overwhelmed · curious</p></div>
+              <div><strong>When something feels painful or disappointing</strong><p>Hurt · sad · lonely · rejected · discouraged · grieving</p></div>
+              <div><strong>When a boundary or expectation feels challenged</strong><p>Irritated · frustrated · resentful · angry · offended · protective</p></div>
+              <div><strong>When something feels meaningful or welcome</strong><p>Relieved · grateful · content · delighted · hopeful · proud</p></div>
+              <div><strong>When the experience is socially or personally complex</strong><p>Embarrassed · guilty · ashamed · jealous · conflicted · vulnerable</p></div>
+            </div>
+            <p>Notice that some words describe an emotion, while others may also carry an interpretation about what happened or what it says about you. “I feel rejected,” for example, may name a painful experience and also contain an assumption about another person's intention. You can explore both parts without dismissing the feeling.</p>
+
+            <h3>3. Separate the emotion word from the whole story</h3>
+            <p>Try using a sentence with four parts:</p>
+            <ul>
+              <li><strong>Emotion:</strong> “I feel disappointed.”</li>
+              <li><strong>Context:</strong> “The plan changed at the last moment.”</li>
+              <li><strong>Interpretation:</strong> “I am telling myself that my time was not considered.”</li>
+              <li><strong>Need or value:</strong> “Reliability and consideration matter to me.”</li>
+            </ul>
+            <p>This structure makes room for a feeling while keeping interpretations open to examination. You may later learn that the other person had information you did not have. Your disappointment can still be real, even if your first explanation changes.</p>
+
+            <h3>4. Notice intensity without judging yourself</h3>
+            <p>If it is useful, describe the intensity of an emotion in ordinary language: mild, moderate, strong or overwhelming. A simple 0–10 rating can help you compare your own experiences over time, but it is subjective. A “7” is not a clinical measurement, and two people's ratings cannot be compared as if they were using a laboratory instrument.</p>
+            <p>Intensity is not the same as importance, accuracy or permission to act. A quiet feeling may point to something meaningful. A very strong feeling deserves attention, but it does not automatically prove that your interpretation is correct or that immediate action is wise.</p>
+
+            <h3>5. A short practice: find words that fit</h3>
+            <p>Choose a current, manageable experience. You do not need to select a painful memory or share your notes with anyone.</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Begin broadly.</strong> Complete the phrase “Right now, I feel…” with the first honest word that comes to mind. “Unclear” is allowed.</li>
+              <li><strong>Try alternatives.</strong> Ask whether a more specific word fits better. Is it irritation or disappointment? Nervousness or excitement? Sadness or loneliness?</li>
+              <li><strong>Make room for combinations.</strong> Add “and” if more than one feeling is present.</li>
+              <li><strong>Add context.</strong> What happened, what did you expect, and what meaning are you giving it?</li>
+              <li><strong>Identify what matters.</strong> Is there a need, value, boundary or unanswered question worth noticing?</li>
+              <li><strong>Choose a proportionate response.</strong> You might communicate, ask for information, rest, wait or take no action yet.</li>
+            </ol>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>For three days, write one short emotional check-in each day:</p>
+              <ul>
+                <li>What is the best word I have for this feeling?</li>
+                <li>Is there another feeling alongside it?</li>
+                <li>How intense does it seem to me right now?</li>
+                <li>What happened, and what meaning am I giving it?</li>
+                <li>What matters to me, and what would be a helpful next step?</li>
+              </ul>
+              <p>Do not turn this into a daily performance test. The purpose is to develop language, curiosity and self-understanding, not to monitor or correct every emotion.</p>
+            </div>
+
+            <h3>6. Key ideas to carry forward</h3>
+            <ul>
+              <li>A broader emotional vocabulary can help you describe experience with more nuance.</li>
+              <li>There may be several reasonable words for one experience, and sometimes no word feels quite right.</li>
+              <li>Emotion, interpretation, context and need are connected but can be explored separately.</li>
+              <li>Mixed feelings are allowed; you do not need to reduce them to one label.</li>
+              <li>Intensity ratings are personal reflection tools, not objective or clinical measurements.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://doi.org/10.1080/02699930143000239" target="_blank" rel="noreferrer">Lisa Feldman Barrett, James Gross, Tamlin Christensen and Michael Benvenuto (2001), Knowing what you're feeling and knowing what to do about it: Mapping the relation between emotion differentiation and emotion regulation, Cognition &amp; Emotion ↗</a>
+              <a href="https://doi.org/10.1037/emo0000114" target="_blank" rel="noreferrer">Todd B. Kashdan and colleagues (2015), How are you feeling? The role of emotion differentiation in psychological well-being, Emotion ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING NOTE</span>
+              <p>This lesson is educational and reflective. Emotional vocabulary differs across languages and cultures, and the examples are not diagnostic categories or a substitute for professional support when it is needed.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-soul-emotional-vocabulary" />
+          <AcademyLessonProgress lessonId="academy-article-soul-emotional-vocabulary" lessonTitle="Emotional vocabulary and naming experience" />
         </details>
       </section>
 
