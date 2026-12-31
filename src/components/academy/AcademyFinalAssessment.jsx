@@ -2,6 +2,7 @@ import React from "react";
 import academyFinalAssessmentBank from "./academyFinalAssessmentBank";
 
 const STORAGE_KEY = "blinkita_academy_final_program_v1";
+const PROGRESS_EVENT = "blinkita-academy-progress-change";
 const deliverables = [
   "The Idea",
   "The People & Purpose",
@@ -63,6 +64,7 @@ function readProgress() {
 function persistProgress(progress) {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    window.dispatchEvent(new Event(PROGRESS_EVENT));
   } catch {
     // Keep the current session usable if browser storage is unavailable.
   }
