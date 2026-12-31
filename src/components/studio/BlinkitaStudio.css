@@ -1015,3 +1015,27 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+
+/* Give the Studio introduction more breathing room inside the page. */
+.blinkita-studio .studio-header {
+  width: min(900px, 100%);
+  padding-inline: clamp(20px, 4.5vw, 56px);
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+.blinkita-studio .studio-header h1 {
+  max-width: 760px;
+}
+
+.blinkita-studio .studio-header p {
+  max-width: 610px;
+  margin-top: 15px;
+}
+
+@media (max-width: 620px) {
+  .blinkita-studio .studio-header {
+    padding-inline: 8px;
+  }
+}
