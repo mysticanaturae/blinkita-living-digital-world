@@ -1807,3 +1807,17 @@
     animation: none;
   }
 }
+
+.blinkita-academy .academy-lesson-upcoming {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.blinkita-academy .academy-lesson-upcoming small {
+  flex: 0 0 auto;
+  color: #a58d65;
+  font-size: .53rem;
+  font-weight: 750;
+  letter-spacing: .09em;
+}
