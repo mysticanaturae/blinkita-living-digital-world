@@ -696,3 +696,85 @@
     padding: 15px;
   }
 }
+
+
+/* Calendar sequence example and lesson references. */
+.blinkita-academy .academy-calendar-example {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 22px 0;
+  padding: 17px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 14px;
+  background: rgba(255,255,255,.58);
+}
+.blinkita-academy .academy-calendar-example > span {
+  grid-column: 1 / -1;
+  margin-bottom: 4px;
+  color: #a8752e;
+  font-size: .59rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.blinkita-academy .academy-calendar-example > div {
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  padding: 11px 5px;
+  border-radius: 10px;
+  background: rgba(225,238,228,.72);
+}
+.blinkita-academy .academy-calendar-example > div strong {
+  color: #a8752e;
+  font: 400 1.35rem/1 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-calendar-example > div span {
+  color: #19483f;
+  font-size: .73rem;
+  font-weight: 700;
+}
+.blinkita-academy .academy-calendar-example > p {
+  grid-column: 1 / -1;
+  margin: 5px 0 0;
+  color: #687f74;
+  font-size: .76rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-lesson-sources {
+  margin-top: 25px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(53,111,91,.15);
+}
+.blinkita-academy .academy-lesson-sources > span {
+  color: #a8752e;
+  font-size: .59rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.blinkita-academy .academy-lesson-sources p {
+  margin: 8px 0 0;
+  font-size: .78rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-lesson-sources a {
+  color: #286b5a;
+  text-decoration: underline;
+  text-decoration-color: rgba(40,107,90,.35);
+  text-underline-offset: 3px;
+}
+.blinkita-academy .academy-lesson-sources a:hover {
+  color: #a8752e;
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-calendar-example {
+    gap: 5px;
+    padding: 11px;
+  }
+  .blinkita-academy .academy-calendar-example > div {
+    padding: 9px 2px;
+  }
+  .blinkita-academy .academy-calendar-example > div span {
+    font-size: .65rem;
+  }
+}
