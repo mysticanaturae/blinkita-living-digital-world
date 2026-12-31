@@ -67,6 +67,7 @@ const academyLessonLinks = {
   "The Calendar Round: how Tzolk'in and Haab' work together": "academy-article-calendar-round",
   "Maya calendar traditions: history, diversity and living knowledge": "academy-article-living-traditions",
   "The Keepers of Time: the Maya Ajq'ijab' and my initiation as Saq I'x": "academy-article-daykeepers",
+  "Historical sources, living traditions and modern systems": "academy-article-source-literacy",
   "The Maya writing system: understanding hieroglyphs": "academy-article-writing-system",
   "Maya astronomy: Venus, the Sun and celestial cycles": "academy-article-astronomy",
   "Maya cosmovision: the Ceiba tree, the three worlds and the living universe": "academy-article-cosmovision",
@@ -1895,7 +1896,83 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson academy-article-destination" id="academy-article-writing-system" aria-labelledby="academy-writing-system-title">
+            <section className="academy-featured-lesson academy-article-destination" id="academy-article-source-literacy" aria-labelledby="academy-source-literacy-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 03</span>
+          <h2 id="academy-source-literacy-title">Historical Sources, Living Traditions and Modern Systems</h2>
+          <p>Learn how to recognise what a source can tell you, what it cannot establish and when a modern interpretation begins.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">When we study the Maya calendar, we encounter many kinds of information: carved inscriptions, surviving books, colonial-era documents, archaeological evidence, language research, contemporary Maya teachings and modern spiritual or astrological systems. They may speak about related subjects, but they are not interchangeable sources. The first skill of responsible study is learning to ask what kind of evidence we are looking at.</p>
+            <h3>1. Start by identifying the source</h3>
+            <p>A source has an origin, a creator, a date or historical setting, an intended audience and a particular purpose. Before accepting a claim, ask: Who produced this material? When? In which language? For whom? What evidence did the author use? Is the source reporting an observation, interpreting evidence, transmitting a community teaching or presenting a personal system?</p>
+            <p>The same statement can carry a different weight depending on where it comes from. A translation of an ancient inscription, a community practitioner’s explanation of a ceremony and a modern author’s personal reading are all worth identifying accurately, but they answer different kinds of questions.</p>
+            <div className="academy-source-types" role="list" aria-label="Types of sources for Maya studies">
+              <div role="listitem"><span>01 · MATERIAL EVIDENCE</span><strong>Objects, buildings and inscriptions</strong><p>Stelae, monuments, ceramics, murals, architecture and other archaeological remains can provide evidence about dates, events, people and practices in a particular place and period.</p></div>
+              <div role="listitem"><span>02 · PRE-COLONIAL BOOKS</span><strong>Maya codices</strong><p>Surviving screenfold manuscripts preserve calendrical, astronomical, ritual and other knowledge. Their contents must be read through careful study of writing, imagery, context and dating.</p></div>
+              <div role="listitem"><span>03 · COLONIAL DOCUMENTS</span><strong>Texts written under colonial rule</strong><p>Indigenous-language manuscripts, alphabetic texts, legal records and Spanish accounts can preserve important information, while also reflecting the unequal conditions and viewpoints of the colonial period.</p></div>
+              <div role="listitem"><span>04 · CONTEMPORARY KNOWLEDGE</span><strong>Living community voices</strong><p>Interviews, teaching, language work, ceremonies and publications by Maya practitioners and scholars help us understand how knowledge is carried, discussed and developed today.</p></div>
+              <div role="listitem"><span>05 · MODERN INTERPRETATION</span><strong>Contemporary frameworks</strong><p>Authors and practitioners may combine historical material with personal insight, symbolic language or new methods. Such work should be named as a modern interpretation, not silently presented as an ancient source.</p></div>
+            </div>
+            <h3>2. Ancient inscriptions are valuable, but they are not a complete record</h3>
+            <p>Maya hieroglyphic inscriptions appear on monuments, buildings, ceramics and other objects. Many texts record dates, rulers, dynastic events, rituals and political relationships. They offer direct evidence from the historical settings in which they were created, but many monumental texts focus on royal or elite activity. They do not provide a complete account of every person’s life, every community or every form of knowledge.</p>
+            <p>Archaeological context matters. The location of an object, the material on which a text was written, its date, its relationship to nearby structures and the condition in which it survived all affect what can responsibly be inferred. A photograph of a glyph without its context may be useful for recognition, but it is not enough to establish a full historical interpretation.</p>
+            <h3>3. Codices and the problem of what has been lost</h3>
+            <p>Maya scribes produced books using a screenfold format. Only a small number of pre-Hispanic Maya codices survive today. The Dresden, Madrid and Paris codices are among the best-known manuscripts. The Grolier Codex, also known as the Maya Codex of Mexico, is now generally accepted by many specialists as authentic, although its history and interpretation have been debated.</p>
+            <p>The surviving manuscripts are precious, but they are not a complete library of ancient Maya thought. Many books were lost through climate, conflict, destruction and colonial campaigns against Indigenous knowledge. The absence of a surviving text does not prove that a subject was unknown. It means that the evidence available to us is incomplete.</p>
+            <h3>4. Colonial documents need careful reading</h3>
+            <p>After the Spanish invasion, Maya people continued to write and preserve knowledge, increasingly using the Latin alphabet alongside older forms of record keeping. Indigenous-authored documents, community histories, land records, legal texts, ritual writings and books such as the Books of Chilam Balam are important sources for the colonial and later periods.</p>
+            <p>Spanish clergy and officials also produced accounts of Maya life. These documents can contain valuable observations, but they were written within a colonial project shaped by religious conversion, political control and unequal power. A colonial author may describe a practice through categories that made sense to the writer, rather than through the concepts used by the Maya people being described.</p>
+            <p>For that reason, do not read a colonial account as a transparent window into an ancient or contemporary tradition. Compare it with Indigenous-authored documents, archaeology, linguistic research and contemporary community knowledge wherever possible.</p>
+            <h3>5. Living traditions are sources in their own right</h3>
+            <p>Contemporary Maya people are not simply evidence for the past. They are authors, researchers, teachers, language revitalisers, artists, farmers, ceremonial practitioners and interpreters of their own worlds. Their knowledge can explain how a tradition is practised today, how it has changed, what responsibilities it carries and how communities choose to transmit it.</p>
+            <p>At the same time, one person’s account does not automatically represent every Maya community. Ask who is speaking, which language and community they identify with, what role they hold and whether they are describing personal experience, a family teaching, a local practice or a wider research finding.</p>
+            <h3>6. A modern system is not automatically an ancient tradition</h3>
+            <p>Modern systems may be inspired by ancient calendars, symbols, astronomical observations or cultural teachings. They can be meaningful to the people who develop and use them. Their modern origin does not make them worthless. The important question is whether they are described honestly.</p>
+            <p>A modern framework should explain which historical materials it draws upon, which parts are contemporary choices, what has been adapted and what is the author’s own interpretation. It should not claim that a newly created structure was used by ancient Maya communities unless reliable historical evidence supports that claim.</p>
+            <p>This distinction is especially important when studying calendars. The historical Tzolk’in and Haab’ are documented calendar systems. A contemporary interpretation that connects calendar dates with personal reflection is a separate interpretive layer. Likewise, an actual-sky astronomy framework, a modern zodiac arrangement or a new system of houses must be described according to its own method and evidence rather than retroactively attributed to the ancient Maya.</p>
+            <div className="academy-source-practice"><span>A PRACTICAL SOURCE-CHECKING METHOD</span><ol>
+              <li><strong>Identify:</strong> What kind of source is this: archaeological, written, oral, scholarly, community-based or interpretive?</li>
+              <li><strong>Locate:</strong> Which date, place, language, community and historical period does it concern?</li>
+              <li><strong>Attribute:</strong> Who is speaking, and what is their relationship to the knowledge?</li>
+              <li><strong>Compare:</strong> Can the claim be checked against another independent source or a different kind of evidence?</li>
+              <li><strong>Qualify:</strong> What remains uncertain, disputed, incomplete or specific to one context?</li>
+              <li><strong>Label:</strong> Is this a documented historical fact, a contemporary community teaching, a scholarly interpretation or a modern personal framework?</li>
+            </ol></div>
+            <h3>7. An example: researching the meaning of a day sign</h3>
+            <p>Imagine that you find a website saying that a particular day sign has one fixed meaning and determines a person’s character. Do not begin by asking whether the description feels accurate. Begin by tracing the claim.</p>
+            <p>Is the website discussing a Yucatec word, a K’iche’ day name, a historical glyph, a teaching from a named community or a modern author’s symbolic interpretation? Does it cite a dictionary, inscription, ethnographic study or practitioner? Does it explain the language and region? If those details are missing, the claim should be treated as an unverified interpretation, not as a universal Maya teaching.</p>
+            <p>You may still find a modern interpretation useful as a prompt for reflection. Just keep its category visible. Personal meaning and historical evidence can coexist without being confused.</p>
+            <h3>How BLINKITA approaches this distinction</h3>
+            <p>BLINKITA studies historical calendar structures, contemporary Maya knowledge and modern interpretive possibilities as related but distinct fields. Our responsibility is to identify the source and method behind each statement. When a lesson describes a historical calendar, it should point to historical or scholarly evidence. When it describes a living practice, it should identify the community or practitioner where possible. When it presents a BLINKITA interpretation, it should say so openly.</p>
+            <p>This approach does not prevent new ideas. It gives them a more honest foundation. Creativity becomes stronger when we know what we have inherited, what we have learned from others and what we are creating ourselves.</p>
+            <div className="academy-reflection"><span>CHECK YOUR UNDERSTANDING</span><ol>
+              <li>Why can an ancient inscription not be treated as a complete record of Maya life?</li>
+              <li>What makes colonial documents valuable, and what limitations should a researcher consider?</li>
+              <li>Why are contemporary Maya voices sources in their own right?</li>
+              <li>What information should a modern system disclose about the historical materials it uses?</li>
+              <li>How would you investigate a website claiming that one day sign has a universal meaning?</li>
+            </ol></div>
+            <div className="academy-reflection"><span>PERSONAL RESEARCH PRACTICE</span><ol>
+              <li>Choose one claim about the Maya calendar that you have encountered. Who first made the claim?</li>
+              <li>Can you identify the source type, language, place and historical period behind it?</li>
+              <li>What would you need to know before sharing it as established knowledge?</li>
+            </ol></div>
+            <div className="academy-lesson-sources"><span>FURTHER READING · SOURCES, MANUSCRIPTS AND MAYA VOICES</span>
+              <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing: An Introduction · Harri Kettunen and Christophe Helmke</a></p>
+              <p><a href="https://smarthistory.org/maya-glyphs-introduction/" target="_blank" rel="noreferrer">Maya Glyphs: A Basic Introduction · The British Museum / Smarthistory</a></p>
+              <p><a href="https://www.journals.uchicago.edu/doi/full/10.1086/379270" target="_blank" rel="noreferrer">New Perspectives on the Madrid Codex · Current Anthropology</a></p>
+              <p><a href="https://dia.upenn.edu/en/content/Hoil-GutierrezJC001/" target="_blank" rel="noreferrer">The Mayas from Yucatan and Their Rights over Their Document-Based Heritage · Julio C. Hoil Gutiérrez</a></p>
+              <p><a href="https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/colonial-archives-or-archival-colonialism/3B4BA89388201E2F41E245DEDD158D47" target="_blank" rel="noreferrer">Colonial Archives or Archival Colonialism? · Advances in Archaeological Practice</a></p>
+              <p><a href="https://maya.nmai.si.edu/" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+<section className="academy-featured-lesson academy-article-destination" id="academy-article-writing-system" aria-labelledby="academy-writing-system-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 10</span>
           <h2 id="academy-writing-system-title">The Maya Writing System: Understanding Hieroglyphs</h2>
