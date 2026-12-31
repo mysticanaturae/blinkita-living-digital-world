@@ -149,7 +149,11 @@ export const academyMembershipLevels = [
       "Core lessons, knowledge checks and personal learning notes",
       "Learning progress overview and a clear next step"
     ],
-    status: "FOUNDATION AVAILABLE"
+    status: "FOUNDATION AVAILABLE",
+    learningOutcome: "Navigate the BLINKITA ecosystem, understand the role of its main spaces and define a purposeful starting point for your own learning.",
+    completionRequirements: ["Complete all 9 mapped START HERE lessons.", "Pass all 3 START HERE module assessments with at least 75%.", "Write a personal learning intention and identify one practical next step."],
+    evidence: "Your completed lesson record, three passed module assessments and written learning intention.",
+    progression: "Completion establishes the foundation for the ADVANCED learning path."
   },
   {
     id: "advanced",
@@ -161,7 +165,11 @@ export const academyMembershipLevels = [
       "Tzolk'in, Haab', Long Count and Calendar Round",
       "Source literacy, cultural context and guided knowledge assessments"
     ],
-    status: "LEVEL IN DEVELOPMENT"
+    status: "LEVEL IN DEVELOPMENT",
+    learningOutcome: "Explain the structure of the principal Maya calendar systems and approach day names, historical sources and living traditions with informed care.",
+    completionRequirements: ["Complete the FREE · BASIC foundation requirements.", "Complete all 20 mapped LIVING TIME FOUNDATIONS lessons.", "Pass all 3 LIVING TIME FOUNDATIONS module assessments with at least 75%.", "Produce a sourced calendar comparison and a short source-context review."],
+    evidence: "A completed learning record, six passed module assessments across BASIC and ADVANCED, plus the two written learning outputs.",
+    progression: "Completion establishes the knowledge foundation for PREMIUM practical creation."
   },
   {
     id: "premium",
@@ -173,7 +181,11 @@ export const academyMembershipLevels = [
       "Practical project work, first drafts and prototypes",
       "Creation Portfolio, module assessments and final self-review"
     ],
-    status: "PROGRAM EXPANSION IN DEVELOPMENT"
+    status: "PROGRAM EXPANSION IN DEVELOPMENT",
+    learningOutcome: "Turn an idea into a defined, structured and reviewed first version, supported by a clear creative brief and evidence of practical work.",
+    completionRequirements: ["Complete the FREE · BASIC and ADVANCED requirements.", "Complete all 9 mapped FROM IDEA TO CREATION lessons.", "Pass all 3 FROM IDEA TO CREATION module assessments with at least 75%.", "Pass the final assessment with at least 6 of 8 answers correct.", "Prepare all 7 Creation Portfolio deliverables and rate all 6 criteria at Demonstrated or Thoughtfully Developed."],
+    evidence: "A complete 38-lesson learning record, nine passed module assessments, passed final assessment and completed Creation Portfolio self-review.",
+    progression: "Completion records a substantial personal learning and creation milestone. It is not an accredited professional qualification."
   },
   {
     id: "vip",
@@ -185,7 +197,11 @@ export const academyMembershipLevels = [
       "Guidance on selected learning or creative projects",
       "Dedicated support, subject to a clearly defined mentoring agreement"
     ],
-    status: "PERSONAL SUPPORT MODEL IN DEVELOPMENT"
+    status: "PERSONAL SUPPORT MODEL IN DEVELOPMENT",
+    learningOutcome: "Apply learning to a personally meaningful goal with individual guidance and feedback.",
+    completionRequirements: ["Agree on a personal learning goal and mentoring scope.", "Complete an agreed series of mentoring sessions.", "Submit selected work for feedback and document agreed next steps."],
+    evidence: "A mentoring plan, session record and agreed feedback summary. Exact format and availability will be defined before this level opens.",
+    progression: "VIP participation will depend on a separately defined mentoring agreement; it will not be an automatic certificate or a substitute for professional licensing."
   },
   {
     id: "pro",
@@ -197,7 +213,11 @@ export const academyMembershipLevels = [
       "Professional standards, ethics and quality review",
       "A pathway for practitioners, educators and creators"
     ],
-    status: "PROFESSIONAL PATHWAY IN DEVELOPMENT"
+    status: "PROFESSIONAL PATHWAY IN DEVELOPMENT",
+    learningOutcome: "Demonstrate responsible professional application through documented work, transparent methods and quality review.",
+    completionRequirements: ["Meet published entry requirements for the relevant professional pathway.", "Complete the applicable advanced curriculum and applied assignments.", "Submit an evidence-based portfolio or case study.", "Pass a defined quality, ethics and source-integrity review."],
+    evidence: "A reviewed portfolio and documented assessment against published professional criteria. The criteria, assessors and any recognition will be defined before enrolment.",
+    progression: "PRO is a planned professional-development pathway, not a current accreditation, licence or qualification."
   }
 ];
 
