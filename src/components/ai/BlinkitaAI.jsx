@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useRef, useState } from "react";
+﻿import { useEffect, useRef, useState } from "react";
 import "./BlinkitaAI.css";
 import { LivingIntelligenceConversation } from "../../core/intelligence/LivingIntelligenceConversation";
 import { getWorldState } from "../../core/state/WorldState";
@@ -73,7 +73,7 @@ export default function BlinkitaAI() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const [worldState, setWorldState] = useState(() => getWorldState());
+  const worldState = getWorldState();
   const [serviceStatus, setServiceStatus] = useState("checking");
 
   const questionSectionRef = useRef(null);
