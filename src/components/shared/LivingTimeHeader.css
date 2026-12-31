@@ -309,3 +309,67 @@
     }
 }
 
+
+
+/* Shared Living Time header — light BLINKITA visual language */
+.premium-world-shell .world-builder-day-energy {
+  --living-time-ink: #19483f;
+  --living-time-muted: #687f74;
+  border: 1px solid rgba(53, 111, 91, .16);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 92% 0%, rgba(70, 168, 148, .10), transparent 34%),
+    linear-gradient(115deg, rgba(255,255,250,.96), rgba(235,244,233,.94) 54%, rgba(226,242,236,.96));
+  box-shadow: 0 12px 34px rgba(37, 82, 66, .07), inset 0 1px 0 rgba(255,255,255,.95);
+  backdrop-filter: blur(12px);
+}
+
+.premium-world-shell .world-builder-time-panel span {
+  color: #a8752e;
+}
+
+.premium-world-shell .world-builder-time-panel strong {
+  color: #19483f;
+}
+
+.premium-world-shell .world-builder-time-panel small {
+  color: #687f74;
+}
+
+.premium-world-shell .world-builder-day-symbol {
+  border: 1px solid rgba(53, 111, 91, .15);
+  border-radius: 16px;
+  background: radial-gradient(circle, rgba(255,255,250,.98), rgba(225,241,232,.88));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.9);
+  color: #226e61;
+}
+
+.premium-world-shell .world-builder-time-divider {
+  background: linear-gradient(transparent, rgba(53, 111, 91, .22), transparent);
+}
+
+.premium-world-shell .living-time-calculate-link {
+  border-color: rgba(183, 139, 65, .32);
+  border-radius: 999px;
+  background: rgba(190, 151, 82, .10);
+  color: #8b642a;
+  box-shadow: none;
+}
+
+.premium-world-shell .living-time-calculate-link:hover {
+  border-color: rgba(183, 139, 65, .55);
+  background: rgba(190, 151, 82, .17);
+  color: #6e4d1e;
+  box-shadow: 0 5px 14px rgba(37, 82, 66, .08);
+}
+
+@media (max-width: 720px) {
+  .premium-world-shell .world-builder-day-energy {
+    border-radius: 18px;
+    padding: 17px;
+  }
+
+  .premium-world-shell .world-builder-time-divider {
+    background: linear-gradient(90deg, transparent, rgba(53, 111, 91, .2), transparent);
+  }
+}
