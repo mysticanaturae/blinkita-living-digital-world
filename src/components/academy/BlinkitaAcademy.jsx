@@ -49,6 +49,7 @@ const academyPaths = [
 
 const academyLessonLinks = {
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
+  "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5322,6 +5323,94 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-universal-principles" />
           <AcademyLessonProgress lessonId="academy-article-spirit-universal-principles" lessonTitle="The meaning of a universal law, principle and teaching" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-105-laws-origins" aria-labelledby="academy-spirit-105-laws-origins-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 01</span>
+          <h2 id="academy-spirit-105-laws-origins-title">Tracing a Circulating 105-Law Compilation and Its Uncertain Publication History</h2>
+          <p>Investigate what can actually be established about a popular 105-law list, how its attributions differ and why a source trail matters.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A list can circulate for years, appear on many websites and be shared as a collection of ancient or universal wisdom. Repetition can make it look as though its origin is settled. But when we ask who first wrote it, when it was published and which edition is authoritative, the evidence may be much less clear. This lesson begins a source investigation of a collection commonly called “105 Universal Laws” or “105 Universal Spiritual Laws.” The aim is not to dismiss the ideas in the list. It is to separate the ideas from claims about their origin and authorship.</p>
+
+            <h3>1. Start with the document, not the story told about it</h3>
+            <p>Several digital copies of a 105-law collection can be located, but they do not present one consistent attribution. A Studypool page reproduces a user-generated document headed “The 105 Universal Spiritual Laws by: Dr Jeanine” and includes the reference “www.myspace.com/spiritualcoach.” That page demonstrates that this attribution appears in a circulating copy; it does not independently establish who Dr Jeanine was, whether the name is a legal or pen name, or whether the person authored the underlying text.</p>
+            <p>A Free-Ebooks listing presents a document titled “105 Universal Laws” as presented by Nunchi Melchizadek and Zoa Yogy. The wording “presented by” is not the same as proof of original authorship. Another online page reproduces the collection while explicitly marking its source as unknown. A February 2012 blog archive also lists a file called “105 Universal Laws (Source unknown).” These are useful clues in a transmission history, but they are not a verified chain back to an original author or first publication.</p>
+
+            <div className="academy-spirit-source-map" role="img" aria-label="Three online witnesses show different attributions, leading to an unresolved origin rather than a confirmed author">
+              <span className="academy-spirit-source-map-label">WHAT THE LOCATED DIGITAL WITNESSES SAY</span>
+              <div className="academy-spirit-source-grid">
+                <div><span>WITNESS A · USER-UPLOADED COPY</span><strong>“By: Dr Jeanine”</strong><p>Studypool reproduces this attribution and a MySpace-style reference.</p><small>Evidence: an attribution in a user-generated document.</small></div>
+                <div><span>WITNESS B · E-BOOK LISTING</span><strong>“Presented by” Nunchi Melchizadek and Zoa Yogy</strong><p>Free-Ebooks names two presenters on the document listing and preview.</p><small>Evidence: a platform listing and document wording.</small></div>
+                <div><span>WITNESS C · SOURCE-UNKNOWN COPIES</span><strong>“Source unknown”</strong><p>Other catalogues and reproductions circulate the material without a named author.</p><small>Evidence: an explicit absence of attribution.</small></div>
+              </div>
+              <div className="academy-spirit-source-conclusion"><span>RESEARCH CONCLUSION</span><strong>Different attributions are documented. Original authorship and first publication remain unverified.</strong></div>
+            </div>
+
+            <h3>2. What we can say, and what we cannot yet say</h3>
+            <div className="academy-spirit-evidence-ledger">
+              <div><span className="academy-spirit-evidence-status is-supported">SUPPORTED BY LOCATED COPIES</span><p>There is a circulating collection titled around “105 Universal Laws” or “105 Universal Spiritual Laws.” Copies share recognisable wording and a numbered-list format.</p></div>
+              <div><span className="academy-spirit-evidence-status is-attributed">ATTRIBUTION, NOT VERIFIED AUTHORSHIP</span><p>One copy attributes the material to Dr Jeanine; another is presented by Nunchi Melchizadek and Zoa Yogy. The available platform records do not establish who originally composed the collection.</p></div>
+              <div><span className="academy-spirit-evidence-status is-unknown">NOT ESTABLISHED BY THESE SOURCES</span><p>The original author, first publication date, original publisher, definitive edition and a documented line of transmission from an original manuscript.</p></div>
+              <div><span className="academy-spirit-evidence-status is-separate">A SEPARATE BODY OF WORK</span><p>Alice Bailey’s Theosophical writings have their own named texts and enumerations. Similar terminology or overlapping titles do not prove that the circulating 105-item list was written by Bailey or derived directly from her work.</p></div>
+            </div>
+
+            <h3>3. Why a repeated attribution is not independent confirmation</h3>
+            <p>Imagine that ten websites repeat the same sentence and all copied it from one anonymous page. We have ten visible copies, but not ten independent sources. Source criticism asks whether each witness is independent, whether it names its own source, whether dates can be verified and whether the wording has changed between copies.</p>
+            <p>The same caution applies to author names. A file title, a platform uploader, a presenter, a compiler, an editor and an original author can be different people. Until a primary document or reliable publication record connects those roles, we should keep them separate.</p>
+
+            <h3>4. A first source register</h3>
+            <p>The following register records what each located witness contributes. It does not rank spiritual value or decide whether a reader may find a principle meaningful.</p>
+            <div className="academy-spirit-source-register">
+              <div><strong>Studypool · “105 universal laws”</strong><span>DOCUMENT TYPE · USER-GENERATED UPLOAD</span><p>Shows a copy attributed to “Dr Jeanine” and references a MySpace-style “spiritualcoach” address. Useful for documenting that attribution; insufficient to verify it independently.</p><a href="https://www.studypool.com/documents/7268548/105-universal-laws" target="_blank" rel="noreferrer">View the reproduced document ↗</a></div>
+              <div><strong>Free-Ebooks · “105 Universal Laws”</strong><span>DOCUMENT TYPE · E-BOOK LISTING AND PREVIEW</span><p>Names Nunchi Melchizadek and Zoa Yogy as presenters. The listing does not establish whether they are original authors, editors or transmitters.</p><a href="https://www.free-ebooks.net/self-improvement/105-Universal-Laws-You-Need/pdf/preview" target="_blank" rel="noreferrer">View the listing and preview ↗</a></div>
+              <div><strong>Awakening Intuition · occult e-book catalogue</strong><span>DOCUMENT TYPE · CATALOGUE ENTRY</span><p>Lists “105 Universal Laws (Source unknown).” This is evidence that an unattributed copy was catalogued, not proof of when the text was first written.</p><a href="https://www.awakening-intuition.com/ebooks.html" target="_blank" rel="noreferrer">View the catalogue ↗</a></div>
+              <div><strong>February 2012 blog archive · “Hari: parathara”</strong><span>DOCUMENT TYPE · DATED BLOG INDEX</span><p>A February 2012 entry lists the file as “105 Universal Laws (Source unknown).” It provides a dated online trace of the title, but does not identify the file’s creator or original publication.</p><a href="https://achyuta-paramatma.blogspot.com/2012/02/" target="_blank" rel="noreferrer">View the February 2012 archive ↗</a></div>
+            </div>
+
+            <h3>5. How we will build a responsible catalogue</h3>
+            <p>Before interpreting all 105 entries, we need a stable working copy and a record of its variants. For each item, the catalogue should preserve the exact wording of the chosen witness, note where it appears, record any alternative wording and distinguish the text's own attribution from independently verified publication evidence.</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Choose a witness.</strong> Record the exact webpage, file or edition from which the wording was transcribed.</li>
+              <li><strong>Preserve the text.</strong> Keep the original wording and numbering before correcting spelling or formatting.</li>
+              <li><strong>Compare variants.</strong> Note differences in titles, explanations, numbering and attribution.</li>
+              <li><strong>Record provenance.</strong> Separate author, presenter, compiler, uploader and website where the evidence permits.</li>
+              <li><strong>Mark uncertainty.</strong> Use “unknown” or “not verified” rather than filling gaps with an attractive story.</li>
+              <li><strong>Interpret separately.</strong> Once provenance is recorded, discuss philosophical or practical meaning without presenting a belief as a scientific law.</li>
+            </ol>
+
+            <div className="academy-reflection">
+              <span>YOUR RESEARCH ASSIGNMENT</span>
+              <p>Choose one claim about the 105 laws that you have encountered. Write it in three parts:</p>
+              <ul>
+                <li><strong>The claim:</strong> What exactly is being said about the list or its author?</li>
+                <li><strong>The evidence:</strong> Which primary document or reliable record supports it?</li>
+                <li><strong>The status:</strong> Verified, attributed but unverified, disputed, or currently unknown?</li>
+              </ul>
+              <p>Keep the wording precise. “A copy names X” is a stronger and more accurate statement than “X wrote the original” when authorship has not been established.</p>
+            </div>
+
+            <h3>6. Key ideas to carry forward</h3>
+            <ul>
+              <li>A circulating list can have several different attributions across digital copies.</li>
+              <li>“Presented by,” “uploaded by,” “compiled by” and “written by” describe different roles.</li>
+              <li>Multiple websites repeating the same attribution do not automatically provide independent confirmation.</li>
+              <li>The located copies establish a transmission trail, not a verified original author or first publication date.</li>
+              <li>Historical provenance and personal or spiritual meaning are separate questions; both can be explored carefully.</li>
+            </ul>
+
+            <div className="academy-lesson-sources">
+              <span>RESEARCH SCOPE &amp; UPDATE NOTE</span>
+              <p>This is a source-critical snapshot of the digital witnesses listed above, not a claim that every archive or private collection has been searched. New primary documents, dated editions or reliable archival records could change the findings. The catalogue should be updated when stronger evidence appears.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-origins" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-origins" lessonTitle="Tracing a circulating 105-law compilation and its uncertain publication history" />
         </details>
       </section>
 
