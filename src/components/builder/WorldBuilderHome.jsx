@@ -34,6 +34,7 @@ import {
 } from "../../core/living-cards/WorldBuilderLivingCards";
 
 import "../../styles/world-builder.css";
+import "./WorldBuilderHome.css";
 import ExpandableSection from "../shared/ExpandableSection";
 import PortalNavigation from "../navigation/PortalNavigation";
 
