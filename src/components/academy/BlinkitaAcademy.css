@@ -7398,3 +7398,13 @@
   .academy-lesson-map { padding: 15px 12px; }
   .academy-lesson-map-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Show one lesson at a time; curriculum links reveal the matching article. */
+.academy-article-destination {
+  display: none;
+  scroll-margin-top: 24px;
+}
+.academy-article-destination:target {
+  display: block;
+}
