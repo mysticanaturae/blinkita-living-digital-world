@@ -82,27 +82,26 @@ export default function BlinkitaLibrary() {
 
                 {libraryPaths.map((path) => (
 
-                    <article
+                    <details
                         key={path.id}
                         className="library-path-card"
                     >
-
-                        <span
-                            className="library-path-icon"
-                            aria-hidden="true"
-                        >
-                            {path.icon}
-                        </span>
-
-                        <span className="library-path-title">
-                            {path.title}
-                        </span>
-
-                        <span className="library-path-description">
+                        <summary className="library-path-summary">
+                            <span
+                                className="library-path-icon"
+                                aria-hidden="true"
+                            >
+                                {path.icon}
+                            </span>
+                            <span className="library-path-title">
+                                {path.title}
+                            </span>
+                            <span className="library-path-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="library-path-description">
                             {path.description}
-                        </span>
-
-                    </article>
+                        </div>
+                    </details>
 
                 ))}
 
