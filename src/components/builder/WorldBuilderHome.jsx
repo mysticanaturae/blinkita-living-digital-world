@@ -855,32 +855,6 @@ export default function WorldBuilderHome() {
                 "
             >
 
-                <div
-                    className="
-                        world-builder-section-heading
-                    "
-                >
-
-                    <span
-                        className="
-                            world-builder-card-eyebrow
-                        "
-                    >
-                        THE WORLD BUILDER EXPERIENCE
-                    </span>
-
-                    <h2>
-                        From Seed to Living World
-                    </h2>
-
-                    <p>
-                        Before you build, take the time to discover
-                        what your world is asking to become.
-                    </p>
-
-                </div>
-
-
                 {!isComplete ? (
 
                     <div
