@@ -5222,7 +5222,7 @@ export default function BlinkitaAcademy() {
             <h3>Further reading</h3>
             <div className="academy-lesson-sources">
               <a href="https://doi.org/10.1080/02699930143000239" target="_blank" rel="noreferrer">Lisa Feldman Barrett, James Gross, Tamlin Christensen and Michael Benvenuto (2001), Knowing what you're feeling and knowing what to do about it: Mapping the relation between emotion differentiation and emotion regulation, Cognition &amp; Emotion ↗</a>
-              <a href="https://doi.org/10.1037/emo0000114" target="_blank" rel="noreferrer">Todd B. Kashdan and colleagues (2015), How are you feeling? The role of emotion differentiation in psychological well-being, Emotion ↗</a>
+              <a href="https://doi.org/10.1177/0963721414550708" target="_blank" rel="noreferrer">Todd B. Kashdan, Lisa Feldman Barrett and Patrick E. McKnight (2015), Unpacking Emotion Differentiation: Transforming Unpleasant Experience by Perceiving Distinctions in Negativity, Current Directions in Psychological Science ↗</a>
             </div>
             <div className="academy-lesson-sources">
               <span>LEARNING NOTE</span>
