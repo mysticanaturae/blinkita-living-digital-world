@@ -1302,6 +1302,8 @@ export default function WorldBuilderHome() {
                 </div>
             </header>
 
+            <section className="creator-living-time-chapter">
+
             <section className="creator-space-intro">
                 <div className="creator-space-intro-copy">
                     <span className="creator-eyebrow">YOUR INNER WORLD · YOUR LIVING TIME</span>
@@ -1607,6 +1609,8 @@ export default function WorldBuilderHome() {
                     </div>
                 </div>
             </section>
+            </section>
+
             <section className="world-builder-row world-builder-row-profile">
                 <article
                     className="
