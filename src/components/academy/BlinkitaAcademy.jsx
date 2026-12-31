@@ -1265,8 +1265,8 @@ export default function BlinkitaAcademy() {
             <p>Modern publications also use different orthographic conventions. You may encounter apostrophes, glottalised consonants, accents or simplified spellings. When working with a specific community, source or daykeeper, retain that tradition's own spelling and pronunciation.</p>
 
             <h3>What does each day sign mean?</h3>
-            <p>Many day signs are associated with images from the natural and cultural worlds: water, wind, night, maize, serpent, deer, star, water, dog, monkey, road, reed, jaguar, eagle, owl, earth, flint, storm and lord or sun. These associations provide useful starting points for study, but they are not a universal dictionary of fixed meanings.</p>
-            <p>Interpretations can differ between communities, historical sources and contemporary practitioners. For example, a day sign may have a linguistic meaning, a glyphic representation, a ceremonial role and a divinatory interpretation. These are related layers of knowledge, but they are not identical.</p>
+            <p>Some day names have proposed or comparatively well-attested lexical associations, but the degree of certainty differs from one name to another. Examples often discussed in reference works include Ik' in connection with wind, Ak'b'al with night or darkness, Kimi with death, Lamat with Venus, Ix with jaguar, Kab'an with earth, Etz'nab' with flint and Ajaw with lord. These short glosses are starting points for linguistic and historical study, not complete explanations of the day signs.</p>
+            <p>Not every name has a transparent or agreed translation, and a word's historical meaning should not automatically be treated as the meaning used in every present-day community. A day name's linguistic history, glyphic form, ceremonial role and contemporary divinatory interpretation are related, but distinct, layers of knowledge. Their meanings and uses should be studied in their specific sources and cultural contexts.</p>
 
             <h3>Learning from living Maya knowledge</h3>
             <p>The calendar is not only an archaeological subject. The Chol Q'ij continues to be used by Maya daykeepers and communities in Guatemala. The Smithsonian's Maya educational resources include material prepared with the participation of K'iche' calendar keepers and describe ceremonies, community practice and the role of Ajq'ijab'. Their voices are essential when studying the living tradition.</p>
@@ -1288,6 +1288,8 @@ export default function BlinkitaAcademy() {
               <span>FURTHER READING · SOURCES</span>
               <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
               <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/Significado%20de%20los%20dias%20del%20calendario%20sagrado%20maya.pdf" target="_blank" rel="noreferrer">The Meaning of the Days in the Sacred Maya Calendar · Komon Tohil Timekeepers, Zunil</a></p>
+              <p><a href="https://www.famsi.org/mayawriting/dictionary/montgomery/daysigns.htm" target="_blank" rel="noreferrer">Day Signs of the Maya Tzolk'in Calendar · John Montgomery, FAMSI</a></p>
+              <p><a href="https://www.famsi.org/mayawriting/hopkins/MayaGlyphWritingWrkBk_part2.pdf" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing · Workbook for a Short Course, section on day names</a></p>
               <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
               <p><a href="https://www.mesoweb.com/publications/Thompson/Thompson1950-text.pdf" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing · J. Eric S. Thompson, section on bars and dots</a></p>
             </div>
