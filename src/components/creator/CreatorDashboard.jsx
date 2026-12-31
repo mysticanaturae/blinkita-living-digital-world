@@ -1141,21 +1141,28 @@ export default function WorldBuilderHome() {
 
             <section className="creator-space-intro">
                 <div className="creator-space-intro-copy">
-                    <span className="creator-eyebrow">A SPACE THAT BEGINS WITH YOU</span>
-                    <h2>Make room for what is ready to take shape.</h2>
+                    <span className="creator-eyebrow">YOUR INNER WORLD · YOUR LIVING TIME</span>
+                    <h2>Understand your patterns. Create from your own centre.</h2>
                     <p>
-                        Bring your personal pattern, reflections and creative work into one place.
-                        Return to notice what is changing, keep what matters and choose
-                        what you want to bring into the world next.
+                        A personal space for your Birth Matrix, daily reflections and evolving ideas.
+                        Return to what matters, notice what is changing and give your next creation
+                        a place to begin.
                     </p>
                 </div>
-                <div className="creator-space-intro-art" aria-hidden="true">
-                    <span className="creator-orbit creator-orbit-one" />
-                    <span className="creator-orbit creator-orbit-two" />
-                    <span className="creator-orbit creator-orbit-three" />
-                    <span className="creator-orbit-sun">✺</span>
-                    <span className="creator-orbit-dot creator-orbit-dot-one" />
-                    <span className="creator-orbit-dot creator-orbit-dot-two" />
+                <div className="creator-space-intro-art" aria-label="BLINKITA living time visual">
+                    <img
+                        className="creator-space-intro-portal"
+                        src="/portal/images/Blinkita_OS_Intro.png"
+                        alt="A luminous blue geometric portal"
+                    />
+                    {selfie && (
+                        <img
+                            className="creator-space-intro-portrait"
+                            src={selfie}
+                            alt={name ? `${name}'s portrait` : "Your portrait"}
+                        />
+                    )}
+                    <span className="creator-space-intro-art-caption">BLINKITA · LIVING TIME</span>
                 </div>
             </section>
 
