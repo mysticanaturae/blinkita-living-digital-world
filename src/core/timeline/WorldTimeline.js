@@ -92,11 +92,21 @@ function normalizeEvent(event, index) {
         event.data?.description ||
         "A memory record was saved.";
 
+    const title = event.title || type;
+
     return {
         id: event.id ?? `timeline-${index}`,
+        dedupeKey: event.id
+            ? `id:${event.id}`
+            : [
+                type,
+                timestamp,
+                title,
+                description
+            ].join("|"),
         timestamp,
         type,
-        title: event.title || type,
+        title,
         description,
         source: event.source || null
     };
@@ -163,24 +173,19 @@ export const WorldTimeline = {
                 return;
             }
 
-            const key = normalized.id
-                ? `id:${normalized.id}`
-                : [
-                    normalized.type,
-                    normalized.timestamp,
-                    normalized.title,
-                    normalized.description
-                ].join("|");
+            const key = normalized.dedupeKey;
 
             if (!unique.has(key)) {
                 unique.set(key, normalized);
             }
         });
 
-        return [...unique.values()].sort(
-            (a, b) =>
-                (a.timestamp || 0) - (b.timestamp || 0)
-        );
+        return [...unique.values()]
+            .map(({ dedupeKey, ...event }) => event)
+            .sort(
+                (a, b) =>
+                    (a.timestamp || 0) - (b.timestamp || 0)
+            );
     },
 
 
