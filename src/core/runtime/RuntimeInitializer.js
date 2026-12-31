@@ -76,7 +76,12 @@ export function initializeRuntime(){
     }
 
     const result =
-        LivingWorldRuntime.createWorld();
+        LivingWorldRuntime.createWorld({
+            name: "BLINKITA",
+            essence: "The first Living World of the BLINKITA Living Digital World.",
+            purpose: "The native world of the BLINKITA ecosystem.",
+            origin: "native-world"
+        });
 
     console.log(
         "🌱 Living World Runtime Initialized",
