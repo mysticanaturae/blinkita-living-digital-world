@@ -2585,7 +2585,7 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-daily-reflection" aria-labelledby="academy-reflection-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 14</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 09</span>
           <h2 id="academy-reflection-title">Using Daily Reflection with Care: Calendar Knowledge, Meaning and Personal Experience</h2>
           <p>Learn to distinguish historical calendar knowledge, living practice and the meanings we create through personal reflection.</p>
         </div>
@@ -2598,6 +2598,23 @@ export default function BlinkitaAcademy() {
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">A calendar can tell us how a day is counted. A tradition can give that day cultural and ceremonial meaning. A person can also use a calendar as a prompt for reflection. These are related ways of engaging with time, but they are not the same kind of knowledge. Keeping the distinction clear helps us learn with curiosity and respect.</p>
 
+            <div className="academy-reflection-knowledge-map" aria-label="Three distinct layers of calendar learning: calendar structure, cultural context and personal reflection">
+              <div className="academy-reflection-layer academy-reflection-fact">
+                <span>01 · ESTABLISH</span>
+                <strong>Calendar knowledge</strong>
+                <p>What can be checked: date, cycle, calculation, inscription or documented source.</p>
+              </div>
+              <div className="academy-reflection-layer academy-reflection-context">
+                <span>02 · UNDERSTAND</span>
+                <strong>Living cultural context</strong>
+                <p>Who is speaking? Which community, language, teacher or historical period is represented?</p>
+              </div>
+              <div className="academy-reflection-layer academy-reflection-personal">
+                <span>03 · REFLECT</span>
+                <strong>Personal meaning</strong>
+                <p>What do I notice in my own experience, and what choices can I make?</p>
+              </div>
+            </div>
             <h3>1. Begin with what can be established</h3>
             <p>When studying a calendar date, first identify the calendar system, the sequence being used and the correlation that connects it to a Gregorian date. For the Tzolk'in, this includes the thirteen-number cycle and the twenty day signs. For the Haab', it includes its periods and the five-day Wayeb'. For the Long Count, it includes the positional notation and the correlation proposal being applied.</p>
             <p>These are questions about calendar structure and calculation. They can be investigated through inscriptions, manuscripts, scholarly research and the knowledge of contemporary Maya calendar practitioners.</p>
@@ -2614,6 +2631,13 @@ export default function BlinkitaAcademy() {
             <p>Interpretive systems can offer language for thinking about experience. But an interpretation should not be presented as a verified fact or a certain prediction. If a reading suggests a theme, treat it as a possibility to examine against lived experience rather than an instruction that must be obeyed.</p>
             <p>This is especially important when discussing health, relationships, finances or major life decisions. A calendar reading cannot replace professional knowledge, practical judgement or direct communication with the people involved.</p>
 
+            <div className="academy-reflection-journal-example">
+              <span>A SIMPLE REFLECTION RECORD</span>
+              <div><strong>DATE &amp; CALENDAR SOURCE</strong><p>Write the date, calendar system, spelling convention and source you used.</p></div>
+              <div><strong>QUESTION</strong><p>What is one open question I want to carry through today?</p></div>
+              <div><strong>OBSERVATION</strong><p>What actually happened? What did I notice in my actions, attention or relationships?</p></div>
+              <div><strong>REVIEW</strong><p>What did I learn? Which part was a fact, which part came from a source, and which part was my own interpretation?</p></div>
+            </div>
             <h3>5. Keep a record and revisit it</h3>
             <p>One way to make reflection more meaningful is to write down the question, the date and what you actually observed. Return to the entry later. Did the question help you notice something? Did your understanding change? Which parts were useful, and which assumptions did not hold up?</p>
             <p>Over time, a journal can reveal patterns in your own attention and choices. It does not prove that a calendar caused an event. It gives you a record with which to examine your experience honestly.</p>
@@ -2632,11 +2656,40 @@ export default function BlinkitaAcademy() {
                 <li>What would help you remain open-minded while also evaluating a claim carefully?</li>
               </ol>
             </div>
+            <section className="academy-daily-reflection-media" aria-labelledby="academy-daily-reflection-media-title">
+              <div className="academy-daily-reflection-media-heading">
+                <span>WATCH · MAYA VOICES &amp; LIVING CALENDAR PRACTICE</span>
+                <h3 id="academy-daily-reflection-media-title">Listen to Maya calendar keepers and knowledge-holders</h3>
+                <p>These short Smithsonian recordings introduce specific contemporary Maya perspectives. Listen to the speakers in their own words, and notice the community and language identified in each video.</p>
+              </div>
+              <div className="academy-daily-reflection-video-grid">
+                <div className="academy-daily-reflection-video">
+                  <div className="academy-daily-reflection-video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/AmM0ie78A2I" title="Tzolk'in — Alonso Méndez, Tzeltal Maya, Smithsonian National Museum of the American Indian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+                  </div>
+                  <strong>Tzolk'in · Alonso Méndez</strong>
+                  <p>A Tzeltal Maya explanation of the 260-day sacred calendar. Smithsonian National Museum of the American Indian.</p>
+                  <a href="https://www.youtube.com/watch?v=AmM0ie78A2I" target="_blank" rel="noreferrer">WATCH ON YOUTUBE ↗</a>
+                </div>
+                <div className="academy-daily-reflection-video">
+                  <div className="academy-daily-reflection-video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/ZGQZ3xLqOoQ" title="The work of K'iche' Day Keepers — Smithsonian National Museum of the American Indian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+                  </div>
+                  <strong>The work of K'iche' Day Keepers</strong>
+                  <p>Daykeepers from Guatemala describe their work with the calendar for the benefit of their communities.</p>
+                  <a href="https://www.youtube.com/watch?v=ZGQZ3xLqOoQ" target="_blank" rel="noreferrer">WATCH ON YOUTUBE ↗</a>
+                </div>
+              </div>
+              <p className="academy-daily-reflection-media-note">These are brief introductions, not complete accounts of every Maya calendar tradition. The speakers represent particular communities and experiences.</p>
+            </section>
+
             <div className="academy-lesson-sources">
               <span>FURTHER READING · CALENDAR KNOWLEDGE &amp; LIVING TRADITION</span>
               <p><a href="https://maya.nmai.si.edu/" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
               <p><a href="https://www.mesoweb.com/resources/handbook/" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing: An Introduction · Harri Kettunen and Christophe Helmke</a></p>
               <p><a href="https://www.maya-archaeology.org/" target="_blank" rel="noreferrer">Maya archaeology and epigraphy resources · Mesoweb</a></p>
+              <p><a href="https://americanindian.si.edu/collections-search/object/yt_AmM0ie78A2I" target="_blank" rel="noreferrer">Tzolk'in · Smithsonian National Museum of the American Indian collection record</a></p>
+              <p><a href="https://americanindian.si.edu/collections-search/object/yt_ZGQZ3xLqOoQ" target="_blank" rel="noreferrer">The work of K'iche' Day Keepers · Smithsonian National Museum of the American Indian collection record</a></p>
             </div>
           </article>
         </details>
