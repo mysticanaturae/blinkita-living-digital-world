@@ -13,6 +13,17 @@ Version 1.1
 */
 
 
+function createCreatorId() {
+    const uuid = globalThis.crypto?.randomUUID?.();
+
+    if (uuid) {
+        return `creator_${uuid}`;
+    }
+
+    return `creator_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
+}
+
+
 export const VisitorProfile = {
 
 
@@ -20,7 +31,11 @@ export const VisitorProfile = {
 
         return {
 
-            id: null,
+            id: createCreatorId(),
+
+            createdAt: new Date().toISOString(),
+
+            updatedAt: new Date().toISOString(),
 
 
             identity: {
