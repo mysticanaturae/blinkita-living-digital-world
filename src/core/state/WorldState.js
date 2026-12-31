@@ -14,15 +14,19 @@ Version 3.1
 */
 
 import { VisitorProfile }
-from "../profile/VisitorProfile";
+from "../profile/VisitorProfile.js";
 
 
 import { WorldLifecycle }
-from "../world/WorldLifecycle";
+from "../world/WorldLifecycle.js";
 
 
 import { WorldStorage }
-from "../storage/WorldStorage";
+from "../storage/WorldStorage.js";
+
+import {
+    WorldRegistry
+} from "../registry/WorldRegistry.js";
 
 
 
@@ -530,6 +534,18 @@ worldState.memory ||= {
 
 };
 
+if (Array.isArray(worldState.memory)) {
+    worldState.memory = {
+        events: worldState.memory
+    };
+} else if (!Array.isArray(worldState.memory.events)) {
+    worldState.memory = {
+        ...worldState.memory,
+        events: []
+    };
+}
+
+
 
 
 
@@ -651,6 +667,87 @@ worldState.governance ||= {
 
 /*
 ==========================================
+PERSIST ACTIVE WORLD™
+
+Keep the active WorldState and the
+WorldRegistry snapshot in sync.
+==========================================
+*/
+
+function persistWorldState() {
+    const activeWorld = worldState.livingWorld;
+
+    if (activeWorld?.id) {
+        const memoryEvents = Array.isArray(worldState.memory?.events)
+            ? worldState.memory.events
+            : Array.isArray(worldState.memory)
+                ? worldState.memory
+                : activeWorld.memory || [];
+
+        const syncedWorld = {
+            ...activeWorld,
+            creatorId:
+                worldState.creator?.id ||
+                activeWorld.creatorId ||
+                null,
+            creatorIdentity:
+                worldState.creator?.identity ||
+                activeWorld.creatorIdentity ||
+                null,
+            memory: [...memoryEvents],
+            journey: {
+                ...(activeWorld.journey || {}),
+                ...(worldState.journey || {})
+            },
+            evolution: {
+                ...(activeWorld.evolution || {}),
+                ...(worldState.evolution || {})
+            },
+            relationships: Array.isArray(worldState.relationships)
+                ? [...worldState.relationships]
+                : activeWorld.relationships || [],
+            record: {
+                ...(activeWorld.record || {}),
+                currentPortal:
+                    worldState.currentPortal ??
+                    activeWorld.record?.currentPortal,
+                visitedPortals:
+                    worldState.visitedPortals ??
+                    activeWorld.record?.visitedPortals ??
+                    [],
+                completedPortals:
+                    worldState.completedPortals ??
+                    activeWorld.record?.completedPortals ??
+                    [],
+                progress:
+                    worldState.progress ??
+                    activeWorld.record?.progress,
+                lastActive:
+                    worldState.lastActive ??
+                    activeWorld.record?.lastActive
+            },
+            lastActive:
+                worldState.lastActive ||
+                activeWorld.lastActive ||
+                null
+        };
+
+        worldState = {
+            ...worldState,
+            livingWorld: syncedWorld
+        };
+
+        WorldRegistry.registerWorld(syncedWorld);
+    }
+
+    WorldStorage.save(worldState);
+
+    return worldState;
+}
+
+
+/*
+==========================================
 GET WORLD STATE™
 
 ==========================================
@@ -705,11 +802,7 @@ export function updateWorldState(
 
 
 
-    WorldStorage.save(
-
-        worldState
-
-    );
+    persistWorldState();
 
 
 
@@ -780,11 +873,7 @@ export function addWorldMemory(
 
 
 
-    WorldStorage.save(
-
-        worldState
-
-    );
+    persistWorldState();
 
 
 
@@ -854,11 +943,7 @@ export function addJourneyMilestone(
 
 
 
-    WorldStorage.save(
-
-        worldState
-
-    );
+    persistWorldState();
 
 
 
@@ -976,11 +1061,7 @@ export function completeWorldPortal(
 
 
 
-    WorldStorage.save(
-
-        worldState
-
-    );
+    persistWorldState();
 
 
 
@@ -1129,11 +1210,7 @@ export function savePortalResponse(
 
 
 
-    WorldStorage.save(
-
-        worldState
-
-    );
+    persistWorldState();
 
 
 
@@ -1310,11 +1387,7 @@ export function enterWorldPortal(
 
 
 
-    WorldStorage.save(
-
-        worldState
-
-    );
+    persistWorldState();
 
 
 
