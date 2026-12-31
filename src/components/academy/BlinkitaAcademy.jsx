@@ -51,6 +51,7 @@ const academyLessonLinks = {
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
+  "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
   "Body awareness and interoception": "academy-article-body-awareness-interoception",
   "The body as a source of information": "academy-article-body-as-information",
   "What is a Living Digital World?": "academy-article-living-digital-world",
@@ -5044,6 +5045,90 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-soul-emotion-thought-body" />
           <AcademyLessonProgress lessonId="academy-article-soul-emotion-thought-body" lessonTitle="The relationship between emotion, thought and body" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-soul-lesson" id="academy-article-soul-emotion-types" aria-labelledby="academy-soul-emotion-types-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SOUL · EMOTIONAL INTELLIGENCE · MODULE 01 · LESSON 03</span>
+          <h2 id="academy-soul-emotion-types-title">Primary, Complex and Mixed Emotions</h2>
+          <p>Explore different ways of describing emotional experiences without forcing every person or situation into one universal list.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">Sometimes an emotion seems easy to name: joy after good news, sadness after a loss, fear when something feels threatening. At other times, the experience is layered. You can feel proud and nervous before a new beginning, relieved and sad after a change, or angry while also feeling hurt. Human emotion does not always arrive in neat, separate boxes. Different psychological theories organise and explain emotions in different ways, and no single everyday list captures every person's experience.</p>
+
+            <h3>1. What do people mean by primary emotions?</h3>
+            <p>The phrase <em>primary emotions</em> is used in several ways. Some theories describe a set of basic or relatively distinct emotions, often including examples such as joy, sadness, fear, anger, disgust and surprise. Other approaches emphasise dimensions such as pleasantness and activation, or explain emotional categories as shaped by context, learning, language and the brain's ongoing interpretation of bodily and environmental signals.</p>
+            <p>These are different theoretical approaches, not simply competing lists where one must be declared the only correct answer. Researchers continue to debate how emotions should be defined, grouped and measured. For learning purposes, it is useful to recognise common emotion words while remembering that categories are tools for describing experience, not rigid biological boxes.</p>
+
+            <div className="academy-soul-emotion-types-map" role="img" aria-label="Three flexible ways to describe emotional experience: familiar basic emotion labels, complex emotions shaped by context and learning, and mixed emotions that occur together">
+              <span className="academy-soul-emotion-types-label">THREE USEFUL DESCRIPTIVE LENSES</span>
+              <div className="academy-soul-emotion-types-grid">
+                <div><span>01 · FAMILIAR LABELS</span><strong>Common emotion words</strong><p>Joy, sadness, fear, anger, disgust and surprise are often used as examples in basic-emotion models.</p><small>A useful vocabulary, not a complete universal inventory.</small></div>
+                <div><span>02 · COMPLEX EXPERIENCE</span><strong>Emotion in context</strong><p>Feelings such as guilt, shame, pride, gratitude or jealousy can involve relationships, values, memory and social meaning.</p><small>Definitions and classifications vary across theories and cultures.</small></div>
+                <div><span>03 · MIXED EXPERIENCE</span><strong>More than one feeling</strong><p>Relief and grief, excitement and fear, love and frustration can coexist in the same situation.</p><small>Contradictory feelings do not mean that you are confused or inauthentic.</small></div>
+              </div>
+              <p>These lenses can overlap. A complex emotion can be mixed, and a familiar emotion can appear alongside another feeling.</p>
+            </div>
+
+            <h3>2. Complex emotions are shaped by meaning and relationships</h3>
+            <p>Words such as guilt, shame, pride, gratitude and jealousy often describe experiences involving how we see ourselves, how we think others see us, and what we believe matters in a relationship or community. They may include several ingredients: an emotion, an interpretation, a memory, a social expectation and an urge to act.</p>
+            <p>For example, guilt may arise when you believe that you have acted against a value or harmed someone. Shame may involve a painful judgement about the self, although the words are used differently across people and cultures. Pride may reflect achievement, belonging or recognition. These descriptions are starting points for reflection, not diagnoses or universal definitions.</p>
+
+            <h3>3. Mixed emotions are part of ordinary life</h3>
+            <p>A new opportunity can bring excitement and fear. Leaving a familiar place can bring sadness and relief. Becoming a parent, changing work, ending a relationship or reaching a long-held goal may involve several emotions at once. One feeling does not have to cancel the other.</p>
+            <p>Trying to force a single label can make an experience harder to understand. Instead of asking “Which one is the real feeling?”, try “What are the different parts of this experience, and what might each be responding to?” You may discover that one feeling concerns loss, another concerns possibility, and another concerns uncertainty.</p>
+
+            <h3>4. Emotional vocabulary can become more precise</h3>
+            <p>Sometimes “bad” or “good” is all that comes to mind. A more specific word can help you communicate and reflect. You might distinguish disappointment from grief, irritation from anger, nervousness from dread, or contentment from excitement. You do not need a perfect label. The aim is to find language that is useful enough for the moment.</p>
+            <p>Emotion words are influenced by language and culture. Some experiences are difficult to translate into one word, and people may use the same word differently. If a label does not fit, describe the experience in your own words.</p>
+
+            <h3>5. A practical exercise: make room for more than one feeling</h3>
+            <p>Think of a recent, manageable event that brought more than one response. You can choose a positive or neutral event. Avoid using this exercise to push yourself into distress.</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Name the situation.</strong> Describe what changed or happened without judging yourself.</li>
+              <li><strong>List the feelings.</strong> Write every emotion that seems relevant, even if two words appear to contradict each other.</li>
+              <li><strong>Explore each one.</strong> Ask what each feeling may be responding to: a need, a value, a loss, a possibility, a boundary or uncertainty.</li>
+              <li><strong>Notice intensity and timing.</strong> Which feeling is strongest now? Did another feeling appear earlier or later?</li>
+              <li><strong>Choose a response.</strong> What would care, honesty and proportion look like while making room for the full picture?</li>
+            </ol>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>Complete this sentence in three different ways: “I feel ______ and ______ because ______.” Then ask:</p>
+              <ul>
+                <li>Can both feelings be present without one being wrong?</li>
+                <li>What does each feeling draw my attention toward?</li>
+                <li>What do I know, and what am I still interpreting?</li>
+              </ul>
+              <p>Keep the reflection private if you prefer. You are learning to describe experience with greater nuance, not to label yourself or anyone else.</p>
+            </div>
+
+            <h3>6. Key ideas to carry forward</h3>
+            <ul>
+              <li>Basic-emotion theories offer one way to organise common emotion categories; other models organise emotional experience differently.</li>
+              <li>Complex emotions often involve personal meaning, memory, values and social context.</li>
+              <li>Mixed emotions can coexist and are a normal part of many meaningful life experiences.</li>
+              <li>Emotion words are useful tools, not perfect or universal measurements.</li>
+              <li>More precise language can support awareness and communication without requiring a single “correct” label.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://doi.org/10.1037/0033-295X.114.2.348" target="_blank" rel="noreferrer">Lisa Feldman Barrett (2006), Are Emotions Natural Kinds?, Perspectives on Psychological Science ↗</a>
+              <a href="https://doi.org/10.1038/nature16996" target="_blank" rel="noreferrer">Alan S. Cowen and Dacher Keltner (2017), Self-report captures 27 distinct categories of emotion bridged by continuous gradients, Nature ↗</a>
+              <a href="https://doi.org/10.1177/1745691617709585" target="_blank" rel="noreferrer">Lisa Feldman Barrett (2017), The Theory of Constructed Emotion, Perspectives on Psychological Science ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING NOTE</span>
+              <p>This lesson is educational. It presents selected psychological perspectives and does not claim that one classification is universally accepted or that emotion labels are diagnostic categories.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-soul-emotion-types" />
+          <AcademyLessonProgress lessonId="academy-article-soul-emotion-types" lessonTitle="Primary, complex and mixed emotions" />
         </details>
       </section>
 
