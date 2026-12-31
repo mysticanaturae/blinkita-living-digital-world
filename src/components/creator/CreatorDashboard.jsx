@@ -1149,21 +1149,6 @@ export default function WorldBuilderHome() {
                         a place to begin.
                     </p>
                 </div>
-                <div className="creator-space-intro-art" aria-label="BLINKITA living time visual">
-                    <img
-                        className="creator-space-intro-portal"
-                        src="/portal/images/Blinkita_OS_Intro.png"
-                        alt="A luminous blue geometric portal"
-                    />
-                    {selfie && (
-                        <img
-                            className="creator-space-intro-portrait"
-                            src={selfie}
-                            alt={name ? `${name}'s portrait` : "Your portrait"}
-                        />
-                    )}
-                    <span className="creator-space-intro-art-caption">BLINKITA · LIVING TIME</span>
-                </div>
             </section>
 
 
@@ -1231,87 +1216,14 @@ export default function WorldBuilderHome() {
                 </div>
 
 
-                <div
-                    className="
-                        world-builder-time-divider
-                    "
-                />
-
-
-                <div
-                    className="
-                        world-builder-time-panel
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-day-symbol
-                            calculated-tzolkin-symbol
-                        "
-                    >
-                        {livingTimeToday ? (
-                            <TzolkinSignVisual
-                                sign={
-                                    livingTimeToday.sign
-                                }
-                            />
-                        ) : (
-                            "☼"
-                        )}
-                    </div>
-
-                    <div>
-
-                        <span>
-                            MY LIVING TIME TODAY
-                        </span>
-
-                        <strong>
-                            {
-                                livingTimeToday
-                                    ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}`
-                                    : "Not calculated yet"
-                            }
-                        </strong>
-
-                 <small>
-  {
-    livingTimeToday
-      ? <>
-          Kin {livingTimeToday.kin}
-          {" · "}
-          {livingTimeToday.sign.element}
-        </>
-      : "Living Time not calculated yet"
-  }
-</small>
-
-                    </div>
-
-                </div>
-
             </section>
 
-
-            {/* =================================================
-                ROW 1
-                MY PORTRAIT
-                MY BIRTH MATRIX
-                MY LIVING INTELLIGENCE
-            ================================================= */}
-
-            <div
-                className="
-                    world-builder-row
-                    world-builder-row-three
-                "
-            >
-
-                {/* =================================================
-                    MY PORTRAIT
-                ================================================= */}
-
+            <section className="creator-birth-journey">
+                <div className="creator-birth-journey-heading">
+                    <span className="world-builder-card-label">YOUR BIRTH ENERGY</span>
+                    <h2>Calculate your birth energy.</h2>
+                    <p>Your date of birth reveals your personal starting point in the Tzolk’in. You can return here whenever you want to explore it again.</p>
+                </div>
                 <article
                     className="
                         world-builder-card
@@ -1897,229 +1809,63 @@ export default function WorldBuilderHome() {
 
                 </article>
 
-
-                {/* =================================================
-                    MY LIVING INTELLIGENCE
-                ================================================= */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-intelligence
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY LIVING INTELLIGENCE
+                <div className="creator-birth-today">
+                    <div className="world-builder-time-divider" />
+                    <div className="world-builder-time-panel">
+                        <div className="world-builder-day-symbol calculated-tzolkin-symbol">
+                            {livingTimeToday ? <TzolkinSignVisual sign={livingTimeToday.sign} /> : "☼"}
+                        </div>
+                        <div>
+                            <span>MY LIVING TIME TODAY</span>
+                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}` : "Calculate your birth energy first"}</strong>
+                            <small>{livingTimeToday ? <>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</> : "Your personal daily connection will appear here."}</small>
+                        </div>
                     </div>
-
-
-                    <div
-                        className="
-                            world-builder-intelligence-symbol
-                        "
-                    >
-                        ◇
-                    </div>
-
-
-                    <h2>
-                        Your way of seeing
-                    </h2>
-
-                    <p>
-                        Give your questions, principles and observations a place to live. Capture
-                        the ideas and patterns that shape how you understand the world.
-                    </p>
-
-
-                    <textarea
-                        className="
-                            world-builder-intelligence-input
-                        "
-                        value={livingIntelligence}
-                        onChange={event =>
-                            setLivingIntelligence(
-                                event.target.value
-                            )
-                        }
-                        placeholder="What do you notice? What do you question? Which principles guide the way you create?"
-                        rows="6"
-                    />
-
-
-                    <button
-                        type="button"
-                        className="
-                            world-builder-button
-                        "
-                        onClick={
-                            handleSaveLivingIntelligence
-                        }
-                    >
-                        {
-                            intelligenceSaved
-                                ? "INTELLIGENCE SAVED ✓"
-                                : "SAVE TO LIVING INTELLIGENCE"
-                        }
-                    </button>
-
-                </article>
-
-            </div>
-
-
-            {/* Empty milestone and duplicate essence cards removed.
-                Personal reflection history is shown below when entries exist. */}
-
-
+                </div>
+            </section>
             {/* =================================================
-                TODAY + CREATOR MEMORY
+                ROW 1
+                MY PORTRAIT
+                MY BIRTH MATRIX
+                MY LIVING INTELLIGENCE
             ================================================= */}
 
             <div
                 className="
                     world-builder-row
-                    world-builder-row-two
-                    world-builder-reflection-row
+                    world-builder-row-profile
                 "
             >
 
-                {/* TODAY'S CREATOR QUESTION */}
+                {/* =================================================
+                    MY PORTRAIT
+                ================================================= */}
 
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-daily-question
-                    "
-                >
 
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        TODAY'S CREATOR QUESTION
+
+                {/* =================================================
+                    MY LIVING INTELLIGENCE
+                ================================================= */}
+
+            {/* Empty milestone and duplicate essence cards removed.
+                Personal reflection history is shown below when entries exist. */}
+
+
+            <section className="creator-reflection-single">
+                <div className="creator-reflection-single-copy">
+                    <span className="world-builder-card-label">YOUR PERSONAL REFLECTION</span>
+                    <div className="daily-question-energy">
+                        <span className="daily-question-symbol">{todayTzolkin.sign.symbol}</span>
+                        <span>Kin {todayTzolkin.kin} · {todayTzolkin.sign.classic === "Ak'b'al" ? "Zora (Ak'b'al)" : todayTzolkin.sign.classic}</span>
                     </div>
-
-
-                    <div
-                        className="
-                            daily-question-energy
-                        "
-                    >
-
-                        <span
-                            className="
-                                daily-question-symbol
-                            "
-                        >
-                            {todayTzolkin.sign.symbol}
-                        </span>
-
-                        <span>
-                            {todayTzolkin.tone}{" "}
-                            {todayTzolkin.sign.classic}
-                        </span>
-
-                    </div>
-
-
-                    <h2>
-                        {dailyQuestion}
-                    </h2>
-
-
-                    <textarea
-                        value={dailyAnswer}
-                        onChange={event =>
-                            setDailyAnswer(
-                                event.target.value
-                            )
-                        }
-                        placeholder="Write a few words..."
-                        rows="4"
-                    />
-
-
-                    <button
-                        type="button"
-                        className="
-                            world-builder-button
-                        "
-                        onClick={
-                            handleSaveDailyAnswer
-                        }
-                    >
-                        SAVE TODAY'S REFLECTION
-                    </button>
-
-                </article>
-
-
-                {/* MY CREATOR MEMORY */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-creator-memory
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY CREATOR MEMORY
-                    </div>
-
-                    <p
-                        className="
-                            world-builder-memory-intro
-                        "
-                    >
-                        Keep what matters close. Add a thought, intention or insight you want to return to.
-                    </p>
-
-
-                    <textarea
-                        value={creatorMemory}
-                        onChange={event =>
-                            setCreatorMemory(
-                                event.target.value
-                            )
-                        }
-                        placeholder="Write a thought, intention or insight you want to find again when you return..."
-                        rows="6"
-                    />
-
-
-                    <button
-                        type="button"
-                        className="
-                            world-builder-button
-                        "
-                        onClick={
-                            handleSaveCreatorMemory
-                        }
-                    >
-                        {
-                            memorySaved
-                                ? "MEMORY SAVED ✓"
-                                : "SAVE TO CREATOR MEMORY"
-                        }
-                    </button>
-
-                </article>
-
-            </div>
-
-
+                    <h2>{dailyQuestion}</h2>
+                    <p>One space for what you notice, what you are learning and what you want to remember. Your reflections are kept in your Personal Journey.</p>
+                </div>
+                <div className="creator-reflection-single-editor">
+                    <textarea value={dailyAnswer} onChange={event => setDailyAnswer(event.target.value)} placeholder="What are you noticing, questioning or discovering today?" rows="6" />
+                    <button type="button" className="world-builder-button" onClick={handleSaveDailyAnswer}>SAVE TO MY PERSONAL JOURNEY</button>
+                </div>
+            </section>
             {creatorQuestionHistory.length > 0 && (
                 <section className="creator-reflection-history" aria-labelledby="creator-reflection-history-title">
                     <div className="creator-reflection-history-heading">
