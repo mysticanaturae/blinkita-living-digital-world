@@ -93,7 +93,7 @@ export function createEmptyWorldState(world = {}) {
                 : []
         },
         memory: {
-            events: [...memoryEventsFrom(world.memory)]
+            events: cloneSerializable(memoryEventsFrom(world.memory))
         },
         portalAnswers: {},
         portalResponses: {},
@@ -153,7 +153,7 @@ export function createWorldStateSnapshot(worldState = {}) {
     });
 
     snapshot.memory = {
-        events: [...memoryEventsFrom(worldState.memory)]
+        events: cloneSerializable(memoryEventsFrom(worldState.memory))
     };
 
     return snapshot;
