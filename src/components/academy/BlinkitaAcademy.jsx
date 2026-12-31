@@ -317,6 +317,78 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-number-cycle-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 03</span>
+          <h2 id="academy-number-cycle-title">The 13 Numbers: Understanding the Number Cycle</h2>
+          <p>Explore the counting sequence from 1 to 13 and how it moves together with the twenty day names.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">In the 260-day Tzolk'in, the numbers from 1 to 13 form a repeating count. Each day advances the count by one. After 13, the count returns to 1 while the sequence of twenty day names continues to its next position. The number and the day name together identify the date.</p>
+
+            <h3>Thirteen as a counting sequence</h3>
+            <p>The number sequence is straightforward: 1, 2, 3 and onward through 13. On the following day it begins again at 1. At the same time, the day-name sequence advances through its own twenty positions. The two sequences move together, one step each day.</p>
+            <p>It is useful to keep the role of the number clear. In the calendar's structure, it is the count from one to thirteen. It is not necessary to call it a tone or assign it a universal personality description in order to understand how the calendar works.</p>
+
+            <div className="academy-number-sequence">
+              <span>THE THIRTEEN-DAY COUNT</span>
+              <div className="academy-number-sequence-grid">
+                {Array.from({ length: 13 }, (_, index) => <span key={index}>{index + 1}</span>)}
+              </div>
+              <p>After 13, the count begins again at 1.</p>
+            </div>
+
+            <h3>How the count moves through the day names</h3>
+            <p>The first few combinations make the pattern easy to see. The number advances while the day name moves to the next position in its sequence.</p>
+            <div className="academy-number-examples">
+              <div><strong>1 Imix'</strong><span>Day 1</span></div>
+              <div><strong>2 Ik'</strong><span>Day 2</span></div>
+              <div><strong>3 Ak'b'al</strong><span>Day 3</span></div>
+              <div><strong>4 K'an</strong><span>Day 4</span></div>
+              <div><strong>5 Chikchan</strong><span>Day 5</span></div>
+              <div><strong>…</strong><span>…</span></div>
+              <div><strong>13 Ben</strong><span>Day 13</span></div>
+              <div><strong>1 Ix</strong><span>Day 14</span></div>
+              <div><strong>2 Men</strong><span>Day 15</span></div>
+            </div>
+            <p>Notice what happens at the transition: after 13 Ben comes 1 Ix. The number count has restarted, but the day-name sequence has not. It continues forward.</p>
+
+            <h3>Why there are 260 combinations</h3>
+            <p>The number sequence has thirteen positions and the named-day sequence has twenty. Every number is paired with every day name once before the original combination returns. The total is 13 × 20 = 260 unique day combinations.</p>
+            <p>This is a calendar calculation, not a claim that every combination carries the same interpretation in every Maya community. The mathematical structure can be studied separately from the meanings given to particular days in living traditions.</p>
+
+            <h3>Numbers in Maya writing</h3>
+            <p>Ancient Maya inscriptions commonly used a dot to represent one and a bar to represent five. These signs could be combined to write numbers, and a shell-shaped sign could represent zero. The Maya also used a vigesimal, or base-twenty, place-value system for many larger numbers and Long Count records.</p>
+            <p>That wider mathematical system should not be confused with the thirteen-position count in the Tzolk'in. The Tzolk'in number sequence cycles from 1 to 13; the dot-and-bar notation is a way of writing numbers in Maya contexts.</p>
+
+            <h3>Counting first, interpreting with context</h3>
+            <p>Different Maya communities and contemporary calendar practitioners may explain the qualities or ceremonial significance of numbers in different ways. Those interpretations deserve to be identified by their source and tradition. This lesson focuses on the shared calendrical mechanism: a repeating count from 1 to 13, moving alongside the twenty named days.</p>
+            <p>Once the sequence is clear, you can follow any Tzolk'in date and understand how it fits into the 260-day cycle. That is the foundation for more detailed study.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What happens to the number sequence after it reaches 13?</li>
+                <li>When the count returns to 1, does the day-name sequence also return to its beginning?</li>
+                <li>How do thirteen numbers and twenty day names produce 260 combinations?</li>
+                <li>What is the difference between the Tzolk'in number cycle and Maya dot-and-bar numeral writing?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCES</span>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian, especially the Tzolk'in sequence table</a></p>
+              <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
