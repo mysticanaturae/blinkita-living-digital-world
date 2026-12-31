@@ -121,7 +121,9 @@
     gap: 6px;
   }
 
-  .living-disclosure-heading strong {
+  .living-disclosure-heading strong,
+  .living-disclosure-heading h1,
+  .living-disclosure-heading h2 {
     font-size: 1.22rem;
   }
 
