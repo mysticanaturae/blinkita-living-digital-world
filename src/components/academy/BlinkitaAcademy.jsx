@@ -46,6 +46,7 @@ const academyLessonLinks = {
   "What is a Living Digital World?": "academy-article-living-digital-world",
   "The idea behind BLINKITA": "academy-article-blinkita-idea",
   "Your personal space and your creative journey": "academy-article-personal-space-journey",
+  "How the 13 main spaces work together": "academy-article-thirteen-spaces",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -338,6 +339,77 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>TAKE THE NEXT STEP</span>
               <p>Visit <a href="/world/creator">Creator Space</a> to explore your personal blueprint and reflections, or open <a href="/world/studio">BLINKITA Studio</a> to start shaping a project.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-thirteen-spaces" aria-labelledby="academy-thirteen-spaces-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · EXPLORE THE ECOSYSTEM · LESSON 01</span>
+          <h2 id="academy-thirteen-spaces-title">How the 13 Main Spaces Work Together</h2>
+          <p>Meet the thirteen connected spaces of BLINKITA and understand the different roles they play in one creative ecosystem.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">Thirteen spaces do not mean thirteen separate systems you must learn before you can begin. Each space has a particular job. Together, they are intended to help you understand the framework, develop your ideas, build your projects, keep useful knowledge and stay connected to the work as it evolves.</p>
+
+            <h3>One ecosystem, different kinds of work</h3>
+            <p>Think of BLINKITA as a connected environment rather than a row of unrelated applications. You might begin by learning a concept in the Academy, explore how it fits into the Method, develop an idea in Studio, organise it as a Living World and return to your notes through Living Memory or Timeline.</p>
+            <p>The spaces are complementary. The purpose is not to repeat the same information everywhere. It is to give each kind of activity a clear home and make the connections between them easier to follow.</p>
+
+            <h3>The 13 main spaces</h3>
+            <div className="academy-thirteen-spaces-grid">
+              <div><span>01</span><strong>BLINKITA METHOD</strong><p>The underlying framework: principles, structure and the way the parts relate.</p></div>
+              <div><span>02</span><strong>BLINKITA OS</strong><p>The operating-system layer: an overview of the ecosystem and its architecture.</p></div>
+              <div><span>03</span><strong>BLINKITA AI</strong><p>The intended intelligence connection for guidance and context-aware assistance as integrations are developed.</p></div>
+              <div><span>04</span><strong>CREATOR SPACE</strong><p>Your personal space for identity, daily reflection, inner blueprint and creator journey.</p></div>
+              <div><span>05</span><strong>WORLD BUILDER</strong><p>The guided starting point for shaping a new Living World and moving through its stages.</p></div>
+              <div><span>06</span><strong>BLINKITA ACADEMY</strong><p>Structured learning journeys, lessons and practical knowledge.</p></div>
+              <div><span>07</span><strong>BLINKITA STUDIO</strong><p>The creative workspace for developing books, apps, brands, media, designs and other projects.</p></div>
+              <div><span>08</span><strong>LIVING WORLDS</strong><p>An overview of the worlds and projects you have started and are developing.</p></div>
+              <div><span>09</span><strong>LIVING MEMORY</strong><p>A place to revisit saved knowledge, records and material connected with your world.</p></div>
+              <div><span>10</span><strong>MARKET</strong><p>The ecosystem's intended space for discovering and exchanging products, services and creations.</p></div>
+              <div><span>11</span><strong>TIMELINE</strong><p>A chronological view of milestones, activity and the evolution of your work.</p></div>
+              <div><span>12</span><strong>LIBRARY</strong><p>A home for resources, references and learning materials you want to organise.</p></div>
+              <div><span>13</span><strong>COMMUNITY</strong><p>The connection layer for people, shared learning, collaboration and exchange.</p></div>
+            </div>
+
+            <h3>Follow the work, not a fixed menu order</h3>
+            <div className="academy-ecosystem-flow">
+              <div><strong>LEARN</strong><span>Academy · Method</span></div>
+              <div><strong>UNDERSTAND</strong><span>OS · AI</span></div>
+              <div><strong>BEGIN</strong><span>Creator Space · World Builder</span></div>
+              <div><strong>CREATE</strong><span>Studio · Living Worlds</span></div>
+              <div><strong>KEEP &amp; CONNECT</strong><span>Living Memory · Timeline · Library · Community · Market</span></div>
+            </div>
+            <p>This is one way to understand the relationships, not a mandatory sequence. A person creating a book may move between Studio, Academy and Library. Someone exploring personal patterns may spend more time in Creator Space and Method. A new digital project may begin in World Builder and continue in Studio. Your needs determine which space is useful next.</p>
+
+            <h3>How the spaces connect in practice</h3>
+            <p>Imagine that you want to create a book. You might use the Academy to learn about structure and publishing, the Method to understand the wider creative framework, and Studio to develop the book itself. You can organise the book as part of a Living World, collect research in Library and keep track of important decisions and milestones through the memory and timeline areas.</p>
+            <p>Or imagine that you have an idea but do not yet know what it will become. You can begin in Creator Space with a reflection, use World Builder to give the idea a starting structure and then move into Studio when you are ready to develop it.</p>
+
+            <h3>A clear distinction between the vision and what is live today</h3>
+            <p>BLINKITA is being built in stages. Some spaces already provide working pages, navigation, learning content or local project workspaces. Other connections are still being developed. In particular, a fully connected AI assistant, account-based cloud memory, automatic cross-space synchronisation and complete publishing or marketplace transactions should not be assumed to be active simply because their spaces are visible.</p>
+            <p>The thirteen-space architecture describes the intended roles and relationships of the ecosystem. Each capability should become available only as its underlying functionality is implemented and tested. Clear expectations are part of building something people can trust.</p>
+
+            <div className="academy-reflection">
+              <span>EXPLORE YOUR OWN ROUTE</span>
+              <ol>
+                <li>Which space would be most useful to you today: learning, reflecting, planning, creating or organising?</li>
+                <li>What are you working on that could benefit from a clearer home?</li>
+                <li>Which two spaces might support that work together?</li>
+                <li>What is the next practical step you want to take?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EXPLORE THE SPACES</span>
+              <p>Return to the <a href="/ecosystem">BLINKITA ecosystem overview</a>, explore the <a href="/world/studio">Studio</a> or continue learning in the <a href="/world/academy">Academy</a>.</p>
             </div>
           </article>
         </details>
