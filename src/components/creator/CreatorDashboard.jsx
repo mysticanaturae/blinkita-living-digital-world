@@ -1987,7 +1987,7 @@ export default function WorldBuilderHome() {
                     </summary>
                     <div className="creator-personal-reflection-content creator-journal-journey-content">
                         <div className="creator-journal-intro">
-                            <h2>Your living journal.</h2>
+                            <h2 id="creator-reflection-history-title">Your living journal.</h2>
                             <p>Your saved reflections, insights and personal discoveries, gathered in one place. Return to your words and notice how your journey unfolds over time.</p>
                         </div>
                     <details className="creator-journal-archive">
