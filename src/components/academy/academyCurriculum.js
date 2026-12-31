@@ -65,8 +65,9 @@ export const academyCurriculum = [
       {
         title: "Knowledge, Context and Practice",
         lessons: [
-          "Maya calendar traditions and cultural context",
+          "Maya calendar traditions: history, diversity and living knowledge",
           "Historical sources, living traditions and modern systems",
+          "Language, community and responsible cultural context",
           "Using daily reflection without treating interpretation as certainty"
         ]
       }
