@@ -2,6 +2,7 @@ import React from "react";
 import academyModuleQuestionBank from "./academyModuleQuestionBank";
 
 const STORAGE_KEY = "blinkita_academy_module_assessments_v1";
+const PROGRESS_EVENT = "blinkita-academy-progress-change";
 
 function shuffle(items) {
   const result = [...items];
@@ -67,6 +68,7 @@ export default function AcademyModuleAssessment({ moduleKey, moduleTitle }) {
       all[moduleKey] = next;
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
       setSaved(next);
+      window.dispatchEvent(new Event(PROGRESS_EVENT));
     } catch {
       setSaved(next);
     }
