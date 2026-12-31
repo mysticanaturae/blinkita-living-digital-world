@@ -296,6 +296,18 @@ const CREATOR_WORKSPACE_CONFIG = {
 function ProjectWorkspace({ project, onUpdate, onClose }) {
   const config = CREATOR_WORKSPACE_CONFIG[project.type] || CREATOR_WORKSPACE_CONFIG.other;
   const workspace = project.workspace || {};
+  const legacyWorkspaceValues = {
+    problem: workspace.purpose,
+    idea: workspace.purpose,
+    concept: workspace.purpose,
+    purpose: workspace.purpose,
+    promise: workspace.outcome,
+    features: workspace.requirements,
+    elements: workspace.requirements,
+    audience: workspace.audience,
+    notes: workspace.notes
+  };
+  const readField = id => workspace[id] ?? legacyWorkspaceValues[id] ?? "";
   const [activeSectionId, setActiveSectionId] = useState(config.sections[0].id);
   const [activeStage, setActiveStage] = useState(project.stage || "idea");
   const activeSection = config.sections.find(section => section.id === activeSectionId) || config.sections[0];
@@ -319,7 +331,7 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
     config.sections.forEach(section => {
       lines.push(section.label, section.title, "");
       section.fields.forEach(([id, label]) => {
-        lines.push(label, workspace[id] || "", "");
+        lines.push(label, readField(id) || "", "");
       });
     });
     const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
@@ -377,7 +389,7 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
               {activeSection.fields.map(([id, label, placeholder]) => (
                 <label className="studio-field" key={id}>
                   <span>{label}</span>
-                  <textarea rows={id === "script" || id === "notes" || id === "structure" ? 9 : 4} value={workspace[id] || ""} onChange={event => updateField(id, event.target.value)} placeholder={placeholder} />
+                  <textarea rows={id === "script" || id === "notes" || id === "structure" ? 9 : 4} value={readField(id)} onChange={event => updateField(id, event.target.value)} placeholder={placeholder} />
                 </label>
               ))}
             </div>
