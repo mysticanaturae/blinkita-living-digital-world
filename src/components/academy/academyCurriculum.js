@@ -71,6 +71,7 @@ export const academyCurriculum = [
           "Language, community and responsible cultural context",
           "The Maya writing system: understanding hieroglyphs",
           "Maya astronomy: Venus, the Sun and celestial cycles",
+          "Maya cosmovision: the Ceiba tree, the three worlds and the living universe",
           "Using daily reflection without treating interpretation as certainty"
         ]
       }
