@@ -1,7 +1,7 @@
 ﻿import React from "react";
 import "./BlinkitaAcademy.css";
 import ExpandableSection from "../shared/ExpandableSection";
-import academyCurriculum from "./academyCurriculum";
+import academyCurriculum, { academyMembershipLevels } from "./academyCurriculum";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 import AcademyModuleAssessment from "./AcademyModuleAssessment";
 import AcademyFinalAssessment from "./AcademyFinalAssessment";
@@ -156,6 +156,30 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-curriculum-title">Learn something. Put it into practice.</h2>
           <p>Begin with a guided foundation, explore living-time knowledge or take an idea from first thought to a practical creation.</p>
         </div>
+
+        <section className="academy-membership" aria-labelledby="academy-membership-title">
+          <div className="academy-membership-heading">
+            <span className="academy-curriculum-eyebrow">YOUR ACADEMY · LEARNING LEVELS</span>
+            <h3 id="academy-membership-title">Choose the depth of your learning.</h3>
+            <p>BLINKITA Academy is being shaped around five levels. Each one has a distinct purpose, from a strong foundation to professional application.</p>
+          </div>
+          <div className="academy-membership-grid">
+            {academyMembershipLevels.map((level, index) => (
+              <article className={`academy-membership-card${index === 0 ? " is-foundation" : ""}`} key={level.id}>
+                <div className="academy-membership-card-top">
+                  <span>LEVEL 0{index + 1}</span>
+                  <small>{level.status}</small>
+                </div>
+                <h4>{level.name}</h4>
+                <p className="academy-membership-promise">{level.promise}</p>
+                <ul>
+                  {level.includes.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <p className="academy-membership-note"><strong>Current access:</strong> All lessons currently published in the Academy remain open while the learning levels are being developed. Membership payments, account-based permissions and paid-content unlocking are not connected yet. These cards describe the intended learning structure, not active subscriptions.</p>
+        </section>
 
         <div className="academy-programs">
           {academyCurriculum.map((program) => (
