@@ -308,6 +308,47 @@ export const academyDomains = [
         ]
       }
     ],
+    programOutlines: [
+      {
+        id: "life-creative-intelligence",
+        name: "CREATIVE INTELLIGENCE & CONSCIOUS ENTREPRENEURSHIP · KNOWLEDGE PROGRAM",
+        description: "A practical foundation for creative thinking, storytelling, ethical entrepreneurship, brand development and meaningful work. Learners develop ideas with a clear purpose, understand the people they serve and consider the real-world responsibilities of bringing work into the world.",
+        modules: [
+          { title: "Creative Intelligence & the Idea Process", lessons: ["Creative intelligence as a learnable process", "Observation, curiosity and connecting ideas", "Working with constraints and creative uncertainty", "Choosing an idea worth developing"] },
+          { title: "Storytelling, Writing & Communication", lessons: ["Finding the central message of a project", "Story structure and audience understanding", "Writing with clarity, voice and intention", "Communicating ideas across words and media"] },
+          { title: "From Knowledge to a Valuable Offer", lessons: ["Understanding needs, problems and opportunities", "Defining the people an offer is intended to serve", "Shaping a clear promise and realistic scope", "Testing assumptions through feedback and small experiments"] },
+          { title: "Conscious Entrepreneurship & Brand Foundations", lessons: ["What a business model describes", "Purpose, positioning and brand identity", "Ethical marketing, trust and transparent communication", "Pricing, resources and sustainable delivery"] },
+          { title: "Responsible Creation & Digital Presence", lessons: ["Intellectual property, permissions and attribution", "Privacy, accessibility and responsible use of AI", "Choosing channels and building a coherent digital presence", "Reviewing impact, quality and long-term responsibilities"] },
+          { title: "Life Direction & Meaningful Work", lessons: ["Clarifying values, strengths and priorities", "Connecting meaningful work with everyday life", "Making decisions under uncertainty", "Creating a realistic direction and review rhythm"] }
+        ]
+      },
+      {
+        id: "life-creation-practice",
+        name: "CREATION & LIFE DESIGN · EXPERIENCE PROGRAM",
+        description: "A guided application path for turning a meaningful idea into a tangible project, publication, brand or business direction. Learners work through practical drafts and decisions; publishing, external integrations and individual mentoring will be identified clearly when available.",
+        modules: [
+          { title: "Your Creative Direction", lessons: ["Choose the project you want to bring into the world", "Write a clear creative brief and intended outcome", "Identify your audience and the value you want to offer", "Create a realistic first-version plan"] },
+          { title: "Book & Publishing Studio", lessons: ["Shape a book concept and reader promise", "Build a chapter structure and manuscript plan", "Draft, edit and review your manuscript", "Prepare a publication-ready file and publishing checklist"] },
+          { title: "Brand & Visual Identity", lessons: ["Define the essence and positioning of your brand", "Develop a coherent visual direction", "Create core brand messages and content themes", "Review consistency across key brand touchpoints"] },
+          { title: "Business & Offer Development", lessons: ["Turn an idea into a clear offer", "Map delivery, resources and customer experience", "Set pricing assumptions and practical boundaries", "Create a simple launch and feedback plan"] },
+          { title: "Digital Creation & Project Delivery", lessons: ["Choose the right digital format for your goal", "Map the user or customer journey", "Plan, prototype and review a digital experience", "Prepare documentation, testing and a responsible release"] },
+          { title: "Life Design, Integration & Next Steps", lessons: ["Translate values into practical priorities", "Design supportive rhythms for meaningful work", "Review progress, capacity and changing circumstances", "Create your next 90-day action and learning plan"] }
+        ]
+      },
+      {
+        id: "life-retreats-travel",
+        name: "RETREATS, TRAVEL & LIVING EXPERIENCES · EXPERIENCE PROGRAM",
+        description: "A practical path for designing and hosting meaningful journeys, wellness stays and transformational retreats. It brings together destination knowledge, guest experience, cultural respect, itinerary design and responsible facilitation. The program distinguishes BLINKITA's own offerings from local community-led experiences and third-party services.",
+        modules: [
+          { title: "Designing a Meaningful Journey", lessons: ["The intention and transformation behind an experience", "Understanding guests, needs and accessibility", "Choosing a destination, rhythm and suitable format", "Building an itinerary with space for rest and discovery"] },
+          { title: "Caribbean Signature Experiences & Hosted Stays", lessons: ["Combining body, mind, time and nature experiences", "Designing one-day and multi-day guest journeys", "Coordinating activities, timing and guest communication", "Creating clear inclusions, exclusions and booking expectations"] },
+          { title: "Transformational Retreat Design", lessons: ["Defining a retreat theme, audience and learning arc", "Sequencing practices, workshops and integration time", "Group care, consent, boundaries and participant choice", "Planning facilitators, venues, resources and contingencies"] },
+          { title: "Living Time Expeditions & Cultural Journeys", lessons: ["Designing journeys around calendar cycles and place", "Researching historical sites and living cultural contexts", "Working respectfully with local knowledge holders and guides", "Balancing learning, ceremony, excursions and reflection"] },
+          { title: "Responsible Travel & Place-Based Practice", lessons: ["Respectful engagement with local communities and heritage", "Environmental care and low-impact travel choices", "Safety planning, transparent logistics and participant information", "Fair collaboration, attribution and local benefit"] },
+          { title: "Hosting, Integration & Sustainable Operations", lessons: ["Welcoming participants and setting shared agreements", "Facilitating reflection without imposing interpretation", "Gathering feedback and evaluating the guest experience", "Building a sustainable offer and improving future journeys"] }
+        ]
+      }
+    ],
     knowledge: [
       { title: "From Idea to Creation", description: "Define an idea, audience and purpose; choose a format; structure, prototype and review a project.", status: "available", programId: "idea-to-creation" },
       { title: "Creative Intelligence & Storytelling", description: "Explore writing, books, visual communication, media and creative process.", status: "coming-soon" },
@@ -318,7 +359,11 @@ export const academyDomains = [
       { title: "Creation Portfolio", description: "Build and review a practical project through the Academy's existing portfolio framework.", status: "available", programId: "idea-to-creation" },
       { title: "Book & Publishing Studio Practice", description: "Develop a manuscript, refine it and prepare it for publication.", status: "coming-soon" },
       { title: "Business & Brand Development", description: "Apply learning to a real offer, brand or business project.", status: "coming-soon" },
-      { title: "Life Design & Mentoring", description: "Turn reflection into practical decisions and supported action.", status: "coming-soon" }
+      { title: "Life Design & Mentoring", description: "Turn reflection into practical decisions and supported action.", status: "coming-soon" },
+      { title: "Caribbean Signature Experiences & Hosted Stays", description: "Explore curated one-day and multi-day experiences in Belize, combining wellness, nature, culture and personal guidance.", status: "coming-soon" },
+      { title: "Transformational Retreats", description: "Experience and learn from structured multi-day retreats with a clear theme, learning arc and integration.", status: "coming-soon" },
+      { title: "Living Time Expeditions & Maya Journeys", description: "Explore guided journeys inspired by the Tzolk'in, Maya places, cultural context and reflective practice.", status: "coming-soon" },
+      { title: "Retreat & Experience Design", description: "Learn to shape, plan and host meaningful journeys with clear logistics, cultural respect and responsible guest care.", status: "coming-soon" }
     ]
   },
   {
