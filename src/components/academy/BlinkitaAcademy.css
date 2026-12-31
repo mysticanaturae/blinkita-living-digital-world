@@ -2262,3 +2262,100 @@
     padding: 17px 18px;
   }
 }
+
+
+/* Create your first learning intention lesson */
+.blinkita-academy .academy-intention-framework {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 27px;
+}
+.blinkita-academy .academy-intention-framework > div {
+  min-width: 0;
+  padding: 18px 19px;
+  border: 1px solid rgba(94, 132, 111, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, 0.97), rgba(237, 244, 235, 0.9));
+}
+.blinkita-academy .academy-intention-framework > div:last-child {
+  grid-column: 1 / -1;
+}
+.blinkita-academy .academy-intention-framework span,
+.blinkita-academy .academy-intention-example > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #a1844b;
+  font-size: 0.67rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.blinkita-academy .academy-intention-framework strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #356b54;
+  font-size: 0.96rem;
+  line-height: 1.45;
+}
+.blinkita-academy .academy-intention-framework p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-learning-intention-template {
+  margin: 20px 0 25px;
+  padding: 20px 23px;
+  border-left: 3px solid rgba(161, 132, 75, 0.72);
+  border-radius: 0 14px 14px 0;
+  background: linear-gradient(120deg, rgba(248, 245, 232, 0.86), rgba(241, 246, 239, 0.9));
+  color: #465b4c;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.blinkita-academy .academy-learning-intention-template strong {
+  color: #356b54;
+}
+.blinkita-academy .academy-intention-example {
+  margin: 22px 0 27px;
+  padding: 20px 22px;
+  border: 1px solid rgba(94, 132, 111, 0.2);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, 0.97), rgba(237, 244, 235, 0.9));
+}
+.blinkita-academy .academy-intention-example > p {
+  margin: 0 0 13px;
+  color: #344b3d;
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+.blinkita-academy .academy-intention-example ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.blinkita-academy .academy-intention-example li {
+  color: #56665c;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-intention-example li strong {
+  color: #356b54;
+}
+@media (max-width: 600px) {
+  .blinkita-academy .academy-intention-framework {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .blinkita-academy .academy-intention-framework > div:last-child {
+    grid-column: auto;
+  }
+  .blinkita-academy .academy-intention-framework > div,
+  .blinkita-academy .academy-intention-example {
+    padding: 15px 16px;
+  }
+  .blinkita-academy .academy-learning-intention-template {
+    padding: 17px 18px;
+  }
+}
