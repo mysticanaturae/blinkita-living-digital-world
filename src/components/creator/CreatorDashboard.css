@@ -4913,3 +4913,52 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
   outline-offset: 5px;
   border-radius: 8px;
 }
+
+
+/* Birth Energy chapter — one expandable space through My Living Time Today */
+.world-builder-page .creator-birth-journey-expand {
+  display: block;
+  width: 100%;
+}
+.world-builder-page .creator-birth-journey-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  cursor: pointer;
+  list-style: none;
+}
+.world-builder-page .creator-birth-journey-summary::-webkit-details-marker {
+  display: none;
+}
+.world-builder-page .creator-birth-journey-summary::marker {
+  content: "";
+}
+.world-builder-page .creator-birth-journey-summary .creator-birth-journey-heading {
+  min-width: 0;
+  flex: 1;
+}
+.world-builder-page .creator-birth-journey-summary .creator-birth-journey-heading p {
+  max-width: 660px;
+}
+.world-builder-page .creator-birth-journey-content {
+  padding-top: 20px;
+}
+.world-builder-page .creator-birth-journey-expand[open] > .creator-birth-journey-summary .creator-journal-archive-toggle {
+  font-size: 0;
+  background: rgba(174,145,91,.1);
+}
+.world-builder-page .creator-birth-journey-expand[open] > .creator-birth-journey-summary .creator-journal-archive-toggle::after {
+  content: "−";
+  font-size: 1.3rem;
+}
+.world-builder-page .creator-birth-journey-summary:focus-visible {
+  outline: 2px solid rgba(174,145,91,.7);
+  outline-offset: 5px;
+  border-radius: 8px;
+}
+@media (max-width: 760px) {
+  .world-builder-page .creator-birth-journey-summary {
+    gap: 10px;
+  }
+}
