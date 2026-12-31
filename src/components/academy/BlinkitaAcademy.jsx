@@ -1376,6 +1376,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Smithsonian National Museum of the American Indian</a></p>
               <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian, especially the Tzolk'in sequence table</a></p>
               <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+              <p><a href="https://www.mesoweb.com/publications/Thompson/Thompson1950-text.pdf" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing · J. Eric S. Thompson, section on bars and dots</a></p>
             </div>
           </article>
         </details>
