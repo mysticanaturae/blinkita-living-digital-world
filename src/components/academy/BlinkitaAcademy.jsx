@@ -4,6 +4,7 @@ import ExpandableSection from "../shared/ExpandableSection";
 import academyCurriculum from "./academyCurriculum";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 import AcademyModuleAssessment from "./AcademyModuleAssessment";
+import AcademyFinalAssessment from "./AcademyFinalAssessment";
 
 const academyPaths = [
   {
@@ -244,8 +245,9 @@ export default function BlinkitaAcademy() {
                     </div>
                     <div className="academy-portfolio-honesty">
                       <strong>How this works inside BLINKITA today</strong>
-                      <p>This is the Academy's learning and self-review framework. It does not yet submit, grade or store a portfolio through an Academy assessment system. You can prepare the portfolio using your own documents or the available BLINKITA Studio workspaces, which currently save projects in this browser. Account sync, mentor assessment, AI assessment and automated publishing are not yet connected.</p>
+                      <p>The final assessment below records your knowledge result, portfolio evidence checklist and self-review selections in this browser. It does not upload or independently inspect your project files, and it is not an externally verified grade or certificate. You can prepare the portfolio using your own documents or the available BLINKITA Studio workspaces, which currently save projects in this browser. Account sync, mentor assessment, AI assessment and automated publishing are not yet connected.</p>
                     </div>
+                    <AcademyFinalAssessment />
                   </section>
                 )}
               </div>
