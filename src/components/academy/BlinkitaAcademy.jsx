@@ -51,6 +51,7 @@ const academyLessonLinks = {
   "Where your projects, knowledge and memories belong": "academy-article-projects-knowledge-memories",
   "Choose a meaningful direction": "academy-article-choose-direction",
   "Create your first learning intention": "academy-article-learning-intention",
+  "Turn curiosity into a practical next step": "academy-article-practical-next-step",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -700,6 +701,95 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>CONTINUE YOUR JOURNEY</span>
               <p>Return to <a href="/world/academy">Academy</a> for your next lesson, use <a href="/world/creator">Creator Space</a> for personal reflection or open <a href="/world/studio">Studio</a> when your learning is connected to a project you want to develop.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-practical-next-step" aria-labelledby="academy-practical-next-step-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · FOUNDATION PROGRAM · BEGIN WITH INTENTION · LESSON 03</span>
+          <h2 id="academy-practical-next-step-title">Turn Curiosity into a Practical Next Step</h2>
+          <p>Move from wondering about something to learning through one clear, manageable action.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+
+            <p className="academy-article-lead">Curiosity opens a door. Progress begins when you choose to walk through it. You do not need to know everything about a subject before you begin. You need a useful question, a first action and enough space to notice what you learn.</p>
+
+            <h3>Give curiosity a shape</h3>
+            <p>A broad interest can feel exciting and overwhelming at the same time. “I want to understand the Maya calendar” or “I want to create a book” contains many possible directions. Trying to explore all of them at once often leads to collecting information without knowing what to do with it.</p>
+            <p>Make the interest smaller by turning it into a question you can actually investigate. A good starting question is clear enough to guide your attention, while still leaving room for discovery.</p>
+
+            <h3>A five-step path from question to action</h3>
+            <div className="academy-curiosity-steps">
+              <div><span>01 · NOTICE</span><strong>Capture the curiosity</strong><p>Write down what has caught your attention. Name the part you genuinely want to understand or create.</p></div>
+              <div><span>02 · ASK</span><strong>Make one clear question</strong><p>Turn the interest into a question that can guide a short period of learning or creative work.</p></div>
+              <div><span>03 · CHOOSE</span><strong>Find the smallest useful action</strong><p>Choose something you can do with the time, knowledge and resources already available to you.</p></div>
+              <div><span>04 · OBSERVE</span><strong>Decide what to notice</strong><p>Look for evidence, a new understanding, a useful draft or a decision that becomes clearer. Separate what you discover from what you assume.</p></div>
+              <div><span>05 · REVIEW</span><strong>Choose what comes next</strong><p>Reflect on what happened. Continue, adjust the question or choose a different direction based on what you learned.</p></div>
+            </div>
+
+            <h3>Example: exploring the Tzolk'in</h3>
+            <p>Instead of trying to understand every aspect of Maya calendar knowledge at once, begin with one grounded question: “How are the 20 day signs and 13 numbers combined in the 260-day Tzolk'in?”</p>
+            <div className="academy-curiosity-example">
+              <span>A SMALL, PRACTICAL INVESTIGATION</span>
+              <ul>
+                <li><strong>Action:</strong> Study the basic sequence of numbers and day signs using a clearly identified educational source.</li>
+                <li><strong>Boundary:</strong> Set aside two short study sessions this week.</li>
+                <li><strong>Notice:</strong> Record how the number and sign move together, and note any questions that still need reliable sources.</li>
+                <li><strong>Next step:</strong> Explore how the 260-day cycle relates to the Haab' or compare explanations from different documented Maya traditions.</li>
+              </ul>
+            </div>
+            <p>Keep historical information, living community knowledge and personal interpretation distinct. A personal reflection can be meaningful without being presented as a historical fact or a teaching shared by every Maya community.</p>
+
+            <h3>Example: beginning a creative project</h3>
+            <p>Imagine that you want to write a book but do not yet know its full structure. Your first action does not need to be writing an entire chapter. It could be describing the reader you want to reach, the central idea and the change or understanding the book hopes to offer.</p>
+            <div className="academy-curiosity-example">
+              <span>FROM IDEA TO FIRST MATERIAL</span>
+              <ul>
+                <li><strong>Question:</strong> What is the one idea I most want this book to communicate?</li>
+                <li><strong>Action:</strong> Write a one-paragraph description of the book and list five themes it could explore.</li>
+                <li><strong>Boundary:</strong> Work for 30 minutes, without trying to perfect the wording.</li>
+                <li><strong>Notice:</strong> Which theme feels central, and what is still unclear?</li>
+                <li><strong>Next step:</strong> Shape a provisional outline or speak with a potential reader.</li>
+              </ul>
+            </div>
+
+            <h3>Make a small plan for one week</h3>
+            <div className="academy-curiosity-week">
+              <div><strong>SESSION 1 · DEFINE</strong><p>Write one question and choose one manageable action.</p></div>
+              <div><strong>SESSION 2 · EXPLORE</strong><p>Carry out the action. Keep a note of sources, decisions or early material.</p></div>
+              <div><strong>SESSION 3 · REFLECT</strong><p>Record what you learned, what remains uncertain and what would be useful next.</p></div>
+            </div>
+            <p>Three focused sessions are enough to create movement. If your week allows only one, use one. The point is to work within your real circumstances rather than build a plan that depends on an imaginary amount of free time.</p>
+
+            <h3>Measure the action, not an outcome you cannot control</h3>
+            <p>You can decide to read, practise, draft, ask, organise or test something. You cannot guarantee that every attempt will produce the result you hoped for. Treat an unexpected result as information. It may help you refine the question, improve the method or recognise that a different direction is needed.</p>
+            <blockquote className="academy-direction-statement"><strong>A practical next step is not a promise of a perfect result.</strong> It is a clear action that gives you something real to learn from.</blockquote>
+
+            <h3>Where to continue from here</h3>
+            <p>You have now completed the three lessons in <em>Begin with Intention</em>. The next path depends on what you want to explore:</p>
+            <div className="academy-curiosity-next">
+              <div><strong>LIVING TIME FOUNDATIONS</strong><p>Continue if you want to study calendar structures, Tzolk'in, historical context and living Maya traditions.</p></div>
+              <div><strong>FROM IDEA TO CREATION</strong><p>Continue if you want to develop a book, brand, digital project or another creative idea step by step.</p></div>
+              <div><strong>CREATOR SPACE</strong><p>Use personal reflection to clarify what matters, notice patterns and record your learning.</p></div>
+              <div><strong>BLINKITA STUDIO</strong><p>Use the available project workspaces to organise a developing idea. More advanced AI guidance, integrations and publishing workflows are still being developed.</p></div>
+            </div>
+            <p>You do not need to move through every path. Choose the one that supports the question or creation you are ready to work with now.</p>
+
+            <div className="academy-reflection">
+              <span>TAKE A MOMENT TO REFLECT</span>
+              <ol>
+                <li>What are you genuinely curious about right now?</li>
+                <li>What is one question that would make this curiosity easier to explore?</li>
+                <li>What small action can you take this week, and what will you look for when you review it?</li>
+              </ol>
             </div>
           </article>
         </details>
