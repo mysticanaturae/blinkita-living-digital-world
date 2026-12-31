@@ -394,7 +394,7 @@
 }
 .living-time-summary {
   display: grid;
-  grid-template-columns: 44px minmax(0,1fr) 28px;
+  grid-template-columns: minmax(0,1fr) 28px;
   align-items: center;
   gap: 11px;
   min-height: 68px;
@@ -404,29 +404,6 @@
 }
 .living-time-summary::-webkit-details-marker { display: none; }
 .living-time-summary::marker { content: ""; }
-.living-time-summary-symbol {
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  border: 1px solid rgba(75,159,165,.20);
-  border-radius: 13px;
-  background: linear-gradient(145deg, rgba(91,183,190,.12), rgba(193,164,207,.12), rgba(244,190,112,.13));
-}
-.living-time-summary-symbol .tzolkin-sign-visual {
-  min-width: 0;
-  width: 100%;
-  height: 100%;
-  gap: 1px;
-}
-.living-time-summary-symbol .tzolkin-sign-visual img {
-  width: 27px;
-  height: 27px;
-  max-width: 27px;
-  max-height: 27px;
-  flex-basis: 27px;
-}
-.living-time-summary-symbol .tzolkin-sign-fallback { font-size: 14px; }
 .living-time-summary-copy {
   display: grid;
   min-width: 0;
