@@ -1,6 +1,7 @@
 ﻿import React from "react";
 import "./BlinkitaAcademy.css";
 import ExpandableSection from "../shared/ExpandableSection";
+import academyCurriculum from "./academyCurriculum";
 
 const academyPaths = [
   {
@@ -85,6 +86,47 @@ export default function BlinkitaAcademy() {
           ))}
         </section>
       </ExpandableSection>
+
+      <section className="academy-curriculum" aria-labelledby="academy-curriculum-title">
+        <div className="academy-curriculum-heading">
+          <span className="academy-curriculum-eyebrow">YOUR FIRST LEARNING JOURNEYS</span>
+          <h2 id="academy-curriculum-title">Learn something. Put it into practice.</h2>
+          <p>Begin with a guided foundation, explore living-time knowledge or take an idea from first thought to a practical creation.</p>
+        </div>
+
+        <div className="academy-programs">
+          {academyCurriculum.map((program) => (
+            <details className="academy-program" key={program.id}>
+              <summary className="academy-program-summary">
+                <span className="academy-program-number">{program.number}</span>
+                <span className="academy-program-main">
+                  <span className="academy-program-level">{program.level}</span>
+                  <span className="academy-program-title">{program.title}</span>
+                  <span className="academy-program-subtitle">{program.subtitle}</span>
+                </span>
+                <span className="academy-program-toggle" aria-hidden="true">+</span>
+              </summary>
+              <div className="academy-program-content">
+                <p className="academy-program-outcome"><strong>LEARNING OUTCOME</strong>{program.outcome}</p>
+                <div className="academy-program-modules">
+                  {program.modules.map((module, index) => (
+                    <details className="academy-module" key={module.title}>
+                      <summary>
+                        <span>MODULE {String(index + 1).padStart(2, "0")}</span>
+                        <strong>{module.title}</strong>
+                        <span className="academy-module-toggle" aria-hidden="true">+</span>
+                      </summary>
+                      <ol>
+                        {module.lessons.map((lesson) => <li key={lesson}>{lesson}</li>)}
+                      </ol>
+                    </details>
+                  ))}
+                </div>
+              </div>
+            </details>
+          ))}
+        </div>
+      </section>
 
       <ExpandableSection
         className="academy-principle-disclosure"
