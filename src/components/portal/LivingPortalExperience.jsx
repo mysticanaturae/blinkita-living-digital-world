@@ -745,17 +745,21 @@ PORTAL IDENTITY
 
         &&
 
-        <p>
-
-            {
-                t(
-                    `portal.experiences.${portal.id}.identityMessage`
-                )
-                ||
-                experience.identityMessage
-            }
-
-        </p>
+        <details className="portal-identity-details">
+            <summary>
+                <span>Explore this portal</span>
+                <span className="portal-inline-toggle" aria-hidden="true">+</span>
+            </summary>
+            <p>
+                {
+                    t(
+                        `portal.experiences.${portal.id}.identityMessage`
+                    )
+                    ||
+                    experience.identityMessage
+                }
+            </p>
+        </details>
 
     }
 
@@ -973,13 +977,7 @@ t("portal.beginJourney")
 
 {
 
-activated
-
-&&
-
-!showFullReading
-
-&&
+activated &&
 
 
 <div className="portal-choice-window">
@@ -1000,7 +998,8 @@ onClick={revealDeeperMeaning}
 >
 
 
-✨ {t("portal.revealMeaning") || "Reveal the deeper meaning"}
+<span>{t("portal.revealMeaning") || "Explore the deeper meaning"}</span>
+<span className="portal-inline-toggle" aria-hidden="true">{showFullReading ? "−" : "+"}</span>
 
 
 </button>
@@ -1402,38 +1401,7 @@ awakeningMessage.text
 
 
 
-{
 
-showFullReading
-
-&&
-
-
-<button
-
-
-className="journey-button"
-
-
-
-onClick={handleContinue}
-
-
-
-disabled={!continueJourney}
-
-
-
->
-
-
-→ {t("portal.continueJourney") || "Continue Journey"}
-
-
-</button>
-
-
-}
 
 
 
