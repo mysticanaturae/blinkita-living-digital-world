@@ -51,13 +51,14 @@ export default function BlinkitaMarket() {
         </div>
 
         <h1>BRING YOUR CREATION INTO THE WORLD</h1>
+        <p>Discover how ideas, offerings, services and meaningful exchanges can find their place in the Blinkita ecosystem.</p>
 
       </section>
 
       <ExpandableSection
         className="market-paths-disclosure"
         eyebrow="YOUR NEXT EXCHANGE"
-        title="Explore the living market"
+        title="Choose how you want to take part"
         description="A place for creations, knowledge, experiences, services and meaningful exchange."
       >
         <section
