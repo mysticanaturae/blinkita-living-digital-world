@@ -45,6 +45,7 @@ const academyPaths = [
 const academyLessonLinks = {
   "What is a Living Digital World?": "academy-article-living-digital-world",
   "The idea behind BLINKITA": "academy-article-blinkita-idea",
+  "Your personal space and your creative journey": "academy-article-personal-space-journey",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -272,6 +273,72 @@ export default function BlinkitaAcademy() {
               <p>Continue with the <a href="/world/method">BLINKITA Method</a> to explore the framework, or visit the <a href="/world/studio">BLINKITA Studio</a> to begin shaping an idea.</p>
             </div>
             <p className="academy-article-editorial-note">Founder story: This lesson describes the personal experiences and intentions behind BLINKITA. References to Maya knowledge are presented as part of the founder's learning journey and are not a claim to speak for all Maya peoples or communities.</p>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-personal-space-journey" aria-labelledby="academy-personal-space-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · FOUNDATION PROGRAM · LESSON 03</span>
+          <h2 id="academy-personal-space-title">Your Personal Space and Your Creative Journey</h2>
+          <p>Learn how to give your ideas, reflections and projects a place to develop, and how to return to your work with greater clarity.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A personal digital space becomes useful when it helps you keep hold of what matters: who you are exploring, what you are learning, what you are creating and what you want to return to. It should make your next step easier to see, not give you another complicated system to manage.</p>
+
+            <h3>Begin with your own point of reference</h3>
+            <p>Every creative journey starts somewhere. You may arrive with a clear project, a question you cannot stop thinking about, a skill you want to develop or simply a sense that something in your life is ready for attention.</p>
+            <p>Your personal space gives that starting point a home. It can hold a short description of what matters to you, the direction you are exploring and the intentions that help you decide what deserves your time. You do not need to define your entire identity or future before you begin. Let your understanding become clearer through use.</p>
+
+            <h3>Four kinds of material worth keeping connected</h3>
+            <div className="academy-personal-space-grid">
+              <div><strong>YOUR INNER BLUEPRINT</strong><p>Keep useful notes about your interests, strengths, creative direction and the principles you want to work from.</p></div>
+              <div><strong>YOUR REFLECTIONS</strong><p>Record questions, observations and insights. Revisit them later to notice what has changed and what still matters.</p></div>
+              <div><strong>YOUR PROJECTS</strong><p>Give each meaningful idea a name, a purpose and a place for its plans, drafts, decisions and next steps.</p></div>
+              <div><strong>YOUR RESOURCES</strong><p>Gather references, learning materials and useful files so that important information is easier to find when you need it.</p></div>
+            </div>
+
+            <h3>One journey, different spaces</h3>
+            <p>A connected ecosystem works best when each space has a clear role. In BLINKITA, the Academy is where you learn. The Method helps you understand the frameworks. Creator Space gives you room for personal identity, daily reflection and your evolving journal. Studio is intended for developing projects and their working materials. Living Worlds provides an overview of the worlds you are building, while Library, Living Memory and Timeline are designed to help organise and revisit resources and progress.</p>
+            <p>You do not have to visit every space every day. Start with the one that answers the need in front of you. If you are learning, stay with the Academy. If you have an idea to develop, take it to Studio. If you want to reflect, return to your personal space. The connections between spaces should support your work rather than interrupt it.</p>
+
+            <h3>From a first thought to a living project</h3>
+            <div className="academy-journey-sequence" aria-label="A creative journey from idea to growth">
+              <div><span>01</span><strong>NOTICE</strong><p>Recognise an idea, question or possibility that matters.</p></div>
+              <div><span>02</span><strong>CLARIFY</strong><p>Describe why it matters, who it may serve and what you want to create.</p></div>
+              <div><span>03</span><strong>SHAPE</strong><p>Give it a structure, break it into parts and choose a realistic first step.</p></div>
+              <div><span>04</span><strong>CREATE</strong><p>Make a first version, learn from it and refine what needs attention.</p></div>
+              <div><span>05</span><strong>REVISIT</strong><p>Keep useful notes and return to the work as your understanding grows.</p></div>
+            </div>
+            <p>This is not a rigid sequence. You may return to an earlier step, change direction or discover that an idea is no longer right for you. A good personal system makes room for that. Progress is not measured only by how much you finish. It can also be seen in the quality of your decisions and the clarity you gain.</p>
+
+            <h3>Make the space work for you</h3>
+            <p>A personal space should reduce friction. Keep the most useful information easy to recognise. Put longer explanations behind expandable sections when you do not need them every day. Use clear names for projects and entries. Write notes in your own words rather than trying to make every entry sound impressive.</p>
+            <p>Small, consistent records are often more valuable than an elaborate system that becomes too demanding to maintain. A sentence about what you discovered, a decision you made or the next action you will take can be enough to help you pick up the thread later.</p>
+
+            <h3>A practical note about saving your work</h3>
+            <p>BLINKITA is being developed toward a more connected personal ecosystem. At this stage, some working areas store information locally in the browser. That means the current experience should not yet be treated as a complete cloud-synchronised account or as a guaranteed backup across devices. Keep separate copies of important work until account-based storage and backup are fully implemented.</p>
+            <p>This distinction matters: the vision is a connected space where your work can remain available over time, while the current tools are still being built toward that goal. We will make the difference clear rather than promise a capability before it is ready.</p>
+
+            <div className="academy-reflection">
+              <span>CREATE YOUR STARTING POINT</span>
+              <ol>
+                <li>What is one idea, interest or project you want to give more space?</li>
+                <li>What would be useful to keep together: notes, reflections, references, drafts or decisions?</li>
+                <li>Which BLINKITA space is the most helpful place to begin?</li>
+                <li>What is one small action you can take today to move the idea forward?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>TAKE THE NEXT STEP</span>
+              <p>Visit <a href="/world/creator">Creator Space</a> to explore your personal blueprint and reflections, or open <a href="/world/studio">BLINKITA Studio</a> to start shaping a project.</p>
+            </div>
           </article>
         </details>
       </section>
