@@ -221,3 +221,73 @@
   .academy-paths { grid-template-columns: 1fr; }
   .academy-path-card { min-height: 0; padding: 22px; }
 }
+
+
+/* ACADEMY — clear learning paths in the shared premium language */
+.academy-header {
+  width: min(1000px, 100%);
+}
+
+.academy-header p {
+  max-width: 700px;
+  margin: 16px 0 0;
+  color: #687f74;
+  font-size: .94rem;
+  line-height: 1.75;
+  opacity: 1;
+}
+
+.academy-paths-disclosure,
+.academy-principle-disclosure {
+  width: min(1180px, 100%);
+}
+
+.academy-paths {
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.academy-path-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 175px;
+  padding: 22px;
+  border-radius: 17px;
+}
+
+.academy-path-icon {
+  margin-bottom: 16px;
+  font-size: 1.8rem;
+}
+
+.academy-path-title {
+  margin-bottom: 9px;
+  font-size: .78rem;
+}
+
+.academy-path-description {
+  font-size: .82rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 980px) {
+  .academy-paths {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .blinkita-academy {
+    padding: 30px 12px 58px;
+  }
+  .academy-paths {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .academy-path-card {
+    min-height: 0;
+    padding: 20px;
+  }
+}
