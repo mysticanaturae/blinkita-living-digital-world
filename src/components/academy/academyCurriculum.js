@@ -57,8 +57,8 @@ export const academyCurriculum = [
         lessons: [
           "The relationship between numbers and day signs",
           "The 13 numbers: understanding the number cycle",
-          "Reading a Tzolk'in date: number, day sign and calendar sequence",
           "The 20 Day Signs: Names, Languages and Cultural Context",
+          "Reading a Tzolk'in date: number, day sign and calendar sequence",
           "How to approach a day combination with care"
         ]
       },
