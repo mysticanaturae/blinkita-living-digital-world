@@ -9645,3 +9645,77 @@
   .blinkita-academy .academy-interoception-map { padding: 14px; }
   .blinkita-academy .academy-interoception-dimensions > div { padding: 13px; }
 }
+
+
+/* BLINKITA SOUL — foundational emotion-learning diagram */
+.academy-soul-lesson .academy-featured-lesson-heading {
+  border-left: 3px solid var(--academy-accent, #b89b61);
+  padding-left: 1rem;
+}
+.academy-soul-emotion-map {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid rgba(91, 130, 119, 0.24);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(225, 239, 232, 0.48), rgba(248, 245, 235, 0.72));
+}
+.academy-soul-emotion-map-label {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+.academy-soul-emotion-flow {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+.academy-soul-emotion-flow > div {
+  min-width: 0;
+  padding: 0.9rem 0.75rem;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.76);
+}
+.academy-soul-emotion-flow span {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #71877d;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.academy-soul-emotion-flow strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--academy-heading, #263b34);
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+.academy-soul-emotion-flow small {
+  display: block;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.academy-soul-emotion-map > p {
+  margin: 1rem 0 0;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+@media (max-width: 900px) {
+  .academy-soul-emotion-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .academy-soul-emotion-flow {
+    grid-template-columns: 1fr;
+  }
+  .academy-soul-emotion-flow > div {
+    padding: 0.85rem;
+  }
+}
