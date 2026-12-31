@@ -833,3 +833,39 @@
   }
 
 }
+
+
+/* =========================================================
+   AI SERVICE CONNECTION STATUS
+========================================================= */
+
+.ai-service-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 16px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.ai-service-status.is-connected {
+  color: #9bd6b0;
+}
+
+.ai-service-status.is-disconnected {
+  color: rgba(255,255,255,0.58);
+}
+
+.ai-service-status-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.ai-start-button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
