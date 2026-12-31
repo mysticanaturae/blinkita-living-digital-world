@@ -18,7 +18,8 @@ import {
     enterWorldPortal,
     completeWorldPortal,
     getWorldState,
-    updateWorldState,
+    startNewWorldState,
+    activateWorldState,
     savePortalResponse as savePortalResponseFromState
 }
 from "../state/WorldState";
@@ -62,10 +63,7 @@ import {
 
 from "../events/EventTypes";
 
-import {
-    WorldRegistry
-}
-from "../registry/WorldRegistry";
+
 
 
 
@@ -106,33 +104,7 @@ export const LivingWorldRuntime = {
 
 
 
-        WorldRegistry.registerWorld(
-
-            world
-
-        );
-
-        const state =
-
-            updateWorldState({
-
-                livingWorld:
-
-                    world,
-
-                currentPortal:
-
-                    "world-seed",
-
-                status:
-
-                    "seed",
-
-                lastActive:
-
-                    new Date().toISOString()
-
-            });
+        const state = startNewWorldState(world);
 
 
         const event =
@@ -205,6 +177,26 @@ export const LivingWorldRuntime = {
 
 
 
+
+
+    /*
+    ==========================================
+    ACTIVATE LIVING WORLD
+    ==========================================
+    */
+
+    activateWorld(worldId) {
+        const state = activateWorldState(worldId);
+
+        if (!state) {
+            return null;
+        }
+
+        return {
+            world: state.livingWorld,
+            state
+        };
+    },
 
 
     /*

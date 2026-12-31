@@ -915,3 +915,54 @@
   }
 
 }
+
+
+/* =========================================================
+   ACTIVE WORLD AND GALLERY ACTIONS
+========================================================= */
+
+.living-worlds-library-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.living-worlds-refresh-button {
+  flex-shrink: 0;
+  padding: 12px 16px;
+  border: 1px solid rgba(255,255,255,0.13);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.living-worlds-refresh-button:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: rgba(255,255,255,0.28);
+}
+
+.living-world-active-badge {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 5px 9px;
+  border: 1px solid rgba(145, 207, 174, 0.35);
+  border-radius: 999px;
+  color: #a7d8b7;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+@media (max-width: 700px) {
+  .living-worlds-library-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

@@ -28,6 +28,12 @@ import {
     WorldRegistry
 } from "../registry/WorldRegistry.js";
 
+import {
+    createEmptyWorldState,
+    createWorldStateSnapshot,
+    restoreWorldStateSnapshot
+} from "./WorldStateSnapshot.js";
+
 
 
 
@@ -775,7 +781,9 @@ function persistWorldState() {
             lastActive:
                 worldState.lastActive ||
                 activeWorld.lastActive ||
-                null
+                null,
+            stateSnapshot:
+                createWorldStateSnapshot(worldState)
         };
 
         worldState = {
@@ -789,6 +797,68 @@ function persistWorldState() {
     WorldStorage.save(worldState);
 
     return worldState;
+}
+
+
+/*
+==========================================
+START NEW LIVING WORLD™
+
+Creates an isolated state for a new world
+while preserving the current Creator.
+==========================================
+*/
+
+export function startNewWorldState(world) {
+    if (!world || !world.id) {
+        return null;
+    }
+
+    const creator = worldState.creator;
+    const worldBuilderExperience = worldState.worldBuilderExperience;
+
+    worldState = {
+        ...createEmptyWorldState(world),
+        creator,
+        worldBuilderExperience,
+        livingWorld: world
+    };
+
+    return persistWorldState();
+}
+
+
+/*
+==========================================
+ACTIVATE LIVING WORLD™
+
+Restores the selected world's own state
+without carrying data from another world.
+==========================================
+*/
+
+export function activateWorldState(worldId) {
+    const world = WorldRegistry.getWorld(worldId);
+
+    if (!world) {
+        return null;
+    }
+
+    if (
+        world.creatorId &&
+        worldState.creator?.id &&
+        world.creatorId !== worldState.creator.id
+    ) {
+        return null;
+    }
+
+    worldState = restoreWorldStateSnapshot(
+        world,
+        worldState.creator,
+        worldState.worldBuilderExperience
+    );
+
+    return persistWorldState();
 }
 
 

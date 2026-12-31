@@ -11,11 +11,20 @@ WORLD BUILDER HOME
 */
 
 import { useMemo, useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 import {
     getWorldState,
     updateWorldState
 } from "../../core/state/WorldState";
+
+import {
+    LivingWorldRuntime
+} from "../../core/runtime/LivingWorldRuntime";
+
+import {
+    WorldRegistry
+} from "../../core/registry/WorldRegistry";
 
 import LivingIntelligencePanel
     from "../intelligence/LivingIntelligencePanel";
@@ -227,11 +236,48 @@ const BUILDING_LAYERS = [
 
 const DEFAULT_WORLD_BUILDER = {
     answers: {},
+    worldName: "",
+    createdWorldId: null,
     completed: false,
     analysis: null,
     startedAt: null,
     completedAt: null
 };
+
+
+function deriveWorldName(answers = {}) {
+    const explicitName = String(
+        answers.worldName ||
+        answers.name ||
+        answers.title ||
+        ""
+    ).trim();
+
+    if (explicitName) {
+        return explicitName.slice(0, 64);
+    }
+
+    const seed = String(
+        answers.seed ||
+        answers.invitation ||
+        answers.arrival ||
+        ""
+    ).trim();
+
+    if (!seed) {
+        return "Untitled Living World";
+    }
+
+    const firstThought = seed
+        .split(/[.!?]/)[0]
+        .trim();
+
+    if (firstThought.length <= 48) {
+        return firstThought || "Untitled Living World";
+    }
+
+    return `${firstThought.slice(0, 45).trimEnd()}…`;
+}
 
 
 function getStoredWorldBuilder() {
@@ -363,6 +409,8 @@ function buildIntelligenceAnalysis(answers) {
 
 export default function WorldBuilderHome() {
 
+    const navigate = useNavigate();
+
     const stored =
         useMemo(
             () =>
@@ -388,6 +436,11 @@ export default function WorldBuilderHome() {
             stored.analysis || null
         );
 
+    const [worldName, setWorldName] = useState(
+        stored.worldName || deriveWorldName(stored.answers || {})
+    );
+
+    const [creationError, setCreationError] = useState("");
 
     const [isComplete, setIsComplete] =
         useState(
@@ -469,12 +522,21 @@ export default function WorldBuilderHome() {
             nextAnswers
         );
 
+        const latestStored = getStoredWorldBuilder();
+        const nextWorldName = deriveWorldName(nextAnswers);
+
         saveWorldBuilder({
 
-            ...stored,
+            ...latestStored,
 
             answers:
                 nextAnswers,
+
+            worldName:
+                nextWorldName,
+
+            createdWorldId:
+                null,
 
             completed:
                 false,
@@ -482,11 +544,17 @@ export default function WorldBuilderHome() {
             analysis:
                 null,
 
+            completedAt:
+                null,
+
             startedAt:
-                stored.startedAt ||
+                latestStored.startedAt ||
                 new Date().toISOString()
 
         });
+
+        setWorldName(nextWorldName);
+        setCreationError("");
 
         setAnalysis(
             null
@@ -549,11 +617,23 @@ export default function WorldBuilderHome() {
             true
         );
 
+        const latestStored = getStoredWorldBuilder();
+        const finalWorldName =
+            worldName.trim() ||
+            latestStored.worldName ||
+            deriveWorldName(answers);
+
+        setWorldName(finalWorldName);
+        setCreationError("");
+
         saveWorldBuilder({
 
-            ...stored,
+            ...latestStored,
 
             answers,
+
+            worldName:
+                finalWorldName,
 
             completed:
                 true,
@@ -565,7 +645,7 @@ export default function WorldBuilderHome() {
                 new Date().toISOString(),
 
             startedAt:
-                stored.startedAt ||
+                latestStored.startedAt ||
                 new Date().toISOString()
 
         });
@@ -583,7 +663,12 @@ export default function WorldBuilderHome() {
 
         setActiveQuestion(0);
 
+        setWorldName("");
+        setCreationError("");
+
         saveWorldBuilder({
+
+            ...getStoredWorldBuilder(),
 
             ...DEFAULT_WORLD_BUILDER,
 
@@ -596,10 +681,76 @@ export default function WorldBuilderHome() {
 
 
     function goToLivingWorlds() {
+        const hasSeedInput = Object.values(answers).some(
+            value => String(value || "").trim()
+        );
 
-        window.location.href =
-            "/world/living-worlds";
+        if (!hasSeedInput) {
+            setCreationError(
+                "Add at least one answer before creating your Living World."
+            );
+            return;
+        }
 
+        const latestStored = getStoredWorldBuilder();
+        const finalAnalysis =
+            analysis ||
+            latestStored.analysis ||
+            buildIntelligenceAnalysis(answers);
+
+        const finalWorldName =
+            worldName.trim() ||
+            latestStored.worldName ||
+            deriveWorldName(answers);
+
+        let createdWorldId =
+            latestStored.createdWorldId || null;
+
+        try {
+            if (
+                !createdWorldId ||
+                !WorldRegistry.hasWorld(createdWorldId)
+            ) {
+                const currentState = getWorldState() || {};
+
+                const result = LivingWorldRuntime.createWorld({
+                    name: finalWorldName,
+                    essence: finalAnalysis.essence,
+                    purpose: finalAnalysis.purpose,
+                    transformation: finalAnalysis.possibility,
+                    audience: finalAnalysis.people,
+                    creatorId: currentState.creator?.id || null,
+                    creatorName: currentState.creator?.identity?.name || "",
+                    builderAnswers: { ...answers },
+                    builderAnalysis: finalAnalysis,
+                    origin: "world-builder"
+                });
+
+                createdWorldId = result.world.id;
+            }
+
+            saveWorldBuilder({
+                ...latestStored,
+                answers,
+                worldName: finalWorldName,
+                createdWorldId,
+                completed: true,
+                analysis: finalAnalysis,
+                completedAt:
+                    latestStored.completedAt ||
+                    new Date().toISOString(),
+                startedAt:
+                    latestStored.startedAt ||
+                    new Date().toISOString()
+            });
+
+            navigate("/living-worlds");
+        } catch (error) {
+            console.error("Living World creation failed:", error);
+            setCreationError(
+                "The Living World could not be created. Your answers are still saved."
+            );
+        }
     }
 
 
@@ -1046,6 +1197,43 @@ export default function WorldBuilderHome() {
                             It is a starting map.
                         </p>
 
+                        <div className="world-builder-name-field">
+                            <label htmlFor="world-builder-world-name">
+                                GIVE THIS LIVING WORLD A NAME
+                            </label>
+
+                            <input
+                                id="world-builder-world-name"
+                                className="world-builder-name-input"
+                                type="text"
+                                maxLength={64}
+                                value={worldName}
+                                placeholder={deriveWorldName(answers)}
+                                disabled={Boolean(stored.createdWorldId)}
+                                onChange={event => {
+                                    const nextName = event.target.value;
+                                    setWorldName(nextName);
+
+                                    saveWorldBuilder({
+                                        ...getStoredWorldBuilder(),
+                                        worldName: nextName
+                                    });
+                                }}
+                            />
+
+                            {stored.createdWorldId && (
+                                <small>
+                                    This world has already been created.
+                                    Open it from your Living Worlds gallery.
+                                </small>
+                            )}
+                        </div>
+
+                        {creationError && (
+                            <p className="world-builder-creation-error" role="alert">
+                                {creationError}
+                            </p>
+                        )}
 
                         {analysis && (
 
@@ -1651,9 +1839,11 @@ export default function WorldBuilderHome() {
                         className="
                             world-builder-primary-button
                         "
-                        onClick={
-                            goToLivingWorlds
-                        }
+                        onClick={() => {
+                            setActiveQuestion(0);
+                            setIsComplete(false);
+                            setCreationError("");
+                        }}
                     >
                         Start Building
                         <span>

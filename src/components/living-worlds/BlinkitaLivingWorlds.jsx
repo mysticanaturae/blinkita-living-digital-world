@@ -128,11 +128,24 @@ export default function BlinkitaLivingWorlds() {
   const [view, setView] = useState("all");
   const [stageFilter, setStageFilter] = useState("all");
 
-  const [worlds] = useState(() =>
+  const [worlds, setWorlds] = useState(() =>
     WorldRegistry.getWorlds()
   );
 
-  const worldState = getWorldState();
+  const [worldState, setWorldState] = useState(() =>
+    getWorldState()
+  );
+
+  const activeWorldId =
+    worldState?.livingWorld?.id || null;
+
+  const creatorId =
+    worldState?.creator?.id || null;
+
+  function refreshWorlds() {
+    setWorlds(WorldRegistry.getWorlds());
+    setWorldState(getWorldState());
+  }
 
   const intelligence =
     worldState?.intelligence || {};
@@ -154,6 +167,12 @@ export default function BlinkitaLivingWorlds() {
   const filteredWorlds = useMemo(() => {
 
     let result = [...worlds];
+
+    if (view === "my") {
+      result = result.filter(
+        world => !world.creatorId || world.creatorId === creatorId
+      );
+    }
 
     if (view === "recent") {
 
@@ -184,7 +203,7 @@ export default function BlinkitaLivingWorlds() {
 
     return result;
 
-  }, [worlds, view, stageFilter]);
+  }, [worlds, view, stageFilter, creatorId]);
 
 
   return (
@@ -215,7 +234,7 @@ export default function BlinkitaLivingWorlds() {
         <button
           type="button"
           className="living-world-quick-card"
-          onClick={() => navigate("/world/studio")}
+          onClick={() => navigate("/world/world-builder")}
         >
 
           <div className="quick-world-visual">
@@ -231,11 +250,11 @@ export default function BlinkitaLivingWorlds() {
             </div>
 
             <div className="quick-world-title">
-              Unnamed World
+              Create a Living World
             </div>
 
             <div className="quick-world-description">
-              A new Living World begins as a possibility.
+              Begin with an idea and give it a place to become.
             </div>
 
             <div className="living-world-enter">
@@ -273,15 +292,25 @@ export default function BlinkitaLivingWorlds() {
 
           </div>
 
-          <button
-            type="button"
-            className="living-worlds-new-button"
-            onClick={() =>
-              navigate("/world/world-builder")
-            }
-          >
-            + CREATE NEW WORLD
-          </button>
+          <div className="living-worlds-library-actions">
+            <button
+              type="button"
+              className="living-worlds-refresh-button"
+              onClick={refreshWorlds}
+            >
+              ↻ REFRESH
+            </button>
+
+            <button
+              type="button"
+              className="living-worlds-new-button"
+              onClick={() =>
+                navigate("/world/world-builder")
+              }
+            >
+              + CREATE NEW WORLD
+            </button>
+          </div>
 
         </div>
 
@@ -512,6 +541,12 @@ export default function BlinkitaLivingWorlds() {
                     <h3>
                       {getWorldTitle(world)}
                     </h3>
+
+                    {world.id === activeWorldId && (
+                      <span className="living-world-active-badge">
+                        ACTIVE WORLD
+                      </span>
+                    )}
 
                     <p>
                       {getWorldDescription(world)}
