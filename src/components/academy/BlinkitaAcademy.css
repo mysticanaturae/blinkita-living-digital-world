@@ -1590,3 +1590,72 @@
     padding: 18px 12px;
   }
 }
+
+
+/* Maya astronomy lesson: Venus cycle comparison */
+.academy-venus-cycle {
+  max-width: 620px;
+  margin: 26px auto;
+  padding: 22px;
+  border: 1px solid rgba(91, 123, 100, 0.2);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-venus-equation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+.academy-venus-equation > div {
+  display: grid;
+  gap: 5px;
+  padding: 18px 10px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.82);
+  border: 1px solid rgba(91, 123, 100, 0.16);
+}
+.academy-venus-equation strong {
+  color: #315d4c;
+  font-size: 2.1rem;
+  line-height: 1.1;
+}
+.academy-venus-equation span {
+  color: #315d4c;
+  font-weight: 650;
+}
+.academy-venus-equation small {
+  color: #778579;
+  font-size: 0.78rem;
+}
+.academy-venus-equation > b {
+  color: #987b43;
+  font-size: 1.3rem;
+}
+.academy-venus-cycle > p {
+  margin: 16px 0 0;
+  color: #66766b;
+  font-size: 0.88rem;
+  text-align: center;
+}
+@media (max-width: 480px) {
+  .academy-venus-cycle {
+    padding: 16px 12px;
+  }
+  .academy-venus-equation {
+    gap: 8px;
+  }
+  .academy-venus-equation > div {
+    padding: 14px 6px;
+  }
+  .academy-venus-equation strong {
+    font-size: 1.7rem;
+  }
+  .academy-venus-equation span {
+    font-size: 0.82rem;
+  }
+  .academy-venus-equation small {
+    font-size: 0.68rem;
+  }
+}
