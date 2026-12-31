@@ -988,3 +988,75 @@
     padding: 0 14px 14px 79px;
   }
 }
+
+
+/* MY LIVING WORLDS — keep each filter on one compact line. */
+.world-builder-home .world-builder-status-filters {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 3px 2px 9px;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+.world-builder-home .world-builder-status-filters button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  min-width: 0;
+  padding: 8px 13px;
+  white-space: nowrap;
+  line-height: 1;
+}
+.world-builder-home .world-builder-status-filters button > span {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.world-builder-home .world-builder-status-filters button > strong {
+  display: inline;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  font-size: .69rem;
+  line-height: 1;
+  letter-spacing: .055em;
+}
+.world-builder-home .world-builder-status-filters button > small {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  margin: 0;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: rgba(169,120,53,.10);
+  font-size: .68rem;
+  line-height: 1;
+}
+@media (max-width: 760px) {
+  .world-builder-home .world-builder-status-filters {
+    gap: 7px;
+    margin-right: -2px;
+  }
+  .world-builder-home .world-builder-status-filters button {
+    min-height: 39px;
+    gap: 6px;
+    padding: 7px 10px;
+  }
+  .world-builder-home .world-builder-status-filters button > strong {
+    font-size: .64rem;
+  }
+}
