@@ -118,6 +118,7 @@ export default function AcademyFinalAssessment() {
     };
     setProgress(next);
     persistProgress(next);
+    window.dispatchEvent(new Event(PROGRESS_EVENT));
     setResult({ score, passed });
   };
 
