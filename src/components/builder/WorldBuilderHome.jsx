@@ -1186,6 +1186,43 @@ export default function WorldBuilderHome() {
                             It is a starting map.
                         </p>
 
+                        <div className="world-builder-name-field">
+                            <label htmlFor="world-builder-world-name">
+                                GIVE THIS LIVING WORLD A NAME
+                            </label>
+
+                            <input
+                                id="world-builder-world-name"
+                                className="world-builder-name-input"
+                                type="text"
+                                maxLength={64}
+                                value={worldName}
+                                placeholder={deriveWorldName(answers)}
+                                disabled={Boolean(stored.createdWorldId)}
+                                onChange={event => {
+                                    const nextName = event.target.value;
+                                    setWorldName(nextName);
+
+                                    saveWorldBuilder({
+                                        ...getStoredWorldBuilder(),
+                                        worldName: nextName
+                                    });
+                                }}
+                            />
+
+                            {stored.createdWorldId && (
+                                <small>
+                                    This world has already been created.
+                                    Open it from your Living Worlds gallery.
+                                </small>
+                            )}
+                        </div>
+
+                        {creationError && (
+                            <p className="world-builder-creation-error" role="alert">
+                                {creationError}
+                            </p>
+                        )}
 
                         {analysis && (
 
