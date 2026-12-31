@@ -371,6 +371,45 @@ export const academyDomains = [
     number: "05",
     name: "BLINKITA CIRCLE",
     essence: "Integration of BODY, MIND, TIME and LIFE through connection, wisdom and shared experience.",
+    programOutlines: [
+      {
+        id: "circle-maya-cosmovision",
+        name: "MAYA COSMOVISION & LIVING TRADITIONS · KNOWLEDGE PROGRAM",
+        description: "An educational pathway into Maya worldviews, calendar knowledge, cultural diversity and living traditions. It distinguishes historical and epigraphic evidence, community-held knowledge, contemporary teachings and the learner's personal interpretation. It does not present one Maya tradition as universal.",
+        modules: [
+          { title: "Maya Worlds, Peoples & Cultural Diversity", lessons: ["The Maya are many peoples and communities", "Language, place and cultural identity", "Historical periods and contemporary Maya life", "Approaching cultural knowledge with respect"] },
+          { title: "Cosmovision, Place & the Living Universe", lessons: ["What cosmovision means in cultural context", "The Ceiba and layered-world imagery in documented sources", "Land, direction, community and relationship", "Distinguishing source material from modern interpretation"] },
+          { title: "Ajq'ijab', Calendar Keepers & Living Practice", lessons: ["The role of day keepers in selected Maya communities", "Tzolk'in knowledge in historical and contemporary contexts", "Community-specific practice and variation", "Learning from living knowledge holders responsibly"] },
+          { title: "Maya Knowledge, Language & Sources", lessons: ["Reading historical and archaeological sources carefully", "Understanding inscriptions, languages and translations", "Oral knowledge, community authority and consent", "Evaluating modern books, courses and interpretations"] },
+          { title: "Yok'hah Maya & Contemporary Teachings", lessons: ["Introducing the contemporary teachings called Yok'hah Maya", "Embodied awareness and personal experience", "Identifying the origin and scope of a teaching", "Reflecting without presenting personal interpretation as historical fact"] }
+        ]
+      },
+      {
+        id: "circle-energy-traditions",
+        name: "ENERGY PRACTICES & HEALING TRADITIONS · KNOWLEDGE PROGRAM",
+        description: "A contextual introduction to selected energy-based and traditional practices represented in the BLINKITA ecosystem. Learners examine origins, lineages where documented, contemporary adaptations, practitioner scope, consent and the distinction between personal wellbeing experiences and medical care.",
+        modules: [
+          { title: "Understanding Energy-Based Practices", lessons: ["How different traditions describe energy and vitality", "The difference between a traditional framework and scientific evidence", "Personal experience, expectation and interpretation", "Respectful language and responsible claims"] },
+          { title: "Reiki & Aqua Lemu", lessons: ["A brief introduction to Reiki history and practice", "The user's Aqua Lemu Reiki approach and its development", "Session structure, consent and practitioner boundaries", "Describing experiences without promising medical outcomes"] },
+          { title: "Jin Shin Jyutsu & Self-Help Practice", lessons: ["Introducing Jin Shin Jyutsu and its own terminology", "The role of guided self-help and attentive touch", "Respecting individual comfort and personal limits", "When a wellbeing practice is not a substitute for clinical care"] },
+          { title: "Maya-Informed & Cross-Cultural Practice", lessons: ["Understanding the diversity of Maya healing traditions", "Learning about Maya abdominal wisdom with cultural context", "Distinguishing lineage-based knowledge from contemporary synthesis", "Working with attribution, permission and cultural humility"] },
+          { title: "Ethics, Consent & Responsible Facilitation", lessons: ["Informed choice and the right to stop", "Scope of practice and transparent qualifications", "Privacy, safeguarding and referral boundaries", "Reflective practice, feedback and ongoing learning"] }
+        ]
+      },
+      {
+        id: "circle-integrative-practice",
+        name: "BLINKITA INTEGRATIVE PRACTICES · EXPERIENCE PROGRAM",
+        description: "A guided experiential pathway through selected BLINKITA practices and reflective methods. Each practice is introduced in its own context, with clear consent, personal choice and integration. These experiences support learning and self-reflection; they are not represented as diagnosis or medical treatment.",
+        modules: [
+          { title: "Aqua Lemu Reiki Experience", lessons: ["Understanding the intention and structure of an Aqua Lemu session", "Preparing a calm and consent-based practice space", "Exploring a guided personal Reiki experience", "Reflection, integration and personal practice notes"] },
+          { title: "Jin Shin Jyutsu & Attentive Self-Help", lessons: ["Preparing for a gentle self-guided session", "Learning the basic principles of attentive hand placement", "Practising with comfort, choice and body awareness", "Recording observations without medical interpretation"] },
+          { title: "Tz'ite Divination & Reflective Dialogue", lessons: ["The user's learning journey with sacred tz'ite' seeds", "Cultural context, lineage and respectful terminology", "Preparing a reflective question and setting an intention", "Interpreting a reading as reflection, not fixed prediction"] },
+          { title: "Light Language & Symbolic Expression", lessons: ["Understanding Light Language as a contemporary personal practice", "Sound, gesture, image and spontaneous expression", "Creating a personal symbolic exploration", "Grounding, reflection and individual meaning"] },
+          { title: "Personal Integration & Inner Exploration", lessons: ["Choosing a practice that fits your intention", "Combining reflection with body and mind awareness", "Keeping personal notes and noticing changes over time", "Recognising limits and seeking appropriate support"] },
+          { title: "Integrated BLINKITA Retreat Experience", lessons: ["Understanding the retreat theme and shared agreements", "Experiencing the five pillars as a connected journey", "Balancing guided sessions, rest, nature and personal space", "Integrating insights into everyday life after the retreat"] }
+        ]
+      }
+    ],
     knowledge: [
       { title: "START HERE · BLINKITA Foundations", description: "Understand the BLINKITA ecosystem, its five pillars and how the learning spaces work together.", status: "available", programId: "start-here" },
       { title: "Maya Cosmovision & Living Traditions", description: "Explore worldviews, community knowledge, historical sources and contemporary Maya voices.", status: "coming-soon" },
