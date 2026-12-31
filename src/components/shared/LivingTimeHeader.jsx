@@ -9,14 +9,14 @@ import {
     getSignImage
 } from "../../core/tzolkin/TzolkinImages";
 
+import {
+    calculateTzolkin as calculateCoreTzolkin
+} from "../../core/tzolkin/TzolkinCalculator";
+
 import "./LivingTimeHeader.css";
 
 
-const TZOLKIN_CORRELATION = 584283;
-
-
 const TZOLKIN_SIGNS = [
-
     { index: 0, classic: "Imix", local: "Imox", symbol: "𓆈", element: "Water" },
     { index: 1, classic: "Ik'", local: "Iq'", symbol: "𓂀", element: "Wind" },
     { index: 2, classic: "Ak'b'al", local: "Aq'ab'al", symbol: "☽", element: "Dawn" },
@@ -37,113 +37,20 @@ const TZOLKIN_SIGNS = [
     { index: 17, classic: "Etz'nab'", local: "Tijax", symbol: "◈", element: "Flint" },
     { index: 18, classic: "Kawak", local: "Kawoq", symbol: "⚡", element: "Storm" },
     { index: 19, classic: "Ajaw", local: "Ajaw", symbol: "☀", element: "Sun" }
-
 ];
 
 
-function getJulianDayNumber(year, month, day) {
-
-    const a =
-        Math.floor(
-            (14 - month) / 12
-        );
-
-    const y =
-        year +
-        4800 -
-        a;
-
-    const m =
-        month +
-        (12 * a) -
-        3;
-
-    return (
-        day +
-        Math.floor(
-            (153 * m + 2) / 5
-        ) +
-        (365 * y) +
-        Math.floor(y / 4) -
-        Math.floor(y / 100) +
-        Math.floor(y / 400) -
-        32045
+function calculateTzolkin(year, month, day) {
+    const result = calculateCoreTzolkin(
+        new Date(Date.UTC(year, month - 1, day))
     );
 
-}
-
-
-function calculateTzolkin(
-    year,
-    month,
-    day
-) {
-
-    const jdn =
-        getJulianDayNumber(
-            year,
-            month,
-            day
-        );
-
-    const daysFromBase =
-        jdn -
-        TZOLKIN_CORRELATION;
-
-
-    const tone =
-        (
-            (
-                daysFromBase +
-                3
-            ) %
-            13 +
-            13
-        ) %
-        13 +
-        1;
-
-
-    const signIndex =
-        (
-            (
-                daysFromBase +
-                19
-            ) %
-            20 +
-            20
-        ) %
-        20;
-
-
-    const kin =
-        (
-            (
-                daysFromBase +
-                159
-            ) %
-            260 +
-            260
-        ) %
-        260 +
-        1;
-
-
     return {
-
-        tone,
-
-        signIndex,
-
-        sign:
-            TZOLKIN_SIGNS[
-                signIndex
-            ],
-
-        kin
-
+        tone: result.tone.number,
+        signIndex: result.sign.index,
+        sign: TZOLKIN_SIGNS[result.sign.index],
+        kin: result.kin
     };
-
 }
 
 
