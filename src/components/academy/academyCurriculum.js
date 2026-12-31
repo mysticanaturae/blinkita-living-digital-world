@@ -235,6 +235,33 @@ export const academyDomains = [
     number: "03",
     name: "BLINKITA TIME",
     essence: "Living time, celestial cycles, calendars and the relationship between Earth and sky.",
+    programOutlines: [
+      {
+        id: "blinkita-13-zodiac-knowledge",
+        name: "BLINKITA 13 ZODIAC & PLANETARIUM · KNOWLEDGE PROGRAM",
+        description: "A structured study of the observable sky and the contemporary BLINKITA framework. Learners distinguish astronomical data about constellations, the ecliptic, the Sun and planetary motion from astrological conventions and personal interpretation. The existing Living Time Foundations program remains the dedicated home for Maya calendar systems and their cultural and historical context.",
+        modules: [
+          { title: "The Observable Sky & the Ecliptic", lessons: ["The celestial sphere and how we describe the sky from Earth", "The ecliptic: the apparent annual path of the Sun", "Constellations and the official boundaries used in modern astronomy", "Why the observable sky and symbolic zodiac systems are not identical"] },
+          { title: "The Sun's Path Through Thirteen Constellations", lessons: ["The Sun's apparent motion against the background stars", "The thirteen constellations intersected by the ecliptic", "Why the Sun spends different amounts of time in different constellations", "Dates, boundaries and the importance of year-specific astronomical data"] },
+          { title: "The BLINKITA 13 Zodiac Framework", lessons: ["The distinction between constellations and astrological signs", "The BLINKITA sequence of thirteen zodiac constellations", "How the BLINKITA framework interprets the Sun's actual sky path", "Comparing sidereal, tropical and constellation-based approaches with care"] },
+          { title: "The Thirteen Houses & Solar Transit", lessons: ["What an astrological house represents in different traditions", "The BLINKITA principle of houses based on solar transit through constellations", "How unequal constellation spans differ from twelve equal thirty-degree divisions", "Reading a thirteen-house structure without confusing it with astronomical coordinates"] },
+          { title: "Planetarium & Planetary Motion", lessons: ["Recognising the planets and their apparent paths across the sky", "Planetary positions, conjunctions and retrograde appearance", "Reading a planetarium display and understanding its time settings", "Separating measured celestial positions from symbolic planetary meanings"] },
+          { title: "Astronomical Data, Sources & Interpretation", lessons: ["Understanding dates, time zones and location in sky calculations", "Using ephemerides and reliable astronomical data sources", "Recognising uncertainty, changing coordinates and model limitations", "Documenting what is observed, calculated and interpreted"] }
+        ]
+      },
+      {
+        id: "living-time-experience",
+        name: "MY STAR ORIGIN & LIVING SKY · EXPERIENCE PROGRAM",
+        description: "A guided path from observing the sky to exploring personal birth-sky context and the BLINKITA interpretive framework. Personal readings and reflective practices are presented as contemporary interpretation, not as scientific personality assessment or astronomical fact.",
+        modules: [
+          { title: "Begin with Your Living Sky", lessons: ["Choosing a place, date and time for sky exploration", "Finding the ecliptic and identifying visible constellations", "Keeping an observation record with date and location", "Learning to separate direct observation from expectation"] },
+          { title: "My Star Origin", lessons: ["Understanding the astronomical context of a birth moment", "Exploring the Sun's constellation position with its calculation limits", "Mapping personal birth-sky information in the BLINKITA framework", "Creating a personal Star Origin record"] },
+          { title: "Explore the Thirteen Houses", lessons: ["Finding the Sun's place in the BLINKITA thirteen-house model", "Understanding the unequal solar-transit structure", "Exploring planets within the framework's house structure", "Recording interpretation separately from the underlying sky data"] },
+          { title: "Planetarium Observation Practice", lessons: ["Setting location, date, time and viewing direction", "Following the Moon, planets and seasonal sky changes", "Comparing a planetarium display with real-sky observation", "Building a personal celestial observation journal"] },
+          { title: "BLINKITA Horoscope & Earth Stars", lessons: ["Moving from astronomical positions to BLINKITA interpretation", "Exploring the relationship between celestial and terrestrial perspectives", "Creating a reflective reading without presenting it as scientific prediction", "Integrating sky observation, personal meaning and responsible language"] }
+        ]
+      }
+    ],
     knowledge: [
       { title: "Living Time Foundations", description: "The Tzolk'in, Haab', Long Count, Calendar Round, Maya daykeeping, astronomy and cultural context.", status: "available", programId: "living-time" },
       { title: "BLINKITA 13 Zodiac & 13 Houses", description: "Explore the actual sky, the thirteen constellations and the BLINKITA interpretive framework.", status: "coming-soon" },
