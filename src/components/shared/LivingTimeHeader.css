@@ -373,3 +373,141 @@
     background: linear-gradient(90deg, transparent, rgba(53, 111, 91, .2), transparent);
   }
 }
+
+
+/* Compact shared Living Time window: two independently expandable halves. */
+.premium-world-shell .world-builder-day-energy.living-time-compact-window {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 1px minmax(0,1fr);
+  align-items: stretch;
+  gap: 0;
+  min-height: 0;
+  padding: 10px 14px;
+  border: 1px solid rgba(107,126,145,.18);
+  border-radius: 19px;
+  background: linear-gradient(110deg, rgba(255,253,248,.98), rgba(239,246,243,.96) 54%, rgba(246,241,247,.94));
+  box-shadow: 0 10px 28px rgba(67,91,100,.055), inset 0 1px 0 #fff;
+}
+.living-time-detail {
+  min-width: 0;
+  overflow: hidden;
+}
+.living-time-summary {
+  display: grid;
+  grid-template-columns: 44px minmax(0,1fr) 28px;
+  align-items: center;
+  gap: 11px;
+  min-height: 68px;
+  padding: 7px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+.living-time-summary::-webkit-details-marker { display: none; }
+.living-time-summary::marker { content: ""; }
+.living-time-summary-symbol {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(75,159,165,.20);
+  border-radius: 13px;
+  background: linear-gradient(145deg, rgba(91,183,190,.12), rgba(193,164,207,.12), rgba(244,190,112,.13));
+}
+.living-time-summary-symbol .tzolkin-sign-visual {
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  gap: 1px;
+}
+.living-time-summary-symbol .tzolkin-sign-visual img {
+  width: 27px;
+  height: 27px;
+  max-width: 27px;
+  max-height: 27px;
+  flex-basis: 27px;
+}
+.living-time-summary-symbol .tzolkin-sign-fallback { font-size: 14px; }
+.living-time-summary-copy {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+}
+.living-time-summary-copy .living-time-summary-label {
+  display: block;
+  color: #98703c !important;
+  font-size: .61rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  line-height: 1.35;
+}
+.living-time-summary-copy strong {
+  display: block;
+  color: #304b55 !important;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: .01em;
+}
+.living-time-summary-cta {
+  color: #526a73;
+  font-size: .8rem;
+  font-weight: 550;
+}
+.living-time-summary-toggle {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border: 1px solid rgba(75,159,165,.25);
+  border-radius: 50%;
+  color: #98703c;
+  font-size: 1.15rem;
+  line-height: 1;
+  transition: transform .2s ease, background .2s ease;
+}
+.living-time-detail[open] .living-time-summary-toggle {
+  transform: rotate(45deg);
+  background: rgba(91,183,190,.10);
+}
+.living-time-detail-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  padding: 0 14px 11px 67px;
+  color: #526a73;
+}
+.living-time-detail-content small {
+  color: #526a73 !important;
+  font-size: .76rem;
+  line-height: 1.5;
+}
+.living-time-window-divider {
+  width: 1px;
+  align-self: stretch;
+  background: linear-gradient(transparent, rgba(107,126,145,.23), transparent);
+}
+@media (max-width: 720px) {
+  .premium-world-shell .world-builder-day-energy.living-time-compact-window {
+    grid-template-columns: minmax(0,1fr);
+    gap: 0;
+    padding: 7px 10px;
+  }
+  .living-time-summary {
+    min-height: 62px;
+    grid-template-columns: 40px minmax(0,1fr) 27px;
+    gap: 10px;
+    padding: 7px 5px;
+  }
+  .living-time-summary-symbol {
+    width: 38px;
+    height: 38px;
+  }
+  .living-time-window-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(107,126,145,.20), transparent);
+  }
+  .living-time-detail-content {
+    padding: 0 10px 10px 55px;
+  }
+}
