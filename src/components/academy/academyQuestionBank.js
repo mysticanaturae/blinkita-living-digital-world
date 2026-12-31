@@ -1436,6 +1436,41 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Emotional intelligence includes recognising an emotion and choosing how to respond. A feeling does not excuse harmful behaviour."
     }
+  ],
+  "academy-article-spirit-universal-principles": [
+    {
+      "question": "What is the key difference between a scientific law and a spiritual teaching?",
+      "options": [
+        "A scientific law is tested against evidence about the natural world, while a spiritual teaching belongs to a tradition or interpretive framework.",
+        "A spiritual teaching is always older and therefore more accurate.",
+        "A scientific law is simply an idea that many people believe.",
+        "There is no meaningful difference between the two."
+      ],
+      "correctIndex": 0,
+      "explanation": "Different kinds of claims require different methods of evaluation. A spiritual teaching can be meaningful without being presented as a scientific result."
+    },
+    {
+      "question": "Why should we investigate the original source of a so-called universal law?",
+      "options": [
+        "Because every law has one ancient author.",
+        "Because a numbered list is always historically reliable.",
+        "Because source and context help us understand attribution, meaning and what kind of claim is being made.",
+        "Because personal interpretation should replace historical context."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tracing a source helps distinguish original teachings from later summaries, adaptations and unattributed claims."
+    },
+    {
+      "question": "What does Alice Bailey’s A Treatise on Cosmic Fire identify in its introductory postulates?",
+      "options": [
+        "A canonical list of 105 universal laws.",
+        "Three cosmic laws and seven systemic laws within its Theosophical framework.",
+        "The seven laws of modern physics.",
+        "A universally accepted scientific classification of consciousness."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bailey’s text names three cosmic laws and seven systemic laws in its introductory postulates. Other subsidiary laws are discussed elsewhere in the work."
+    }
   ]
 };
 
