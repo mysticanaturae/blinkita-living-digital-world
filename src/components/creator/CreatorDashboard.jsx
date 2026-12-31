@@ -11,6 +11,10 @@ CREATOR DASHBOARD
 import { useMemo, useState } from "react";
 
 import {
+    calculateTzolkin as calculateCoreTzolkin
+} from "../../core/tzolkin/TzolkinCalculator";
+
+import {
     getWorldState,
     updateWorldState
 } from "../../core/state/WorldState";
@@ -33,8 +37,6 @@ import "./CreatorDashboard.css";
 TZOLK'IN
 ====================================================
 */
-
-const TZOLKIN_CORRELATION = 584283;
 
 const TZOLKIN_SIGNS = [
     {
@@ -241,82 +243,16 @@ JULIAN DAY
 ====================================================
 */
 
-function getJulianDayNumber(year, month, day) {
-    const a =
-        Math.floor(
-            (14 - month) / 12
-        );
-
-    const y =
-        year +
-        4800 -
-        a;
-
-    const m =
-        month +
-        (12 * a) -
-        3;
-
-    return (
-        day +
-        Math.floor(
-            (153 * m + 2) / 5
-        ) +
-        (365 * y) +
-        Math.floor(y / 4) -
-        Math.floor(y / 100) +
-        Math.floor(y / 400) -
-        32045
-    );
-}
-
-/*
-====================================================
-TZOLK'IN CALCULATION
-====================================================
-*/
-
 function calculateTzolkin(year, month, day) {
-    const jdn =
-        getJulianDayNumber(
-            year,
-            month,
-            day
-        );
-
-    const daysFromBase =
-        jdn -
-        TZOLKIN_CORRELATION;
-
-    const tone =
-        (
-            (
-                daysFromBase + 3
-            ) % 13 +
-            13
-        ) % 13 + 1;
-
-    const signIndex =
-        (
-            (
-                daysFromBase + 19
-            ) % 20 +
-            20
-        ) % 20;
-
-    const kin =
-        (
-            (
-                daysFromBase + 159
-            ) % 260 +
-            260
-        ) % 260 + 1;
+    const result = calculateCoreTzolkin(
+        new Date(Date.UTC(year, month - 1, day))
+    );
 
     return {
-        tone,
-        signIndex,
-        sign: TZOLKIN_SIGNS[signIndex],
-        kin
+        tone: result.tone.number,
+        signIndex: result.sign.index,
+        sign: TZOLKIN_SIGNS[result.sign.index],
+        kin: result.kin
     };
 }
 
@@ -338,9 +274,7 @@ function calculateLivingTime(
         birthMatrix.signIndex != null
             ? birthMatrix.signIndex
             : TZOLKIN_SIGNS.findIndex(
-                item =>
-                    item.classic ===
-                    birthMatrix.sign
+                item => item.classic === birthMatrix.sign
             );
 
     if (birthSignIndex < 0) {
@@ -348,35 +282,23 @@ function calculateLivingTime(
     }
 
     const tone =
-        (
-            (
-                birthMatrix.tone +
-                todayTzolkin.tone -
-                1
-            ) % 13
-        ) + 1;
+        ((birthMatrix.tone + todayTzolkin.tone - 1) % 13) + 1;
 
     const signIndex =
-    (
-        birthSignIndex +
-        todayTzolkin.signIndex +
-        1
-    ) % 20;
+        (birthSignIndex + todayTzolkin.signIndex + 1) % 20;
 
-    const sign =
-        TZOLKIN_SIGNS[signIndex];
+    const sign = TZOLKIN_SIGNS[signIndex];
 
     return {
         tone,
         signIndex,
         sign,
-        kin:
-            ((tone - 1) * 20) +
-            signIndex +
-            1
+        kin: ((tone - 1) * 20) + signIndex + 1
     };
 }
 
+/*
+====================================================
 /*
 ====================================================
 CREATOR AVATARS
