@@ -80,6 +80,7 @@ export default function BlinkitaOS() {
       <div className="os-disclosure-stack">
         <ExpandableSection
           className="os-hero-disclosure"
+          titleAs="h1"
           eyebrow="BLINKITA OS™"
           title="THE LIVING OPERATING SYSTEM OF CREATION™"
           description="A living architecture for humans, ideas and evolving worlds."
