@@ -3677,3 +3677,125 @@
     padding: 14px 15px;
   }
 }
+
+
+/* Maya astronomy lesson: observation, cycles and evidence */
+.academy-venus-intervals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0;
+}
+.academy-venus-intervals > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  padding: 16px 12px;
+  border: 1px solid rgba(91, 123, 100, 0.17);
+  border-radius: 13px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+  text-align: center;
+}
+.academy-venus-intervals strong {
+  color: #315d4c;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+.academy-venus-intervals span {
+  color: #657568;
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+.academy-solar-zenith {
+  max-width: 660px;
+  margin: 24px auto;
+  padding: 22px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-zenith-visual {
+  position: relative;
+  height: 190px;
+  max-width: 480px;
+  margin: 16px auto 10px;
+  overflow: hidden;
+}
+.academy-zenith-sun {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #c99b43;
+  font-size: 2.2rem;
+}
+.academy-zenith-rays {
+  position: absolute;
+  top: 50px;
+  bottom: 34px;
+  left: 50%;
+  border-left: 2px dashed rgba(201, 155, 67, 0.8);
+}
+.academy-zenith-ground {
+  position: absolute;
+  right: 7%;
+  bottom: 32px;
+  left: 7%;
+  border-top: 2px solid #78917c;
+}
+.academy-zenith-marker {
+  position: absolute;
+  bottom: 34px;
+  left: calc(50% - 1px);
+  height: 78px;
+  border-left: 3px solid #315d4c;
+}
+.academy-solar-zenith > p {
+  margin: 8px 0 0;
+  color: #66766b;
+  font-size: 0.88rem;
+  text-align: center;
+}
+.academy-sky-observation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+.academy-sky-observation > div {
+  padding: 18px;
+  border: 1px solid rgba(91, 123, 100, 0.15);
+  border-radius: 13px;
+  background: linear-gradient(145deg, #fbfaf4, #f0f4ed);
+}
+.academy-sky-observation span {
+  display: block;
+  margin-bottom: 8px;
+  color: #9a8050;
+  font-size: 0.68rem;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+}
+.academy-sky-observation strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+}
+.academy-sky-observation p {
+  margin: 0;
+  color: #66766b;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+@media (max-width: 680px) {
+  .academy-venus-intervals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .academy-solar-zenith {
+    padding: 16px 12px;
+  }
+  .academy-sky-observation {
+    grid-template-columns: 1fr;
+  }
+}
