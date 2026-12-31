@@ -966,3 +966,341 @@
     justify-content: flex-start;
   }
 }
+
+
+/* =========================================================
+   LIVING WORLDS — LIGHT PREMIUM DISCLOSURE LAYOUT
+   ========================================================= */
+
+.blinkita-living-worlds {
+  padding: 42px 24px 78px;
+  color: #19483f;
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(244, 194, 89, .15), transparent 30%),
+    radial-gradient(ellipse at 92% 18%, rgba(60, 169, 157, .12), transparent 32%),
+    linear-gradient(180deg, #f7f3e6 0%, #edf3e9 55%, #e9f1eb 100%);
+}
+
+.living-worlds-header {
+  width: min(1000px, 100%);
+  margin: 0 auto 24px;
+}
+
+.living-worlds-kicker {
+  color: #a8752e;
+  opacity: 1;
+  font-weight: 800;
+  font-size: .66rem;
+}
+
+.living-worlds-header h1 {
+  color: #17483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.5rem, 6vw, 4.6rem);
+  font-weight: 400;
+  letter-spacing: -.04em;
+  line-height: 1.02;
+}
+
+.living-worlds-intro-disclosure {
+  margin-top: 22px;
+  text-align: left;
+}
+
+.living-worlds-intro-copy,
+.living-worlds-principle-copy {
+  max-width: 760px;
+  margin: 0;
+  color: #587268;
+  font-size: .9rem;
+  line-height: 1.8;
+}
+
+.living-worlds-quick-disclosure,
+.living-worlds-intelligence-disclosure,
+.living-worlds-gallery-disclosure,
+.living-worlds-principle-disclosure {
+  width: min(1180px, 100%);
+  margin: 0 auto 15px;
+}
+
+.living-worlds-quick-entry,
+.living-worlds-library {
+  width: 100%;
+  margin: 0;
+}
+
+.living-world-quick-card {
+  min-height: 185px;
+  border-color: rgba(53, 111, 91, .15);
+  border-radius: 18px;
+  background: linear-gradient(115deg, rgba(255,255,250,.96), rgba(232,243,232,.88));
+  color: #19483f;
+  box-shadow: 0 10px 28px rgba(37, 82, 66, .06);
+}
+
+.living-world-quick-card:hover {
+  background: #fffef8;
+  border-color: rgba(48, 139, 117, .3);
+}
+
+.quick-world-visual {
+  min-height: 185px;
+  border-right-color: rgba(53, 111, 91, .12);
+  background: radial-gradient(circle at center, rgba(67, 157, 131, .12), rgba(255,255,255,.08) 68%);
+}
+
+.quick-world-visual span {
+  filter: none;
+}
+
+.quick-world-content {
+  padding: 26px 30px;
+}
+
+.quick-world-label,
+.living-worlds-section-label,
+.living-worlds-principle-label {
+  color: #a8752e;
+  opacity: 1;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.quick-world-title {
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  letter-spacing: 0;
+}
+
+.quick-world-description {
+  color: #687f74;
+  font-size: .88rem;
+  opacity: 1;
+}
+
+.living-world-enter {
+  color: #258879;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.living-worlds-library-header {
+  justify-content: flex-end;
+  margin-bottom: 18px;
+}
+
+.living-worlds-library-actions {
+  gap: 9px;
+}
+
+.living-worlds-refresh-button,
+.living-worlds-new-button {
+  border-color: rgba(53, 111, 91, .18);
+  background: rgba(255,255,250,.8);
+  color: #315f53;
+  font-size: .64rem;
+  font-weight: 750;
+}
+
+.living-worlds-refresh-button:hover,
+.living-worlds-new-button:hover {
+  border-color: rgba(48, 139, 117, .34);
+  background: #fffef8;
+}
+
+.living-worlds-controls {
+  margin-bottom: 20px;
+  padding: 13px;
+  border-color: rgba(53, 111, 91, .13);
+  border-radius: 15px;
+  background: rgba(237, 245, 237, .72);
+}
+
+.living-worlds-view-tabs button,
+.living-worlds-stage-filters button {
+  color: #527065;
+  font-size: .62rem;
+  font-weight: 700;
+  opacity: .8;
+}
+
+.living-worlds-view-tabs button:hover,
+.living-worlds-stage-filters button:hover,
+.living-worlds-view-tabs button.active,
+.living-worlds-stage-filters button.active {
+  border-color: rgba(53, 111, 91, .16);
+  background: #fffef9;
+  color: #19483f;
+  opacity: 1;
+}
+
+.living-world-gallery {
+  gap: 14px;
+}
+
+.living-world-gallery-card {
+  border-color: rgba(53, 111, 91, .14);
+  border-radius: 18px;
+  background: rgba(255, 255, 250, .9);
+  box-shadow: 0 10px 28px rgba(37, 82, 66, .055);
+}
+
+.living-world-gallery-card:hover {
+  border-color: rgba(48, 139, 117, .3);
+  background: #fffef8;
+}
+
+.living-world-cover {
+  border-bottom-color: rgba(53, 111, 91, .12);
+  background: rgba(237, 245, 237, .75);
+}
+
+.living-world-placeholder {
+  background: radial-gradient(circle at center, rgba(67, 157, 131, .12), rgba(255,255,255,.08) 68%);
+}
+
+.living-world-placeholder small {
+  color: #688176;
+  opacity: 1;
+}
+
+.living-world-card-body h3 {
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  letter-spacing: 0;
+}
+
+.living-world-card-body p {
+  color: #687f74;
+  opacity: 1;
+  font-size: .82rem;
+}
+
+.living-world-meta {
+  border-top-color: rgba(53, 111, 91, .12);
+}
+
+.living-world-meta span {
+  color: #819187;
+  opacity: 1;
+}
+
+.living-world-meta strong {
+  color: #315f53;
+}
+
+.living-world-active-badge {
+  color: #287f6f;
+  border-color: rgba(40, 127, 111, .25);
+}
+
+.living-world-enter-button,
+.living-worlds-empty button {
+  border: 1px solid rgba(53, 111, 91, .2);
+  border-radius: 999px;
+  background: rgba(237, 245, 237, .9);
+  color: #258879;
+  font: inherit;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  cursor: pointer;
+}
+
+.living-worlds-empty {
+  padding: 36px 22px;
+  border: 1px solid rgba(53, 111, 91, .13);
+  border-radius: 18px;
+  background: rgba(237, 245, 237, .65);
+  color: #315f53;
+  text-align: center;
+}
+
+.living-worlds-empty-title {
+  color: #19483f;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.living-worlds-empty-text {
+  color: #687f74;
+}
+
+.blinkita-living-worlds .living-intelligence-panel {
+  width: 100%;
+  margin: 0;
+  padding: 25px;
+  border-color: rgba(53, 111, 91, .14);
+  border-radius: 18px;
+  color: #19483f;
+  background: rgba(237, 245, 237, .7);
+  box-shadow: none;
+}
+
+.blinkita-living-worlds .living-intelligence-panel h2 {
+  color: #19483f;
+}
+
+.blinkita-living-worlds .living-intelligence-panel-header p,
+.blinkita-living-worlds .living-intelligence-empty-text,
+.blinkita-living-worlds .living-intelligence-history-empty,
+.blinkita-living-worlds .living-intelligence-history-item p,
+.blinkita-living-worlds .living-intelligence-question p,
+.blinkita-living-worlds .living-intelligence-response p {
+  color: #587268;
+  opacity: 1;
+}
+
+.blinkita-living-worlds .living-intelligence-conversation,
+.blinkita-living-worlds .living-intelligence-history {
+  border-color: rgba(53, 111, 91, .13);
+  background: rgba(255, 255, 250, .76);
+}
+
+.blinkita-living-worlds .living-intelligence-status {
+  color: #687f74;
+  border-color: rgba(53, 111, 91, .16);
+  background: rgba(255,255,250,.7);
+  opacity: 1;
+}
+
+.blinkita-living-worlds .living-intelligence-notice {
+  color: #687f74;
+}
+
+.blinkita-living-worlds .living-intelligence-input-area textarea {
+  border-color: rgba(53, 111, 91, .18);
+  color: #19483f;
+  background: #fffef9;
+}
+
+.blinkita-living-worlds .living-intelligence-ask,
+.blinkita-living-worlds .remember-button {
+  border-color: rgba(53, 111, 91, .2);
+  color: #19483f;
+  background: rgba(255,255,250,.9);
+}
+
+.living-worlds-principle-copy {
+  padding-top: 2px;
+}
+
+@media (max-width: 760px) {
+  .blinkita-living-worlds { padding: 30px 12px 58px; }
+  .living-worlds-quick-disclosure,
+  .living-worlds-intelligence-disclosure,
+  .living-worlds-gallery-disclosure,
+  .living-worlds-principle-disclosure { margin-bottom: 11px; }
+  .living-world-quick-card { grid-template-columns: 1fr; }
+  .quick-world-visual { min-height: 100px; border-right: 0; border-bottom: 1px solid rgba(53,111,91,.12); }
+  .quick-world-visual span { font-size: 2.7rem; }
+  .quick-world-content { padding: 21px; }
+  .living-worlds-library-actions { justify-content: flex-start; }
+  .living-world-gallery { grid-template-columns: 1fr; }
+  .blinkita-living-worlds .living-intelligence-panel { padding: 18px; }
+}
