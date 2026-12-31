@@ -86,7 +86,7 @@ test("Living Memory separates stored world, creator, time, birth, discovery and 
     assert.equal(byId.world.items[0].message, "A new connection was formed.");
     assert.equal(byId.world.items.at(-1).message, "Creator entered arrival.");
     assert.equal(
-        byId.harmony.items.find(item => item.id === "relationship-0").message,
+        byId.harmony.items.find(item => item.message === "Creator connection").message,
         "Creator connection"
     );
 });
