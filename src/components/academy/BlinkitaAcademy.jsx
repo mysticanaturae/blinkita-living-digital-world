@@ -172,6 +172,11 @@ export default function BlinkitaAcademy() {
                 </div>
                 <h4>{level.name}</h4>
                 <p className="academy-membership-promise">{level.promise}</p>
+                {level.id === "free-basic" && <p className="academy-membership-programs">PROGRAM: START HERE</p>}
+                {level.id === "advanced" && <p className="academy-membership-programs">PROGRAM: LIVING TIME FOUNDATIONS · INCLUDES BASIC</p>}
+                {level.id === "premium" && <p className="academy-membership-programs">PROGRAMS: ALL THREE CURRENT LEARNING JOURNEYS</p>}
+                {level.id === "vip" && <p className="academy-membership-programs">SUPPORT: PERSONAL MENTORING</p>}
+                {level.id === "pro" && <p className="academy-membership-programs">PATH: PROFESSIONAL APPLICATION</p>}
                 <ul>
                   {level.includes.map((item) => <li key={item}>{item}</li>)}
                 </ul>
@@ -188,6 +193,7 @@ export default function BlinkitaAcademy() {
                 <span className="academy-program-number">{program.number}</span>
                 <span className="academy-program-main">
                   <span className="academy-program-level">{program.level}</span>
+                  <span className="academy-program-membership">{program.membershipLevel} LEARNING PATH</span>
                   <span className="academy-program-title">{program.title}</span>
                   <span className="academy-program-subtitle">{program.subtitle}</span>
                 </span>
