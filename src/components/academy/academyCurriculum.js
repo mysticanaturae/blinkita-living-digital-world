@@ -161,14 +161,14 @@ export const academyDomains = [
       {
         id: "magickal-vitality",
         name: "ČAROVNIJA VITKOSTI · EXPERIENCE PROGRAM",
-        description: "A guided personal journey integrating body awareness, nourishment, movement, everyday habits and a more conscious relationship with the body. It does not promise a particular weight or medical outcome.",
+        description: "A guided identity-and-vitality journey integrating self-image, the future self, body awareness, nourishment, movement and everyday habits. It explores how an inner vision can become a lived way of being over time. It does not promise a particular weight or medical outcome.",
         modules: [
-          { title: "The Beginning · Your Personal Story", lessons: ["Your relationship with your body today", "The story behind your desired change", "What vitality means in your life", "Setting an intention that respects your body"] },
+          { title: "The Beginning · Your Story & Emerging Identity", lessons: ["The identity you live from today and the story you tell about yourself", "The future self you are ready to imagine and embody", "How a new name, vision or intention can mark a new chapter", "Setting an intention that respects your body and your present reality"] },
           { title: "Reconnect with Your Body", lessons: ["Listening to body signals", "Awareness without criticism", "Rebuilding trust through small actions", "Creating a supportive daily check-in"] },
           { title: "Nourish Yourself with Awareness", lessons: ["Understanding your everyday eating patterns", "Building balanced and satisfying meals", "Conscious eating in real-life situations", "Planning nourishment without rigid rules"] },
           { title: "Movement as a Way of Living", lessons: ["Finding movement you can enjoy", "Building strength and everyday capacity", "Creating a realistic weekly rhythm", "Rest, recovery and consistency"] },
-          { title: "The Inner Patterns of Change", lessons: ["Recognising habits and triggers", "Working with all-or-nothing thinking", "Responding to setbacks without self-punishment", "Strengthening supportive routines"] },
-          { title: "Your Sustainable Vitality Blueprint", lessons: ["Bringing nourishment, movement and rest together", "Designing your personal routine", "Measuring progress beyond the scale", "Your next 30-day vitality plan"] }
+          { title: "Identity, Inner Patterns & Lasting Change", lessons: ["How self-image and identity influence everyday choices", "Recognising habits, triggers and inherited narratives", "Working with all-or-nothing thinking and setbacks", "Turning a chosen identity into supportive, repeatable actions"] },
+          { title: "Your Sustainable Vitality Blueprint", lessons: ["Bringing identity, nourishment, movement and rest together", "Designing daily practices that express the person you are becoming", "Measuring progress beyond the scale", "Your next 30-day vitality and identity-in-action plan"] }
         ]
       }
     ],
