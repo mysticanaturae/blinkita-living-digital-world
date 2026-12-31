@@ -312,3 +312,50 @@
     }
 
 }
+
+
+/* VISUAL IDENTITY REFRESH — retain the original BLINKITA artwork, reveal more colour */
+.blinkita-genesis {
+  background: #f2f5e9;
+}
+.genesis-background {
+  filter: saturate(1.18) contrast(1.04);
+}
+.genesis-overlay {
+  background:
+    linear-gradient(90deg, rgba(5,39,38,.54) 0%, rgba(5,39,38,.28) 52%, rgba(5,39,38,.10) 100%),
+    linear-gradient(0deg, rgba(3,34,33,.34), transparent 55%);
+}
+.genesis-content {
+  width: min(820px, 90vw);
+  padding: clamp(26px, 4vw, 48px);
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 28px;
+  background: linear-gradient(135deg, rgba(6,56,51,.34), rgba(7,44,49,.12));
+  box-shadow: 0 24px 80px rgba(0,25,24,.16), inset 0 1px 0 rgba(255,255,255,.16);
+  backdrop-filter: blur(5px);
+}
+.genesis-kicker { color: #ffe2a2; }
+.genesis-content h1 {
+  color: #fffdf4;
+  text-shadow: 0 3px 26px rgba(0,24,23,.52), 0 0 40px rgba(255,211,125,.14);
+}
+.genesis-lead { color: rgba(255,253,244,.96); }
+.genesis-memory { color: #ffe2a2; }
+.genesis-enter {
+  border-color: rgba(255,218,143,.78);
+  background: linear-gradient(120deg, rgba(211,137,48,.88), rgba(34,145,126,.88));
+  color: #fffdf4;
+  box-shadow: 0 10px 28px rgba(4,42,38,.22);
+}
+.genesis-enter:hover {
+  background: linear-gradient(120deg, #e4a34e, #249d89);
+  border-color: #fff1c8;
+  box-shadow: 0 14px 36px rgba(4,42,38,.3);
+}
+@media (max-width: 700px) {
+  .genesis-content { padding: 26px 20px; border-radius: 22px; }
+  .genesis-overlay {
+    background: linear-gradient(180deg, rgba(4,37,35,.26), rgba(4,37,35,.58));
+  }
+}
