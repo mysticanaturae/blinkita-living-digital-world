@@ -48,6 +48,7 @@ export const academyCurriculum = [
           "Linear time, cycles and recurring patterns",
           "The structure of the 260-day Tzolk'in",
           "The Haab': understanding the 365-day solar calendar",
+          "The Long Count: understanding Maya historical time",
           "The Calendar Round: how Tzolk'in and Haab' work together"
         ]
       },
