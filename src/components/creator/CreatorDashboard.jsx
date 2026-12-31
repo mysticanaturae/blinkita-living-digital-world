@@ -1979,18 +1979,17 @@ export default function WorldBuilderHome() {
                     </div>
                 </details>
             </section>
-            <section className="creator-reflection-history" aria-labelledby="creator-reflection-history-title">
-                <details className="creator-journal-journey-expand">
+            <section className="creator-reflection-single creator-journey-single">
+                <details className="creator-personal-reflection creator-journal-journey-expand">
                     <summary className="creator-personal-reflection-summary creator-journal-journey-summary">
-                        <span className="creator-reflection-history-heading">
-                            <span className="creator-eyebrow">YOUR PERSONAL JOURNEY</span>
-                            <strong>Your living journal.</strong>
-                            <small>Your saved reflections, insights and personal discoveries, gathered in one place.</small>
-                        </span>
+                        <span className="world-builder-card-label">YOUR PERSONAL JOURNEY</span>
                         <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
                     </summary>
-                    <div className="creator-journal-journey-content">
-                        <div className="creator-journal-saved-heading">YOUR SAVED REFLECTIONS</div>
+                    <div className="creator-personal-reflection-content creator-journal-journey-content">
+                        <div className="creator-journal-intro">
+                            <h2>Your living journal.</h2>
+                            <p>Your saved reflections, insights and personal discoveries, gathered in one place. Return to your words and notice how your journey unfolds over time.</p>
+                        </div>
                     <details className="creator-journal-archive">
                         <summary className="creator-journal-archive-summary">
                             <span>OPEN YOUR JOURNAL ARCHIVE</span>
