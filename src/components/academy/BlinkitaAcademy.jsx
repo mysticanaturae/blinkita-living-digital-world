@@ -800,6 +800,60 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-daykeeper-story-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · PERSONAL TESTIMONY</span>
+          <h2 id="academy-daykeeper-story-title">The Keepers of Time: The Maya Ajq'ij and My Initiation as Saq I'x</h2>
+          <p>A personal story of learning, initiation and the living relationship between the Maya calendar and BLINKITA.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE STORY</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">For me, the Maya calendar has never been only a way to name a day or calculate a cycle. It became a path of study, relationship and responsibility. One of the defining moments of that path took place in Guatemala in 2011.</p>
+
+            <h3>Who are the Maya Ajq'ijab'?</h3>
+            <p>In several Maya communities of the Guatemalan highlands, an Ajq'ij is known as a daykeeper: a person trained in knowledge of the sacred 260-day calendar, its day signs and numbers, and the responsibilities that come with this knowledge. Ajq'ijab' may guide people through calendar readings, ceremonies and counsel. Their work is rooted in particular communities and traditions; the role and its practice should not be reduced to one universal description.</p>
+            <p>The word is often translated as “daykeeper”, but the role can reach beyond keeping track of days. In community contexts, it may involve service, spiritual guidance, ceremony, divination and the transmission of calendar knowledge.</p>
+
+            <h3>Tz'ite' seeds and the practice of divination</h3>
+            <p>In some highland Maya traditions, the red tz'ite' seeds are used in divination together with knowledge of the 260-day calendar. Their arrangement and interpretation form part of a practice through which an Ajq'ij considers a person's question or situation. The precise method can differ between practitioners and communities.</p>
+            <p>In 2011, during my journey in Guatemala, Tata Pedro Cruz entrusted me with sacred tz'ite seeds. I received them as part of my own initiation and as a meaningful responsibility in my relationship with this calendar tradition. They are not simply an object or a decorative symbol in my story. They mark a personal connection to a living practice that I continue to approach with respect.</p>
+
+            <h3>My initiation as Saq I'x · White Jaguar</h3>
+            <p>In 2011, I travelled in Guatemala and was initiated by the Maya Ajq'ij Tata Pedro Cruz. Through this experience, I received the name and identity Saq I'x, which I understand and carry as White Jaguar and White Jaguar Day Keeper. Tata Pedro Cruz also entrusted me with the tz'ite seeds.</p>
+            <p>I share this as my personal account of what I received and how I understand its meaning. I do not present my experience as a definition of every Maya initiation, nor as a claim to represent all Maya communities or Ajq'ijab'. The traditions are diverse, and the authority and responsibilities of a daykeeper belong within their own cultural and community contexts.</p>
+
+            <h3>Why this matters to BLINKITA</h3>
+            <p>This experience is one of the roots of BLINKITA's relationship with living time. It is part of why the Tzolk'in is not treated here as a decorative zodiac or a simple personality label. It is approached as a complex calendar tradition with history, mathematics, cultural meaning and living practitioners.</p>
+            <p>BLINKITA brings this long personal journey of study into conversation with contemporary tools for reflection, learning and creation. Where I share my own interpretations, I want them to be recognizable as my interpretations. Where I teach historical or cultural information, I want to identify sources and distinguish documented knowledge from personal experience.</p>
+            <p>For me, being a Keeper of Time is a reminder to listen, learn, observe patterns and act with responsibility. It is also a reminder that the calendar belongs to living Maya peoples and traditions far older and broader than my own story.</p>
+
+            <blockquote className="academy-reflection">
+              <p>Time is not only something we count. It is also something we learn to understand, honour and live with awareness.</p>
+            </blockquote>
+
+            <div className="academy-reflection">
+              <span>REFLECTION</span>
+              <ol>
+                <li>What changes when you approach a calendar as a living cultural tradition rather than a prediction tool?</li>
+                <li>Why is it important to distinguish personal spiritual experience from documented cultural knowledge?</li>
+                <li>How can learning from a tradition also include respect for the communities who continue to carry it?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · CULTURAL AND ACADEMIC CONTEXT</span>
+              <p><a href="https://maya.nmai.si.edu/maya" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://escholarship.org/uc/item/2v42d4sh" target="_blank" rel="noreferrer">Divination & Decision-Making in the Guatemalan Highlands · John Joseph McGraw</a></p>
+              <p><a href="https://mayaspirituality.lasaweb.org/en/gallery/adivinacion/" target="_blank" rel="noreferrer">Maya Spirituality: Indigenous Paintings · Latin American Studies Association</a></p>
+              <p><a href="https://sacredroad.org/ix/" target="_blank" rel="noreferrer">I'X · Saq' B'e cultural resource</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
