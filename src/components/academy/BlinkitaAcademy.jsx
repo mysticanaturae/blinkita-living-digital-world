@@ -2294,7 +2294,7 @@ export default function BlinkitaAcademy() {
               <span>FURTHER READING · MAYA ASTRONOMY AND THE OBSERVABLE SKY</span>
               <p><a href="https://spj.science.org/doi/10.1126/science.add1859" target="_blank" rel="noreferrer">What did the ancient Maya see in the stars? · Science / AAAS</a></p>
               <p><a href="https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content" target="_blank" rel="noreferrer">The Content of the Dresden Maya Codex · SLUB Dresden</a></p>
-              <p><a href="https://www.nasa.gov/solar-system/venus-facts/" target="_blank" rel="noreferrer">Venus: orbital and observational facts · NASA</a></p>
+              <p><a href="https://science.nasa.gov/venus/venus-facts/" target="_blank" rel="noreferrer">Venus: orbital and observational facts · NASA</a></p>
               <p><a href="https://www.cambridge.org/core/journals/ancient-mesoamerica/article/maya-astronomical-observations-and-the-agricultural-cycle-in-the-postclassic-madrid-codex/1903804B30278CD4FDD7A3B758AB0F64" target="_blank" rel="noreferrer">Maya Astronomical Observations and the Agricultural Cycle in the Postclassic Madrid Codex · Susan Milbrath</a></p>
               <p><a href="https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/astronomy-ritual-and-the-interpretation-of-maya-egroup-architectural-assemblages/E872AA5228F4BD8CEFD22E3FCC21F58E" target="_blank" rel="noreferrer">Astronomy, Ritual, and the Interpretation of Maya E-Group Architectural Assemblages · Aimers and Rice</a></p>
               <p><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0250785" target="_blank" rel="noreferrer">Astronomical Aspects of Group E-Type Complexes · Šprajc and colleagues</a></p>
