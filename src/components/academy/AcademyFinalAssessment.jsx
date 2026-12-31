@@ -1,5 +1,6 @@
 import React from "react";
 import academyFinalAssessmentBank from "./academyFinalAssessmentBank";
+import { addAcademyLearningRecord } from "./academyLearningRecords";
 
 const STORAGE_KEY = "blinkita_academy_final_program_v1";
 const PROGRESS_EVENT = "blinkita-academy-progress-change";
@@ -102,6 +103,7 @@ export default function AcademyFinalAssessment() {
       ? progress.deliverables.filter(item => item !== index)
       : [...progress.deliverables, index];
     updateProgress({ deliverables: next });
+    addAcademyLearningRecord({ type: "portfolio_evidence", title: deliverables[index], detail: next.includes(index) ? "Portfolio evidence marked as prepared." : "Portfolio evidence confirmation removed." });
   };
 
   const submitQuiz = () => {
@@ -119,6 +121,7 @@ export default function AcademyFinalAssessment() {
     setProgress(next);
     persistProgress(next);
     window.dispatchEvent(new Event(PROGRESS_EVENT));
+    addAcademyLearningRecord({ type: "final_assessment", title: "From Idea to Creation", detail: `Attempt ${next.attempts}: ${score}/8 correct · ${passed ? "Passed" : "Not passed"}.` });
     setResult({ score, passed });
   };
 
@@ -208,7 +211,7 @@ export default function AcademyFinalAssessment() {
           {criteria.map(name => (
             <label className="academy-final-rubric-row" key={name}>
               <span>{name}</span>
-              <select value={progress.ratings[name] || ""} onChange={event => updateProgress({ ratings: { ...progress.ratings, [name]: event.target.value } })}>
+              <select value={progress.ratings[name] || ""} onChange={event => { updateProgress({ ratings: { ...progress.ratings, [name]: event.target.value } }); addAcademyLearningRecord({ type: "portfolio_rating", title: name, detail: `Self-review level: ${levels.find(level => level.value === event.target.value)?.label || "Not selected"}.` }); }}>
                 <option value="">Choose a level</option>
                 {levels.map(level => <option value={level.value} key={level.value}>{level.label}</option>)}
               </select>
