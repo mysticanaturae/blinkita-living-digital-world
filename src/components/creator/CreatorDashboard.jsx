@@ -1512,20 +1512,21 @@ export default function WorldBuilderHome() {
                                     "
                                 >
 
-                                    <p className="birth-reading-main">Your birth sign is <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.classic : birthMatrix.sign}</strong>, known as <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.local : birthMatrix.localSign}</strong> · {birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.meaning : birthMatrix.element}.</p>
-
-                                    <p
-                                        className="
-                                            birth-reading-description
-                                        "
-                                    >
-                                        It is the living pattern you
-                                        entered this life with and a
-                                        foundational reference for
-                                        the way Blinkita understands
-                                        your creator journey.
-                                    </p>
-
+                                    <details className="creator-expandable-explanation">
+                                        <summary className="creator-expandable-summary">
+                                            <span>
+                                                <strong>Explore your birth energy</strong>
+                                                <small>What this sign represents in your personal pattern</small>
+                                            </span>
+                                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                                        </summary>
+                                        <div className="creator-expandable-content">
+                                            <p className="birth-reading-main">Your birth sign is <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.classic : birthMatrix.sign}</strong>, known as <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.local : birthMatrix.localSign}</strong> · {birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.meaning : birthMatrix.element}.</p>
+                                            <p className="birth-reading-description">
+                                                It is the living pattern you entered this life with and a foundational reference for the way Blinkita understands your creator journey.
+                                            </p>
+                                        </div>
+                                    </details>
 
                                     <div
                                         className="
@@ -1720,35 +1721,21 @@ export default function WorldBuilderHome() {
 
                     {/* AVATAR EXPLANATION */}
 
-                    <div
-                        className="
-                            world-builder-avatar-explanation
-                        "
-                    >
-
-                        <strong
-                            className="
-                                avatar-explanation-title
-                            "
-                        >
-
-                            <span>
-                                {selectedAvatarData.symbol}
+                    <details className="world-builder-avatar-explanation creator-expandable-explanation">
+                        <summary className="creator-expandable-summary">
+                            <span className="creator-avatar-summary-copy">
+                                <strong className="avatar-explanation-title">
+                                    <span>{selectedAvatarData.symbol}</span>
+                                    {selectedAvatarData.name}
+                                </strong>
+                                <small>{selectedAvatarData.meaning}</small>
                             </span>
-
-                            {selectedAvatarData.name}
-
-                        </strong>
-
-                        <span>
-                            {selectedAvatarData.meaning}
-                        </span>
-
-                        <p>
-                            {selectedAvatarData.message}
-                        </p>
-
-                    </div>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-expandable-content">
+                            <p>{selectedAvatarData.message}</p>
+                        </div>
+                    </details>
 
 
                     {/* IDENTITY · EVOLUTION
