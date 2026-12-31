@@ -466,19 +466,97 @@ export const academyDomains = [
           { title: "Integrated BLINKITA Retreat Experience", lessons: ["Understanding the retreat theme and shared agreements", "Experiencing the five pillars as a connected journey", "Balancing guided sessions, rest, nature and personal space", "Integrating insights into everyday life after the retreat"] }
         ]
       }
-    ],
+,
+      {
+        id: "circle-collective-consciousness",
+        name: "COLLECTIVE CONSCIOUSNESS & HUMAN CONNECTION · KNOWLEDGE PROGRAM",
+        description: "Explore individual, group and global dimensions of human connection. The program distinguishes established social and cognitive research from philosophical models and spiritual interpretations of collective consciousness.",
+        modules: [
+          { title: "Understanding Collective Consciousness", lessons: ["What do we mean by collective consciousness?", "Individual awareness and shared attention", "Collective representations, norms and identity", "Metaphor, philosophy and testable claims"] },
+          { title: "The Individual and the Group", lessons: ["How groups shape individual perception", "Belonging, identity and shared meaning", "Social influence and independent judgement", "The power of one and the power of many"] },
+          { title: "Emotional and Social Contagion", lessons: ["How emotions can spread between people", "Social learning and behavioural contagion", "Empathy, co-regulation and group atmosphere", "When collective influence becomes harmful"] },
+          { title: "Global Consciousness: Ideas and Evidence", lessons: ["The history of global-consciousness concepts", "The Global Consciousness Project and its claims", "Random event generators and research limitations", "Evaluating extraordinary claims responsibly"] },
+          { title: "Connection, Ethics and Responsibility", lessons: ["Collective belonging without losing individuality", "Consent, boundaries and group responsibility", "The difference between shared intention and proven influence", "Applying collective awareness in everyday life"] }
+        ]
+      },
+      {
+        id: "circle-critical-mass",
+        name: "CRITICAL MASS & SOCIAL TIPPING POINTS · KNOWLEDGE PROGRAM",
+        description: "Study how ideas, behaviours and social norms spread through populations, including critical-mass models and tipping points. Numerical thresholds are context-dependent findings, never universal laws.",
+        modules: [
+          { title: "How Social Change Spreads", lessons: ["Diffusion of ideas and behaviours", "Social networks and influence pathways", "Adoption, reinforcement and resistance", "Why some changes remain local"] },
+          { title: "Critical Mass and Tipping Points", lessons: ["What critical mass means in different fields", "Social tipping points and threshold models", "The 25 percent finding: context and limitations", "Why no single percentage predicts every change"] },
+          { title: "Collective Action and Social Norms", lessons: ["How norms form and change", "Minority influence and committed groups", "Trust, credibility and visible participation", "Collective action, coordination and free-riding"] },
+          { title: "The Hundredth Monkey Story", lessons: ["The documented Koshima potato-washing observations", "How the Hundredth Monkey story developed", "Separating social learning from extraordinary claims", "Lessons in source evaluation and scientific storytelling"] },
+          { title: "Creating Responsible Change", lessons: ["Choosing a meaningful change objective", "Mapping stakeholders and social context", "Building participation without coercion", "Reviewing outcomes and unintended effects"] }
+        ]
+      },
+      {
+        id: "circle-group-meditation",
+        name: "GROUP MEDITATION & THE MAHARISHI EFFECT · KNOWLEDGE PROGRAM",
+        description: "Examine group meditation, Transcendental Meditation, the Maharishi Effect and Super Radiance as historical and contemporary claims. Published studies are considered alongside methodological limitations, research affiliations and independent evaluation.",
+        modules: [
+          { title: "The History of Group Meditation", lessons: ["Maharishi Mahesh Yogi and Transcendental Meditation", "From individual practice to group meditation", "The emergence of the Maharishi Effect hypothesis", "Super Radiance and the square-root-of-one-percent claim"] },
+          { title: "Researching Group Meditation", lessons: ["What researchers have attempted to measure", "The 1993 Washington, DC study in context", "Study design, comparison groups and confounding factors", "Replication, independence and publication bias"] },
+          { title: "Meditation and Human Wellbeing", lessons: ["What meditation research can support", "Individual outcomes and group-level claims", "Stress, attention and subjective experience", "Avoiding unsupported claims about crime, peace or social change"] },
+          { title: "Comparing Traditions and Explanations", lessons: ["Collective prayer and contemplative traditions", "Shared intention as a spiritual concept", "Psychological and social explanations of group effects", "Distinguishing experience, interpretation and evidence"] },
+          { title: "Responsible Group Practice", lessons: ["Voluntary participation and informed choice", "Facilitating inclusive group sessions", "Respecting religious and cultural differences", "Documenting experiences without overstating causation"] }
+        ]
+      },
+      {
+        id: "circle-collective-intelligence",
+        name: "COLLECTIVE INTELLIGENCE & SOCIAL NETWORKS · KNOWLEDGE PROGRAM",
+        description: "Explore how groups solve problems, share information and make decisions. Learners examine collective intelligence, network structure, information cascades and the conditions that support or undermine good group judgement.",
+        modules: [
+          { title: "What Is Collective Intelligence?", lessons: ["Individual intelligence and group performance", "How researchers measure collective intelligence", "Coordination, communication and shared problem-solving", "Diversity of perspectives and cognitive contribution"] },
+          { title: "Networks and Information Flow", lessons: ["How social networks are structured", "Strong ties, weak ties and bridges", "Information cascades and social proof", "Echo chambers, misinformation and network effects"] },
+          { title: "Group Decisions and Behaviour", lessons: ["Consensus, dissent and independent thinking", "Groupthink and conformity pressure", "Trust, psychological safety and participation", "Designing fair and informed group decisions"] },
+          { title: "Collective Creativity and Collaboration", lessons: ["Combining knowledge across disciplines", "Collaborative creativity and shared ownership", "Digital communities and distributed collaboration", "When collaboration improves or weakens outcomes"] },
+          { title: "Building More Intelligent Communities", lessons: ["Creating conditions for constructive dialogue", "Including quieter and underrepresented voices", "Checking claims and sharing reliable information", "Evaluating the quality of collective decisions"] }
+        ]
+      },
+      {
+        id: "circle-synchrony-resonance",
+        name: "SYNCHRONY, RHYTHM & HUMAN CONNECTION · KNOWLEDGE PROGRAM",
+        description: "Study observable forms of interpersonal synchrony, rhythm and social coordination, alongside the different meanings of resonance in psychology, cultural practice and spiritual traditions.",
+        modules: [
+          { title: "Understanding Human Synchrony", lessons: ["What synchrony means in behavioural research", "Movement, timing and interpersonal coordination", "Shared rhythm, music and group activity", "Measuring synchrony and interpreting results"] },
+          { title: "Cooperation and Social Connection", lessons: ["Synchrony and cooperative behaviour", "Shared attention and interpersonal rapport", "Emotional contagion and group atmosphere", "Individual differences and cultural context"] },
+          { title: "Ritual, Rhythm and Culture", lessons: ["The role of rhythm in communal traditions", "Dance, song and collective participation", "Ritual meaning across cultural settings", "Respectful learning and cultural attribution"] },
+          { title: "Resonance: Scientific and Symbolic Uses", lessons: ["Resonance as a physical concept", "Metaphorical uses of resonance in human relationships", "Spiritual interpretations of energetic resonance", "Avoiding category errors and unsupported equivalence"] },
+          { title: "Practising Connection Responsibly", lessons: ["Accessible rhythm and coordination activities", "Choice, comfort and sensory differences", "Reflecting on group experience", "Integrating connection without pressure to conform"] }
+        ]
+      },
+      {
+        id: "circle-collective-awareness-practice",
+        name: "COLLECTIVE AWARENESS & SHARED PRACTICE · EXPERIENCE PROGRAM",
+        description: "A practical pathway for voluntary group reflection, meditation, attentive listening and collaborative intention. Exercises support connection and shared learning; they do not claim to transmit thoughts or produce measurable societal effects.",
+        modules: [
+          { title: "Creating a Safe Shared Space", lessons: ["Agreeing on purpose and participation", "Consent, accessibility and the right to pass", "Creating shared agreements and boundaries", "Opening and closing a group practice"] },
+          { title: "Group Stillness and Meditation", lessons: ["Preparing a simple group meditation", "Practising quiet attention together", "Offering non-religious and adaptable alternatives", "Reflecting on individual experiences"] },
+          { title: "Shared Intention and Reflection", lessons: ["Formulating a clear collective intention", "Distinguishing intention from prediction or guarantee", "Listening without trying to persuade", "Recording insights and different perspectives"] },
+          { title: "Collective Creation and Collaboration", lessons: ["Choosing a shared question or project", "Gathering ideas without premature judgement", "Making decisions with transparent methods", "Sharing responsibility for next steps"] },
+          { title: "Integration and Community Contribution", lessons: ["Reviewing what the group experienced", "Noticing inclusion, influence and power dynamics", "Choosing a practical contribution to the community", "Evaluating impact with humility and evidence"] }
+        ]
+      }    ],
     knowledge: [
       { title: "START HERE · BLINKITA Foundations", description: "Understand the BLINKITA ecosystem, its five pillars and how the learning spaces work together.", status: "available", programId: "start-here" },
       { title: "Maya Cosmovision & Living Traditions", description: "Explore worldviews, community knowledge, historical sources and contemporary Maya voices.", status: "coming-soon" },
       { title: "Energy Practices & Healing Traditions", description: "Study the contexts, histories and contemporary forms of selected energy and healing practices.", status: "coming-soon" },
-      { title: "Yok'hah Maya & Embodied Awareness", description: "Explore contemporary teachings and embodied awareness while distinguishing them from independently documented historical evidence.", status: "coming-soon" }
+      { title: "Yok'hah Maya & Embodied Awareness", description: "Explore contemporary teachings and embodied awareness while distinguishing them from independently documented historical evidence.", status: "coming-soon" },
+      { title: "Collective Consciousness & Human Connection", description: "Explore individual, group and global dimensions of shared attention, social influence and collective awareness.", status: "coming-soon" },
+      { title: "Critical Mass & Social Tipping Points", description: "Study how social norms, ideas and behaviours spread, and how committed minorities can contribute to change.", status: "coming-soon" },
+      { title: "Group Meditation & the Maharishi Effect", description: "Examine group meditation research and claims about collective influence with careful attention to evidence and limitations.", status: "coming-soon" },
+      { title: "Collective Intelligence & Social Networks", description: "Understand group problem-solving, information flow, network effects and responsible collective decision-making.", status: "coming-soon" },
+      { title: "Synchrony, Rhythm & Human Connection", description: "Explore interpersonal synchrony, shared rhythm, social coordination and cultural practices.", status: "coming-soon" }
     ],
     experience: [
       { title: "Aqua Lemu Reiki", description: "A guided introduction to the user's developed Reiki practice and its experiential framework.", status: "coming-soon" },
       { title: "Jin Shin Jyutsu & Energy Awareness", description: "Explore guided self-help practices and reflective exercises, with clear scope and appropriate safety guidance.", status: "coming-soon" },
       { title: "Tz'ite Divination & Reflection", description: "An introduction to the user's personal learning and practice with tz'ite' seeds, clearly distinguished from community-specific traditions.", status: "coming-soon" },
       { title: "Light Language & Symbolic Expression", description: "Explore personal symbolic and creative expression as a contemporary experiential practice.", status: "coming-soon" },
-      { title: "Integrated BLINKITA Retreat Experiences", description: "Bring the five pillars together through guided reflection, learning and lived practice.", status: "coming-soon" }
+      { title: "Integrated BLINKITA Retreat Experiences", description: "Bring the five pillars together through guided reflection, learning and lived practice.", status: "coming-soon" },
+      { title: "Collective Awareness & Shared Practice", description: "Participate in voluntary group reflection, shared meditation, attentive listening and collaborative intention, with clear consent and no unsupported claims of external effects.", status: "coming-soon" }
     ]
   }
 ];
