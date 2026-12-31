@@ -462,6 +462,76 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-haab-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 05</span>
+          <h2 id="academy-haab-title">The Haab': Understanding the 365-Day Solar Calendar</h2>
+          <p>Explore the nineteen-part Haab' cycle, its twenty-day periods and the five-day Wayeb' at the close of the count.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">Alongside the 260-day Tzolk'in, Maya communities used a 365-day count called Haab' in Yucatec Maya. It is often described as a solar calendar because its length approximates the seasonal year. Its structure is different from the Tzolk'in: the Haab' is organised into eighteen periods of twenty days, followed by a final period of five days known as Wayeb'.</p>
+
+            <h3>The structure: 18 × 20 + 5</h3>
+            <p>Eighteen periods of twenty days make 360 days. Add the five days of Wayeb' and the complete count contains 365 days. The twenty-day period is commonly called a winal or uinal in discussions of Maya calendrics.</p>
+            <div className="academy-haab-math">
+              <div><strong>18</strong><span>periods</span></div>
+              <b>×</b>
+              <div><strong>20</strong><span>days each</span></div>
+              <b>+</b>
+              <div><strong>5</strong><span>Wayeb' days</span></div>
+              <b>=</b>
+              <div className="academy-haab-total"><strong>365</strong><span>days</span></div>
+            </div>
+
+            <h3>The nineteen periods</h3>
+            <p>The following names are commonly given in a Yucatec-based spelling sequence. Spellings can vary between sources, periods and transcription systems. The list is presented here as a learning reference, not as a claim that every Maya language or community uses identical names or pronunciations.</p>
+            <div className="academy-haab-months">
+              {["Pohp","Wo","Sip","Sots'","Tsek","Xul","Yaxk'in","Mol","Ch'en","Yax","Sak","Keh","Mak","K'ank'in","Muwan","Pax","K'ayab","Kumk'u"].map((month, index) => <div key={month}><span>{String(index + 1).padStart(2, "0")}</span><strong>{month}</strong><small>20 days</small></div>)}
+              <div className="academy-haab-wayeb"><span>19</span><strong>Wayeb'</strong><small>5 days</small></div>
+            </div>
+
+            <h3>How the day count works</h3>
+            <p>The day number advances within each twenty-day period, and then the named period changes. One detail needs care: historical Classic Maya inscriptions commonly show day positions from 0 to 19, while other presentations and later conventions may number days from 1 to 20. These are different numbering conventions for the day positions; they should not be silently mixed in a single date-reading exercise.</p>
+            <p>For this introductory lesson, focus on the larger structure: eighteen twenty-day periods, then Wayeb'. When you study a specific inscription, calendar or community practice, follow the numbering convention used by that source.</p>
+
+            <h3>Wayeb' and the close of the year</h3>
+            <p>Wayeb' is the final five-day period in the Haab' count. Its significance is not merely that it is shorter. Historical and contemporary sources describe particular observances and ceremonies associated with this period, but practices and explanations differ across Maya communities and historical contexts.</p>
+            <p>The Smithsonian's Living Maya Time project documents, for example, ceremonies and rituals connected with Wayeb' in the highlands of Guatemala. This is a reminder to study ceremonial practice through the people and communities who maintain it, rather than turning one description into a universal rule for all Maya peoples.</p>
+
+            <h3>Why 365 days is an approximation</h3>
+            <p>The seasonal or tropical year is about 365.2422 days, slightly longer than a 365-day Haab' count. A 365-day count without an intercalary correction therefore does not remain fixed to the same seasonal point indefinitely. Over time, its position shifts in relation to the solar seasons.</p>
+            <p>This distinction matters: the Haab' is a highly structured 365-day calendar count, while the astronomical seasonal year is a little longer. Calling the Haab' a solar calendar describes its relationship to the yearly cycle; it does not mean that its 365 days are an exact measurement of the tropical year.</p>
+
+            <h3>Haab' and Tzolk'in: two different cycles</h3>
+            <p>The Tzolk'in combines a thirteen-number count with twenty day names to form 260 unique combinations. The Haab' counts 365 days through its eighteen twenty-day periods and five-day Wayeb'. They are not two versions of the same calendar. They have different structures and lengths, and they were interwoven in the Calendar Round.</p>
+            <p>In the next lesson, we will bring the two cycles together and see why the same Tzolk'in and Haab' date combination returns after 18,980 days, or 52 Haab' years.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>How many days are contained in the eighteen twenty-day periods?</li>
+                <li>What is Wayeb', and how many days does it contain?</li>
+                <li>Why is it important to identify whether a source numbers Haab' days from 0–19 or 1–20?</li>
+                <li>Why does a 365-day count gradually shift in relation to the tropical year?</li>
+                <li>How is the Haab' structurally different from the Tzolk'in?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCES</span>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/transcripts/haab.pdf" target="_blank" rel="noreferrer">Haab' · Video transcript with Alonso Méndez, Living Maya Time</a></p>
+              <p><a href="https://ethos.lps.library.cmu.edu/article/id/520/" target="_blank" rel="noreferrer">Maya Calendar and Mesoamerican Astronomy · Carnegie Mellon University</a></p>
+              <p><a href="https://www.famsi.org/reports/03075/CKguidebook_english.pdf" target="_blank" rel="noreferrer">The Maya Calendar · Foundation for the Advancement of Mesoamerican Studies</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
