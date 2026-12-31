@@ -1,27 +1,79 @@
-﻿import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
+
+import {
+    WorldTimeline
+} from "../../core/timeline/WorldTimeline";
+
+import {
+    getWorldState
+} from "../../core/state/WorldState";
+
+import {
+    calculateTzolkin,
+    calculateLivingTime
+} from "../../core/tzolkin/TzolkinCalculator";
+
 import "./BlinkitaTimeline.css";
 
-import { WorldTimeline } from "../../core/timeline/WorldTimeline";
 
-const timelineTabs = [
-    {
-        id: "my",
-        label: "MY TIMELINE"
-    },
-    {
-        id: "public",
-        label: "PUBLIC TIMELINE"
+function formatDate(value) {
+    if (!value) {
+        return "Date not recorded";
     }
-];
+
+    const date =
+        typeof value === "number" && value < 1000000000000
+            ? new Date(value * 1000)
+            : new Date(value);
+
+    if (Number.isNaN(date.getTime())) {
+        return "Date not recorded";
+    }
+
+    return date.toLocaleString(undefined, {
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+    });
+}
+
+
+function formatMemoryType(value) {
+    return String(value || "LIVING MOMENT")
+        .replace(/[_-]+/g, " ")
+        .replace(/\b\w/g, letter => letter.toUpperCase());
+}
+
 
 export default function BlinkitaTimeline() {
-
-    const [activeTab, setActiveTab] = useState("my");
+    const [activeTab, setActiveTab] = useState("mine");
     const [events, setEvents] = useState([]);
+
+    const worldState = getWorldState();
+    const activeWorld = worldState.livingWorld || null;
+    const birthMatrix =
+        worldState.creator?.identity?.birthMatrix || null;
+
+    const todayTzolkin =
+        calculateTzolkin(new Date());
+
+    const livingTimeToday = birthMatrix
+        ? calculateLivingTime(birthMatrix, todayTzolkin)
+        : null;
+
+    const worldName =
+        activeWorld?.identity?.name ||
+        "Living World";
 
     useEffect(() => {
         setEvents(WorldTimeline.getTimeline());
     }, []);
+
+    function refreshTimeline() {
+        setEvents(WorldTimeline.getTimeline());
+    }
 
     return (
         <main className="blinkita-timeline">
@@ -29,53 +81,66 @@ export default function BlinkitaTimeline() {
             <section className="timeline-header">
 
                 <div className="timeline-kicker">
-                    BLINKITA TIMELINE™
+                    BLINKITA LIVING TIME™
                 </div>
 
                 <h1>
-                    LIVING TIME
+                    THE LIVING TIMELINE
                 </h1>
 
                 <p>
-                    Your journey through time, creation and the Living World.
+                    A chronological memory of what has happened,
+                    what has changed and how {worldName} continues to evolve.
                 </p>
+
+                <button
+                    type="button"
+                    className="timeline-refresh"
+                    onClick={refreshTimeline}
+                >
+                    ↻ REFRESH TIMELINE
+                </button>
 
             </section>
 
 
-            <nav
-                className="timeline-tabs"
-                aria-label="Timeline views"
-            >
+            <div className="timeline-tabs">
 
-                {timelineTabs.map((tab) => (
+                <button
+                    type="button"
+                    className={
+                        activeTab === "mine"
+                            ? "timeline-tab active"
+                            : "timeline-tab"
+                    }
+                    onClick={() => setActiveTab("mine")}
+                >
+                    MY TIMELINE
+                </button>
 
-                    <button
-                        key={tab.id}
-                        type="button"
-                        className={
-                            activeTab === tab.id
-                                ? "timeline-tab active"
-                                : "timeline-tab"
-                        }
-                        onClick={() => setActiveTab(tab.id)}
-                    >
-                        {tab.label}
-                    </button>
+                <button
+                    type="button"
+                    className={
+                        activeTab === "public"
+                            ? "timeline-tab active"
+                            : "timeline-tab"
+                    }
+                    onClick={() => setActiveTab("public")}
+                >
+                    PUBLIC TIMELINE
+                </button>
 
-                ))}
-
-            </nav>
+            </div>
 
 
-            {activeTab === "my" && (
+            {activeTab === "mine" ? (
 
-                <section className="timeline-content">
+                <div className="timeline-content">
 
                     <section className="tzolkin-section">
 
                         <div className="section-kicker">
-                            MY LIVING TIME
+                            LIVING TIME · TZOLK’IN
                         </div>
 
                         <div className="tzolkin-grid">
@@ -83,17 +148,31 @@ export default function BlinkitaTimeline() {
                             <article className="tzolkin-card">
 
                                 <div className="tzolkin-label">
-                                    BIRTH TZOLK'IN
+                                    CREATOR BIRTH MATRIX
                                 </div>
 
-                                <h2>
-                                    YOUR BIRTH TIME
-                                </h2>
+                                {birthMatrix ? (
+                                    <>
+                                        <h2>
+                                            {birthMatrix.tone} {birthMatrix.sign}
+                                        </h2>
 
-                                <p>
-                                    Your personal Tzolk'in birth matrix
-                                    will live here.
-                                </p>
+                                        <p>
+                                            Kin {birthMatrix.kin || "—"}
+                                            {birthMatrix.date
+                                                ? ` · ${birthMatrix.date}`
+                                                : ""}
+                                        </p>
+                                    </>
+                                ) : (
+                                    <>
+                                        <h2>Birth matrix not saved</h2>
+                                        <p>
+                                            Add your birth matrix in Creator Space
+                                            to connect your personal time signature.
+                                        </p>
+                                    </>
+                                )}
 
                             </article>
 
@@ -101,16 +180,19 @@ export default function BlinkitaTimeline() {
                             <article className="tzolkin-card">
 
                                 <div className="tzolkin-label">
-                                    TODAY'S TZOLK'IN
+                                    TODAY’S TZOLK’IN
                                 </div>
 
                                 <h2>
-                                    TODAY'S TIME
+                                    {todayTzolkin.signature}
                                 </h2>
 
                                 <p>
-                                    The living Tzolk'in code of today
-                                    will appear here.
+                                    Kin {todayTzolkin.kin}
+                                    {" · "}
+                                    {todayTzolkin.sign.element}
+                                    {" · "}
+                                    {todayTzolkin.date}
                                 </p>
 
                             </article>
@@ -122,14 +204,29 @@ export default function BlinkitaTimeline() {
                                     BIRTH × TODAY
                                 </div>
 
-                                <h2>
-                                    YOUR LIVING TIME
-                                </h2>
+                                {livingTimeToday ? (
+                                    <>
+                                        <h2>
+                                            {livingTimeToday.tone}
+                                            {" "}
+                                            {livingTimeToday.sign.classic}
+                                        </h2>
 
-                                <p>
-                                    The relationship between your birth
-                                    matrix and today's living time.
-                                </p>
+                                        <p>
+                                            Living Time Kin {livingTimeToday.kin}
+                                            {" · "}
+                                            {livingTimeToday.sign.local}
+                                        </p>
+                                    </>
+                                ) : (
+                                    <>
+                                        <h2>Awaiting birth matrix</h2>
+                                        <p>
+                                            Your personal Living Time resonance
+                                            appears here when your birth data is saved.
+                                        </p>
+                                    </>
+                                )}
 
                             </article>
 
@@ -141,70 +238,66 @@ export default function BlinkitaTimeline() {
                     <section className="journey-section">
 
                         <div className="section-kicker">
-                            MY JOURNEY
+                            {worldName.toUpperCase()} · CHRONOLOGICAL RECORD
                         </div>
 
                         {events.length === 0 ? (
 
-                            <article className="timeline-empty">
+                            <div className="timeline-empty">
 
                                 <div className="timeline-empty-symbol">
-                                    ∞
+                                    ◌
                                 </div>
 
                                 <h2>
-                                    YOUR STORY IS BEGINNING
+                                    YOUR TIMELINE IS READY
                                 </h2>
 
                                 <p>
-                                    As you create, explore and move through
-                                    your Living World, meaningful moments
-                                    will appear here.
+                                    As you enter portals, create, discover,
+                                    make decisions and evolve your Living World,
+                                    real events will appear here. Nothing is
+                                    added just to fill the timeline.
                                 </p>
 
-                            </article>
+                            </div>
 
                         ) : (
 
                             <div className="timeline-feed">
 
-                                {events
-                                    .slice()
-                                    .reverse()
-                                    .map((event) => (
+                                {[...events].reverse().map(event => (
 
-                                        <article
-                                            key={event.id}
-                                            className="timeline-event"
-                                        >
+                                    <article
+                                        key={event.id}
+                                        className="timeline-event"
+                                    >
 
-                                            <div className="timeline-event-line" />
+                                        <div className="timeline-event-line" />
 
-                                            <div className="timeline-event-body">
+                                        <div className="timeline-event-body">
 
-                                                <div className="timeline-event-type">
-                                                    {event.type || "LIVING MOMENT"}
-                                                </div>
-
-                                                <h3>
-                                                    {event.title}
-                                                </h3>
-
-                                                <p>
-                                                    {event.description}
-                                                </p>
-
-                                                <time>
-                                                    {new Date(
-                                                        event.timestamp
-                                                    ).toLocaleString()}
-                                                </time>
-
+                                            <div className="timeline-event-type">
+                                                {formatMemoryType(event.type)}
                                             </div>
 
-                                        </article>
+                                            <h3>
+                                                {event.title}
+                                            </h3>
 
-                                    ))}
+                                            <p>
+                                                {event.description}
+                                            </p>
+
+                                            <time>
+                                                {formatDate(event.timestamp)}
+                                            </time>
+
+                                        </div>
+
+                                    </article>
+
+                                ))}
 
                             </div>
 
@@ -212,35 +305,30 @@ export default function BlinkitaTimeline() {
 
                     </section>
 
-                </section>
+                </div>
 
-            )}
-
-
-            {activeTab === "public" && (
+            ) : (
 
                 <section className="public-timeline">
 
-                    <div className="section-kicker">
-                        PUBLIC TIMELINE
-                    </div>
-
-                    <article className="public-empty">
+                    <div className="public-empty">
 
                         <div className="public-empty-symbol">
-                            ◌
+                            ◇
                         </div>
 
                         <h2>
-                            THE LIVING WORLD IS CONNECTING
+                            THE PUBLIC TIMELINE IS NOT CONNECTED YET
                         </h2>
 
                         <p>
-                            Public moments from friends and other
-                            World Builders will appear here.
+                            Shared timelines require Creator accounts,
+                            cloud storage and explicit sharing permissions.
+                            Your private Living World records remain in
+                            your own workspace.
                         </p>
 
-                    </article>
+                    </div>
 
                 </section>
 
@@ -250,12 +338,12 @@ export default function BlinkitaTimeline() {
             <section className="timeline-principle">
 
                 <div className="timeline-principle-label">
-                    THE BLINKITA TIMELINE PRINCIPLE
+                    THE LIVING TIME PRINCIPLE
                 </div>
 
                 <p>
-                    Time is not only what happened.
-                    Time is the living trail of what is becoming.
+                    Time is not only what passes. It is what a Living World
+                    remembers, integrates and becomes.
                 </p>
 
             </section>
@@ -263,4 +351,3 @@ export default function BlinkitaTimeline() {
         </main>
     );
 }
-
