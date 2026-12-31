@@ -1979,14 +1979,18 @@ export default function WorldBuilderHome() {
                     </div>
                 </details>
             </section>
-            {creatorJournalEntries.length > 0 && (
-                <section className="creator-reflection-history" aria-labelledby="creator-reflection-history-title">
-                    <div className="creator-reflection-history-heading">
-                        <span className="creator-eyebrow">YOUR PERSONAL JOURNEY</span>
-                        <h2 id="creator-reflection-history-title">Your living journal.</h2>
-                        <p>Your saved reflections, insights and personal discoveries, gathered in one place.</p>
-                    </div>
-
+            <section className="creator-reflection-history" aria-labelledby="creator-reflection-history-title">
+                <details className="creator-journal-journey-expand">
+                    <summary className="creator-personal-reflection-summary creator-journal-journey-summary">
+                        <span className="creator-reflection-history-heading">
+                            <span className="creator-eyebrow">YOUR PERSONAL JOURNEY</span>
+                            <strong>Your living journal.</strong>
+                            <small>Your saved reflections, insights and personal discoveries, gathered in one place.</small>
+                        </span>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="creator-journal-journey-content">
+                        <div className="creator-journal-saved-heading">YOUR SAVED REFLECTIONS</div>
                     <details className="creator-journal-archive">
                         <summary className="creator-journal-archive-summary">
                             <span>OPEN YOUR JOURNAL ARCHIVE</span>
@@ -2041,8 +2045,9 @@ export default function WorldBuilderHome() {
                     </div>
                         </div>
                     </details>
-                </section>
-            )}
+                    </div>
+                </details>
+            </section>
 
             {/* =================================================
                 BLINKITA LIVING TIME ORACLE
