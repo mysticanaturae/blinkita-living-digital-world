@@ -9,6 +9,7 @@ import {
 } from "../../core/memory/LivingMemoryViewModel";
 
 import "./BlinkitaLivingMemory.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 
 function formatMemoryDate(value) {
@@ -90,11 +91,16 @@ export default function BlinkitaLivingMemory() {
 
                 <h1>A WORLD THAT REMEMBERS</h1>
 
-                <p>
-                    Living Memory gathers what your world has experienced,
-                    what its Creator has recorded and how the world has changed.
-                    These are the records your system has actually saved.
-                </p>
+                <ExpandableSection
+                    className="living-memory-context-disclosure"
+                    eyebrow="YOUR MEMORY CONTEXT"
+                    title="What your world remembers"
+                    description="Living Memory gathers the records your system has actually saved."
+                >
+                    <p className="living-memory-intro-copy">
+                        It brings together what your world has experienced,
+                        what its Creator has recorded and how the world has changed.
+                    </p>
 
                 <div className="living-memory-context">
 
@@ -122,9 +128,16 @@ export default function BlinkitaLivingMemory() {
                     </button>
 
                 </div>
+                </ExpandableSection>
 
             </section>
 
+            <ExpandableSection
+                className="living-memory-layers-disclosure"
+                eyebrow="YOUR LIVING MEMORY"
+                title="Explore memory layers"
+                description="Choose a layer to see the records held within it."
+            >
             <section
                 className="living-memory-layers"
                 aria-label="Living Memory layers"
@@ -166,26 +179,19 @@ export default function BlinkitaLivingMemory() {
                 ))}
 
             </section>
+            </ExpandableSection>
 
             {activeLayer && (
+                <ExpandableSection
+                    className="living-memory-detail-disclosure"
+                    eyebrow="SELECTED MEMORY LAYER"
+                    title={activeLayer.title}
+                    description={`${activeLayer.items.length} ${activeLayer.items.length === 1 ? "saved record" : "saved records"} in this layer.`}
+                >
                 <section className="living-memory-detail">
 
-                    <div className="living-memory-detail-header">
-
-                        <div>
-                            <div className="living-memory-detail-kicker">
-                                SELECTED MEMORY LAYER
-                            </div>
-
-                            <h2>{activeLayer.title}</h2>
-
-                            <p>{activeLayer.description}</p>
-                        </div>
-
-                        <span className="living-memory-detail-count">
-                            {activeLayer.items.length}
-                        </span>
-
+                    <div className="living-memory-detail-count">
+                        {activeLayer.items.length}
                     </div>
 
                     {activeLayer.items.length > 0 ? (
@@ -248,8 +254,15 @@ export default function BlinkitaLivingMemory() {
                     )}
 
                 </section>
+                </ExpandableSection>
             )}
 
+            <ExpandableSection
+                className="living-memory-statement-disclosure"
+                eyebrow="THE LIVING MEMORY PRINCIPLE"
+                title="Memory helps a world shape what comes next."
+                description="A Living World becomes more intelligent when it can remember what has happened."
+            >
             <section className="living-memory-statement">
 
                 <div className="living-memory-statement-label">
@@ -262,6 +275,7 @@ export default function BlinkitaLivingMemory() {
                 </p>
 
             </section>
+            </ExpandableSection>
 
         </main>
     );
