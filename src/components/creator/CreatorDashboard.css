@@ -4628,3 +4628,99 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 18px 15px;
   }
 }
+
+
+/* Personal Journey entries — compact expandable archive rows */
+.world-builder-page .creator-journal-entry {
+  padding: 0;
+  border-bottom: 1px solid rgba(177,145,87,.18);
+}
+.world-builder-page .creator-journal-entry-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 17px 18px;
+  cursor: pointer;
+  list-style: none;
+}
+.world-builder-page .creator-journal-entry-summary::-webkit-details-marker {
+  display: none;
+}
+.world-builder-page .creator-journal-entry-summary::marker {
+  content: "";
+}
+.world-builder-page .creator-journal-entry-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+}
+.world-builder-page .creator-journal-entry .creator-reflection-history-meta {
+  justify-content: flex-start;
+  gap: 8px 18px;
+}
+.world-builder-page .creator-journal-entry-title {
+  color: #31584e;
+  font: 1.05rem/1.35 Georgia, serif;
+}
+.world-builder-page .creator-journal-entry-preview {
+  overflow: hidden;
+  color: #7a8b82;
+  font-size: .8rem;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.world-builder-page .creator-journal-entry-toggle {
+  display: grid;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid rgba(174,145,91,.35);
+  border-radius: 50%;
+  color: #9b845b;
+  font-size: 1.25rem;
+  font-weight: 300;
+  transition: transform .2s ease, background .2s ease;
+}
+.world-builder-page .creator-journal-entry[open] .creator-journal-entry-toggle {
+  background: rgba(174,145,91,.10);
+}
+.world-builder-page .creator-journal-entry[open] .creator-journal-entry-toggle {
+  font-size: 0;
+}
+.world-builder-page .creator-journal-entry[open] .creator-journal-entry-toggle::after {
+  content: "−";
+  font-size: 1.25rem;
+}
+.world-builder-page .creator-journal-entry-content {
+  padding: 0 66px 20px 18px;
+}
+.world-builder-page .creator-journal-entry-content p {
+  margin: 0;
+  color: #687e74;
+  font-size: .88rem;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.world-builder-page .creator-journal-entry-summary:focus-visible {
+  outline: 2px solid rgba(174,145,91,.7);
+  outline-offset: -3px;
+  border-radius: 10px;
+}
+@media (max-width: 760px) {
+  .world-builder-page .creator-journal-entry-summary {
+    gap: 10px;
+    padding: 15px 12px;
+  }
+  .world-builder-page .creator-journal-entry .creator-reflection-history-meta {
+    gap: 5px 10px;
+  }
+  .world-builder-page .creator-journal-entry-content {
+    padding: 0 50px 18px 12px;
+  }
+}
