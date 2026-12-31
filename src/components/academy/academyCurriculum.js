@@ -1,0 +1,106 @@
+export const academyCurriculum = [
+  {
+    id: "start-here",
+    number: "01",
+    level: "FOUNDATION PROGRAM",
+    title: "START HERE",
+    subtitle: "Discover the BLINKITA ecosystem and learn how to find your way through it.",
+    outcome: "Understand the purpose of each space and create a clear starting point for your journey.",
+    modules: [
+      {
+        title: "Welcome to BLINKITA",
+        lessons: [
+          "What is a Living Digital World?",
+          "The idea behind BLINKITA",
+          "Your personal space and your creative journey"
+        ]
+      },
+      {
+        title: "Explore the Ecosystem",
+        lessons: [
+          "How the 13 main spaces work together",
+          "Academy, Method and Studio: three different roles",
+          "Where your projects, knowledge and memories belong"
+        ]
+      },
+      {
+        title: "Begin with Intention",
+        lessons: [
+          "Choose a meaningful direction",
+          "Create your first learning intention",
+          "Turn curiosity into a practical next step"
+        ]
+      }
+    ]
+  },
+  {
+    id: "living-time",
+    number: "02",
+    level: "KNOWLEDGE PROGRAM",
+    title: "LIVING TIME FOUNDATIONS",
+    subtitle: "Explore time, cycles and the Tzolk'in as a framework for observation and reflection.",
+    outcome: "Build a grounded understanding of calendar structure, day signs and the difference between historical knowledge and modern interpretation.",
+    modules: [
+      {
+        title: "Understanding Calendar Time",
+        lessons: [
+          "What is a calendar and what does it measure?",
+          "Linear time, cycles and recurring patterns",
+          "The structure of the 260-day Tzolk'in"
+        ]
+      },
+      {
+        title: "Reading the Tzolk'in",
+        lessons: [
+          "The relationship between numbers and day signs",
+          "The 20 day signs and their traditional names",
+          "How to approach a day combination with care"
+        ]
+      },
+      {
+        title: "Knowledge, Context and Practice",
+        lessons: [
+          "Maya calendar traditions and cultural context",
+          "Historical sources, living traditions and modern systems",
+          "Using daily reflection without treating interpretation as certainty"
+        ]
+      }
+    ]
+  },
+  {
+    id: "idea-to-creation",
+    number: "03",
+    level: "PRACTICAL CREATION PROGRAM",
+    title: "FROM IDEA TO CREATION",
+    subtitle: "Learn how to shape an idea into a project you can develop, refine and share.",
+    outcome: "Leave with a clearly described project, an achievable first version and a practical path forward.",
+    modules: [
+      {
+        title: "Find the Core",
+        lessons: [
+          "Recognise the idea worth developing",
+          "Define the problem, audience and purpose",
+          "Write a clear creative brief"
+        ]
+      },
+      {
+        title: "Give the Idea Structure",
+        lessons: [
+          "Choose the right format: book, brand, media or digital product",
+          "Break a large project into manageable parts",
+          "Plan a realistic first version"
+        ]
+      },
+      {
+        title: "Create, Refine and Share",
+        lessons: [
+          "Build a first draft or prototype",
+          "Review, improve and prepare your work",
+          "Choose the next step: publish, present or grow"
+        ]
+      }
+    ]
+  }
+];
+
+export default academyCurriculum;
