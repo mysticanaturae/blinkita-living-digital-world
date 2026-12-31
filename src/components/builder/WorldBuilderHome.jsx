@@ -1452,32 +1452,6 @@ export default function WorldBuilderHome() {
                 "
             >
 
-                <div
-                    className="
-                        world-builder-section-heading
-                    "
-                >
-
-                    <span
-                        className="
-                            world-builder-card-eyebrow
-                        "
-                    >
-                        MY LIVING WORLDS
-                    </span>
-
-                    <h2>
-                        Your Living Worlds
-                    </h2>
-
-                    <p>
-                        Your Living Worlds — from first seed
-                        to living creation.
-                    </p>
-
-                </div>
-
-
                 <div className="world-builder-world-overview">
                     <div className="world-builder-world-overview-total">
                         <span>YOUR WORLDS</span>
