@@ -339,10 +339,95 @@ export const academyDomains = [
     ]
   },
   {
-    id: "circle",
+    id: "digital",
     number: "05",
+    name: "BLINKITA DIGITAL",
+    essence: "Digital intelligence, technology, AI and the ability to create responsibly in a connected world.",
+    programOutlines: [
+      {
+        id: "digital-literacy",
+        name: "DIGITAL INTELLIGENCE & TECHNOLOGY · KNOWLEDGE PROGRAM",
+        description: "A grounded learning path for understanding today's digital environment. It develops practical digital literacy, critical evaluation, privacy awareness and the ability to work confidently with digital tools without assuming prior technical knowledge.",
+        modules: [
+          { title: "Understanding the Digital World", lessons: ["How the internet and the web work at a high level", "Websites, platforms, applications and digital services", "Accounts, identity and the data trail", "Evaluating digital information and online sources"] },
+          { title: "Digital Skills & Confident Tool Use", lessons: ["Choosing tools for a clear purpose", "Files, formats, folders and cloud storage", "Working across devices and digital environments", "Accessibility, usability and inclusive digital habits"] },
+          { title: "Artificial Intelligence & Human Judgement", lessons: ["What modern AI systems can and cannot do", "Writing useful prompts and providing context", "Checking AI outputs, sources and possible errors", "Privacy, bias, copyright and responsible AI use"] },
+          { title: "Digital Safety, Privacy & Ownership", lessons: ["Passwords, multi-factor authentication and account security", "Personal data, permissions and privacy settings", "Recognising scams, manipulation and unsafe links", "Understanding ownership, licensing and digital rights"] }
+        ]
+      },
+      {
+        id: "digital-creation",
+        name: "DIGITAL CREATION & AUTOMATION · EXPERIENCE PROGRAM",
+        description: "A practical pathway for planning and making useful digital work. Learners move from a clear brief to a prototype, review and responsible handover. Specific platforms and integrations will be identified as available; lessons do not imply that every external service is already connected to BLINKITA.",
+        modules: [
+          { title: "Plan a Digital Project", lessons: ["Choose a problem or opportunity worth addressing", "Define the audience, purpose and essential outcome", "Map the user journey and core requirements", "Choose a suitable format and realistic first version"] },
+          { title: "Create Digital Content & Products", lessons: ["Organise content for a digital experience", "Create a simple website or landing-page plan", "Develop a digital product or resource prototype", "Review clarity, usability and accessibility"] },
+          { title: "AI-Assisted Workflows & Automation", lessons: ["Identify repeatable tasks and workflow opportunities", "Design a human-reviewed AI-assisted process", "Connect steps, inputs and outputs conceptually", "Test, document and monitor an automated workflow"] },
+          { title: "Test, Publish & Maintain", lessons: ["Prepare a practical quality and safety checklist", "Test across devices and common user situations", "Plan release, access and maintenance responsibilities", "Review feedback, updates and long-term ownership"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "Digital Intelligence & Technology", description: "Understand digital systems, online information, essential tools, privacy and responsible technology use.", status: "coming-soon" },
+      { title: "Artificial Intelligence & Human Judgement", description: "Learn how to work with AI while checking outputs, protecting data and retaining human responsibility.", status: "coming-soon" },
+      { title: "Digital Safety & Ownership", description: "Explore account security, privacy, copyright, licensing and digital rights.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Digital Project Planning", description: "Turn an idea into a clear digital brief, user journey and first-version plan.", status: "coming-soon" },
+      { title: "Website & Digital Product Creation", description: "Plan, prototype and review a website, resource or digital product.", status: "coming-soon" },
+      { title: "AI-Assisted Workflows", description: "Design practical human-reviewed workflows and automation concepts.", status: "coming-soon" },
+      { title: "Digital Publishing & Maintenance", description: "Prepare digital work for release, accessibility, feedback and ongoing care.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "business",
+    number: "06",
+    name: "BLINKITA BUSINESS",
+    essence: "Entrepreneurship, business models, brand positioning, responsible operations and sustainable growth.",
+    programOutlines: [
+      {
+        id: "business-foundations",
+        name: "BUSINESS INTELLIGENCE & ENTREPRENEURSHIP · KNOWLEDGE PROGRAM",
+        description: "A practical introduction to how a business creates, delivers and sustains value. Learners examine customers, offers, business models, financial foundations, ethical marketing and the responsibilities of running an enterprise.",
+        modules: [
+          { title: "The Foundations of a Business", lessons: ["The difference between an idea, an offer and a business", "Understanding customers, needs and real-world problems", "Value creation, delivery and exchange", "Choosing a business model that fits the offer"] },
+          { title: "Brand, Positioning & Trust", lessons: ["Purpose, mission and business positioning", "Understanding the audience and competitive context", "Brand identity, voice and consistent communication", "Trust, reputation and responsible claims"] },
+          { title: "Offers, Pricing & Financial Foundations", lessons: ["Designing a clear product or service offer", "Understanding costs, pricing and margins", "Cash flow, budgeting and financial records", "Testing assumptions before making major commitments"] },
+          { title: "Marketing, Sales & Relationships", lessons: ["Marketing as communication and value exchange", "Choosing channels and planning useful content", "Sales conversations, customer care and boundaries", "Measuring results and learning from feedback"] },
+          { title: "Operations, Systems & Responsible Growth", lessons: ["Mapping the work required to deliver an offer", "Processes, tools, suppliers and service standards", "Legal, tax and regulatory responsibilities by jurisdiction", "Growing at a pace that protects quality and capacity"] }
+        ]
+      },
+      {
+        id: "business-practice",
+        name: "BUSINESS BUILDING & OPERATIONS · EXPERIENCE PROGRAM",
+        description: "A guided practical path for developing a business concept into a documented, testable operating plan. It supports informed decisions and structured experimentation; it is educational and does not replace legal, tax, accounting or regulated professional advice.",
+        modules: [
+          { title: "Clarify Your Business Direction", lessons: ["Define the purpose and scope of your business", "Describe the audience and the problem you address", "Research the market and test key assumptions", "Write a concise business concept"] },
+          { title: "Build Your Brand & Offer", lessons: ["Create a positioning statement and brand promise", "Shape products, services and clear deliverables", "Set pricing assumptions and boundaries", "Prepare a simple offer and customer journey"] },
+          { title: "Plan Marketing & Sales", lessons: ["Choose a primary audience and communication channel", "Create a practical content and outreach plan", "Design an ethical sales conversation", "Define a small set of useful performance measures"] },
+          { title: "Design Operations & Financial Rhythm", lessons: ["Map delivery steps, roles and responsibilities", "Prepare a basic cost and cash-flow overview", "Create customer-care and quality procedures", "Identify compliance questions for qualified local advice"] },
+          { title: "Launch, Review & Improve", lessons: ["Prepare a small, controlled launch", "Gather customer feedback and review evidence", "Adjust the offer, process or message", "Create a realistic next-quarter business plan"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "Business Foundations & Strategy", description: "Understand business models, customers, value creation and strategic choices.", status: "coming-soon" },
+      { title: "Branding, Positioning & Communication", description: "Explore brand identity, market positioning, trust and clear messaging.", status: "coming-soon" },
+      { title: "Finance, Operations & Sustainable Growth", description: "Learn the foundations of pricing, cash flow, operations and responsible growth.", status: "coming-soon" },
+      { title: "Ethical Marketing & Sales", description: "Understand customer relationships, transparent communication and meaningful measurement.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Business Blueprint", description: "Develop a structured business concept, audience, offer and operating assumptions.", status: "coming-soon" },
+      { title: "Brand & Offer Development", description: "Build and review a brand position, product or service offer and customer journey.", status: "coming-soon" },
+      { title: "Marketing & Launch Planning", description: "Create a practical communication, sales and launch plan.", status: "coming-soon" },
+      { title: "Business Operations & Growth Review", description: "Map essential processes, review performance and plan responsible next steps.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "circle",
+    number: "07",
     name: "BLINKITA CIRCLE",
-    essence: "Integration of BODY, MIND, TIME and LIFE through connection, wisdom and shared experience.",
+    essence: "Connection, shared wisdom and respectful integration across all BLINKITA learning domains.",
     programOutlines: [
       {
         id: "circle-maya-cosmovision",
