@@ -371,3 +371,203 @@
     font-size: .78rem;
   }
 }
+
+
+/* Academy curriculum — guided programs and nested lesson outlines. */
+.blinkita-academy .academy-curriculum {
+  width: min(1180px, 100%);
+  margin: 42px auto 18px;
+}
+.blinkita-academy .academy-curriculum-heading {
+  max-width: 780px;
+  margin: 0 0 22px;
+}
+.blinkita-academy .academy-curriculum-eyebrow {
+  color: #a8752e;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.blinkita-academy .academy-curriculum-heading h2 {
+  margin: 9px 0 8px;
+  color: #19483f;
+  font: 400 clamp(1.65rem, 3.5vw, 2.5rem)/1.15 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-curriculum-heading p {
+  margin: 0;
+  color: #687f74;
+  font-size: .9rem;
+  line-height: 1.7;
+}
+.blinkita-academy .academy-programs {
+  display: grid;
+  gap: 12px;
+}
+.blinkita-academy .academy-program {
+  overflow: hidden;
+  border: 1px solid rgba(53,111,91,.16);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255,255,250,.97), rgba(234,243,234,.94));
+  box-shadow: 0 10px 28px rgba(37,82,66,.055);
+}
+.blinkita-academy .academy-program-summary {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 32px;
+  align-items: center;
+  gap: 16px;
+  padding: 21px 23px;
+  list-style: none;
+  cursor: pointer;
+}
+.blinkita-academy .academy-program-summary::-webkit-details-marker,
+.blinkita-academy .academy-module summary::-webkit-details-marker {
+  display: none;
+}
+.blinkita-academy .academy-program-summary::marker,
+.blinkita-academy .academy-module summary::marker {
+  content: "";
+}
+.blinkita-academy .academy-program-number {
+  color: #b47e2d;
+  font: 400 1.55rem/1 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-program-main {
+  display: grid;
+  gap: 5px;
+}
+.blinkita-academy .academy-program-level {
+  color: #a8752e;
+  font-size: .57rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.blinkita-academy .academy-program-title {
+  color: #19483f;
+  font: 400 1.3rem/1.2 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-program-subtitle {
+  color: #687f74;
+  font-size: .82rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-program-toggle,
+.blinkita-academy .academy-module-toggle {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(168,117,46,.24);
+  border-radius: 50%;
+  color: #a8752e;
+  font: 300 1.25rem/1 Arial, sans-serif;
+}
+.blinkita-academy .academy-program[open] .academy-program-toggle,
+.blinkita-academy .academy-module[open] .academy-module-toggle {
+  font-size: 0;
+  background: rgba(49,141,128,.08);
+  transform: rotate(180deg);
+}
+.blinkita-academy .academy-program[open] .academy-program-toggle::after,
+.blinkita-academy .academy-module[open] .academy-module-toggle::after {
+  content: "−";
+  font-size: 1.25rem;
+}
+.blinkita-academy .academy-program-content {
+  padding: 0 24px 23px 81px;
+}
+.blinkita-academy .academy-program-outcome {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 16px;
+  color: #587268;
+  font-size: .84rem;
+  line-height: 1.65;
+}
+.blinkita-academy .academy-program-outcome strong {
+  color: #a8752e;
+  font-size: .58rem;
+  letter-spacing: .13em;
+}
+.blinkita-academy .academy-program-modules {
+  display: grid;
+  gap: 8px;
+}
+.blinkita-academy .academy-module {
+  border: 1px solid rgba(53,111,91,.12);
+  border-radius: 12px;
+  background: rgba(255,255,255,.58);
+}
+.blinkita-academy .academy-module summary {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr) 26px;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 15px;
+  list-style: none;
+  cursor: pointer;
+}
+.blinkita-academy .academy-module summary > span:first-child {
+  color: #a8752e;
+  font-size: .55rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+.blinkita-academy .academy-module summary strong {
+  color: #19483f;
+  font-size: .8rem;
+  font-weight: 700;
+}
+.blinkita-academy .academy-module-toggle {
+  width: 25px;
+  height: 25px;
+  font-size: 1rem;
+}
+.blinkita-academy .academy-module[open] .academy-module-toggle::after {
+  font-size: 1rem;
+}
+.blinkita-academy .academy-module ol {
+  margin: 0;
+  padding: 0 20px 15px 45px;
+  color: #687f74;
+  font-size: .79rem;
+  line-height: 1.8;
+}
+.blinkita-academy .academy-program-summary:focus-visible,
+.blinkita-academy .academy-module summary:focus-visible {
+  outline: 3px solid rgba(189,139,56,.4);
+  outline-offset: -3px;
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-curriculum {
+    margin-top: 30px;
+  }
+  .blinkita-academy .academy-program-summary {
+    grid-template-columns: 29px minmax(0, 1fr) 28px;
+    gap: 10px;
+    padding: 16px 13px;
+  }
+  .blinkita-academy .academy-program-number {
+    font-size: 1.2rem;
+  }
+  .blinkita-academy .academy-program-title {
+    font-size: 1.08rem;
+  }
+  .blinkita-academy .academy-program-subtitle {
+    font-size: .76rem;
+  }
+  .blinkita-academy .academy-program-content {
+    padding: 0 13px 16px;
+  }
+  .blinkita-academy .academy-module summary {
+    grid-template-columns: 67px minmax(0, 1fr) 24px;
+    gap: 7px;
+    padding: 12px 10px;
+  }
+  .blinkita-academy .academy-module summary strong {
+    font-size: .74rem;
+  }
+  .blinkita-academy .academy-module ol {
+    padding-left: 36px;
+    font-size: .75rem;
+  }
+}
