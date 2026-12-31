@@ -21,17 +21,19 @@ import {
 
 from "../../core/state/WorldState";
 
+import { useNavigate } from "react-router-dom";
+
 
 
 
 
 export default function WorldDashboard(){
 
+    const navigate = useNavigate();
 
+    const world = getWorldState();
 
-    const world =
-
-        getWorldState();
+    const activeWorld = world.livingWorld;
 
 
 
@@ -49,19 +51,32 @@ export default function WorldDashboard(){
 
 
                 <h1>
-
-                    🌎 My Living World™
-
+                    🌎 {activeWorld?.identity?.name || "My Living World™"}
                 </h1>
 
-
-
                 <p>
-
-                    Every Living World™ remembers,
-                    evolves and responds.
-
+                    {activeWorld?.identity?.essence || "Every Living World remembers, evolves and responds."}
                 </p>
+
+                <button
+                    type="button"
+                    onClick={() => navigate("/living-worlds")}
+                    style={{
+                        marginTop: "12px",
+                        padding: "10px 16px",
+                        border: "1px solid rgba(255,255,255,.2)",
+                        borderRadius: "999px",
+                        background: "transparent",
+                        color: "inherit",
+                        cursor: "pointer"
+                    }}
+                >
+                    ALL LIVING WORLDS →
+                </button>
+
+
+
+
 
 
             </header>
