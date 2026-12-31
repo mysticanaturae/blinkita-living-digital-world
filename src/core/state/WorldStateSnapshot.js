@@ -62,7 +62,7 @@ export function createEmptyWorldState(world = {}) {
             ? [...record.completedPortals]
             : [],
         progress: Number(record.progress) || 0,
-        status: world.status || "seed",
+        status: record.status || "seed",
         evolution: {
             stage: world.evolution?.stage || "seed",
             history: Array.isArray(world.evolution?.history)
