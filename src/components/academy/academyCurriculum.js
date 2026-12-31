@@ -69,6 +69,7 @@ export const academyCurriculum = [
           "The Keepers of Time: the Maya Ajq'ij and my initiation as Saq I'x",
           "Historical sources, living traditions and modern systems",
           "Language, community and responsible cultural context",
+          "The Maya writing system: understanding hieroglyphs",
           "Using daily reflection without treating interpretation as certainty"
         ]
       }
