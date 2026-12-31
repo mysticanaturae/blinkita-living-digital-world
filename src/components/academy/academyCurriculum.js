@@ -328,6 +328,7 @@ export const academyDomains = [
       { title: "Nature, Gratitude & Spiritual Integration", description: "Bring reflection and personal meaning into ordinary embodied life and practical care.", status: "coming-soon" }
     ]
   },
+  {
     id: "time",
     number: "05",
     name: "BLINKITA TIME",
