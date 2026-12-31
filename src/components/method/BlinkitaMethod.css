@@ -654,3 +654,53 @@
     }
 
 }
+
+
+/* =========================================================
+   PREMIUM LIGHT METHOD CARDS — readable text on mineral panels
+   The shared Premium Worlds layer gives method cards light
+   surfaces, so their own legacy light text must become ink.
+   ========================================================= */
+
+.premium-world-content .blinkita-method .method-domain-number {
+    color: #8b672f !important;
+    opacity: 1;
+}
+
+.premium-world-content .blinkita-method .method-domain-title {
+    color: #173e39 !important;
+}
+
+.premium-world-content .blinkita-method .method-domain-description {
+    color: #48645d !important;
+}
+
+.premium-world-content .blinkita-method .method-domain-arrow {
+    color: #397d70 !important;
+    opacity: .82;
+}
+
+.premium-world-content .blinkita-method .method-introduction-label,
+.premium-world-content .blinkita-method .method-principle-label,
+.premium-world-content .blinkita-method .method-kicker {
+    color: #8b672f !important;
+}
+
+.premium-world-content .blinkita-method .method-introduction p,
+.premium-world-content .blinkita-method .method-principle p {
+    color: #48645d !important;
+}
+
+.premium-world-content .blinkita-method .method-domain-card:hover .method-domain-title {
+    color: #123c35 !important;
+}
+
+@media (max-width: 650px) {
+    .premium-world-content .blinkita-method .method-domain-title {
+        color: #173e39 !important;
+    }
+
+    .premium-world-content .blinkita-method .method-domain-description {
+        color: #48645d !important;
+    }
+}
