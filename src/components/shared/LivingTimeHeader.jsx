@@ -151,194 +151,71 @@ export default function LivingTimeHeader() {
 
 
     return (
-
-        <section
-            className="
-                world-builder-day-energy
-            "
-        >
-
-            {/* =================================================
-                TODAY'S LIVING TIME
-            ================================================= */}
-
-            <div
-                className="
-                    world-builder-time-panel
-                "
-            >
-
-                <div
-                    className="
-                        world-builder-day-symbol
-                        calculated-tzolkin-symbol
-                    "
-                >
-
-                    <TzolkinSignVisual
-                        sign={
-                            todayTzolkin.sign
-                        }
-                    />
-
-                </div>
-
-
-                <div>
-
-                    <span>
-                        TODAY'S LIVING TIME
+        <section className="world-builder-day-energy living-time-compact-window">
+            <details className="living-time-detail">
+                <summary className="living-time-summary">
+                    <span className="living-time-summary-symbol">
+                        <TzolkinSignVisual sign={todayTzolkin.sign} />
                     </span>
-
-
-                    <small
-                        className="
-                            world-builder-gregorian-date
-                        "
-                    >
-
-                        {today.toLocaleDateString(
-                            "en-US",
-                            {
-                                day: "2-digit",
-                                month: "long",
-                                year: "numeric"
-                            }
-                        )}
-
+                    <span className="living-time-summary-copy">
+                        <span className="living-time-summary-label">TODAY'S LIVING TIME</span>
+                        <strong>{todayTzolkin.tone} {todayTzolkin.sign?.classic || ""}</strong>
+                    </span>
+                    <span className="living-time-summary-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div className="living-time-detail-content">
+                    <small className="world-builder-gregorian-date">
+                        {today.toLocaleDateString("en-US", {
+                            day: "2-digit",
+                            month: "long",
+                            year: "numeric"
+                        })}
                     </small>
-
-
-                    <strong>
-
-                        {todayTzolkin.tone}{" "}
-
-                        {
-                            todayTzolkin.sign?.classic ||
-                            ""
-                        }
-
-                    </strong>
-
-
-                    <small>
-
-                        Kin{" "}
-
-                        {todayTzolkin.kin}
-
-                        {" · "}
-
-                        {
-                            todayTzolkin.sign?.element ||
-                            ""
-                        }
-
-                    </small>
-
+                    <small>Kin {todayTzolkin.kin} · {todayTzolkin.sign?.element || ""}</small>
                 </div>
+            </details>
 
-            </div>
+            <div className="living-time-window-divider" aria-hidden="true" />
 
-
-            <div
-                className="
-                    world-builder-time-divider
-                "
-            />
-
-
-            {/* =================================================
-                MY LIVING TIME TODAY
-            ================================================= */}
-
-            <div
-                className="
-                    world-builder-time-panel
-                "
-            >
-
-                <div
-                    className="
-                        world-builder-day-symbol
-                        calculated-tzolkin-symbol
-                    "
-                >
-
-                    {livingTimeToday ? (
-
-                        <TzolkinSignVisual
-                            sign={
-                                livingTimeToday.sign
-                            }
-                        />
-
-                    ) : (
-
-                        <span className="tzolkin-sign-visual">
-
-                            <span className="tzolkin-sign-fallback">
-                                ☼
+            <details className="living-time-detail">
+                <summary className="living-time-summary">
+                    <span className="living-time-summary-symbol">
+                        {livingTimeToday ? (
+                            <TzolkinSignVisual sign={livingTimeToday.sign} />
+                        ) : (
+                            <span className="tzolkin-sign-visual">
+                                <span className="tzolkin-sign-fallback">☼</span>
                             </span>
-
-                        </span>
-
-                    )}
-
-                </div>
-
-
-                <div>
-
-                    <span>
-                        MY LIVING TIME TODAY
+                        )}
                     </span>
-
-
-                    <strong>
-
-                        {
-                            livingTimeToday ? (
+                    <span className="living-time-summary-copy">
+                        <span className="living-time-summary-label">MY LIVING TIME TODAY</span>
+                        <strong>
+                            {livingTimeToday ? (
                                 `${livingTimeToday.tone} ${livingTimeToday.sign.classic}`
                             ) : (
-                                <button
-                                    type="button"
-                                    onClick={() => navigate("/world/creator")}
-                                    className="living-time-calculate-link"
-                                >
-                                    Calculate Your Birth Matrix →
-                                </button>
-                            )
-                        }
-
-                    </strong>
-
-
-                    {livingTimeToday && (
-
-                        <small>
-
-                            Kin{" "}
-
-                            {livingTimeToday.kin}
-
-                            {" · "}
-
-                            {livingTimeToday.sign.element}
-
-                        </small>
-
+                                <span className="living-time-summary-cta">Birth Matrix not calculated</span>
+                            )}
+                        </strong>
+                    </span>
+                    <span className="living-time-summary-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div className="living-time-detail-content">
+                    {livingTimeToday ? (
+                        <small>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</small>
+                    ) : (
+                        <button
+                            type="button"
+                            onClick={() => navigate("/world/creator")}
+                            className="living-time-calculate-link"
+                        >
+                            Calculate Your Birth Matrix →
+                        </button>
                     )}
-
                 </div>
-
-            </div>
-
-
+            </details>
         </section>
-
     );
-
 }
 
 
