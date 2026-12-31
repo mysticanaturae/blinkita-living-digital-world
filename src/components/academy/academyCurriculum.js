@@ -66,6 +66,7 @@ export const academyCurriculum = [
         title: "Knowledge, Context and Practice",
         lessons: [
           "Maya calendar traditions: history, diversity and living knowledge",
+          "The Keepers of Time: the Maya Ajq'ij and my initiation as Saq I'x",
           "Historical sources, living traditions and modern systems",
           "Language, community and responsible cultural context",
           "Using daily reflection without treating interpretation as certainty"
