@@ -286,3 +286,221 @@
     outline: 2px solid currentColor;
     outline-offset: 4px;
 }
+
+
+/* BLINKITA TIMELINE — light premium expandable Living Time */
+.blinkita-timeline {
+  padding: 42px 24px 76px;
+  color: #19483f;
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(244,194,89,.15), transparent 30%),
+    radial-gradient(ellipse at 92% 18%, rgba(60,169,157,.12), transparent 32%),
+    linear-gradient(180deg, #f7f3e6 0%, #edf3e9 55%, #e9f1eb 100%);
+}
+
+.timeline-header {
+  margin-bottom: 22px;
+}
+
+.timeline-kicker {
+  color: #a8752e;
+  font-size: .66rem;
+  font-weight: 800;
+  opacity: 1;
+}
+
+.timeline-header h1 {
+  color: #17483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: -.04em;
+}
+
+.timeline-intro-disclosure,
+.timeline-tzolkin-disclosure,
+.timeline-journey-disclosure,
+.timeline-public-disclosure,
+.timeline-principle-disclosure {
+  width: min(1100px, 100%);
+  margin: 0 auto 15px;
+}
+
+.timeline-tabs {
+  width: min(1100px, 100%);
+  margin: 0 auto 18px;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.timeline-tab {
+  border-color: rgba(53,111,91,.16);
+  background: rgba(255,255,250,.78);
+  color: #527065;
+  font-size: .66rem;
+  font-weight: 800;
+}
+
+.timeline-tab.active {
+  border-color: rgba(48,139,117,.32);
+  background: #fffef8;
+  color: #19483f;
+}
+
+.timeline-content,
+.public-timeline {
+  width: 100%;
+  margin: 0;
+}
+
+.tzolkin-section,
+.journey-section,
+.public-timeline {
+  margin: 0;
+}
+
+.tzolkin-grid {
+  gap: 12px;
+}
+
+.tzolkin-card {
+  min-height: 160px;
+  padding: 23px;
+  border-color: rgba(53,111,91,.14);
+  border-radius: 17px;
+  background: linear-gradient(145deg, rgba(255,255,250,.96), rgba(234,243,234,.9));
+}
+
+.tzolkin-card.combined {
+  background: linear-gradient(145deg, rgba(255,255,250,.98), rgba(224,241,233,.9));
+}
+
+.tzolkin-label,
+.section-kicker {
+  color: #a8752e;
+  font-size: .62rem;
+  font-weight: 800;
+  opacity: 1;
+}
+
+.tzolkin-card h2 {
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.tzolkin-card p {
+  color: #687f74;
+  font-size: .82rem;
+}
+
+.timeline-empty,
+.public-empty {
+  padding: 38px 22px;
+  border-color: rgba(53,111,91,.13);
+  border-radius: 17px;
+  background: rgba(237,245,237,.68);
+  color: #19483f;
+}
+
+.timeline-empty-symbol,
+.public-empty-symbol {
+  color: #b47e2d;
+  opacity: 1;
+}
+
+.timeline-empty h2,
+.public-empty h2 {
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  letter-spacing: .02em;
+}
+
+.timeline-empty p,
+.public-empty p {
+  color: #687f74;
+}
+
+.timeline-event {
+  grid-template-columns: 16px 1fr;
+  gap: 14px;
+  padding-bottom: 18px;
+}
+
+.timeline-event-line {
+  background: rgba(53,111,91,.2);
+}
+
+.timeline-event-body {
+  padding: 20px;
+  border-color: rgba(53,111,91,.13);
+  border-radius: 16px;
+  background: rgba(255,255,250,.9);
+}
+
+.timeline-event-type {
+  color: #a8752e;
+  font-size: .62rem;
+  opacity: 1;
+}
+
+.timeline-event h3 {
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+}
+
+.timeline-event p {
+  color: #687f74;
+  font-size: .86rem;
+}
+
+.timeline-event time {
+  color: #819187;
+  opacity: 1;
+}
+
+.timeline-refresh {
+  border-color: rgba(53,111,91,.18);
+  background: rgba(255,255,250,.8);
+  color: #315f53;
+}
+
+.timeline-refresh:hover {
+  border-color: rgba(48,139,117,.32);
+  background: #fffef8;
+}
+
+.timeline-principle {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: left;
+}
+
+.timeline-principle-label {
+  display: none;
+}
+
+.timeline-principle p {
+  color: #587268;
+  font-size: .9rem;
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .blinkita-timeline { padding: 30px 12px 58px; }
+  .timeline-tabs { flex-direction: row; }
+  .timeline-tab { flex: 1; padding: 12px 10px; }
+  .timeline-event-body { padding: 16px; }
+}
+
+@media (max-width: 420px) {
+  .timeline-tabs { flex-direction: column; }
+  .timeline-tab { width: 100%; }
+}
