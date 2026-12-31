@@ -74,7 +74,8 @@ const academyLessonLinks = {
   "Maya cosmovision: the Ceiba tree, the three worlds and the living universe": "academy-article-cosmovision",
   "Yok'hah Maya and consciousness: the body and embodied awareness": "academy-article-yokhah",
   "Using daily reflection with care: calendar knowledge, meaning and personal experience": "academy-article-daily-reflection",
-  "Recognise the idea worth developing": "academy-article-recognise-idea"
+  "Recognise the idea worth developing": "academy-article-recognise-idea",
+  "Define the problem, audience and purpose": "academy-article-define-problem-audience-purpose"
 };
 
 export default function BlinkitaAcademy() {
@@ -2865,6 +2866,159 @@ export default function BlinkitaAcademy() {
               <p><a href="https://designthinking.ideo.com/process" target="_blank" rel="noreferrer">Design Thinking · IDEO</a></p>
               <p><a href="https://designthinking.ideo.com/resources/brainstorming" target="_blank" rel="noreferrer">Brainstorming · IDEO</a></p>
               <p><a href="https://www.ideou.com/blogs/inspiration/design-thinking-process" target="_blank" rel="noreferrer">The 7 Steps of the Design Thinking Process · IDEO U</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-define-problem-audience-purpose" aria-labelledby="academy-define-problem-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 01 · LESSON 02</span>
+          <h2 id="academy-define-problem-title">Define the Problem, Audience and Purpose</h2>
+          <p>Turn an interesting idea into a focused challenge grounded in real people, a meaningful need and a clear reason to create.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">An idea can be exciting and still be unclear. You may know what you want to make, but not yet understand whose experience it should serve, what need it responds to or what difference it is meant to make. This lesson helps you define those foundations before you choose features, chapters, colours, platforms or a business model.</p>
+
+            <div className="academy-problem-equation" aria-label="A clear project foundation connects people, need and purpose">
+              <div><span>01</span><strong>PEOPLE</strong><p>Whose experience are we considering?</p></div>
+              <b aria-hidden="true">+</b>
+              <div><span>02</span><strong>NEED</strong><p>What challenge or desire matters to them?</p></div>
+              <b aria-hidden="true">+</b>
+              <div><span>03</span><strong>PURPOSE</strong><p>What useful change do we want to support?</p></div>
+            </div>
+
+            <h3>1. Look beneath the visible problem</h3>
+            <p>People often begin by naming a symptom or requesting a particular solution. “I need a website” may describe a format, not the underlying need. “People cannot find reliable information about my services” is closer to a problem. “Visitors need a clear way to understand the offer, decide whether it is right for them and make contact” is more specific and useful.</p>
+            <p>Try separating three layers:</p>
+            <div className="academy-problem-layers">
+              <div><span>WHAT YOU SEE</span><strong>The visible symptom</strong><p>People keep asking the same questions by message.</p></div>
+              <div><span>WHAT MAY BE CAUSING IT</span><strong>The underlying friction</strong><p>Important information is scattered or difficult to understand.</p></div>
+              <div><span>WHAT YOU NEED TO LEARN</span><strong>The real need</strong><p>Which information do people need, when do they need it and what is unclear?</p></div>
+            </div>
+            <p>Do not assume the first explanation is correct. It is a hypothesis to investigate. Observe what happens, review the information you already have and, where appropriate, ask the people affected to describe their experience in their own words.</p>
+
+            <h3>2. Define the people, not an imaginary market</h3>
+            <p>“Everyone” is not a useful first audience. It is too broad to help you make decisions. Start with the people most directly connected to the challenge. What are they trying to do? What context are they in? What might make the experience difficult, confusing, expensive, inaccessible or unsafe?</p>
+            <p>Think beyond the person who will click, read or buy. A project can also affect family members, staff, teachers, local communities, service providers, partners or people who maintain the system. You do not need to design for every group at once, but you should notice who may be affected and whose perspective is missing.</p>
+            <div className="academy-audience-map">
+              <div className="academy-audience-primary">
+                <span>PRIMARY AUDIENCE</span>
+                <strong>People directly experiencing the need</strong>
+                <p>Who is the main person this first version should help?</p>
+              </div>
+              <div className="academy-audience-secondary">
+                <span>CONNECTED PEOPLE</span>
+                <strong>People who influence or support the experience</strong>
+                <p>Who helps, teaches, cares, recommends, pays, maintains or makes decisions?</p>
+              </div>
+              <div className="academy-audience-wider">
+                <span>WIDER CONTEXT</span>
+                <strong>People and systems also affected</strong>
+                <p>Are there community, cultural, environmental, legal or accessibility considerations?</p>
+              </div>
+            </div>
+            <p>This wider view is particularly important when creating for children, people in vulnerable situations or communities whose knowledge and culture you are representing. Listen, seek permission where appropriate and avoid treating a community as a single uniform audience.</p>
+
+            <h3>3. Understand the need before choosing the solution</h3>
+            <p>Ask about the person's current experience rather than leading them toward your preferred answer. “Would you use my app?” invites a polite opinion. “Tell me how you currently organise this information. What is difficult? What have you tried?” can reveal behaviour, workarounds and unmet needs.</p>
+            <div className="academy-discovery-questions">
+              <div><span>EXPERIENCE</span><strong>What are you trying to do?</strong></div>
+              <div><span>FRICTION</span><strong>Where do you get stuck or lose time?</strong></div>
+              <div><span>WORKAROUNDS</span><strong>What do you do now when this happens?</strong></div>
+              <div><span>DESIRED CHANGE</span><strong>What would make the experience meaningfully better?</strong></div>
+            </div>
+            <p>Use open questions. Do not promise a solution during an exploratory conversation. Take notes, distinguish what someone actually said from your interpretation and look for patterns across more than one perspective. If you cannot speak with people yet, write down your assumptions clearly and plan how to test them later.</p>
+
+            <h3>4. Write a clear problem statement</h3>
+            <p>A useful problem statement is specific enough to guide action, but open enough to allow several possible solutions. One simple structure is:</p>
+            <div className="academy-problem-statement">
+              <span>PROBLEM STATEMENT FRAMEWORK</span>
+              <p><strong>[A specific group of people]</strong> needs a way to <strong>[achieve something important]</strong> because <strong>[an observed need, barrier or insight]</strong>.</p>
+            </div>
+            <p>Example:</p>
+            <div className="academy-problem-example">
+              <span>EXAMPLE · COMMUNITY LEARNING RESOURCE</span>
+              <p>Adults who are new to a local subject need a clear, welcoming way to understand the essential information because existing resources are scattered, use unfamiliar language and assume prior knowledge.</p>
+            </div>
+            <p>This statement does not decide whether the answer should be a book, course, website, video series or in-person programme. It gives the project a human need to respond to. The format can be chosen after you understand the challenge better.</p>
+
+            <h3>5. Clarify the purpose and the change you want to support</h3>
+            <p>Purpose explains why the project deserves to exist. It is more meaningful than a list of features or a sales target. A project can have several outcomes, but its central purpose should be understandable in plain language.</p>
+            <div className="academy-purpose-structure">
+              <div><span>INTENTION</span><strong>Why does this matter?</strong><p>The reason you care about the challenge.</p></div>
+              <div><span>USEFUL CHANGE</span><strong>What should become easier, clearer or possible?</strong><p>The difference the project aims to support.</p></div>
+              <div><span>BOUNDARY</span><strong>What is this project not trying to do?</strong><p>The limits that keep the promise honest and achievable.</p></div>
+            </div>
+            <p>Be careful with promises. A learning resource can help people understand a topic; it cannot guarantee mastery. A wellness service can offer a defined experience; it should not promise a medical outcome it cannot establish. A digital product can make a task easier; it cannot solve every related problem.</p>
+
+            <h3>6. Turn the problem into a creative question</h3>
+            <p>Once you understand the need, frame an open question beginning with “How might we…?” It should invite several possible approaches without being so broad that it becomes impossible to act on.</p>
+            <div className="academy-how-might-we">
+              <div><span>TOO BROAD</span><p>How might we make education better?</p></div>
+              <div><span>TOO CLOSE TO A SOLUTION</span><p>How might we build an app with five tabs?</p></div>
+              <div><span>MORE USEFUL</span><p>How might we help adults who are new to this subject find a clear first learning step and understand what to explore next?</p></div>
+            </div>
+            <p>The question can change as you learn. It is a working frame, not a permanent contract. IDEO describes design thinking as iterative: teams revisit questions and insights as they gather inspiration, test ideas and learn from real experiences.</p>
+
+            <h3>7. Check your project through three practical lenses</h3>
+            <div className="academy-project-lenses">
+              <div><span>DESIRABILITY</span><strong>Do people need or want this?</strong><p>Is the challenge meaningful to the people concerned?</p></div>
+              <div><span>FEASIBILITY</span><strong>Can we make it work?</strong><p>Do we have or can we develop the skills, resources and technology required?</p></div>
+              <div><span>VIABILITY</span><strong>Can it be sustained?</strong><p>Can the project continue in a realistic way, financially and operationally?</p></div>
+            </div>
+            <p>These lenses help reveal questions; they are not a guarantee of success. For some projects, add a fourth lens: responsibility. Consider safety, privacy, accessibility, cultural respect and possible unintended consequences.</p>
+
+            <h3>8. Build your project foundation</h3>
+            <div className="academy-project-foundation">
+              <span>YOUR PROBLEM · AUDIENCE · PURPOSE CANVAS</span>
+              <div><strong>THE PEOPLE</strong><p>Who is most directly affected? Who else should be considered?</p></div>
+              <div><strong>THE SITUATION</strong><p>What are they trying to do, and in what context?</p></div>
+              <div><strong>THE NEED OR BARRIER</strong><p>What have you observed? What remains an assumption?</p></div>
+              <div><strong>THE PROBLEM STATEMENT</strong><p>Write one clear sentence using the framework in this lesson.</p></div>
+              <div><strong>THE PURPOSE</strong><p>Why should this project exist, and what useful change should it support?</p></div>
+              <div><strong>THE HOW MIGHT WE QUESTION</strong><p>Write an open question that invites more than one solution.</p></div>
+              <div><strong>THE NEXT THING TO LEARN</strong><p>What conversation, observation or small test would reduce uncertainty?</p></div>
+            </div>
+
+            <section className="academy-problem-media" aria-labelledby="academy-problem-media-title">
+              <div className="academy-problem-media-heading">
+                <span>WATCH · HUMAN-CENTRED DESIGN</span>
+                <h3 id="academy-problem-media-title">Start with people and frame the right question</h3>
+                <p>Explore IDEO's explanation of design thinking and its practical approach to framing a challenge, gathering inspiration and learning through iteration.</p>
+              </div>
+              <div className="academy-problem-resource-links">
+                <a href="https://designthinking.ideo.com/methodology/design-thinking" target="_blank" rel="noreferrer">IDEO · Design Thinking — the seven phases and the three lenses of innovation ↗</a>
+                <a href="https://designthinking.ideo.com/process" target="_blank" rel="noreferrer">IDEO · The process — frame the question, gather inspiration and synthesise insights ↗</a>
+                <a href="https://www.ideou.com/blogs/inspiration/what-is-human-centered-design" target="_blank" rel="noreferrer">IDEO U · What Is Human-Centered Design? ↗</a>
+                <a href="https://dschool.stanford.edu/tools/design-thinking-bootleg" target="_blank" rel="noreferrer">Stanford d.school · Design Thinking Bootleg ↗</a>
+                <a href="https://swchi.org/wp-content/uploads/2020/10/THE-FIELD-GUIDE-TO-HCD-from-IDEO.org_.pdf" target="_blank" rel="noreferrer">IDEO.org · Field Guide to Human-Centered Design, including Define Your Audience ↗</a>
+              </div>
+              <p className="academy-problem-media-note">These are contemporary design resources. BLINKITA uses them as practical learning references and does not claim ownership of the methods.</p>
+            </section>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>How is a visible symptom different from an underlying need?</li>
+                <li>Why is “everyone” usually too broad to be a useful first audience?</li>
+                <li>What makes a problem statement open enough to allow several solutions?</li>
+                <li>How do desirability, feasibility and viability help you examine a project?</li>
+                <li>Why should you label assumptions instead of presenting them as facts?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · PROBLEM FRAMING &amp; HUMAN-CENTRED DESIGN</span>
+              <p><a href="https://designthinking.ideo.com/methodology/design-thinking" target="_blank" rel="noreferrer">Design Thinking at IDEO · framing questions and the three lenses of innovation</a></p>
+              <p><a href="https://www.ideou.com/blogs/inspiration/what-is-human-centered-design" target="_blank" rel="noreferrer">What Is Human-Centered Design? · IDEO U</a></p>
+              <p><a href="https://swchi.org/wp-content/uploads/2020/10/THE-FIELD-GUIDE-TO-HCD-from-IDEO.org_.pdf" target="_blank" rel="noreferrer">The Field Guide to Human-Centered Design · IDEO.org</a></p>
+              <p><a href="https://www.ama.org/marketing-news/the-5-phases-of-design-thinking-2/" target="_blank" rel="noreferrer">The 5 Phases of Design Thinking · American Marketing Association</a></p>
             </div>
           </article>
         </details>
