@@ -323,6 +323,15 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
 
   function changeStage(stage) {
     setActiveStage(stage);
+    const stageSection = {
+      idea: 0,
+      structure: 1,
+      create: 2,
+      refine: Math.min(2, config.sections.length - 1),
+      publish: config.sections.length - 1,
+      grow: config.sections.length - 1
+    }[stage] ?? 0;
+    setActiveSectionId(config.sections[stageSection].id);
     onUpdate({ stage });
   }
 
