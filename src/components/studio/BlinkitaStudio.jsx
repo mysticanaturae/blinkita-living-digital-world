@@ -167,41 +167,233 @@ function BookWorkspace({ project, onUpdate, onClose }) {
 }
 
 
+const CREATOR_WORKSPACE_CONFIG = {
+  app: {
+    eyebrow: "APP CREATOR™",
+    intro: "Turn your idea into a clear digital product plan. Shape the experience first; the technical build can follow when the connections are ready.",
+    sections: [
+      { id: "vision", label: "PRODUCT VISION", title: "Begin with the purpose.", description: "Define the problem, the people and the change your app should create.", fields: [
+        ["problem", "WHAT SHOULD YOUR APP SOLVE?", "Describe the need, challenge or opportunity. What is missing today?"],
+        ["audience", "WHO IS IT FOR?", "Describe the people who will use this app and what matters to them."],
+        ["promise", "WHAT WILL PEOPLE BE ABLE TO DO?", "Describe the main outcome or experience your app should make possible."]
+      ]},
+      { id: "experience", label: "USER EXPERIENCE", title: "Map the experience.", description: "Imagine how someone enters, moves through and benefits from your app.", fields: [
+        ["features", "KEY FEATURES", "List the essential things people should be able to do. Start with the most important."],
+        ["pages", "PAGES & SCREENS", "What pages, dashboards or spaces might the app need?"],
+        ["journey", "A TYPICAL USER JOURNEY", "Describe a simple journey from opening the app to achieving something meaningful."],
+        ["accounts", "ACCOUNTS, PROFILES & DATA", "What information should be saved? Do people need profiles, private spaces or shared access?"]
+      ]},
+      { id: "build", label: "BUILD PLAN", title: "Prepare the build.", description: "Capture the practical requirements without needing to know the technology yet.", fields: [
+        ["integrations", "TOOLS & CONNECTIONS", "Does the app need payments, email, calendars, maps, AI or other services?"],
+        ["design", "DESIGN DIRECTION", "Describe the atmosphere, colours, visual references and accessibility needs."],
+        ["launch", "WHAT DOES READY MEAN?", "What must work before the first version can be shared?"]
+      ]},
+      { id: "notes", label: "PROJECT NOTES", title: "Keep every useful thought.", description: "Questions, decisions, future ideas and things to remember.", fields: [
+        ["notes", "IDEAS, DECISIONS & NEXT STEPS", "Add anything you want to keep with this project."]
+      ]}
+    ]
+  },
+  brand: {
+    eyebrow: "BRAND CREATOR™",
+    intro: "Build a brand with a clear heart, a recognisable identity and an offer people can understand.",
+    sections: [
+      { id: "essence", label: "BRAND ESSENCE", title: "Find the heart of the brand.", description: "Start with the reason this brand needs to exist.", fields: [
+        ["purpose", "WHY DOES THIS BRAND EXIST?", "What do you want to change, contribute or make possible?"],
+        ["audience", "WHO SHOULD IT REACH?", "Describe the people you want to serve. What do they need and value?"],
+        ["difference", "WHAT MAKES IT DISTINCT?", "What perspective, experience or quality makes this brand recognisably its own?"],
+        ["promise", "THE BRAND PROMISE", "What can people consistently expect from this brand?"]
+      ]},
+      { id: "identity", label: "BRAND IDENTITY", title: "Give the brand its character.", description: "Define how the brand looks, sounds and feels.", fields: [
+        ["personality", "BRAND PERSONALITY", "Choose the qualities and character the brand should express."],
+        ["voice", "VOICE & LANGUAGE", "How should the brand speak? What words, tone or expressions belong to it?"],
+        ["values", "CORE VALUES", "What principles guide decisions and behaviour?"],
+        ["visuals", "VISUAL DIRECTION", "Colours, typography, symbols, imagery and references."]
+      ]},
+      { id: "offers", label: "OFFERS & POSITIONING", title: "Shape what the brand brings to the world.", description: "Connect the identity to clear products, services and value.", fields: [
+        ["offers", "PRODUCTS & SERVICES", "What will the brand offer? Describe each idea, even if it is still developing."],
+        ["positioning", "POSITIONING", "Where does it belong in the market and what makes it the right choice?"],
+        ["pricing", "PRICING & VALUE", "Initial pricing thoughts, packages or levels of value."],
+        ["message", "CORE MESSAGE", "What is the one idea people should remember?"]
+      ]},
+      { id: "launch", label: "BRAND LAUNCH", title: "Prepare the first expression.", description: "Gather the pieces needed to introduce the brand.", fields: [
+        ["launch", "FIRST LAUNCH IDEAS", "What should be ready for the first public introduction?"],
+        ["channels", "WHERE WILL PEOPLE FIND IT?", "Website, social channels, events, partnerships or other places."],
+        ["notes", "PROJECT NOTES", "Decisions, questions and next steps."]
+      ]}
+    ]
+  },
+  media: {
+    eyebrow: "MEDIA CREATOR™",
+    intro: "Develop a video, podcast, audio piece or campaign from the first concept to a shareable production plan.",
+    sections: [
+      { id: "concept", label: "THE CONCEPT", title: "Give the story a centre.", description: "Clarify what you are making and why someone should experience it.", fields: [
+        ["format", "WHAT ARE YOU CREATING?", "Video, podcast, audio, documentary, series, campaign or another format?"],
+        ["concept", "THE CENTRAL IDEA", "Describe the concept in a few sentences."],
+        ["audience", "WHO IS IT FOR?", "Who do you want to reach and what will matter to them?"],
+        ["message", "THE KEY MESSAGE", "What should the audience feel, understand or remember?"]
+      ]},
+      { id: "story", label: "SCRIPT & STORY", title: "Shape the flow.", description: "Build the narrative, sequence or spoken content.", fields: [
+        ["opening", "OPENING / HOOK", "How will you invite people into the experience?"],
+        ["structure", "STORY STRUCTURE", "List the main parts, scenes, segments or talking points in order."],
+        ["script", "SCRIPT / SPOKEN WORD", "Write the narration, dialogue, interview questions or voice-over."],
+        ["ending", "ENDING & NEXT STEP", "How should the piece conclude? Is there an invitation or call to action?"]
+      ]},
+      { id: "production", label: "PRODUCTION PLAN", title: "Prepare the production.", description: "Capture the practical elements needed to make it real.", fields: [
+        ["visuals", "VISUALS & SHOTS", "Describe locations, scenes, camera ideas, imagery or graphics."],
+        ["audio", "SOUND & MUSIC DIRECTION", "Voice, atmosphere, sound effects and music requirements."],
+        ["assets", "PEOPLE & ASSETS", "Who or what is needed? List footage, images, equipment and contributors."],
+        ["distribution", "PUBLISHING & DISTRIBUTION", "Where will this be published and how will people discover it?"],
+        ["notes", "PROJECT NOTES", "Production decisions, questions and next steps."]
+      ]}
+    ]
+  },
+  design: {
+    eyebrow: "DESIGN CREATOR™",
+    intro: "Turn a visual idea into a considered design brief, a clear creative direction and a set of deliverables.",
+    sections: [
+      { id: "brief", label: "DESIGN BRIEF", title: "Define what the design must do.", description: "A strong design begins with purpose, context and the people who will use it.", fields: [
+        ["purpose", "WHAT ARE WE DESIGNING?", "Poster, presentation, logo, illustration, social post, document or another visual piece?"],
+        ["goal", "WHAT SHOULD IT ACHIEVE?", "What should the design communicate or help someone do?"],
+        ["audience", "WHO WILL SEE OR USE IT?", "Describe the audience and where they will encounter the design."],
+        ["message", "THE MAIN MESSAGE", "What should be immediately understood?"]
+      ]},
+      { id: "direction", label: "VISUAL DIRECTION", title: "Set the visual language.", description: "Describe the atmosphere and visual choices that will make the work coherent.", fields: [
+        ["mood", "MOOD & ATMOSPHERE", "Elegant, playful, minimal, organic, bold, calm or another direction? Explain."],
+        ["palette", "COLOURS & MATERIALS", "Colour palette, textures, materials and finishes."],
+        ["references", "INSPIRATION & REFERENCES", "Describe references or attach them later when asset support is available."],
+        ["layout", "COMPOSITION & CONTENT", "What must be included? How should the information or elements be arranged?"]
+      ]},
+      { id: "delivery", label: "DELIVERABLES", title: "Prepare the final formats.", description: "Think about where the design will live and what files will be needed.", fields: [
+        ["formats", "SIZES & FORMATS", "Print, web, mobile, presentation, social formats or dimensions."],
+        ["variants", "VERSIONS & VARIATIONS", "Do you need alternate languages, sizes, colourways or layouts?"],
+        ["requirements", "TECHNICAL REQUIREMENTS", "Print specifications, accessibility, file types or platform constraints."],
+        ["notes", "PROJECT NOTES", "Decisions, feedback and next steps."]
+      ]}
+    ]
+  },
+  other: {
+    eyebrow: "CREATIVE WORKSPACE™",
+    intro: "A flexible space for an idea that does not fit a single category. Give it structure as it becomes clearer.",
+    sections: [
+      { id: "foundation", label: "THE FOUNDATION", title: "Start with what you know.", description: "Your idea does not need to be fully formed to begin.", fields: [
+        ["idea", "WHAT WOULD YOU LIKE TO CREATE?", "Describe the idea in your own words."],
+        ["purpose", "WHY DOES IT MATTER?", "What makes you want to bring this into the world?"],
+        ["audience", "WHO IS IT FOR?", "Who might use, experience or benefit from it?"],
+        ["outcome", "WHAT WOULD SUCCESS LOOK LIKE?", "What should exist or become possible when it is complete?"]
+      ]},
+      { id: "shape", label: "SHAPE THE IDEA", title: "Give the idea a form.", description: "Explore the parts, resources and steps that may be needed.", fields: [
+        ["elements", "IMPORTANT ELEMENTS", "What pieces, materials, content or experiences belong in it?"],
+        ["resources", "RESOURCES & SUPPORT", "What knowledge, people, tools or materials might help?"],
+        ["milestones", "POSSIBLE MILESTONES", "What are the first few meaningful steps?"]
+      ]},
+      { id: "notes", label: "PROJECT NOTES", title: "Keep your thinking together.", description: "Collect questions, decisions and discoveries as the idea evolves.", fields: [
+        ["notes", "IDEAS, DECISIONS & NEXT STEPS", "Add anything you want to remember."]
+      ]}
+    ]
+  }
+};
+
 function ProjectWorkspace({ project, onUpdate, onClose }) {
-  const workspace = project.workspace || { purpose: "", audience: "", outcome: "", requirements: "", notes: "" };
-  const isApp = project.type === "app";
-  const type = STUDIO_CREATION_TYPES.find(item => item.id === project.type);
+  const config = CREATOR_WORKSPACE_CONFIG[project.type] || CREATOR_WORKSPACE_CONFIG.other;
+  const workspace = project.workspace || {};
+  const [activeSectionId, setActiveSectionId] = useState(config.sections[0].id);
   const [activeStage, setActiveStage] = useState(project.stage || "idea");
-  useEffect(() => { setActiveStage(project.stage || "idea"); }, [project.id, project.stage]);
-  function updateWorkspace(patch) { onUpdate({ workspace: { ...workspace, ...patch } }); }
-  function changeStage(stage) { setActiveStage(stage); onUpdate({ stage }); }
+  const activeSection = config.sections.find(section => section.id === activeSectionId) || config.sections[0];
+
+  useEffect(() => {
+    setActiveSectionId(config.sections[0].id);
+    setActiveStage(project.stage || "idea");
+  }, [project.id, project.type]);
+
+  function updateField(fieldId, value) {
+    onUpdate({ workspace: { ...workspace, [fieldId]: value } });
+  }
+
+  function changeStage(stage) {
+    setActiveStage(stage);
+    onUpdate({ stage });
+  }
+
+  function exportWorkspace() {
+    const lines = [project.title, config.eyebrow, "", project.brief || "", ""];
+    config.sections.forEach(section => {
+      lines.push(section.label, section.title, "");
+      section.fields.forEach(([id, label]) => {
+        lines.push(label, workspace[id] || "", "");
+      });
+    });
+    const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = (project.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "my-creation") + "-project.txt";
+    link.click();
+    URL.revokeObjectURL(url);
+  }
+
   return (
-    <section className="studio-project-workspace" aria-labelledby="studio-project-workspace-title">
-      <div className="studio-project-workspace-topbar"><div>
-        <span className="studio-section-eyebrow">{type?.label || "CREATION"} · YOUR WORKSPACE</span>
-        <h2 id="studio-project-workspace-title">{project.title}</h2>
-        <p>{isApp ? "Shape your app from the first idea. Define what it should do, who it serves and what needs to be built." : "A dedicated space for your ideas, decisions and working material. Develop the project step by step."}</p>
-      </div><button type="button" className="studio-secondary-button" onClick={onClose}>← BACK TO MY CREATIONS</button></div>
-      <div className="studio-workspace-stage-panel"><span className="studio-section-eyebrow">YOUR CREATION PATH</span>
-        <div className="studio-workspace-stage-list">{STUDIO_STAGES.map((stage, index) => <button type="button" key={stage.id} className={"studio-workspace-stage " + (activeStage === stage.id ? "is-active" : "")} onClick={() => changeStage(stage.id)}><span>0{index + 1}</span><strong>{stage.label}</strong></button>)}</div>
-        <p className="studio-workspace-stage-hint">Choose a stage to focus your work. Your project and notes are saved in this browser.</p>
+    <section className="studio-project-workspace studio-specialist-workspace" aria-labelledby="studio-project-workspace-title">
+      <div className="studio-project-workspace-topbar">
+        <div>
+          <span className="studio-section-eyebrow">{config.eyebrow} · YOUR CREATIVE SPACE</span>
+          <h2 id="studio-project-workspace-title">{project.title}</h2>
+          <p>{config.intro}</p>
+        </div>
+        <button type="button" className="studio-secondary-button" onClick={onClose}>← BACK TO MY CREATIONS</button>
       </div>
-      <div className="studio-workspace-grid"><div className="studio-workspace-main">
-        <div className="studio-workspace-section"><span className="studio-section-eyebrow">{isApp ? "APP FOUNDATION" : "PROJECT FOUNDATION"}</span><h3>{isApp ? "What are we building?" : "Give your idea direction."}</h3>
-          <label className="studio-field"><span>{isApp ? "WHAT PROBLEM SHOULD YOUR APP SOLVE?" : "WHAT IS THE PURPOSE OF THIS CREATION?"}</span><textarea rows={4} value={workspace.purpose} onChange={event => updateWorkspace({ purpose: event.target.value })} placeholder={isApp ? "Describe the need, challenge or opportunity your app will address..." : "Describe what you want to create and why it matters..."} /></label>
-          <label className="studio-field"><span>{isApp ? "WHO WILL USE THIS APP?" : "WHO IS THIS FOR?"}</span><textarea rows={3} value={workspace.audience} onChange={event => updateWorkspace({ audience: event.target.value })} placeholder="Describe the people this creation is intended to serve..." /></label>
-          <label className="studio-field"><span>{isApp ? "WHAT SHOULD THE APP MAKE POSSIBLE?" : "WHAT SHOULD THE FINAL RESULT ACHIEVE?"}</span><textarea rows={3} value={workspace.outcome} onChange={event => updateWorkspace({ outcome: event.target.value })} placeholder="What should someone be able to experience, understand or do?" /></label>
+
+      <div className="studio-workspace-stage-panel">
+        <span className="studio-section-eyebrow">YOUR CREATION PATH</span>
+        <div className="studio-workspace-stage-list">
+          {STUDIO_STAGES.map((stage, index) => (
+            <button type="button" key={stage.id} className={"studio-workspace-stage " + (activeStage === stage.id ? "is-active" : "")} onClick={() => changeStage(stage.id)}>
+              <span>0{index + 1}</span><strong>{stage.label}</strong>
+            </button>
+          ))}
         </div>
-        <div className="studio-workspace-section"><span className="studio-section-eyebrow">{isApp ? "FEATURES & EXPERIENCE" : "SCOPE & REQUIREMENTS"}</span><h3>{isApp ? "What should be inside the app?" : "What will this creation need?"}</h3>
-          <label className="studio-field"><span>{isApp ? "KEY FEATURES, PAGES OR SCREENS" : "IMPORTANT ELEMENTS, MATERIALS OR REQUIREMENTS"}</span><textarea rows={7} value={workspace.requirements} onChange={event => updateWorkspace({ requirements: event.target.value })} placeholder={isApp ? "List the features, pages, user journeys or tools you imagine. Start with a rough list..." : "Capture the elements, resources or decisions this project may need..."} /></label>
+        <p className="studio-workspace-stage-hint">Move through each stage at your own pace. Your work saves automatically in this browser.</p>
+      </div>
+
+      <div className="studio-specialist-layout">
+        <aside className="studio-specialist-sidebar">
+          <span className="studio-section-eyebrow">YOUR WORKSPACE</span>
+          <div className="studio-specialist-nav">
+            {config.sections.map((section, index) => (
+              <button type="button" key={section.id} className={"studio-specialist-nav-item " + (activeSection.id === section.id ? "is-active" : "")} onClick={() => setActiveSectionId(section.id)}>
+                <span>{String(index + 1).padStart(2, "0")}</span><strong>{section.label}</strong><span className="studio-specialist-nav-arrow">→</span>
+              </button>
+            ))}
+          </div>
+          <button type="button" className="studio-export-button studio-specialist-export" onClick={exportWorkspace}>↓ EXPORT PROJECT (.TXT)</button>
+          <div className="studio-workspace-save"><span className="studio-save-dot" /> SAVED AUTOMATICALLY</div>
+        </aside>
+
+        <div className="studio-specialist-editor">
+          <div className="studio-workspace-section studio-specialist-section">
+            <span className="studio-section-eyebrow">{activeSection.label}</span>
+            <h3>{activeSection.title}</h3>
+            <p className="studio-specialist-description">{activeSection.description}</p>
+            <div className="studio-specialist-fields">
+              {activeSection.fields.map(([id, label, placeholder]) => (
+                <label className="studio-field" key={id}>
+                  <span>{label}</span>
+                  <textarea rows={id === "script" || id === "notes" || id === "structure" ? 9 : 4} value={workspace[id] || ""} onChange={event => updateField(id, event.target.value)} placeholder={placeholder} />
+                </label>
+              ))}
+            </div>
+          </div>
+          <div className="studio-specialist-footer">
+            <span>SECTION {config.sections.findIndex(section => section.id === activeSection.id) + 1} OF {config.sections.length}</span>
+            <div>
+              <button type="button" className="studio-secondary-button" disabled={config.sections.findIndex(section => section.id === activeSection.id) === 0} onClick={() => setActiveSectionId(config.sections[Math.max(0, config.sections.findIndex(section => section.id === activeSection.id) - 1)].id)}>← PREVIOUS</button>
+              <button type="button" className="studio-primary-button" disabled={config.sections.findIndex(section => section.id === activeSection.id) === config.sections.length - 1} onClick={() => setActiveSectionId(config.sections[Math.min(config.sections.length - 1, config.sections.findIndex(section => section.id === activeSection.id) + 1)].id)}>NEXT SECTION →</button>
+            </div>
+          </div>
         </div>
-      </div><aside className="studio-workspace-side"><div className="studio-workspace-section"><span className="studio-section-eyebrow">YOUR PROJECT NOTES</span><h3>Keep your thinking here.</h3>
-        <label className="studio-field"><span>IDEAS, DECISIONS & NEXT STEPS</span><textarea rows={14} value={workspace.notes} onChange={event => updateWorkspace({ notes: event.target.value })} placeholder="Add ideas, questions, decisions or anything you want to remember..." /></label>
-      </div><div className="studio-workspace-save"><span className="studio-save-dot" /> SAVED AUTOMATICALLY IN THIS BROWSER</div></aside></div>
+      </div>
     </section>
   );
 }
-
 export default function BlinkitaStudio() {
   const [projects, setProjects] = useState([]);
   const [form, setForm] = useState(EMPTY_FORM);
