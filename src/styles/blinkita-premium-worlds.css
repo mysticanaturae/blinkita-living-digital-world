@@ -1,0 +1,189 @@
+/* BLINKITA premium light world system
+   Shared visual language for the 13 portals.
+   Warm mineral surfaces, deep botanical ink, aqua and restrained gold. */
+
+:root {
+  color-scheme: light;
+  --blinkita-ink: #173e39;
+  --blinkita-ink-soft: #48645d;
+  --blinkita-muted: #71827a;
+  --blinkita-paper: #f7f5e9;
+  --blinkita-surface: rgba(255, 255, 250, .86);
+  --blinkita-line: rgba(43, 91, 77, .15);
+  --blinkita-green: #23786a;
+  --blinkita-aqua: #4a9e9a;
+  --blinkita-gold: #c69743;
+  --blinkita-shadow: 0 18px 52px rgba(33, 70, 59, .09);
+}
+
+.premium-world-shell {
+  color: var(--blinkita-ink) !important;
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(223, 187, 105, .19), transparent 30%),
+    radial-gradient(ellipse at 94% 20%, rgba(91, 177, 164, .15), transparent 31%),
+    linear-gradient(145deg, #f8f5e8 0%, #edf4e9 48%, #e8f3ef 100%) !important;
+}
+
+.premium-world-content {
+  color: var(--blinkita-ink);
+}
+
+.premium-world-content main[class*="blinkita-"],
+.premium-world-content main[class^="blinkita-"],
+.blinkita-os {
+  color: var(--blinkita-ink) !important;
+  background: transparent !important;
+}
+
+.premium-world-content main[class*="blinkita-"] h1,
+.premium-world-content main[class*="blinkita-"] h2,
+.premium-world-content main[class*="blinkita-"] h3,
+.premium-world-content main[class*="blinkita-"] h4,
+.blinkita-os h1, .blinkita-os h2, .blinkita-os h3 {
+  color: var(--blinkita-ink) !important;
+  text-shadow: none !important;
+}
+
+.premium-world-content main[class*="blinkita-"] p,
+.premium-world-content main[class*="blinkita-"] li,
+.premium-world-content main[class*="blinkita-"] label,
+.blinkita-os p, .blinkita-os li {
+  color: var(--blinkita-ink-soft) !important;
+}
+
+.premium-world-content [class*="kicker"],
+.premium-world-content [class*="eyebrow"],
+.premium-world-content [class*="section-label"],
+.premium-world-content [class*="principle-label"],
+.blinkita-os .os-section-label,
+.blinkita-os .os-kicker {
+  color: #a87932 !important;
+}
+
+.premium-world-content [class*="header"],
+.premium-world-content [class*="hero"],
+.blinkita-os .os-hero {
+  border: 1px solid rgba(255,255,255,.8) !important;
+  border-radius: 30px !important;
+  background:
+    radial-gradient(ellipse at 85% 15%, rgba(99, 183, 170, .17), transparent 36%),
+    linear-gradient(135deg, rgba(255,255,250,.91), rgba(239,247,237,.78)) !important;
+  box-shadow: var(--blinkita-shadow), inset 0 1px 0 rgba(255,255,255,.95) !important;
+  color: var(--blinkita-ink) !important;
+}
+
+.premium-world-content [class*="card"],
+.premium-world-content [class*="path-card"],
+.premium-world-content [class*="action-card"],
+.blinkita-os .os-flow,
+.blinkita-os .os-principles article {
+  border: 1px solid var(--blinkita-line) !important;
+  border-radius: 22px !important;
+  background: var(--blinkita-surface) !important;
+  box-shadow: var(--blinkita-shadow), inset 0 1px 0 rgba(255,255,255,.95) !important;
+  color: var(--blinkita-ink) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.premium-world-content [class*="card"]:hover,
+.premium-world-content [class*="path-card"]:hover,
+.premium-world-content [class*="action-card"]:hover {
+  border-color: rgba(35,120,106,.34) !important;
+  box-shadow: 0 24px 58px rgba(33,70,59,.14) !important;
+}
+
+.premium-world-content [class*="icon"] {
+  color: var(--blinkita-green) !important;
+}
+
+.premium-world-content button:not([class*="tab"]):not([class*="filter"]) {
+  transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+}
+
+.premium-world-content button:focus-visible,
+.premium-world-content a:focus-visible {
+  outline: 3px solid rgba(198,151,67,.72);
+  outline-offset: 4px;
+}
+
+.blinkita-os {
+  --os-bg: #f7f5e9;
+  --os-bg-deep: #edf4e9;
+  --os-bg-soft: #eef5ef;
+  --os-panel: rgba(255,255,250,.86);
+  --os-panel-strong: rgba(255,255,250,.92);
+  --os-line: rgba(43,91,77,.15);
+  --os-line-strong: rgba(43,91,77,.28);
+  --os-indigo: #4a9e9a;
+  --os-indigo-soft: #36877c;
+  --os-indigo-bright: #a87932;
+  --os-text: #173e39;
+  --os-text-soft: #48645d;
+  --os-text-muted: #71827a;
+}
+
+.blinkita-os .os-flow,
+.blinkita-os .os-dimension-card,
+.blinkita-os .os-layer-card,
+.blinkita-os .os-system-card,
+.blinkita-os .os-portal-card,
+.blinkita-os .os-principles article {
+  border-color: var(--blinkita-line) !important;
+  background: var(--blinkita-surface) !important;
+  box-shadow: var(--blinkita-shadow) !important;
+  color: var(--blinkita-ink) !important;
+}
+
+.blinkita-os .os-dimension-card h2,
+.blinkita-os .os-layer-card h2,
+.blinkita-os .os-system-card h2,
+.blinkita-os .os-portal-card,
+.blinkita-os .os-sovereignty h2,
+.blinkita-os .os-flow span,
+.blinkita-os .os-philosophy-flow {
+  color: var(--blinkita-ink) !important;
+}
+
+.blinkita-os .os-dimension-card h3,
+.blinkita-os .os-layer-card h3,
+.blinkita-os .os-card-number,
+.blinkita-os .os-portal-card span,
+.blinkita-os .os-sovereignty-mark {
+  color: var(--blinkita-green) !important;
+}
+
+.blinkita-os .os-dimension-card p,
+.blinkita-os .os-layer-card p,
+.blinkita-os .os-system-card p,
+.blinkita-os .os-principles p,
+.blinkita-os .os-philosophy p,
+.blinkita-os .os-sovereignty p,
+.blinkita-os .os-flow-statement {
+  color: var(--blinkita-ink-soft) !important;
+}
+
+.premium-world-content input,
+.premium-world-content textarea,
+.premium-world-content select {
+  color: var(--blinkita-ink) !important;
+  border-color: rgba(43,91,77,.22) !important;
+  background: rgba(255,255,252,.92) !important;
+}
+
+@media (max-width: 700px) {
+  .premium-world-content [class*="header"],
+  .premium-world-content [class*="hero"] {
+    border-radius: 22px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-world-content *,
+  .premium-world-content *::before,
+  .premium-world-content *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
