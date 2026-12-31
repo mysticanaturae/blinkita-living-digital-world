@@ -140,6 +140,11 @@ export default function BlinkitaAcademy() {
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <figure className="academy-lesson-visual">
+              <img src="/portal/images/Blinkita_OS_Intro.png" alt="The BLINKITA digital world visual identity" loading="lazy" />
+              <figcaption>A visual introduction to the idea of a connected digital world: different spaces, one evolving environment.</figcaption>
+            </figure>
+
             <p className="academy-article-lead">A digital world can be more than a collection of pages, tools and files. It can become a structured place where your ideas, knowledge, projects and creative work have room to develop over time.</p>
 
             <h3>From scattered tools to a connected space</h3>
@@ -185,6 +190,12 @@ export default function BlinkitaAcademy() {
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <figure className="academy-lesson-visual academy-lesson-visual-pair">
+              <img src="/Slike-Maya/stevilo1.png" alt="Maya number one symbol" loading="lazy" />
+              <img src="/Slike-Maya/maya-imix-rdeca.png" alt="Maya day sign Imix" loading="lazy" />
+              <figcaption>A Tzolk'in date brings together a number and a named day. The examples here use existing Maya calendar artwork from the BLINKITA image collection.</figcaption>
+            </figure>
+
             <p className="academy-article-lead">The Tzolk'in is a 260-day calendrical cycle formed by the continuous interaction of two sequences: thirteen numbers and twenty named days. Each date combines one position from each sequence. Together, they create 260 unique combinations before the same combination returns.</p>
 
             <h3>Two sequences moving together</h3>
@@ -247,6 +258,14 @@ export default function BlinkitaAcademy() {
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <figure className="academy-lesson-visual academy-lesson-visual-gallery">
+              <img src="/Slike-Maya/maya-imix-rdeca.png" alt="Imix day sign" loading="lazy" />
+              <img src="/Slike-Maya/maya-ik-bela.png" alt="Ik' day sign" loading="lazy" />
+              <img src="/Slike-Maya/maya-akbal-modra.png" alt="Ak'b'al day sign" loading="lazy" />
+              <img src="/Slike-Maya/maya-kan-rumena.png" alt="K'an day sign" loading="lazy" />
+              <figcaption>Four examples from the twenty-day sequence. These images are learning aids, not substitutes for the glyphic and linguistic traditions of Maya communities.</figcaption>
+            </figure>
+
             <p className="academy-article-lead">The twenty day signs form one of the two interlocking sequences of the 260-day calendar. Each day name has a place in a continuous cycle. The names are not simply twenty personality labels: they belong to calendrical traditions with their own languages, histories, ceremonies and ways of understanding time.</p>
 
             <h3>One calendar cycle, different language traditions</h3>
@@ -329,6 +348,13 @@ export default function BlinkitaAcademy() {
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <figure className="academy-lesson-visual academy-lesson-visual-gallery academy-lesson-number-gallery">
+              <img src="/Slike-Maya/stevilo1.png" alt="Maya number one" loading="lazy" />
+              <img src="/Slike-Maya/stevilo7.png" alt="Maya number seven" loading="lazy" />
+              <img src="/Slike-Maya/stevilo13.png" alt="Maya number thirteen" loading="lazy" />
+              <figcaption>Selected number symbols from the 1–13 count. The number sequence advances one step each day and returns to one after thirteen.</figcaption>
+            </figure>
+
             <p className="academy-article-lead">In the 260-day Tzolk'in, the numbers from 1 to 13 form a repeating count. Each day advances the count by one. After 13, the count returns to 1 while the sequence of twenty day names continues to its next position. The number and the day name together identify the date.</p>
 
             <h3>Thirteen as a counting sequence</h3>
@@ -401,6 +427,12 @@ export default function BlinkitaAcademy() {
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <figure className="academy-lesson-visual academy-lesson-visual-pair">
+              <img src="/Slike-Maya/stevilo7.png" alt="Maya number seven" loading="lazy" />
+              <img src="/Slike-Maya/maya-manik-modra.png" alt="Manik' day sign" loading="lazy" />
+              <figcaption>Example: 7 Manik' combines the seventh position in the number count with the seventh name in the day-sign sequence.</figcaption>
+            </figure>
+
             <p className="academy-article-lead">A Tzolk'in date is written as a number together with a named day. Neither part is complete on its own. The number belongs to the repeating count from 1 to 13; the day name belongs to the repeating sequence of twenty. Read together, they identify one of the 260 combinations in the cycle.</p>
 
             <h3>Read both parts together</h3>
