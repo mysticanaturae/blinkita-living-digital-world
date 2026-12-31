@@ -754,3 +754,230 @@
   .studio-form-actions { flex-direction: column-reverse; }
   .studio-form-actions button { width: 100%; }
 }
+
+
+/* BOOK CREATOR — manuscript workspace */
+.studio-book-workspace {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding: 25px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255,255,250,.97), rgba(234,243,234,.92));
+  box-shadow: 0 9px 26px rgba(37,82,66,.05);
+}
+
+.studio-book-topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(53,111,91,.13);
+}
+
+.studio-book-topbar h2 {
+  margin: 8px 0 0;
+  color: #19483f;
+  font: 400 clamp(1.7rem, 3vw, 2.35rem)/1.1 Georgia, "Times New Roman", serif;
+}
+
+.studio-book-topbar p {
+  max-width: 650px;
+  margin: 9px 0 0;
+  color: #71847a;
+  font-size: .82rem;
+  line-height: 1.65;
+}
+
+.studio-book-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 22px;
+  padding-top: 22px;
+}
+
+.studio-book-sidebar {
+  align-self: start;
+  padding: 17px;
+  border: 1px solid rgba(53,111,91,.12);
+  border-radius: 15px;
+  background: rgba(255,255,252,.62);
+}
+
+.studio-chapter-list {
+  display: grid;
+  gap: 6px;
+  margin: 13px 0;
+}
+
+.studio-chapter-nav {
+  display: grid;
+  grid-template-columns: 25px minmax(0, 1fr);
+  gap: 4px 7px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  text-align: left;
+  color: #45685b;
+  background: transparent;
+  cursor: pointer;
+}
+
+.studio-chapter-nav.is-active {
+  border-color: rgba(53,132,112,.2);
+  background: rgba(221,239,228,.72);
+}
+
+.studio-chapter-nav > span {
+  grid-row: span 2;
+  color: #ae8950;
+  font-size: .65rem;
+  font-weight: 800;
+}
+
+.studio-chapter-nav strong {
+  overflow-wrap: anywhere;
+  font-size: .74rem;
+}
+
+.studio-chapter-nav small {
+  color: #87968c;
+  font-size: .54rem;
+  letter-spacing: .07em;
+}
+
+.studio-add-chapter,
+.studio-export-button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 11px 9px;
+  border: 1px solid rgba(53,111,91,.17);
+  border-radius: 999px;
+  color: #397b69;
+  background: transparent;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+  cursor: pointer;
+}
+
+.studio-export-button {
+  color: #947543;
+  background: rgba(245,239,221,.45);
+}
+
+.studio-book-main {
+  min-width: 0;
+}
+
+.studio-book-planning {
+  margin-bottom: 20px;
+  padding: 15px 17px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 13px;
+  background: rgba(255,255,252,.6);
+}
+
+.studio-book-planning summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #315e50;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  cursor: pointer;
+  list-style: none;
+}
+
+.studio-book-planning summary::-webkit-details-marker { display: none; }
+
+.studio-book-planning summary::after {
+  content: "+";
+  color: #a8752e;
+  font-size: 1rem;
+}
+
+.studio-book-planning[open] summary::after { content: "−"; }
+
+.studio-book-planning summary span {
+  color: #89968d;
+  font-size: .63rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.studio-book-foundation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding-top: 17px;
+}
+
+.studio-chapter-editor {
+  display: grid;
+  gap: 17px;
+  padding: 20px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 14px;
+  background: rgba(255,255,252,.72);
+}
+
+.studio-chapter-editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid rgba(53,111,91,.1);
+}
+
+.studio-chapter-editor-heading h3 {
+  margin: 6px 0 0;
+  color: #244e43;
+  font: 400 1.55rem Georgia, "Times New Roman", serif;
+}
+
+.studio-manuscript-field textarea {
+  min-height: 360px;
+  line-height: 1.85;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .96rem;
+}
+
+.studio-editor-save-state {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #7c9084;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .09em;
+}
+
+.studio-save-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5b9c7e;
+  box-shadow: 0 0 0 3px rgba(91,156,126,.12);
+}
+
+@media (max-width: 760px) {
+  .studio-book-workspace { padding: 17px; }
+  .studio-book-topbar { flex-direction: column; }
+  .studio-book-layout { grid-template-columns: 1fr; }
+  .studio-book-sidebar { order: 0; }
+  .studio-book-main { order: 1; }
+  .studio-chapter-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .studio-book-foundation-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .studio-chapter-list { grid-template-columns: 1fr; }
+  .studio-book-planning summary { flex-wrap: wrap; }
+  .studio-chapter-editor { padding: 15px; }
+  .studio-manuscript-field textarea { min-height: 280px; }
+}
