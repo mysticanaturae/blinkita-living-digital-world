@@ -202,20 +202,6 @@ export default function BlinkitaMethod() {
                 </p>
             </ExpandableSection>
 
-            {/* LEGACY PRINCIPLE SECTION REMOVED: now presented above */}
-            <section className="method-principle" hidden>
-
-                <div className="method-principle-label">
-                    THE BLINKITA METHOD PRINCIPLE
-                </div>
-
-                <p>
-                    A method does not exist to control creation.
-                    It exists to help creation become conscious.
-                </p>
-
-            </section>
-
         </main>
     );
 }
