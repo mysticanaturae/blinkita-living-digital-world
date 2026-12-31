@@ -1500,7 +1500,7 @@ export default function WorldBuilderHome() {
                         >
 
                             <label>
-                                CREATOR ARCHETYPE · SYSTEM DETERMINED
+                                YOUR CREATOR ARCHETYPE
                             </label>
 
                             <div
