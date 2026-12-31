@@ -2505,3 +2505,61 @@
     }
 
 }
+
+/* =========================================================
+   LIVING WORLD NAMING
+========================================================= */
+
+.world-builder-name-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 28px 0;
+  text-align: left;
+}
+
+.world-builder-name-field label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  opacity: 0.7;
+}
+
+.world-builder-name-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.045);
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.world-builder-name-input:focus {
+  border-color: rgba(255, 255, 255, 0.48);
+  background: rgba(255, 255, 255, 0.075);
+}
+
+.world-builder-name-input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.world-builder-name-field small {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  opacity: 0.58;
+}
+
+.world-builder-creation-error {
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 130, 115, 0.35);
+  border-radius: 10px;
+  color: #ffb6a8;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
