@@ -276,3 +276,48 @@
 .living-intelligence-input-area textarea::placeholder {
   text-align: center;
 }
+
+
+/* =========================================================
+   HONEST AI CONNECTION STATE
+========================================================= */
+
+.living-intelligence-status.is-connected {
+  color: #9bd6b0;
+}
+
+.living-intelligence-status.is-disconnected {
+  color: rgba(255,255,255,0.58);
+}
+
+.living-intelligence-status.is-disconnected .living-intelligence-status-dot {
+  background: #8a969e;
+  box-shadow: 0 0 0 4px rgba(138,150,158,0.12);
+}
+
+.living-intelligence-notice {
+  margin-top: 12px;
+  color: rgba(255,255,255,0.58);
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+.living-intelligence-error {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border: 1px solid rgba(255,130,115,0.32);
+  border-radius: 10px;
+  color: #ffb6a8;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.living-intelligence-ask:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.living-intelligence-input-area textarea:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
