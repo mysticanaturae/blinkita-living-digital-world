@@ -28,13 +28,7 @@ import {
     getSignImage
 } from "../../core/tzolkin/TzolkinImages";
 
-import {
-    getWorldBuilderDeck
-} from "../../core/living-cards/WorldBuilderLivingCards";
 
-import {
-    LIVING_CARD_REGISTRY
-} from "../../core/living-cards/LivingCardRegistry";
 import "./CreatorDashboard.css";
 
 /*
@@ -118,6 +112,20 @@ function calculateTzolkin(year, month, day) {
         sign: TZOLKIN_SIGNS[result.sign.index],
         kin: result.kin
     };
+}
+
+function getReadableTzolkinSign(sign) {
+    const akbal = "Ak" + String.fromCharCode(39) + "b" + String.fromCharCode(39) + "al";
+    return sign?.classic || "";
+}
+
+function getTzolkinKeywords(sign) {
+    const keywords = {
+        2: ["Inner world", "Renewal", "Emergence"],
+        14: ["Vision", "Perspective", "Possibility"],
+        17: ["Clarity", "Discernment", "Truth"]
+    };
+    return keywords[sign?.index] || [sign?.meaning || "Awareness", sign?.element || "Presence", "Expression"];
 }
 
 /*
@@ -309,16 +317,18 @@ LIVING CARD ORACLE
 ====================================================
 */
 
-const livingCards = LIVING_CARD_REGISTRY;
-
-/*
-====================================================
-FIVE WORLD BUILDER LIVING CARDS
-====================================================
-*/
-
-const worldBuilderLivingCards =
-    getWorldBuilderDeck();
+const livingCards = [
+    { id: "rhythm", title: "RHYTHM", image: "/oracle/free/blinkita-rhythm.png", symbol: "◌" },
+    { id: "listening", title: "LISTENING", image: "/oracle/free/blinkita-listening.png", symbol: "⌁" },
+    { id: "rest", title: "REST", image: "/oracle/free/blinkita-rest.png", symbol: "☾" },
+    { id: "boundaries", title: "BOUNDARIES", image: "/oracle/free/blinkita-boundaries.png", symbol: "◇" },
+    { id: "feeling", title: "FEELING", image: "/oracle/free/blinkita-feeling.png", symbol: "♡" },
+    { id: "inner-clock", title: "INNER CLOCK", image: "/oracle/free/blinkita-inner-clock.png", symbol: "◷" },
+    { id: "presence", title: "PRESENCE", image: "/oracle/free/blinkita-presence.png", symbol: "✧" },
+    { id: "embodiment", title: "EMBODIMENT", image: "/oracle/free/blinkita-embodiment.png", symbol: "◎" },
+    { id: "body-memory", title: "BODY MEMORY", image: "/oracle/free/blinkita-body-memory.png", symbol: "❋" },
+    { id: "transformation", title: "TRANSFORMATION", image: "/oracle/free/blinkita-transformation.png", symbol: "⟲" }
+];
 
 /*
 ====================================================
@@ -336,7 +346,37 @@ const creatorQuestions = [
     "What would you create if you trusted yourself more?",
     "What is changing inside your way of creating?",
     "What do you want your Living World to remember about today?",
-    "What possibility keeps returning to you?"
+    "What possibility keeps returning to you?",
+    "Which belief is shaping the way you see today's situation?",
+    "What are you holding onto simply because it is familiar?",
+    "Where would a little more clarity change your next step?",
+    "What truth have you been quietly recognising?",
+    "What deserves your attention, even if it is uncomfortable?",
+    "What thought would you like to meet with more curiosity?",
+    "What is your body asking you to notice?",
+    "Where could you soften your pace today?",
+    "What would genuine rest look like right now?",
+    "What sensation or feeling have you been overlooking?",
+    "What kind of movement would feel nourishing today?",
+    "What helps you feel at home in your body?",
+    "What deserves your energy in this season of life?",
+    "What can wait without losing its importance?",
+    "What would make today feel meaningfully lived?",
+    "Which small action would bring you closer to what matters?",
+    "What rhythm is supporting you, and what rhythm is draining you?",
+    "Where are you giving time to something that no longer fits?",
+    "What are you ready to bring into form?",
+    "What idea keeps asking for a little more space?",
+    "What would you like to experience more fully?",
+    "What connection in your life deserves more presence?",
+    "What possibility feels worth exploring without rushing?",
+    "What are you proud of that you rarely acknowledge?",
+    "What pattern are you beginning to recognise?",
+    "What surprised you about yourself recently?",
+    "What are you learning to trust in your own way?",
+    "What would change if you allowed yourself to begin imperfectly?",
+    "What do you want to carry forward from this moment?",
+    "What would you like your future self to thank you for?"
 ];
 
 /*
@@ -453,6 +493,10 @@ export default function WorldBuilderHome() {
 
     const [dailyAnswer, setDailyAnswer] =
         useState("");
+
+    const [journalSearch, setJournalSearch] = useState("");
+
+    const [journalType, setJournalType] = useState("ALL");
 
 
     /*
@@ -591,14 +635,66 @@ export default function WorldBuilderHome() {
     ====================================================
     */
 
+    const dailyQuestionDay = Math.floor(
+        Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()) / 86400000
+    );
+
     const dailyQuestion =
         creatorQuestions[
-            (
-                todayTzolkin.signIndex +
-                todayTzolkin.tone
-            ) %
-            creatorQuestions.length
+            dailyQuestionDay % creatorQuestions.length
         ];
+
+    const creatorQuestionHistory = Array.isArray(identity.creatorQuestionHistory)
+        ? identity.creatorQuestionHistory
+        : [];
+
+    const savedJournalEvents = Array.isArray(worldState.memory?.events)
+        ? worldState.memory.events.filter(event => event?.type === "CREATOR_JOURNAL_ENTRY")
+        : [];
+
+    const legacyJournalEntries = creatorQuestionHistory
+        .filter(entry => !savedJournalEvents.some(saved =>
+            saved.date === entry.date || saved.createdAt === entry.date
+        ))
+        .map((entry, index) => ({
+            id: `legacy-reflection-${entry.date || index}`,
+            source: "DAILY_REFLECTION",
+            title: entry.question || "Daily reflection",
+            content: entry.answer || "",
+            date: entry.date,
+            kin: entry.kin,
+            sign: entry.sign
+        }));
+
+    const creatorJournalEntries = [
+        ...savedJournalEvents,
+        ...legacyJournalEntries
+    ]
+        .sort((a, b) => new Date(b.date || b.createdAt || 0) - new Date(a.date || a.createdAt || 0));
+
+    const journalTypes = [...new Set(
+        creatorJournalEntries.map(entry => entry.source || "REFLECTION")
+    )].sort();
+
+    const normalizedJournalSearch = journalSearch.trim().toLowerCase();
+
+    const visibleCreatorJournalEntries = creatorJournalEntries.filter(entry => {
+        const source = entry.source || "REFLECTION";
+        const date = entry.date || entry.createdAt || "";
+        const searchableText = [
+            entry.title,
+            entry.question,
+            entry.content,
+            entry.answer,
+            source.replaceAll("_", " "),
+            entry.kin != null ? `Kin ${entry.kin}` : "",
+            entry.sign,
+            date
+        ].filter(Boolean).join(" ").toLowerCase();
+
+        return (journalType === "ALL" || source === journalType)
+            && (!normalizedJournalSearch || searchableText.includes(normalizedJournalSearch));
+    });
 
 
     /*
@@ -614,6 +710,47 @@ export default function WorldBuilderHome() {
                 selectedAvatar
         ) ||
         creatorSymbols[0];
+
+
+    /*
+    ====================================================
+    CREATOR JOURNAL
+    Every saved reflection is preserved as its own entry.
+    ====================================================
+    */
+
+    function appendCreatorJournalEntry({ source, title, content, metadata = {} }) {
+        const cleanContent = String(content || "").trim();
+        if (!cleanContent) return;
+
+        const currentState = getWorldState() || {};
+        const currentEvents = Array.isArray(currentState.memory?.events)
+            ? currentState.memory.events
+            : [];
+
+        const date = new Date().toISOString();
+
+        updateWorldState({
+            memory: {
+                ...(currentState.memory || {}),
+                events: [
+                    ...currentEvents,
+                    {
+                        id: `creator-${Date.now()}-${source.toLowerCase()}`,
+                        type: "CREATOR_JOURNAL_ENTRY",
+                        source,
+                        title,
+                        content: cleanContent,
+                        date,
+                        kin: todayTzolkin.kin,
+                        sign: todayTzolkin.sign.classic,
+                        tone: todayTzolkin.tone,
+                        ...metadata
+                    }
+                ]
+            }
+        });
+    }
 
 
     /*
@@ -653,6 +790,16 @@ export default function WorldBuilderHome() {
         updateWorldState({
             creator:
                 updatedCreator
+        });
+
+        appendCreatorJournalEntry({
+            source: "IDENTITY",
+            title: "My Creator Identity",
+            content: [
+                name.trim() && `Name: ${name.trim()}`,
+                selectedAvatarData.name && `Archetype: ${selectedAvatarData.name}`,
+                description.trim() && `Description: ${description.trim()}`
+            ].filter(Boolean).join("\n\n")
         });
 
         setSaved(true);
@@ -696,6 +843,12 @@ export default function WorldBuilderHome() {
                 updatedCreator
         });
 
+        appendCreatorJournalEntry({
+            source: "WHO_I_AM",
+            title: "Who I Am",
+            content: whoAmI
+        });
+
         setWhoAmISaved(true);
 
         setTimeout(
@@ -737,6 +890,12 @@ export default function WorldBuilderHome() {
                 updatedCreator
         });
 
+        appendCreatorJournalEntry({
+            source: "CREATOR_MEMORY",
+            title: "Creator Memory",
+            content: creatorMemory
+        });
+
         setMemorySaved(true);
 
         setTimeout(
@@ -776,6 +935,12 @@ export default function WorldBuilderHome() {
         updateWorldState({
             creator:
                 updatedCreator
+        });
+
+        appendCreatorJournalEntry({
+            source: "LIVING_INTELLIGENCE",
+            title: "Living Intelligence",
+            content: livingIntelligence
         });
 
         setIntelligenceSaved(true);
@@ -846,6 +1011,18 @@ export default function WorldBuilderHome() {
         updateWorldState({
             creator:
                 updatedCreator
+        });
+
+        appendCreatorJournalEntry({
+            source: "DAILY_REFLECTION",
+            title: dailyQuestion,
+            content: dailyAnswer,
+            metadata: {
+                date: entry.date,
+                kin: todayTzolkin.kin,
+                sign: todayTzolkin.sign.classic,
+                tone: todayTzolkin.tone
+            }
         });
 
         setDailyAnswer("");
@@ -1036,6 +1213,13 @@ export default function WorldBuilderHome() {
             creator:
                 updatedCreator
         });
+
+        appendCreatorJournalEntry({
+            source: "BIRTH_MATRIX",
+            title: "My Birth Matrix",
+            content: `${calculatedBirthMatrix.tone} ${calculatedBirthMatrix.sign} · Kin ${calculatedBirthMatrix.kin}`,
+            metadata: { birthDate: calculatedBirthMatrix.date }
+        });
     }
 
 
@@ -1044,6 +1228,33 @@ export default function WorldBuilderHome() {
     ORACLE — DRAW CARD
     ====================================================
     */
+
+    function revealCard(card) {
+        if (!card) return;
+        setSelectedCard(card);
+        const oracleHistory = identity.oracleHistory || [];
+        updateWorldState({
+            creator: {
+                ...creator,
+                identity: {
+                    ...identity,
+                    oracleHistory: [
+                        ...oracleHistory,
+                        {
+                            cardId: card.id,
+                            title: card.title,
+                            date: new Date().toISOString(),
+                            purpose: readingPurpose,
+                            question: question.trim(),
+                            tone: todayTzolkin.tone,
+                            sign: todayTzolkin.sign.classic,
+                            kin: todayTzolkin.kin
+                        }
+                    ]
+                }
+            }
+        });
+    }
 
     function drawCard() {
 
@@ -1059,62 +1270,9 @@ export default function WorldBuilderHome() {
         const card =
             livingCards[index];
 
-        setSelectedCard(card);
+        revealCard(card);
 
-        const oracleHistory =
-            identity.oracleHistory ||
-            [];
 
-        const updatedCreator = {
-
-            ...creator,
-
-            identity: {
-
-                ...identity,
-
-                oracleHistory: [
-
-                    ...oracleHistory,
-
-                    {
-
-                        cardId:
-                            card.id,
-
-                        title:
-                            card.title,
-
-                        date:
-                            new Date().toISOString(),
-
-                        purpose:
-                            readingPurpose,
-
-                        question:
-                            question.trim(),
-
-                        tone:
-                            todayTzolkin.tone,
-
-                        sign:
-                            todayTzolkin.sign.classic,
-
-                        kin:
-                            todayTzolkin.kin
-
-                    }
-
-                ]
-
-            }
-
-        };
-
-        updateWorldState({
-            creator:
-                updatedCreator
-        });
     }
 
 
@@ -1128,19 +1286,6 @@ export default function WorldBuilderHome() {
 
         setSelectedCard(null);
 
-    }
-
-
-    /*
-    ====================================================
-    ENTER LIVING CARD WORLD
-    ====================================================
-    */
-
-    function enterLivingCard(card) {
-
-        window.location.href =
-            card.destination;
     }
 
 
@@ -1163,181 +1308,338 @@ export default function WorldBuilderHome() {
                 HEADER
             ================================================= */}
 
-            <header
-                className="
-                    living-header
-                    world-builder-header
-                "
-            >
-
-                <div
-                    className="
-                        world-builder-title-mark
-                    "
-                >
-                    🌱
+            <header className="living-header world-builder-header creator-space-heading">
+                <div className="creator-brand-mark" aria-hidden="true">
+                    <span className="creator-brand-mark-core">✺</span>
                 </div>
-
-                <div>
-
-                    <h1>
-                        CREATOR
-                    </h1>
-
-                    <p>
-                        Who You Are as Creator
-                    </p>
-
+                <div className="creator-heading-copy">
+                    <span className="creator-eyebrow">BLINKITA · THE CREATOR DIMENSION</span>
+                    <h1>CREATOR SPACE</h1>
+                    <p>A private space for your ideas, patterns and next creations.</p>
                 </div>
-
+                <div className="creator-heading-index">
+                    <span>01</span>
+                    <small>THE CREATOR</small>
+                </div>
             </header>
+
+            <section className="creator-living-time-chapter">
+
+            <section className="creator-space-intro">
+                <div className="creator-space-intro-copy">
+                    <span className="creator-eyebrow">YOUR INNER WORLD · YOUR LIVING TIME</span>
+                    <h2>Understand your patterns. Create from your own centre.</h2>
+                    <details className="creator-expandable-explanation creator-intro-explanation">
+                        <summary className="creator-expandable-summary">
+                            <span><small>Discover your personal space</small></span>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-expandable-content">
+                            <p>
+                                A personal space for your Birth Matrix, daily reflections and evolving ideas.
+                                Return to what matters, notice what is changing and give your next creation
+                                a place to begin.
+                            </p>
+                        </div>
+                    </details>
+                </div>
+            </section>
 
 
             {/* =================================================
                 TODAY'S LIVING TIME
             ================================================= */}
 
-            <section
-                className="
-                    world-builder-day-energy
-                "
-            >
-
-                <div
-                    className="
-                        world-builder-time-panel
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-day-symbol
-                            calculated-tzolkin-symbol
-                        "
-                    >
-                        <TzolkinSignVisual
-                            sign={todayTzolkin.sign}
-                        />
+            <section className="world-builder-day-energy creator-today-energy">
+                <div className="world-builder-time-panel creator-today-panel">
+                    <div className="world-builder-day-symbol calculated-tzolkin-symbol">
+                        <TzolkinSignVisual sign={todayTzolkin.sign} />
                     </div>
-
-                    <div>
-
-                        <span>
-                            TODAY'S LIVING TIME
-                        </span>
-
-                        <small
-                            className="
-                                world-builder-gregorian-date
-                            "
-                        >
-                            {today.toLocaleDateString(
-                                "en-US",
-                                {
-                                    day: "2-digit",
-                                    month: "long",
-                                    year: "numeric"
-                                }
-                            )}
+                    <div className="creator-today-details">
+                        <span>TODAY'S LIVING TIME</span>
+                        <small className="world-builder-gregorian-date">
+                            {today.toLocaleDateString("en-US", { day: "2-digit", month: "long", year: "numeric" })}
                         </small>
-
-                        <strong>
-                            {todayTzolkin.tone}{" "}
-                            {todayTzolkin.sign.classic}
-                        </strong>
-
-                        <small>
-                            Kin {todayTzolkin.kin}
-                            {" · "}
-                            {todayTzolkin.sign.element}
-                        </small>
-
+                        <strong>{todayTzolkin.tone} {todayTzolkin.sign.classic}</strong>
+                        <small>Kin {todayTzolkin.kin} · {todayTzolkin.sign.meaning}</small>
+                        <div className="creator-sign-keywords">
+                            {getTzolkinKeywords(todayTzolkin.sign).map(word => <span key={word}>{word}</span>)}
+                        </div>
                     </div>
-
                 </div>
-
-
-                <div
-                    className="
-                        world-builder-time-divider
-                    "
-                />
-
-
-                <div
-                    className="
-                        world-builder-time-panel
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-day-symbol
-                            calculated-tzolkin-symbol
-                        "
-                    >
-                        {livingTimeToday ? (
-                            <TzolkinSignVisual
-                                sign={
-                                    livingTimeToday.sign
-                                }
-                            />
-                        ) : (
-                            "☼"
-                        )}
-                    </div>
-
-                    <div>
-
-                        <span>
-                            MY LIVING TIME TODAY
-                        </span>
-
-                        <strong>
-                            {
-                                livingTimeToday
-                                    ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}`
-                                    : "Not calculated yet"
-                            }
-                        </strong>
-
-                 <small>
-  {
-    livingTimeToday
-      ? <>
-          Kin {livingTimeToday.kin}
-          {" · "}
-          {livingTimeToday.sign.element}
-        </>
-      : "Living Time not calculated yet"
-  }
-</small>
-
-                    </div>
-
-                </div>
-
             </section>
 
+            <section className="creator-birth-journey">
+                <details className="creator-birth-journey-expand">
+                    <summary className="creator-birth-journey-summary">
+                        <div className="creator-birth-journey-heading">
+                            <span className="world-builder-card-label">YOUR BIRTH ENERGY</span>
+                            <h2>Calculate your birth energy.</h2>
+                            <p>Your date of birth reveals your personal starting point in the Tzolk’in. You can return here whenever you want to explore it again.</p>
+                        </div>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="creator-birth-journey-content">
 
-            {/* =================================================
-                ROW 1
-                MY PORTRAIT
-                MY BIRTH MATRIX
-                MY LIVING INTELLIGENCE
-            ================================================= */}
-
-            <div
-                className="
-                    world-builder-row
-                    world-builder-row-three
-                "
-            >
 
                 {/* =================================================
-                    MY PORTRAIT
+                    MY BIRTH MATRIX
                 ================================================= */}
 
+                <article
+                    className="
+                        world-builder-card
+                        world-builder-birth
+                    "
+                >
+
+                    <div
+                        className="
+                            world-builder-card-label
+                        "
+                    >
+                        YOUR BIRTH ENERGY
+                    </div>
+
+
+                    <div
+                        className="
+                            world-builder-birth-inner
+                        "
+                    >
+
+                        {!birthMatrix ? (
+
+                            <>
+
+                                <div
+                                    className="
+                                        world-builder-birth-intro
+                                    "
+                                >
+
+                                    <div
+                                        className="
+                                            world-builder-birth-symbol
+                                        "
+                                    >
+                                        <TzolkinSignVisual
+                                            sign={
+                                                TZOLKIN_SIGNS[0]
+                                            }
+                                        />
+                                    </div>
+
+                                    <div>
+
+                                        <h2>
+                                            Your Tzolk’in Starting Point
+                                        </h2>
+
+                                        <p>
+                                            Explore the Tzolk’in signature connected with your date of birth.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div
+                                    className="
+                                        world-builder-birth-form
+                                    "
+                                >
+
+                                    <label>
+                                        YOUR DATE OF BIRTH
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        value={birthDate}
+                                        onChange={event =>
+                                            setBirthDate(
+                                                event.target.value
+                                            )
+                                        }
+                                    />
+
+                                    {birthError && (
+
+                                        <small
+                                            className="
+                                                world-builder-birth-error
+                                            "
+                                        >
+                                            {birthError}
+                                        </small>
+
+                                    )}
+
+                                    <button
+                                        type="button"
+                                        className="
+                                            world-builder-button
+                                        "
+                                        onClick={
+                                            handleCalculateBirthMatrix
+                                        }
+                                    >
+                                        CALCULATE MY BIRTH ENERGY
+                                    </button>
+
+                                </div>
+
+                            </>
+
+                        ) : (
+
+                            <>
+
+                                <div
+                                    className="
+                                        world-builder-birth-result
+                                        premium-birth-result
+                                    "
+                                >
+
+                                    <div
+                                        className="
+                                            world-builder-birth-symbol
+                                            calculated-tzolkin-symbol
+                                        "
+                                    >
+
+                                        <TzolkinSignVisual
+                                            sign={
+                                                TZOLKIN_SIGNS[
+                                                    birthMatrix.signIndex != null
+                                                        ? birthMatrix.signIndex
+                                                        : TZOLKIN_SIGNS.findIndex(
+                                                            item =>
+                                                                item.classic ===
+                                                                birthMatrix.sign
+                                                        )
+                                                ]
+                                            }
+                                        />
+
+                                    </div>
+
+
+                                    <div className="birth-result-identity creator-birth-identity">
+                                        <span>YOUR BIRTH ENERGY</span>
+                                        <h2>{birthMatrix.tone} {TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]?.classic || birthMatrix.sign}</h2>
+                                        <p>{TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]?.local || birthMatrix.localSign} · {TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]?.meaning || birthMatrix.element}</p>
+                                        <strong>Kin {birthMatrix.kin}</strong>
+                                        <div className="creator-sign-keywords">
+                                            {getTzolkinKeywords(TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]).map(word => <span key={word}>{word}</span>)}
+                                        </div>
+                                    </div>
+
+                                </div>
+
+
+                                <div
+                                    className="
+                                        world-builder-birth-reading
+                                        premium-birth-reading
+                                    "
+                                >
+
+                                    <details className="creator-expandable-explanation">
+                                        <summary className="creator-expandable-summary">
+                                            <span>
+                                                <strong>Explore your birth energy</strong>
+                                                <small>What this sign represents in your personal pattern</small>
+                                            </span>
+                                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                                        </summary>
+                                        <div className="creator-expandable-content">
+                                            <p className="birth-reading-main">Your birth sign is <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.classic : birthMatrix.sign}</strong>, known as <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.local : birthMatrix.localSign}</strong> · {birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.meaning : birthMatrix.element}.</p>
+                                            <p className="birth-reading-description">
+                                                It is the living pattern you entered this life with and a foundational reference for the way Blinkita understands your creator journey.
+                                            </p>
+                                        </div>
+                                    </details>
+
+                                    <details className="world-builder-birth-daily-message creator-expandable-explanation">
+                                        <summary className="creator-expandable-summary">
+                                            <span><strong>TODAY'S MESSAGE FOR YOUR BIRTH ENERGY</strong></span>
+                                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                                        </summary>
+                                        <div className="creator-expandable-content">
+                                            <p>{birthEnergyMessage}</p>
+                                        </div>
+                                    </details>
+
+                                </div>
+
+
+                                <div
+                                    className="
+                                        world-builder-birth-form
+                                        world-builder-birth-form-result
+                                    "
+                                >
+
+                                    <label>
+                                        CHANGE BIRTH DATE
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        value={birthDate}
+                                        onChange={event =>
+                                            setBirthDate(
+                                                event.target.value
+                                            )
+                                        }
+                                    />
+
+                                    <button
+                                        type="button"
+                                        className="
+                                            world-builder-button
+                                        "
+                                        onClick={
+                                            handleCalculateBirthMatrix
+                                        }
+                                    >
+                                        RECALCULATE
+                                    </button>
+
+                                </div>
+
+                            </>
+
+                        )}
+
+                    </div>
+
+                </article>
+
+                <div className="creator-birth-today">
+                    <div className="world-builder-time-divider" />
+                    <div className="world-builder-time-panel">
+                        <div className="world-builder-day-symbol calculated-tzolkin-symbol">
+                            {livingTimeToday ? <TzolkinSignVisual sign={livingTimeToday.sign} /> : "☼"}
+                        </div>
+                        <div>
+                            <span>MY LIVING TIME TODAY</span>
+                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}` : "Calculate your birth energy first"}</strong>
+                            <small>{livingTimeToday ? <>Kin {livingTimeToday.kin} · {livingTimeToday.sign.meaning}</> : "Your personal daily connection will appear here."}</small>
+                            {livingTimeToday && <div className="creator-sign-keywords">{getTzolkinKeywords(livingTimeToday.sign).map(word => <span key={word}>{word}</span>)}</div>}
+                        </div>
+                    </div>
+                </div>
+                    </div>
+                </details>
+            </section>
+            </section>
+
+            <section className="world-builder-row world-builder-row-profile">
                 <article
                     className="
                         world-builder-card
@@ -1415,90 +1717,65 @@ export default function WorldBuilderHome() {
 
                     {/* AVATAR CHOICES */}
 
-                    <div
-                        className="
-                            world-builder-avatar-grid
-                        "
-                    >
-
-                        {creatorSymbols.map(
-                            avatar => (
-
-                                <button
-                                    key={avatar.name}
-                                    type="button"
-                                    className={
-                                        selectedAvatar ===
-                                        avatar.symbol
-                                            ? "avatar-choice active"
-                                            : "avatar-choice"
-                                    }
-                                    onClick={() =>
-                                        handleAvatarSelect(
-                                            avatar
-                                        )
-                                    }
-                                    title={avatar.name}
-                                    aria-label={avatar.name}
-                                >
-                                    {avatar.symbol}
-                                </button>
-
-                            )
-                        )}
-
-                    </div>
+                    <details className="creator-expandable-explanation creator-avatar-choices">
+                        <summary className="creator-expandable-summary">
+                            <span>
+                                <strong>Choose your creator archetype</strong>
+                                <small>Select the symbol that feels closest to your way of creating.</small>
+                            </span>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-expandable-content">
+                            <div className="world-builder-avatar-grid">
+                                {creatorSymbols.map(avatar => (
+                                    <button
+                                        key={avatar.name}
+                                        type="button"
+                                        className={selectedAvatar === avatar.symbol ? "avatar-choice active" : "avatar-choice"}
+                                        onClick={() => handleAvatarSelect(avatar)}
+                                        title={avatar.name}
+                                        aria-label={avatar.name}
+                                    >
+                                        {avatar.symbol}
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+                    </details>
 
 
                     {/* AVATAR EXPLANATION */}
 
-                    <div
-                        className="
-                            world-builder-avatar-explanation
-                        "
-                    >
-
-                        <strong
-                            className="
-                                avatar-explanation-title
-                            "
-                        >
-
-                            <span>
-                                {selectedAvatarData.symbol}
+                    <details className="world-builder-avatar-explanation creator-expandable-explanation">
+                        <summary className="creator-expandable-summary">
+                            <span className="creator-avatar-summary-copy">
+                                <strong className="avatar-explanation-title">
+                                    <span>{selectedAvatarData.symbol}</span>
+                                    {selectedAvatarData.name}
+                                </strong>
+                                <small>{selectedAvatarData.meaning}</small>
                             </span>
-
-                            {selectedAvatarData.name}
-
-                        </strong>
-
-                        <span>
-                            {selectedAvatarData.meaning}
-                        </span>
-
-                        <p>
-                            {selectedAvatarData.message}
-                        </p>
-
-                    </div>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-expandable-content">
+                            <p>{selectedAvatarData.message}</p>
+                        </div>
+                    </details>
 
 
                     {/* IDENTITY · EVOLUTION
                         LIVES INSIDE PORTRAIT */}
 
-                    <div
-                        className="
-                            world-builder-identity-inline
-                        "
-                    >
+                    <details className="world-builder-identity-inline creator-identity-expand">
+                        <summary className="creator-expandable-summary creator-identity-expand-summary">
+                            <span>
+                                <strong>MY IDENTITY · EVOLUTION</strong>
+                                <small>Your name, personal description and current stage of creative evolution.</small>
+                            </span>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-identity-expand-content">
 
-                        <div
-                            className="
-                                world-builder-inline-heading
-                            "
-                        >
-                            MY IDENTITY · EVOLUTION
-                        </div>
 
 
                         <div
@@ -1522,56 +1799,7 @@ export default function WorldBuilderHome() {
                                 placeholder="Your name"
                             />
 
-                        </div>
-
-
-                        <div
-                            className="
-                                world-builder-field
-                                world-builder-system-field
-                            "
-                        >
-
-                            <label>
-                                CREATOR ARCHETYPE · SYSTEM DETERMINED
-                            </label>
-
-                            <div
-                                className="
-                                    world-builder-archetype-display
-                                "
-                            >
-
-                                <span
-                                    className="
-                                        archetype-symbol
-                                    "
-                                >
-                                    {selectedAvatarData.symbol}
-                                </span>
-
-                                <div>
-
-                                    <strong>
-                                        {
-                                            selectedAvatarData.name ||
-                                            archetype ||
-                                            "Explorer Creator"
-                                        }
-                                    </strong>
-
-                                    <small>
-                                        {
-                                            selectedAvatarData.meaning
-                                        }
-                                    </small>
-
-                                </div>
-
                             </div>
-
-                        </div>
-
 
                         <div
                             className="
@@ -1597,60 +1825,35 @@ export default function WorldBuilderHome() {
                         </div>
 
 
-                        <div
-                            className="
-                                world-builder-evolution
-                                premium-evolution
-                            "
-                        >
-
+                        {(
+                            evolution.stage != null ||
+                            evolution.level != null
+                        ) && (
                             <div
                                 className="
-                                    evolution-label
+                                    world-builder-evolution
+                                    premium-evolution
                                 "
                             >
-                                CREATOR EVOLUTION
-                            </div>
-
-                            <div
-                                className="
-                                    evolution-state
-                                "
-                            >
-
-                                <div>
-
-                                    <span>
-                                        CURRENT STAGE
-                                    </span>
-
-                                    <strong>
-                                        {
-                                            evolution.stage ||
-                                            "Beginning"
-                                        }
-                                    </strong>
-
+                                <div className="evolution-label">
+                                    CREATOR EVOLUTION
                                 </div>
-
-                                <div>
-
-                                    <span>
-                                        LEVEL
-                                    </span>
-
-                                    <strong>
-                                        {
-                                            evolution.level ||
-                                            1
-                                        }
-                                    </strong>
-
+                                <div className="evolution-state">
+                                    {evolution.stage != null && (
+                                        <div>
+                                            <span>CURRENT STAGE</span>
+                                            <strong>{evolution.stage}</strong>
+                                        </div>
+                                    )}
+                                    {evolution.level != null && (
+                                        <div>
+                                            <span>LEVEL</span>
+                                            <strong>{evolution.level}</strong>
+                                        </div>
+                                    )}
                                 </div>
-
                             </div>
-
-                        </div>
+                        )}
 
 
                         <button
@@ -1670,1077 +1873,255 @@ export default function WorldBuilderHome() {
                         </button>
 
                     </div>
+                    </details>
 
                 </article>
-
-
-                {/* =================================================
-                    MY BIRTH MATRIX
-                ================================================= */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-birth
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY BIRTH MATRIX™
-                    </div>
-
-
-                    <div
-                        className="
-                            world-builder-birth-inner
-                        "
-                    >
-
-                        {!birthMatrix ? (
-
-                            <>
-
-                                <div
-                                    className="
-                                        world-builder-birth-intro
-                                    "
-                                >
-
-                                    <div
-                                        className="
-                                            world-builder-birth-symbol
-                                        "
-                                    >
-                                        <TzolkinSignVisual
-                                            sign={
-                                                TZOLKIN_SIGNS[0]
-                                            }
-                                        />
-                                    </div>
-
-                                    <div>
-
-                                        <h2>
-                                            Your Living Starting Point
-                                        </h2>
-
-                                        <p>
-                                            Your Birth Matrix reveals
-                                            the Tzolk’in energy you
-                                            entered this life with.
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-                                <div
-                                    className="
-                                        world-builder-birth-form
-                                    "
-                                >
-
-                                    <label>
-                                        YOUR DATE OF BIRTH
-                                    </label>
-
-                                    <input
-                                        type="date"
-                                        value={birthDate}
-                                        onChange={event =>
-                                            setBirthDate(
-                                                event.target.value
-                                            )
-                                        }
-                                    />
-
-                                    {birthError && (
-
-                                        <small
-                                            className="
-                                                world-builder-birth-error
-                                            "
-                                        >
-                                            {birthError}
-                                        </small>
-
-                                    )}
-
-                                    <button
-                                        type="button"
-                                        className="
-                                            world-builder-button
-                                        "
-                                        onClick={
-                                            handleCalculateBirthMatrix
-                                        }
-                                    >
-                                        CALCULATE MY BIRTH MATRIX
-                                    </button>
-
-                                </div>
-
-                            </>
-
-                        ) : (
-
-                            <>
-
-                                <div
-                                    className="
-                                        world-builder-birth-result
-                                        premium-birth-result
-                                    "
-                                >
-
-                                    <div
-                                        className="
-                                            world-builder-birth-symbol
-                                            calculated-tzolkin-symbol
-                                        "
-                                    >
-
-                                        <TzolkinSignVisual
-                                            sign={
-                                                TZOLKIN_SIGNS[
-                                                    birthMatrix.signIndex != null
-                                                        ? birthMatrix.signIndex
-                                                        : TZOLKIN_SIGNS.findIndex(
-                                                            item =>
-                                                                item.classic ===
-                                                                birthMatrix.sign
-                                                        )
-                                                ]
-                                            }
-                                        />
-
-                                    </div>
-
-
-                                    <div
-                                        className="
-                                            birth-result-identity
-                                        "
-                                    >
-
-                                        <span>
-                                            YOUR BIRTH ENERGY
-                                        </span>
-
-                                        <h2>
-                                            {birthMatrix.tone}{" "}
-                                            {birthMatrix.sign}
-                                        </h2>
-
-                                        <p>
-                                            {birthMatrix.localSign}
-                                            {" · "}
-                                            {birthMatrix.element}
-                                        </p>
-
-                                        <strong>
-                                            Kin {birthMatrix.kin}
-                                        </strong>
-
-                                    </div>
-
-                                </div>
-
-
-                                <div
-                                    className="
-                                        world-builder-birth-reading
-                                        premium-birth-reading
-                                    "
-                                >
-
-                                    <p
-                                        className="
-                                            birth-reading-main
-                                        "
-                                    >
-                                        Your birth energy is{" "}
-                                        <strong>
-                                            {birthMatrix.tone}{" "}
-                                            {birthMatrix.sign}
-                                        </strong>
-                                        {" — "}
-                                        {birthMatrix.localSign},{" "}
-                                        {birthMatrix.element}.
-                                    </p>
-
-                                    <p
-                                        className="
-                                            birth-reading-description
-                                        "
-                                    >
-                                        It is the living pattern you
-                                        entered this life with and a
-                                        foundational reference for
-                                        the way Blinkita understands
-                                        your creator journey.
-                                    </p>
-
-
-                                    <div
-                                        className="
-                                            birth-energy-daily-message
-                                            world-builder-birth-daily-message
-                                        "
-                                    >
-
-                                        <span>
-                                            TODAY'S MESSAGE FOR YOUR BIRTH ENERGY
-                                        </span>
-
-                                        <p>
-                                            {birthEnergyMessage}
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-                                <div
-                                    className="
-                                        world-builder-birth-form
-                                        world-builder-birth-form-result
-                                    "
-                                >
-
-                                    <label>
-                                        CHANGE BIRTH DATE
-                                    </label>
-
-                                    <input
-                                        type="date"
-                                        value={birthDate}
-                                        onChange={event =>
-                                            setBirthDate(
-                                                event.target.value
-                                            )
-                                        }
-                                    />
-
-                                    <button
-                                        type="button"
-                                        className="
-                                            world-builder-button
-                                        "
-                                        onClick={
-                                            handleCalculateBirthMatrix
-                                        }
-                                    >
-                                        RECALCULATE
-                                    </button>
-
-                                </div>
-
-                            </>
-
-                        )}
-
-                    </div>
-
-                </article>
-
-
-                {/* =================================================
-                    MY LIVING INTELLIGENCE
-                ================================================= */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-intelligence
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY LIVING INTELLIGENCE
-                    </div>
-
-
-                    <div
-                        className="
-                            world-builder-intelligence-symbol
-                        "
-                    >
-                        ◇
-                    </div>
-
-
-                    <h2>
-                        Your Living Intelligence
-                    </h2>
-
-                    <p>
-                        This is where you can begin telling
-                        Blinkita how you think, notice,
-                        understand and make meaning.
-                    </p>
-
-
-                    <textarea
-                        className="
-                            world-builder-intelligence-input
-                        "
-                        value={livingIntelligence}
-                        onChange={event =>
-                            setLivingIntelligence(
-                                event.target.value
-                            )
-                        }
-                        placeholder="Tell Blinkita how you think, what you notice, what matters to you, or how you want to be understood..."
-                        rows="6"
-                    />
-
-
-                    <button
-                        type="button"
-                        className="
-                            world-builder-button
-                        "
-                        onClick={
-                            handleSaveLivingIntelligence
-                        }
-                    >
-                        {
-                            intelligenceSaved
-                                ? "INTELLIGENCE SAVED ✓"
-                                : "SAVE TO LIVING INTELLIGENCE"
-                        }
-                    </button>
-
-                </article>
-
-            </div>
-
-
-            {/* =================================================
-                ROW 2
-                MY ACHIEVEMENTS
-                MY CREATOR ESSENCE
-                WHERE ARE YOU CREATING FROM?
-            ================================================= */}
-
-            <div
-                className="
-                    world-builder-row
-                    world-builder-row-three
-                    world-builder-row-secondary
-                "
-            >
-
-                {/* MY ACHIEVEMENTS */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-achievements
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY ACHIEVEMENTS
-                    </div>
-
-                    <div
-                        className="
-                            world-builder-secondary-content
-                        "
-                    >
-
-                        <div
-                            className="
-                                world-builder-achievement-symbol
-                            "
-                        >
-                            ✦
-                        </div>
-
-                        <div>
-
-                            <h2>
-                                Your creation is becoming real.
-                            </h2>
-
-                            <p>
-                                Your achievements will appear
-                                here as your Living World evolves.
-                            </p>
-
-                        </div>
-
-                        <div
-                            className="
-                                world-builder-achievement-count
-                            "
-                        >
-                            0
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                {/* MY CREATOR ESSENCE */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-essence
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY CREATOR ESSENCE
-                    </div>
-
-                    <div
-                        className="
-                            world-builder-essence-content
-                        "
-                    >
-
-                        <div
-                            className="
-                                world-builder-memory-visual
-                            "
-                        >
-                            <span />
-                            <span />
-                            <span />
-                            <span />
-                            <span />
-                        </div>
-
-                        <div>
-
-                            <h2>
-                                The essence of your creation.
-                            </h2>
-
-                            <p>
-                                Your Living World begins with
-                                the creator who brings it into being.
-                            </p>
-
-                        </div>
-
-                        <div
-                            className="
-                                world-builder-essence-line
-                            "
-                        >
-                            {selectedAvatarData.name}
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                {/* WHERE ARE YOU CREATING FROM? */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-creation
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        WHERE ARE YOU CREATING FROM?
-                    </div>
-
-                    <div
-                        className="
-                            world-builder-creation-content
-                        "
-                    >
-
-                        <div
-                            className="
-                                world-builder-path-symbol
-                            "
-                        >
-                            ➜
-                        </div>
-
-                        <div>
-
-                            <h2>
-                                Your Creation Path
-                            </h2>
-
-                            <p>
-                                Your creation path will evolve
-                                as your ideas become Living Worlds.
-                            </p>
-
-                        </div>
-
-                        <div
-                            className="
-                                world-builder-path-stage
-                            "
-                        >
-
-                            <span>
-                                CURRENT STAGE
-                            </span>
-
-                            <strong>
-                                {
-                                    evolution.stage ||
-                                    "Beginning"
-                                }
-                            </strong>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-
-            {/* =================================================
-                FIVE LIVING CARDS
-            ================================================= */}
-
-            <section
-                className="
-                    world-builder-living-cards-section
-                "
-            >
-
-                <div className="world-builder-section-heading">
-
-                    <div
-                        className="
-                            world-builder-section-heading-inner
-                        "
-                    >
-
-                        <span>
-                            LIVING PORTALS
-                        </span>
-
-                        <small>
-                            Choose a doorway into your living ecosystem.
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div
-                    className="
-                        world-builder-living-cards
-                    "
-                >
-
-                    {worldBuilderLivingCards.map(
-                        card => (
-
-                            <button
-                                key={card.id}
-                                type="button"
-                                className="
-                                    world-builder-living-card
-                                "
-                                onClick={() =>
-                                    enterLivingCard(
-                                        card
-                                    )
-                                }
-                            >
-
-                                <div
-                                    className="
-                                        world-builder-living-card-art
-                                    "
-                                >
-
-                                    {card.image ? (
-
-                                        <img
-                                            src={card.image}
-                                            alt={card.title}
-                                        />
-
-                                    ) : (
-
-                                        <span>
-                                            {card.symbol}
-                                        </span>
-
-                                    )}
-
-                                </div>
-
-                                <strong>
-                                    {card.title}
-                                </strong>
-
-                                <small>
-                                    ENTER WORLD
-                                </small>
-
-                            </button>
-
-                        )
-                    )}
-
-                </div>
-
             </section>
 
+            <section className="creator-inner-intelligence" aria-labelledby="creator-inner-intelligence-title">
+                <div className="creator-inner-intelligence-heading">
+                    <span className="creator-eyebrow">THE INNER BLUEPRINT</span>
+                    <h2 id="creator-inner-intelligence-title">Your inner intelligence.</h2>
+                    <p>Your personal notes stay here and are also preserved in your Living Journal. Open a space only when you want to add or revisit something.</p>
+                </div>
+
+                <div className="creator-inner-intelligence-grid">
+                    <details className="creator-inner-intelligence-card">
+                        <summary className="creator-inner-intelligence-summary">
+                            <span className="creator-inner-card-index">01</span>
+                            <span className="creator-inner-summary-copy">
+                                <span className="world-builder-card-label">WHO I AM</span>
+                                <strong>Beyond the introduction.</strong>
+                                <span>{whoAmI ? whoAmI.slice(0, 110) + (whoAmI.length > 110 ? "…" : "") : "What feels essential about who you are at this point in your life?"}</span>
+                            </span>
+                            <span className="creator-inner-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-inner-intelligence-editor">
+                            <textarea
+                                value={whoAmI}
+                                onChange={event => setWhoAmI(event.target.value)}
+                                placeholder="I am someone who..."
+                                rows="5"
+                            />
+                            <button type="button" className="world-builder-button" onClick={handleSaveWhoAmI}>
+                                {whoAmISaved ? "SAVED ✓" : "SAVE MY REFLECTION"}
+                            </button>
+                        </div>
+                    </details>
+
+                    <details className="creator-inner-intelligence-card">
+                        <summary className="creator-inner-intelligence-summary">
+                            <span className="creator-inner-card-index">02</span>
+                            <span className="creator-inner-summary-copy">
+                                <span className="world-builder-card-label">LIVING INTELLIGENCE</span>
+                                <strong>Notice how you know.</strong>
+                                <span>{livingIntelligence ? livingIntelligence.slice(0, 110) + (livingIntelligence.length > 110 ? "…" : "") : "Insights, recurring patterns, questions and connections you want to explore."}</span>
+                            </span>
+                            <span className="creator-inner-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-inner-intelligence-editor">
+                            <textarea
+                                value={livingIntelligence}
+                                onChange={event => setLivingIntelligence(event.target.value)}
+                                placeholder="What are you beginning to understand about the way you think, sense, decide or create?"
+                                rows="5"
+                            />
+                            <button type="button" className="world-builder-button" onClick={handleSaveLivingIntelligence}>
+                                {intelligenceSaved ? "SAVED ✓" : "SAVE TO LIVING INTELLIGENCE"}
+                            </button>
+                        </div>
+                    </details>
+
+                    <details className="creator-inner-intelligence-card">
+                        <summary className="creator-inner-intelligence-summary">
+                            <span className="creator-inner-card-index">03</span>
+                            <span className="creator-inner-summary-copy">
+                                <span className="world-builder-card-label">CREATOR MEMORY</span>
+                                <strong>Keep what matters alive.</strong>
+                                <span>{creatorMemory ? creatorMemory.slice(0, 110) + (creatorMemory.length > 110 ? "…" : "") : "Preserve an experience, a turning point or something you want to remember."}</span>
+                            </span>
+                            <span className="creator-inner-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-inner-intelligence-editor">
+                            <textarea
+                                value={creatorMemory}
+                                onChange={event => setCreatorMemory(event.target.value)}
+                                placeholder="What do you want your future self to remember?"
+                                rows="5"
+                            />
+                            <button type="button" className="world-builder-button" onClick={handleSaveCreatorMemory}>
+                                {memorySaved ? "SAVED ✓" : "SAVE TO CREATOR MEMORY"}
+                            </button>
+                        </div>
+                    </details>
+                </div>
+            </section>
+
+            <section className="creator-reflection-single">
+                <details className="creator-personal-reflection">
+                    <summary className="creator-personal-reflection-summary">
+                        <span className="world-builder-card-label">YOUR PERSONAL REFLECTION</span>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="creator-personal-reflection-content">
+                        <div className="creator-reflection-single-copy">
+                            <div className="daily-question-energy">
+                                <span className="daily-question-symbol">{todayTzolkin.sign.symbol}</span>
+                                <span>Kin {todayTzolkin.kin} · {todayTzolkin.sign.classic} · {todayTzolkin.sign.meaning}</span>
+                            </div>
+                            <h2>{dailyQuestion}</h2>
+                            <p>One space for what you notice, what you are learning and what you want to remember. Your reflections are kept in your Personal Journey.</p>
+                        </div>
+                        <div className="creator-reflection-single-editor">
+                            <textarea value={dailyAnswer} onChange={event => setDailyAnswer(event.target.value)} placeholder="What are you noticing, questioning or discovering today?" rows="6" />
+                            <button type="button" className="world-builder-button" onClick={handleSaveDailyAnswer}>SAVE TO MY PERSONAL JOURNEY</button>
+                        </div>
+                    </div>
+                </details>
+            </section>
+            <section className="creator-reflection-single creator-journey-single">
+                <details className="creator-personal-reflection creator-journal-journey-expand">
+                    <summary className="creator-personal-reflection-summary creator-journal-journey-summary">
+                        <span className="world-builder-card-label">YOUR PERSONAL JOURNEY</span>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="creator-personal-reflection-content creator-journal-journey-content">
+                        <div className="creator-journal-intro">
+                            <h2 id="creator-reflection-history-title">Your living journal.</h2>
+                            <p>Your saved reflections, insights and personal discoveries, gathered in one place. Return to your words and notice how your journey unfolds over time.</p>
+                        </div>
+                    <details className="creator-journal-archive">
+                        <summary className="creator-journal-archive-summary">
+                            <span>OPEN YOUR JOURNAL ARCHIVE</span>
+                            <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-journal-archive-content">
+                    <div className="creator-journal-tools">
+                        <label className="creator-journal-search">
+                            <span className="sr-only">Search your journal</span>
+                            <span aria-hidden="true">⌕</span>
+                            <input
+                                type="search"
+                                value={journalSearch}
+                                onChange={event => setJournalSearch(event.target.value)}
+                                placeholder="Search your memories, ideas, words or Kin..."
+                            />
+                            {journalSearch && (
+                                <button type="button" onClick={() => setJournalSearch("")} aria-label="Clear search">×</button>
+                            )}
+                        </label>
+                        <label className="creator-journal-filter">
+                            <span className="sr-only">Filter journal entries</span>
+                            <select value={journalType} onChange={event => setJournalType(event.target.value)}>
+                                <option value="ALL">All entries</option>
+                                {journalTypes.map(type => (
+                                    <option key={type} value={type}>{type.replaceAll("_", " ")}</option>
+                                ))}
+                            </select>
+                        </label>
+                        <span className="creator-journal-result-count">
+                            {visibleCreatorJournalEntries.length} of {creatorJournalEntries.length} entries
+                        </span>
+                    </div>
+
+                    <div className="creator-reflection-history-list" role="region" aria-label="Saved journal entries" tabIndex="0">
+                        {visibleCreatorJournalEntries.length > 0 ? visibleCreatorJournalEntries.map((entry, index) => (
+                            <article className="creator-reflection-history-entry" key={entry.id || entry.date || `journal-${index}`}>
+                                <div className="creator-reflection-history-meta">
+                                    <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
+                                    <span>{String(entry.source || "REFLECTION").replaceAll("_", " ")}</span>
+                                    {entry.kin != null && <span>Kin {entry.kin}{entry.sign ? ` · ${entry.sign}` : ""}</span>}
+                                </div>
+                                <h3>{entry.title || entry.question || "Personal reflection"}</h3>
+                                <p>{entry.content || entry.answer}</p>
+                            </article>
+                        )) : (
+                            <div className="creator-journal-empty">
+                                <strong>No entries found.</strong>
+                                <span>Try another word or choose a different entry type.</span>
+                            </div>
+                        )}
+                    </div>
+                        </div>
+                    </details>
+                    </div>
+                </details>
+            </section>
 
             {/* =================================================
-                TODAY + CREATOR MEMORY
+                BLINKITA LIVING TIME ORACLE
             ================================================= */}
 
-            <div
-                className="
-                    world-builder-row
-                    world-builder-row-two
-                    world-builder-reflection-row
-                "
-            >
+            <section className="living-card-oracle oracle-deck-premium">
+                <div className="oracle-deck-atmosphere" aria-hidden="true">
+                    <span className="oracle-atmosphere-ring oracle-atmosphere-ring-one" />
+                    <span className="oracle-atmosphere-ring oracle-atmosphere-ring-two" />
+                    <span className="oracle-atmosphere-ring oracle-atmosphere-ring-three" />
+                    <span className="oracle-atmosphere-sun">✺</span>
+                    <span className="oracle-atmosphere-star oracle-atmosphere-star-one">✧</span>
+                    <span className="oracle-atmosphere-star oracle-atmosphere-star-two">✧</span>
+                </div>
 
-                {/* TODAY'S CREATOR QUESTION */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-daily-question
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        TODAY'S CREATOR QUESTION
+                <header className="oracle-premium-heading">
+                    <div className="oracle-premium-heading-copy">
+                        <span className="oracle-premium-eyebrow">BLINKITA · LIVING TIME ORACLE</span>
+                        <h2>A moment to listen.</h2>
+                        <p>Ten original reflections to help you notice what is asking for your attention.</p>
                     </div>
-
-
-                    <div
-                        className="
-                            daily-question-energy
-                        "
-                    >
-
-                        <span
-                            className="
-                                daily-question-symbol
-                            "
-                        >
-                            {todayTzolkin.sign.symbol}
-                        </span>
-
-                        <span>
-                            {todayTzolkin.tone}{" "}
-                            {todayTzolkin.sign.classic}
-                        </span>
-
-                    </div>
-
-
-                    <h2>
-                        {dailyQuestion}
-                    </h2>
-
-
-                    <textarea
-                        value={dailyAnswer}
-                        onChange={event =>
-                            setDailyAnswer(
-                                event.target.value
-                            )
-                        }
-                        placeholder="Write a few words..."
-                        rows="4"
-                    />
-
-
-                    <button
-                        type="button"
-                        className="
-                            world-builder-button
-                        "
-                        onClick={
-                            handleSaveDailyAnswer
-                        }
-                    >
-                        SAVE TODAY'S REFLECTION
-                    </button>
-
-                </article>
-
-
-                {/* MY CREATOR MEMORY */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-creator-memory
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY CREATOR MEMORY
-                    </div>
-
-                    <p
-                        className="
-                            world-builder-memory-intro
-                        "
-                    >
-                        Tell Blinkita something you want remembered.
-                    </p>
-
-
-                    <textarea
-                        value={creatorMemory}
-                        onChange={event =>
-                            setCreatorMemory(
-                                event.target.value
-                            )
-                        }
-                        placeholder="Add something you want your Living World — and Blinkita AI — to remember about you..."
-                        rows="6"
-                    />
-
-
-                    <button
-                        type="button"
-                        className="
-                            world-builder-button
-                        "
-                        onClick={
-                            handleSaveCreatorMemory
-                        }
-                    >
-                        {
-                            memorySaved
-                                ? "MEMORY SAVED ✓"
-                                : "SAVE TO CREATOR MEMORY"
-                        }
-                    </button>
-
-                </article>
-
-            </div>
-
-
-            {/* =================================================
-                LIVING CARD ORACLE
-            ================================================= */}
-
-            <section
-                className="
-                    living-card-oracle
-                "
-            >
-
-                <header
-                    className="
-                        living-card-oracle-header
-                    "
-                >
-
-                    <div>
-
-                        <span>
-                            BLINKITA LIVING CARD ORACLE™
-                        </span>
-
-                        <h2>
-                            Listen. Choose. Receive.
-                        </h2>
-
-                    </div>
-
-
-                    <div
-                        className="
-                            living-card-oracle-energy
-                        "
-                    >
-
-                        {todayTzolkin.sign.symbol}
-
-                        <small>
-                            {todayTzolkin.tone}{" "}
-                            {todayTzolkin.sign.classic}
-                        </small>
-
-                    </div>
-
                 </header>
 
-
-                <div
-                    className="
-                        living-card-oracle-grid
-                    "
-                >
-
-                    {/* =================================================
-                        DECK
-                    ================================================= */}
-
-                    <div
-                        className="
-                            living-card-deck
-                        "
-                    >
-
-                        <div
-                            className="
-                                oracle-section-label
-                            "
-                        >
-                            YOUR DECK
+                <details className="oracle-premium-expand">
+                    <summary className="oracle-premium-expand-summary">
+                        <span>ENTER THE ORACLE</span>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="oracle-premium-expand-content">
+                <div className="oracle-premium-experience">
+                    <div className="oracle-premium-invitation">
+                        <span className="oracle-premium-overline">A MOMENT FOR YOURSELF</span>
+                        <h3>Pause. Notice what draws you.</h3>
+                        <p>Choose the card that catches your eye, or let the Oracle make the choice for you.</p>
+                        <div className="oracle-premium-count">
+                            <div><strong>10</strong><span>ORIGINAL CARDS IN THIS EDITION</span></div>
                         </div>
-
-
-                        <div
-                            className="
-                                living-card-stack
-                            "
-                        >
-
-                            {livingCards
-                                .slice(0, 7)
-                                .map(
-                                    (
-                                        card,
-                                        index
-                                    ) => (
-
-                                        <div
-                                            key={card.id}
-                                            className="
-                                                living-card-stack-card
-                                            "
-                                            style={{
-                                                "--card-index":
-                                                    index
-                                            }}
-                                        >
-
-                                            <div
-                                                className="
-                                                    living-card-back
-                                                "
-                                            >
-
-                                                <div
-                                                    className="
-                                                        living-card-back-symbol
-                                                    "
-                                                >
-                                                    ✦
-                                                </div>
-
-                                                <span>
-                                                    BLINKITA
-                                                </span>
-
-                                                <small>
-                                                    LIVING CARD ORACLE™
-                                                </small>
-
-                                            </div>
-
-                                        </div>
-
-                                    )
-                                )}
-
-                        </div>
-
-
-                        <p
-                            className="
-                                oracle-deck-note
-                            "
-                        >
-                            50+ Living Cards will live here.
-                        </p>
-
-
-                        <button
-                            type="button"
-                            className="
-                                world-builder-oracle-button
-                            "
-                            onClick={drawCard}
-                        >
-                            DRAW A CARD
+                        <button type="button" className="oracle-premium-draw" onClick={drawCard}>
+                            <span>✧</span> DRAW A CARD FOR ME
                         </button>
-
+                        <small className="oracle-premium-hint">Your card will open below, with its own image and reflection.</small>
                     </div>
 
-
-                    {/* =================================================
-                        READING
-                    ================================================= */}
-
-                    <div
-                        className="
-                            living-card-reading
-                        "
-                    >
-
-                        <div
-                            className="
-                                oracle-section-label
-                            "
-                        >
-                            YOUR READING
+                    <div className="oracle-premium-deck-scene">
+                        <div className="oracle-premium-deck-glow" />
+                        <div className="oracle-premium-deck-caption">
+                            <span>THE FIRST EDITION · 10 CARDS</span>
                         </div>
-
-
-                        <h3>
-                            What would you like guidance for?
-                        </h3>
-
-
-                        <div
-                            className="
-                                oracle-options
-                            "
-                        >
-
-                            <label>
-
-                                <input
-                                    type="radio"
-                                    name="oracle-purpose"
-                                    value="today"
-                                    checked={
-                                        readingPurpose ===
-                                        "today"
-                                    }
-                                    onChange={event =>
-                                        setReadingPurpose(
-                                            event.target.value
-                                        )
-                                    }
-                                />
-
-                                Today
-
-                            </label>
-
-
-                            <label>
-
-                                <input
-                                    type="radio"
-                                    name="oracle-purpose"
-                                    value="creation"
-                                    checked={
-                                        readingPurpose ===
-                                        "creation"
-                                    }
-                                    onChange={event =>
-                                        setReadingPurpose(
-                                            event.target.value
-                                        )
-                                    }
-                                />
-
-                                My Creation
-
-                            </label>
-
-
-                            <label>
-
-                                <input
-                                    type="radio"
-                                    name="oracle-purpose"
-                                    value="question"
-                                    checked={
-                                        readingPurpose ===
-                                        "question"
-                                    }
-                                    onChange={event =>
-                                        setReadingPurpose(
-                                            event.target.value
-                                        )
-                                    }
-                                />
-
-                                My Question
-
-                            </label>
-
+                        <div className="oracle-premium-stack" aria-label="Ten clickable BLINKITA Oracle cards">
+                            {livingCards.map((card, index) => (
+                                <button
+                                    type="button"
+                                    key={card.id}
+                                    className={`oracle-stack-card oracle-stack-card-${index + 1}`}
+                                    style={{ "--stack-index": index }}
+                                    onClick={() => revealCard(card)}
+                                    aria-label={`Open Oracle card ${card.title}`}
+                                    title={card.title}
+                                >
+                                    <span className="oracle-stack-card-inner">
+                                        <span className="oracle-stack-orbit oracle-stack-orbit-one" />
+                                        <span className="oracle-stack-orbit oracle-stack-orbit-two" />
+                                        <span className="oracle-stack-sun">✺</span>
+                                        <span className="oracle-stack-wordmark">BLINKITA</span>
+                                        <span className="oracle-stack-submark">LIVING TIME ORACLE</span>
+                                        <span className="oracle-stack-number">{String(index + 1).padStart(2, "0")}</span>
+                                    </span>
+                                </button>
+                            ))}
                         </div>
-
-
-                        <textarea
-                            value={question}
-                            onChange={event =>
-                                setQuestion(
-                                    event.target.value
-                                )
-                            }
-                            placeholder="Ask your question..."
-                            rows="5"
-                        />
-
-
-                        <button
-                            type="button"
-                            className="
-                                world-builder-oracle-button
-                            "
-                            onClick={drawCard}
-                        >
-                            REVEAL MY CARD
-                        </button>
-
+                        
                     </div>
-
                 </div>
+                    </div>
+                </details>
 
             </section>
 
@@ -2751,112 +2132,25 @@ export default function WorldBuilderHome() {
             ================================================= */}
 
             {selectedCard && (
-
-                <section
-                    className="
-                        living-card-result-section
-                    "
-                >
-
-                    <div
-                        className="
-                            living-card-result-inner
-                        "
-                    >
-
-                        <div
-                            className="
-                                living-card-result-heading
-                            "
-                        >
-
-                            <span>
-                                YOUR LIVING CARD
-                            </span>
-
-                            <small>
-                                {todayTzolkin.tone}{" "}
-                                {todayTzolkin.sign.classic}
-                            </small>
-
-                        </div>
-
-
-                        <div
-                            className="
-                                living-card-result-card
-                            "
-                        >
-
-
-                            <div
-                                className="
-                                    living-card-result-image-wrap
-                                "
-                            >
-
-                                <img
-                                    src={selectedCard.image}
-                                    alt={selectedCard.title}
-                                    className="
-                                        living-card-result-image
-                                    "
-                                />
-
-                            </div>
-
-                            <div
-                                className="
-                                    living-card-result-symbol
-                                "
-                            >
-                                {selectedCard.symbol}
-                            </div>
-
-
-                            <span
-                                className="
-                                    living-card-result-kicker
-                                "
-                            >
-                                BLINKITA LIVING CARD ORACLE™
-                            </span>
-
-
-                            <h2>
-                                {selectedCard.title}
-                            </h2>
-
-
-                            <strong>
-                                {selectedCard.essence}
-                            </strong>
-
-
-                            <p>
-                                {selectedCard.reading}
-                            </p>
-
-
-                            <button
-                                type="button"
-                                className="
-                                    world-builder-oracle-button
-                                "
-                                onClick={() =>
-                                    window.location.href =
-                                        selectedCard.destination
-                                }
-                            >
-                                ENTER THIS WORLD
-                            </button>
-
-                        </div>
-
+                <section className="oracle-reveal-section" aria-live="polite">
+                    <div className="oracle-reveal-topline">
+                        <span>YOUR CARD</span>
+                        <button type="button" onClick={closeOracle} aria-label="Close revealed card">CLOSE ×</button>
                     </div>
-
+                    <div className="oracle-reveal-content">
+                        <div className="oracle-reveal-art">
+                            <div className="oracle-reveal-art-halo" />
+                            <img src={selectedCard.image} alt={selectedCard.title} />
+                        </div>
+                        <div className="oracle-reveal-copy">
+                            <span className="oracle-premium-eyebrow">YOUR LIVING TIME ORACLE CARD</span>
+                            <h2>{selectedCard.title}</h2>
+                            <p className="oracle-reveal-message">{selectedCard.reading || `Stay with the image for a moment. Notice the detail, word or feeling that stands out first. Begin your reflection there.`}</p>
+                            
+                            <button type="button" className="oracle-premium-draw" onClick={drawCard}>DRAW ANOTHER CARD <span>↗</span></button>
+                        </div>
+                    </div>
                 </section>
-
             )}
 
         </section>

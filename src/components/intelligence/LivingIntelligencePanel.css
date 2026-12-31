@@ -321,3 +321,108 @@
   opacity: 0.55;
   cursor: not-allowed;
 }
+
+
+/* =========================================================
+   BLINKITA METHOD — LIGHT SURFACE CONTRAST
+   Scoped to the Method world so the shared light panel
+   cannot wash out the original low-opacity light typography.
+   ========================================================= */
+
+.premium-world-content .blinkita-method .living-intelligence-panel {
+  color: #173e39 !important;
+  border: 1px solid rgba(43, 91, 77, .18) !important;
+  background: rgba(255, 255, 250, .88) !important;
+  box-shadow: 0 20px 56px rgba(33, 70, 59, .10) !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-panel-label,
+.premium-world-content .blinkita-method .living-intelligence-empty-title,
+.premium-world-content .blinkita-method .living-intelligence-history-label {
+  color: #8b672f !important;
+  opacity: 1 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-panel h2 {
+  color: #173e39 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-panel-header p,
+.premium-world-content .blinkita-method .living-intelligence-empty-text,
+.premium-world-content .blinkita-method .living-intelligence-history-empty,
+.premium-world-content .blinkita-method .living-intelligence-history-item p,
+.premium-world-content .blinkita-method .living-intelligence-question p,
+.premium-world-content .blinkita-method .living-intelligence-response p {
+  color: #48645d !important;
+  opacity: 1 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-status {
+  color: #48645d !important;
+  border-color: rgba(43, 91, 77, .22) !important;
+  background: rgba(237, 244, 233, .82) !important;
+  opacity: 1 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-status.is-connected {
+  color: #23786a !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-status.is-disconnected {
+  color: #765f36 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-conversation,
+.premium-world-content .blinkita-method .living-intelligence-history {
+  border-color: rgba(43, 91, 77, .15) !important;
+  background: rgba(239, 246, 239, .72) !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-message {
+  border-color: rgba(43, 91, 77, .12) !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-question span,
+.premium-world-content .blinkita-method .living-intelligence-response span,
+.premium-world-content .blinkita-method .living-intelligence-history-item span {
+  color: #8b672f !important;
+  opacity: 1 !important;
+}
+
+.premium-world-content .blinkita-method .remember-button,
+.premium-world-content .blinkita-method .living-intelligence-ask {
+  color: #173e39 !important;
+  border-color: rgba(43, 91, 77, .24) !important;
+  background: rgba(255, 255, 252, .94) !important;
+}
+
+.premium-world-content .blinkita-method .remember-button:hover,
+.premium-world-content .blinkita-method .living-intelligence-ask:hover {
+  background: #e8f2eb !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-input-area textarea {
+  color: #173e39 !important;
+  border-color: rgba(43, 91, 77, .24) !important;
+  background: rgba(255, 255, 252, .96) !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-input-area textarea::placeholder {
+  color: #71827a !important;
+  opacity: 1 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-notice {
+  color: #65776f !important;
+  opacity: 1 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-footer {
+  color: #48645d !important;
+  opacity: .9 !important;
+}
+
+.premium-world-content .blinkita-method .living-intelligence-error {
+  color: #9c4035 !important;
+  background: rgba(255, 241, 237, .92) !important;
+}
