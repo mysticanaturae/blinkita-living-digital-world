@@ -1,5 +1,6 @@
 import React from "react";
 import academyModuleQuestionBank from "./academyModuleQuestionBank";
+import { addAcademyLearningRecord } from "./academyLearningRecords";
 
 const STORAGE_KEY = "blinkita_academy_module_assessments_v1";
 const PROGRESS_EVENT = "blinkita-academy-progress-change";
@@ -69,6 +70,7 @@ export default function AcademyModuleAssessment({ moduleKey, moduleTitle }) {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
       setSaved(next);
       window.dispatchEvent(new Event(PROGRESS_EVENT));
+      addAcademyLearningRecord({ type: "module_assessment", title: moduleTitle, detail: `Attempt ${next.attempts}: ${score}/4 correct · ${passed ? "Passed" : "Not passed"}.` });
     } catch {
       setSaved(next);
     }
