@@ -9862,3 +9862,73 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* SOUL · Lesson 03: flexible emotional categories */
+.academy-soul-emotion-types-map {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid rgba(91, 130, 119, 0.24);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(242, 235, 226, 0.72), rgba(235, 242, 237, 0.82));
+}
+.academy-soul-emotion-types-label {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+.academy-soul-emotion-types-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.academy-soul-emotion-types-grid > div {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.86);
+}
+.academy-soul-emotion-types-grid span {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #71877d;
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.academy-soul-emotion-types-grid strong {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--academy-heading, #263b34);
+  font-size: 0.93rem;
+  line-height: 1.35;
+}
+.academy-soul-emotion-types-grid p {
+  margin: 0 0 0.75rem;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+.academy-soul-emotion-types-grid small {
+  display: block;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(91, 130, 119, 0.16);
+  color: #71877d;
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+.academy-soul-emotion-types-map > p {
+  margin: 1rem 0 0;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.79rem;
+  line-height: 1.55;
+}
+@media (max-width: 760px) {
+  .academy-soul-emotion-types-grid {
+    grid-template-columns: 1fr;
+  }
+}
