@@ -1,112 +1,137 @@
-﻿import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+
 import {
   getWorldState,
   addWorldMemory
 } from "../../core/state/WorldState";
 
-import { LivingIntelligence } from "../../core/intelligence/LivingIntelligence";
+import {
+  LivingIntelligenceConversation
+} from "../../core/intelligence/LivingIntelligenceConversation";
 
 import "./LivingIntelligencePanel.css";
 
 
 export default function LivingIntelligencePanel() {
-
   const [message, setMessage] = useState("");
   const [conversation, setConversation] = useState([]);
   const [remembered, setRemembered] = useState([]);
+  const [serviceStatus, setServiceStatus] = useState("checking");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
   const world = getWorldState();
 
+  const memoryEvents = Array.isArray(world?.memory?.events)
+    ? world.memory.events
+    : [];
+
   const latestMemory =
-    world?.memory?.events?.[
-      world.memory.events.length - 1
-    ] || null;
+    memoryEvents[memoryEvents.length - 1] || null;
 
+  useEffect(() => {
+    let mounted = true;
 
-  function handleAsk() {
+    fetch("/api/living-intelligence")
+      .then(response => response.json())
+      .then(data => {
+        if (mounted) {
+          setServiceStatus(
+            data?.available === true
+              ? "ready"
+              : "not_configured"
+          );
+        }
+      })
+      .catch(() => {
+        if (mounted) {
+          setServiceStatus("not_configured");
+        }
+      });
 
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
+  async function handleAsk() {
     const question = message.trim();
 
-    if (!question) {
+    if (!question || loading) {
       return;
     }
 
-
-    const prepared =
-      LivingIntelligence.prepareConversation(
-        question
+    if (serviceStatus !== "ready") {
+      setError(
+        "The Living World context is ready, but no AI provider is connected. Your question has not been sent."
       );
+      return;
+    }
 
+    setError("");
+    setLoading(true);
 
-    const response =
-      "Living Intelligence is present. " +
-      "Your question has been received and connected to this Living World™. " +
-      "AI response connection will be activated when the intelligence service is connected.";
+    try {
+      const result =
+        await LivingIntelligenceConversation.send(question);
 
+      if (!result?.ok || !result.response) {
+        throw new Error(
+          "Living Intelligence did not return a response."
+        );
+      }
 
-    const item = {
+      const item = {
+        id: Date.now(),
+        question,
+        response: result.response,
+        timestamp: result.timestamp,
+        remembered: false
+      };
 
-      id: Date.now(),
+      setConversation(previous => [
+        ...previous,
+        item
+      ]);
 
-      question,
-
-      response,
-
-      timestamp:
-        prepared.timestamp,
-
-      remembered: false
-
-    };
-
-
-    setConversation(prev => [
-      ...prev,
-      item
-    ]);
-
-    setMessage("");
-
+      setMessage("");
+    } catch (err) {
+      setError(
+        err?.message ||
+        "Living Intelligence could not respond."
+      );
+    } finally {
+      setLoading(false);
+    }
   }
-
 
   function handleRemember(item) {
+    const timestamp = new Date().toISOString();
 
-    const memoryEvent = {
+    addWorldMemory({
+      type: "LIVING_INTELLIGENCE_MEMORY",
+      message: item.response,
+      question: item.question,
+      response: item.response,
+      timestamp,
+      createdAt: timestamp,
+      source: "living_intelligence",
+      importance: 1,
+      data: {
+        question: item.question,
+        response: item.response
+      }
+    });
 
-      type:
-        "LIVING_INTELLIGENCE_MEMORY",
-
-      question:
-        item.question,
-
-      response:
-        item.response,
-
-      timestamp:
-        new Date().toISOString(),
-
-      importance:
-        1
-
-    };
-
-
-    addWorldMemory(
-      memoryEvent
-    );
-
-
-    setRemembered(prev => [
-      ...prev,
+    setRemembered(previous => [
+      ...previous,
       item.id
     ]);
-
   }
 
+  const serviceReady = serviceStatus === "ready";
 
   return (
-
     <section className="living-intelligence-panel">
 
       <div className="living-intelligence-panel-header">
@@ -122,15 +147,27 @@ export default function LivingIntelligencePanel() {
           </h2>
 
           <p>
-            Ask, explore and reflect with the intelligence
-            connected to your Living World™.
+            Your Living World context and memory are prepared for an
+            intelligence connection.
           </p>
 
         </div>
 
-        <div className="living-intelligence-status">
+        <div
+          className={
+            serviceReady
+              ? "living-intelligence-status is-connected"
+              : "living-intelligence-status is-disconnected"
+          }
+        >
           <span className="living-intelligence-status-dot" />
-          <span>CONNECTED</span>
+          <span>
+            {serviceReady
+              ? "CONNECTED"
+              : serviceStatus === "checking"
+                ? "CHECKING"
+                : "AI NOT CONNECTED"}
+          </span>
         </div>
 
       </div>
@@ -147,12 +184,15 @@ export default function LivingIntelligencePanel() {
             </div>
 
             <div className="living-intelligence-empty-title">
-              YOUR WORLD IS LISTENING
+              {serviceReady
+                ? "YOUR WORLD IS LISTENING"
+                : "YOUR WORLD CONTEXT IS READY"}
             </div>
 
             <div className="living-intelligence-empty-text">
-              Begin a conversation. Important moments can
-              later become part of your Living Memory™.
+              {serviceReady
+                ? "Begin a conversation. Important moments can later become part of your Living Memory™."
+                : "The memory and context layers are ready. An AI provider has not been connected, so no generated answer is available yet."}
             </div>
 
           </div>
@@ -195,12 +235,8 @@ export default function LivingIntelligencePanel() {
                     ? "remember-button remembered"
                     : "remember-button"
                 }
-                onClick={() =>
-                  handleRemember(item)
-                }
-                disabled={
-                  remembered.includes(item.id)
-                }
+                onClick={() => handleRemember(item)}
+                disabled={remembered.includes(item.id)}
               >
 
                 {remembered.includes(item.id)
@@ -254,37 +290,50 @@ export default function LivingIntelligencePanel() {
 
         <textarea
           value={message}
-          onChange={event =>
-            setMessage(event.target.value)
-          }
+          onChange={event => {
+            setMessage(event.target.value);
+            setError("");
+          }}
           onKeyDown={event => {
-
             if (
               event.key === "Enter" &&
               !event.shiftKey
             ) {
-
               event.preventDefault();
-
               handleAsk();
-
             }
-
           }}
-          placeholder="Ask your Living Intelligence..."
+          placeholder={
+            serviceReady
+              ? "Ask your Living Intelligence..."
+              : "AI connection will be available when the provider is configured..."
+          }
           rows={3}
+          disabled={!serviceReady || loading}
         />
-
 
         <button
           type="button"
           className="living-intelligence-ask"
           onClick={handleAsk}
+          disabled={!serviceReady || loading || !message.trim()}
         >
-          ASK →
+          {loading ? "LISTENING..." : "ASK →"}
         </button>
 
       </div>
+
+      {!serviceReady && (
+        <div className="living-intelligence-notice">
+          Your question will not be sent or stored until the AI service is connected.
+        </div>
+      )}
+
+      {error && (
+        <div className="living-intelligence-error" role="alert">
+          {error}
+        </div>
+      )}
 
 
       <div className="living-intelligence-footer">
@@ -296,7 +345,5 @@ export default function LivingIntelligencePanel() {
       </div>
 
     </section>
-
   );
-
 }
