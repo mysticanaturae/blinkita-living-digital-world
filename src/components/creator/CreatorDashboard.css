@@ -4112,3 +4112,26 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 0 15px 17px;
   }
 }
+
+
+.world-builder-page .creator-journal-view-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  margin-top: 18px;
+  padding: 10px 18px;
+  border: 1px solid rgba(43,91,77,.22);
+  border-radius: 999px;
+  background: rgba(255,255,255,.72);
+  color: #45685a;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease;
+}
+.world-builder-page .creator-journal-view-toggle:hover {
+  background: rgba(226,236,225,.7);
+  border-color: rgba(43,91,77,.38);
+}
