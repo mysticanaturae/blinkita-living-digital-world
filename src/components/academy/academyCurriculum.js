@@ -282,12 +282,12 @@ export const academyDomains = [
       {
         id: "spirit-universal-principles",
         name: "UNIVERSAL PRINCIPLES & SPIRITUAL PHILOSOPHY · KNOWLEDGE PROGRAM",
-        description: "Explore influential spiritual and philosophical teachings about universal principles, including Hermetic and Theosophical traditions. Historical sources, later interpretations, personal beliefs and scientific claims are clearly distinguished. No spiritual principle is presented as a scientifically established law without appropriate evidence.",
+        description: "Explore influential spiritual and philosophical teachings about universal principles, including Hermetic and Theosophical traditions. The frequently circulated collection titled 105 Universal Laws is treated as a modern compilation with an uncertain publication history, not as a universally recognised canon or a verified list authored by Alice Bailey. Historical sources, later interpretations, personal beliefs and scientific claims are clearly distinguished. No spiritual principle is presented as a scientifically established law without appropriate evidence.",
         modules: [
           { title: "What Are Universal Principles?", lessons: ["The meaning of a universal law, principle and teaching", "Natural laws, philosophical principles and spiritual beliefs", "How spiritual teachings are transmitted and interpreted", "Studying extraordinary claims with discernment"] },
           { title: "Hermetic Philosophy & Its Historical Context", lessons: ["The historical sources associated with Hermeticism", "The Corpus Hermeticum and later Hermetic traditions", "The Kybalion: authorship, context and modern influence", "Comparing original sources with contemporary summaries"] },
-          { title: "Theosophy & Esoteric Systems", lessons: ["The emergence of modern Theosophy", "Alice Bailey and A Treatise on Cosmic Fire", "Cosmic, systemic and subsidiary laws in their source context", "Distinguishing historical teachings from later online lists"] },
-          { title: "The 105 Universal Laws: Source Investigation", lessons: ["Tracing the online collection called 105 Universal Laws", "Comparing versions, wording and attribution", "Classifying themes without inventing a single original source", "Building a referenced and critically annotated catalogue"] },
+          { title: "Theosophy & Esoteric Systems", lessons: ["The emergence of modern Theosophy", "Alice Bailey and A Treatise on Cosmic Fire", "The three cosmic and seven systemic laws in Bailey’s introductory postulates", "Subsidiary laws elsewhere in the text and why the counts must not be conflated"] },
+          { title: "The 105 Universal Laws: Source Investigation", lessons: ["Tracing a circulating 105-law compilation and its uncertain publication history", "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy", "Comparing recurring terms with Bailey’s distinct enumerations without assuming common authorship", "Building a referenced catalogue that records wording, variants, attribution and evidence status"] },
           { title: "Living Principles with Discernment", lessons: ["Turning a philosophical principle into a reflective question", "Testing beliefs against experience and reliable information", "Personal responsibility, choice and ethical action", "Creating a personal philosophy without dogma"] }
         ]
       },
@@ -318,7 +318,7 @@ export const academyDomains = [
     ],
     knowledge: [
       { title: "Universal Principles & Spiritual Philosophy", description: "Explore Hermetic, Theosophical and other philosophical teachings with historical context and careful source attribution.", status: "coming-soon" },
-      { title: "The 105 Universal Laws · Research Catalogue", description: "Investigate the origins and variations of the 105-law lists before presenting them as a coherent collection.", status: "coming-soon" },
+      { title: "The 105 Universal Laws · Source-Critical Catalogue", description: "Trace the circulating 105-law compilation, compare versions and attributions, and distinguish it from Alice Bailey’s separately structured teachings.", status: "coming-soon" },
       { title: "Consciousness, Spirit & Existence", description: "Compare philosophical and spiritual perspectives on consciousness, soul, spirit and embodied human life.", status: "coming-soon" },
       { title: "Meaning, Karma & Personal Responsibility", description: "Study how different traditions understand purpose, ethical action, karma and free will.", status: "coming-soon" }
     ],
