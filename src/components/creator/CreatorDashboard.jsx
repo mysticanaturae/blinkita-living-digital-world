@@ -1797,8 +1797,6 @@ export default function WorldBuilderHome() {
                             />
 
                             </div>
-                    </details>
-
 
                         <div
                             className="
@@ -1872,6 +1870,7 @@ export default function WorldBuilderHome() {
                         </button>
 
                     </div>
+                    </details>
 
                 </article>
             </section>
