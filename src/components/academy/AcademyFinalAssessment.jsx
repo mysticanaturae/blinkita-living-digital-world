@@ -183,10 +183,20 @@ export default function AcademyFinalAssessment() {
         </div>
         <div className="academy-final-portfolio-checklist">
           {deliverables.map((name, index) => (
-            <label className="academy-final-deliverable" key={name}>
-              <input type="checkbox" checked={progress.deliverables.includes(index)} onChange={() => toggleDeliverable(index)} />
-              <span><strong>{String(index + 1).padStart(2, "0")} · {name}</strong><small>I have prepared this portfolio evidence.</small></span>
-            </label>
+            <div className="academy-final-deliverable" key={name}>
+              <label htmlFor={`${assessmentId}-deliverable-${index}`}>
+                <input id={`${assessmentId}-deliverable-${index}`} type="checkbox" checked={progress.deliverables.includes(index)} onChange={() => toggleDeliverable(index)} />
+                <span><strong>{String(index + 1).padStart(2, "0")} · {name}</strong><small>I have prepared this portfolio evidence.</small></span>
+              </label>
+              <input
+                className="academy-final-evidence-note"
+                type="text"
+                value={progress.evidenceNotes[index] || ""}
+                placeholder="Evidence note or file name (optional)"
+                aria-label={`Evidence note for ${name}`}
+                onChange={event => updateProgress({ evidenceNotes: { ...progress.evidenceNotes, [index]: event.target.value } })}
+              />
+            </div>
           ))}
         </div>
         <div className="academy-final-rubric-review">
