@@ -1437,6 +1437,41 @@ const academyQuestionBank = {
       "explanation": "Emotional intelligence includes recognising an emotion and choosing how to respond. A feeling does not excuse harmful behaviour."
     }
   ],
+  "academy-article-soul-emotional-vocabulary": [
+    {
+      "question": "What is one benefit of using a more precise emotional vocabulary?",
+      "options": [
+        "It guarantees that you will identify the one correct emotion.",
+        "It helps you describe your experience with more nuance and communicate what you mean.",
+        "It proves that your interpretation of a situation is accurate.",
+        "It removes the need to consider context."
+      ],
+      "correctIndex": 1,
+      "explanation": "More specific words can support reflection and communication, but labels remain personal, culturally shaped and open to revision."
+    },
+    {
+      "question": "Which statement best separates an emotion from an interpretation?",
+      "options": [
+        "I feel rejected, so the other person definitely intended to exclude me.",
+        "I feel angry, therefore the situation must be unfair.",
+        "I feel disappointed; I am interpreting the change as a sign that my time was not considered.",
+        "I feel nothing, so the event did not matter."
+      ],
+      "correctIndex": 2,
+      "explanation": "Naming the emotion and separately describing the meaning you give the event lets you respect the feeling while remaining open to further information."
+    },
+    {
+      "question": "How should a 0–10 emotion-intensity rating be used?",
+      "options": [
+        "As a subjective reflection aid for comparing your own experiences, not as a clinical measurement.",
+        "As an objective measurement that can be compared between people.",
+        "As proof that a strong emotion is always accurate.",
+        "As a rule for deciding whether an emotion is legitimate."
+      ],
+      "correctIndex": 0,
+      "explanation": "A rating can help you describe your own perceived intensity over time, but it is not a clinical scale or a direct comparison between people."
+    }
+  ],
   "academy-article-soul-emotion-types": [
     {
       "question": "What is the most accurate way to understand basic-emotion categories?",
