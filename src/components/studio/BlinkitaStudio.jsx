@@ -6,26 +6,26 @@ const studioActions = [
   {
     id: "write",
     icon: "✍️",
-    title: "WRITE",
-    description: "Write books, stories, articles, posts, scripts and more."
+    title: "WORDS",
+    description: "Develop books, stories, articles, posts and scripts."
   },
   {
     id: "pics",
     icon: "🖼️",
-    title: "PICS",
-    description: "Create images, visual identities, covers and artwork."
+    title: "VISUALS",
+    description: "Shape images, visual identities, covers and artwork."
   },
   {
     id: "video",
     icon: "🎬",
     title: "VIDEO",
-    description: "Create videos, reels, stories and moving worlds."
+    description: "Plan videos, reels, stories and moving experiences."
   },
   {
     id: "tools",
     icon: "🛠️",
-    title: "TOOLS",
-    description: "Use the creative tools you need — inside Blinkita Studio."
+    title: "CREATIVE TOOLS",
+    description: "Explore the tools that can support your creative process."
   }
 ];
 
@@ -42,7 +42,7 @@ export default function BlinkitaStudio() {
       <ExpandableSection
         className="studio-actions-disclosure"
         eyebrow="YOUR CREATIVE SPACE"
-        title="Explore the studio"
+        title="Choose a creative direction"
         description="A place for turning ideas into living creations. Choose the creative direction you want to explore."
       >
         <section className="studio-actions" aria-label="Studio creative spaces">
