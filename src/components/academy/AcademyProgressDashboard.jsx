@@ -59,6 +59,7 @@ export default function AcademyProgressDashboard({ lessonLinks = {} }) {
   const passedModules = Object.values(data.moduleResults).filter(item => item && item.passed).length;
   const nextLesson = allLessons.find(lesson => lesson.articleId && !completedSet.has(lesson.articleId));
   const finalPassed = data.finalResult.quizPassed === true;
+  const finalAssessmentStatus = finalPassed ? "PASSED" : data.finalResult.attempts > 0 ? "IN PROGRESS" : "NOT STARTED";
   const finalPortfolioItems = Array.isArray(data.finalResult.deliverables) ? data.finalResult.deliverables.length : 0;
   const finalCriteria = data.finalResult.ratings && typeof data.finalResult.ratings === "object"
     ? Object.values(data.finalResult.ratings).filter(value => value === "demonstrated" || value === "thoughtfully-developed").length
@@ -82,7 +83,7 @@ export default function AcademyProgressDashboard({ lessonLinks = {} }) {
       <div className="academy-progress-stats">
         <div><strong>{completedCount}<small> / {totalLessons}</small></strong><span>LESSONS COMPLETED</span></div>
         <div><strong>{passedModules}<small> / {totalModules}</small></strong><span>MODULE ASSESSMENTS PASSED</span></div>
-        <div><strong>{finalPassed ? "PASSED" : "IN PROGRESS"}</strong><span>FINAL KNOWLEDGE ASSESSMENT</span></div>
+        <div><strong>{finalAssessmentStatus}</strong><span>FINAL KNOWLEDGE ASSESSMENT</span></div>
       </div>
 
       <div className="academy-progress-bar" role="progressbar" aria-label="Academy lesson completion" aria-valuemin="0" aria-valuemax={totalLessons} aria-valuenow={completedCount}>
