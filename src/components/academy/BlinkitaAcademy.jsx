@@ -240,6 +240,27 @@ export default function BlinkitaAcademy() {
                       </li>
                     ))}</ul>
                   </section>
+                  {domain.programOutlines && (
+                    <section className="academy-domain-outlines">
+                      <div className="academy-domain-outlines-heading">
+                        <strong>PROGRAM STRUCTURE</strong>
+                        <small>Modules and lesson chapters planned for this pillar</small>
+                      </div>
+                      {domain.programOutlines.map((program) => (
+                        <details className="academy-domain-outline" key={program.id}>
+                          <summary><span><strong>{program.name}</strong><small>{program.description}</small></span><span className="academy-domain-toggle" aria-hidden="true">+</span></summary>
+                          <div className="academy-domain-outline-modules">
+                            {program.modules.map((module, index) => (
+                              <details key={module.title}>
+                                <summary><span>MODULE {String(index + 1).padStart(2, "0")}</span><strong>{module.title}</strong><span className="academy-module-toggle" aria-hidden="true">+</span></summary>
+                                <ol>{module.lessons.map((lesson) => <li key={lesson}><span>{lesson}</span><small>COMING SOON</small></li>)}</ol>
+                              </details>
+                            ))}
+                          </div>
+                        </details>
+                      ))}
+                    </section>
+                  )}
                 </div>
               </details>
             ))}
