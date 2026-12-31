@@ -2889,3 +2889,55 @@
     padding: 15px 16px;
   }
 }
+
+
+/* Long Count place-value carry example */
+.blinkita-academy .academy-long-count-carry {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin: 20px 0 26px;
+  padding: 20px 22px;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, .97), rgba(237, 244, 235, .9));
+  text-align: center;
+}
+.blinkita-academy .academy-long-count-carry > span {
+  color: #a1844b;
+  font-size: .66rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+.blinkita-academy .academy-long-count-carry > div {
+  display: grid;
+  gap: 4px;
+}
+.blinkita-academy .academy-long-count-carry strong {
+  color: #356b54;
+  font-size: 1.12rem;
+  letter-spacing: .04em;
+}
+.blinkita-academy .academy-long-count-carry small {
+  color: #647267;
+  font-size: .8rem;
+}
+.blinkita-academy .academy-long-count-carry > b {
+  color: #a1844b;
+  font-size: 1.15rem;
+}
+.blinkita-academy .academy-long-count-carry p {
+  max-width: 620px;
+  margin: 3px 0 0;
+  color: #56665c;
+  font-size: .86rem;
+  line-height: 1.6;
+}
+@media (max-width: 560px) {
+  .blinkita-academy .academy-long-count-carry {
+    padding: 16px;
+  }
+  .blinkita-academy .academy-long-count-carry strong {
+    font-size: 1rem;
+  }
+}
