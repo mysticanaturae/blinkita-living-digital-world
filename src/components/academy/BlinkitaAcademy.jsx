@@ -52,6 +52,7 @@ const academyLessonLinks = {
   "Choose a meaningful direction": "academy-article-choose-direction",
   "Create your first learning intention": "academy-article-learning-intention",
   "Turn curiosity into a practical next step": "academy-article-practical-next-step",
+  "What is a calendar and what does it measure?": "academy-article-calendar-basics",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -791,6 +792,110 @@ export default function BlinkitaAcademy() {
                 <li>What small action can you take this week, and what will you look for when you review it?</li>
               </ol>
             </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-calendar-basics" aria-labelledby="academy-calendar-basics-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 01 · LESSON 01</span>
+          <h2 id="academy-calendar-basics-title">What Is a Calendar and What Does It Measure?</h2>
+          <p>Understand how people organise days, observe recurring cycles and give time a shared structure.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+
+            <p className="academy-article-lead">We experience time through change: day and night, the changing position of the Sun, the phases of the Moon, seasonal patterns and the events of our lives. A calendar gives these changes an organised structure. It helps people identify days, recognise recurring periods, record events and coordinate activities across a community.</p>
+
+            <h3>What is a calendar?</h3>
+            <p>A calendar is a system for organising and reckoning time over extended periods. It arranges days into larger units such as weeks, months, seasons or years according to rules established by a particular calendar tradition.</p>
+            <p>A calendar is not the same thing as time itself. Time is the wider phenomenon we experience and measure. A calendar is a human system for counting, naming and organising selected units of time so that people can refer to dates and coordinate their lives.</p>
+
+            <div className="academy-calendar-functions">
+              <div><span>01 · COUNT</span><strong>Keep track of days</strong><p>Give each day a place in a sequence so that intervals can be counted and dates can be recorded.</p></div>
+              <div><span>02 · ORGANISE</span><strong>Create shared periods</strong><p>Group days into months, years, seasons or other recurring units that a community recognises.</p></div>
+              <div><span>03 · CONNECT</span><strong>Coordinate activity</strong><p>Plan agriculture, ceremonies, administration, trade, travel, education and shared events.</p></div>
+              <div><span>04 · REMEMBER</span><strong>Place events in time</strong><p>Record when something happened and relate it to earlier or later events.</p></div>
+            </div>
+
+            <h3>What does a calendar measure?</h3>
+            <p>Calendars use countable units, but the units and cycles they organise are not all the same. Many calendar systems take their structure from recurring astronomical phenomena. The principal cycles include:</p>
+            <div className="academy-calendar-cycles">
+              <div><span>THE DAY</span><strong>Earth's rotation</strong><p>The repeating alternation of daylight and darkness provides a familiar basis for counting days. A calendar day is a defined unit in a calendar system; its boundary can be set by different conventions.</p></div>
+              <div><span>THE SOLAR YEAR</span><strong>Earth's orbit around the Sun</strong><p>The seasonal year is connected with Earth's orbit and the cycle of seasons. A tropical year is approximately 365.2422 days, so a calendar using whole days needs rules to keep its dates aligned with the seasons.</p></div>
+              <div><span>THE LUNAR MONTH</span><strong>Moon phases</strong><p>The cycle from one new Moon to the next takes about 29.53 days. Lunar calendars organise months around this repeating phase cycle.</p></div>
+              <div><span>OTHER CYCLES</span><strong>Observed and calculated patterns</strong><p>Some systems also track planetary movements, stellar appearances, ritual sequences or mathematical cycles. A calendar may combine several kinds of cycle or keep separate counts alongside one another.</p></div>
+            </div>
+            <p>These astronomical cycles do not fit into one another as whole numbers. A solar year is not an exact number of days, and it does not contain an exact number of lunar months. Calendar makers therefore developed different methods for organising dates and keeping cycles aligned where alignment was important.</p>
+
+            <h3>Three widely used calendar structures</h3>
+            <div className="academy-calendar-types">
+              <div>
+                <span>01 · SOLAR</span>
+                <strong>Solar calendars</strong>
+                <p>A solar calendar is designed around the annual cycle of the Sun and the seasons. The Gregorian calendar, used internationally for civil purposes, is a solar calendar. Leap-year rules help keep its dates aligned with the seasonal year.</p>
+              </div>
+              <div>
+                <span>02 · LUNAR</span>
+                <strong>Lunar calendars</strong>
+                <p>A lunar calendar organises months according to the phases of the Moon. Twelve lunar months are shorter than a solar year, so a purely lunar calendar does not remain aligned with the same seasons.</p>
+              </div>
+              <div>
+                <span>03 · LUNISOLAR</span>
+                <strong>Lunisolar calendars</strong>
+                <p>A lunisolar calendar uses lunar months while also keeping the calendar year in relationship with the solar seasons. This generally requires an adjustment, such as adding an extra month in selected years.</p>
+              </div>
+            </div>
+            <p>These categories describe broad organising principles. Real calendar traditions can be more complex, and communities may use more than one calendar for different purposes.</p>
+
+            <h3>A calendar is also a cultural system</h3>
+            <p>Calendars are practical, but they are not culturally neutral objects. Their structures reflect the needs, observations, histories and shared conventions of the people who use them. A calendar may organise farming seasons, public administration, religious observances, market days, historical records or ceremonial responsibilities.</p>
+            <p>Two communities can observe the same sky and still organise their calendars differently. They may choose different starting points, use different names and define the beginning of a day or month according to distinct conventions. Understanding a calendar therefore involves more than memorising its numbers. It also means asking who uses it, for what purpose and within which historical or living tradition.</p>
+
+            <h3>Introducing the Maya calendar systems</h3>
+            <p>Maya peoples developed and continue to use several calendar traditions. It is more accurate to speak of interconnected calendar counts and historically varied practices than to imagine one single calendar that did everything.</p>
+            <div className="academy-maya-calendar-overview">
+              <div><span>260-DAY COUNT</span><strong>Tzolk'in / Chol Q'ij</strong><p>A cycle combining thirteen numbers with twenty day names or signs. The resulting sequence contains 260 distinct day combinations.</p></div>
+              <div><span>365-DAY COUNT</span><strong>Haab'</strong><p>A 365-day count organised into eighteen periods of twenty days and a final period of five days, called Wayeb' in Yucatec terminology.</p></div>
+              <div><span>INTERLOCKING CYCLE</span><strong>Calendar Round</strong><p>The Tzolk'in and Haab' dates progress together. Their complete date combination repeats after 18,980 days, or 52 Haab' years.</p></div>
+              <div><span>LONGER CHRONOLOGY</span><strong>Long Count</strong><p>A positional count of elapsed days using named units. It was used to place events within a longer chronological sequence.</p></div>
+            </div>
+            <p>These systems do not all measure the same thing in the same way. The Tzolk'in is a 260-day cycle; the Haab' approximates the solar year; the Calendar Round interweaves the two; and the Long Count provides a longer chronological count. Their relationships will become clearer in the next lessons.</p>
+
+            <h3>Why begin with this distinction?</h3>
+            <p>When we encounter a calendar, it is easy to assume that every calendar is simply a different version of the one hanging on a wall. But calendars can organise different cycles, serve different purposes and carry different cultural meanings.</p>
+            <p>Before interpreting a date, first identify the calendar system and understand what its units count. Ask whether a statement describes a mathematical structure, a historical use, a contemporary community practice or a personal interpretation. Keeping these questions separate makes learning more accurate and respectful.</p>
+
+            <div className="academy-calendar-keypoint">
+              <strong>A calendar is a way of organising time, not time itself.</strong>
+              <p>To understand a calendar, learn what it counts, how its cycles are structured, how dates are named and who uses the system.</p>
+            </div>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>How would you explain the difference between time and a calendar?</li>
+                <li>Which astronomical cycle is associated with a solar year, and which with a lunar month?</li>
+                <li>What is the difference between a lunar and a lunisolar calendar?</li>
+                <li>Why do calendar systems need rules for organising cycles that do not fit together evenly?</li>
+                <li>Why is it important to understand the cultural context and purpose of a calendar?</li>
+                <li>Can you name the four Maya calendar counts introduced in this lesson and describe their broad roles?</li>
+              </ol>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · CALENDARS &amp; MAYA TIME</span>
+              <p><a href="https://aa.usno.navy.mil/faq/calendars" target="_blank" rel="noreferrer">Introduction to Calendars · United States Naval Observatory</a></p>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Living Maya Time, Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian (PDF)</a></p>
+              <p><a href="https://www.famsi.org/research/calendrics/" target="_blank" rel="noreferrer">Calendrics · Foundation for the Advancement of Mesoamerican Studies</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Terminology note: Tzolk'in is a Yucatec term; Chol Q'ij is used in K'iche'. Names, spellings and contemporary practices vary across Maya languages and communities. This introduction describes broad calendar structures and does not replace learning from specific Maya communities and practitioners.</p>
           </article>
         </details>
       </section>
