@@ -1,5 +1,6 @@
 ﻿import React from "react";
 import "./BlinkitaMarket.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const marketPaths = [
   {
@@ -51,50 +52,53 @@ export default function BlinkitaMarket() {
 
         <h1>BRING YOUR CREATION INTO THE WORLD</h1>
 
-        <p>
-          A living marketplace for creations, knowledge,
-          experiences, services and possibilities.
-        </p>
       </section>
 
-      <section
-        className="market-paths"
-        aria-label="Blinkita Market paths"
+      <ExpandableSection
+        className="market-paths-disclosure"
+        eyebrow="YOUR NEXT EXCHANGE"
+        title="Explore the living market"
+        description="A place for creations, knowledge, experiences, services and meaningful exchange."
       >
-        {marketPaths.map((path) => (
-          <button
-            key={path.id}
-            type="button"
-            className="market-path-card"
-          >
-            <span
-              className="market-path-icon"
-              aria-hidden="true"
+        <section
+          className="market-paths"
+          aria-label="Blinkita Market paths"
+        >
+          {marketPaths.map((path) => (
+            <article
+              key={path.id}
+              className="market-path-card"
             >
-              {path.icon}
-            </span>
+              <span
+                className="market-path-icon"
+                aria-hidden="true"
+              >
+                {path.icon}
+              </span>
 
-            <span className="market-path-title">
-              {path.title}
-            </span>
+              <span className="market-path-title">
+                {path.title}
+              </span>
 
-            <span className="market-path-description">
-              {path.description}
-            </span>
-          </button>
-        ))}
-      </section>
+              <span className="market-path-description">
+                {path.description}
+              </span>
+            </article>
+          ))}
+        </section>
+      </ExpandableSection>
 
-      <section className="market-principle">
-        <div className="market-principle-label">
-          THE BLINKITA MARKET PRINCIPLE
-        </div>
-
-        <p>
-          A market is more than a place where things are exchanged.
-          It is a place where value finds connection.
+      <ExpandableSection
+        className="market-principle-disclosure"
+        eyebrow="THE BLINKITA MARKET PRINCIPLE"
+        title="Value finds connection."
+        description="A market is more than a place where things are exchanged."
+      >
+        <p className="market-principle-copy">
+          It is a living place where creators, offerings and people meet
+          through meaningful contribution and exchange.
         </p>
-      </section>
+      </ExpandableSection>
 
     </main>
   );
