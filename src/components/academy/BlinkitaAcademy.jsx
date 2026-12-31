@@ -1289,6 +1289,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
               <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/Significado%20de%20los%20dias%20del%20calendario%20sagrado%20maya.pdf" target="_blank" rel="noreferrer">The Meaning of the Days in the Sacred Maya Calendar · Komon Tohil Timekeepers, Zunil</a></p>
               <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+              <p><a href="https://www.mesoweb.com/publications/Thompson/Thompson1950-text.pdf" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing · J. Eric S. Thompson, section on bars and dots</a></p>
             </div>
           </article>
         </details>
@@ -1348,8 +1349,14 @@ export default function BlinkitaAcademy() {
             <p>This is a calendar calculation, not a claim that every combination carries the same interpretation in every Maya community. The mathematical structure can be studied separately from the meanings given to particular days in living traditions.</p>
 
             <h3>Numbers in Maya writing</h3>
-            <p>Ancient Maya inscriptions commonly used a dot to represent one and a bar to represent five. These signs could be combined to write numbers, and a shell-shaped sign could represent zero. The Maya also used a vigesimal, or base-twenty, place-value system for many larger numbers and Long Count records.</p>
-            <p>That wider mathematical system should not be confused with the thirteen-position count in the Tzolk'in. The Tzolk'in number sequence cycles from 1 to 13; the dot-and-bar notation is a way of writing numbers in Maya contexts.</p>
+            <p>In Maya inscriptions and manuscripts, numbers from one to nineteen were commonly written with dots and horizontal bars. A dot represents one; a bar represents five. The values are additive: two bars and three dots represent thirteen. The number signs used in inscriptions can be more elaborate than simple dots and lines, but their numerical values remain the same.</p>
+            <div className="academy-dot-bar-examples" role="img" aria-label="Examples of Maya dot-and-bar numerals: one is one dot, five is one bar, ten is two bars, and thirteen is two bars with three dots.">
+              <div><span>ONE</span><strong className="maya-numeral maya-numeral-one"><i /></strong><small>1 dot</small></div>
+              <div><span>FIVE</span><strong className="maya-numeral maya-numeral-five"><i /></strong><small>1 bar</small></div>
+              <div><span>TEN</span><strong className="maya-numeral maya-numeral-ten"><i /><i /></strong><small>2 bars</small></div>
+              <div><span>THIRTEEN</span><strong className="maya-numeral maya-numeral-thirteen"><b /><b /><i /><i /><i /></strong><small>2 bars + 3 dots</small></div>
+            </div>
+            <p>A shell-shaped sign is used for zero in Maya numerical writing. It is useful to know this broader notation, but it is not part of the ordinary 1–13 day coefficient sequence described in this lesson. Nor should the Tzolk'in's thirteen-position count be confused with the wider vigesimal, or base-twenty, place-value system used in many other numerical and calendrical contexts.</p>
 
             <h3>Counting first, interpreting with context</h3>
             <p>Different Maya communities and contemporary calendar practitioners may explain the qualities or ceremonial significance of numbers in different ways. Those interpretations deserve to be identified by their source and tradition. This lesson focuses on the shared calendrical mechanism: a repeating count from 1 to 13, moving alongside the twenty named days.</p>
