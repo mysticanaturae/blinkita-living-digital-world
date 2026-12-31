@@ -1513,3 +1513,80 @@
     font-size: .54rem;
   }
 }
+
+
+/* Maya hieroglyphs lesson: educational diagrams */
+.academy-writing-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+.academy-writing-type {
+  padding: 20px;
+  border: 1px solid rgba(91, 123, 100, 0.18);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(255,255,255,0.94), rgba(237,244,235,0.78));
+}
+.academy-writing-type-label,
+.academy-glyph-reading-title {
+  display: block;
+  margin-bottom: 10px;
+  color: #987b43;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+.academy-writing-type strong {
+  display: block;
+  color: #315d4c;
+  font-size: 1rem;
+  margin-bottom: 7px;
+}
+.academy-writing-type p {
+  margin: 0;
+}
+.academy-glyph-reading-diagram {
+  margin: 26px auto;
+  max-width: 460px;
+  padding: 22px;
+  border: 1px solid rgba(91, 123, 100, 0.2);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+  text-align: center;
+}
+.academy-glyph-reading-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 74px);
+  justify-content: center;
+  gap: 8px;
+  margin: 14px auto;
+}
+.academy-glyph-reading-grid span {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  border: 1px solid rgba(91, 123, 100, 0.28);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.88);
+  color: #315d4c;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.academy-glyph-reading-diagram > p {
+  margin: 12px 0 0;
+  font-size: 0.86rem;
+  color: #66766b;
+}
+@media (max-width: 640px) {
+  .academy-writing-types {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .academy-writing-type {
+    padding: 16px;
+  }
+  .academy-glyph-reading-diagram {
+    padding: 18px 12px;
+  }
+}
