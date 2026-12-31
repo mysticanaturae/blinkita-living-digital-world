@@ -76,7 +76,8 @@ const academyLessonLinks = {
   "Using daily reflection with care: calendar knowledge, meaning and personal experience": "academy-article-daily-reflection",
   "Recognise the idea worth developing": "academy-article-recognise-idea",
   "Define the problem, audience and purpose": "academy-article-define-problem-audience-purpose",
-  "Write a clear creative brief": "academy-article-creative-brief"
+  "Write a clear creative brief": "academy-article-creative-brief",
+  "Choose the right format: book, brand, media or digital product": "academy-article-choose-format"
 };
 
 export default function BlinkitaAcademy() {
@@ -3151,6 +3152,179 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>EDITORIAL NOTE</span>
               <p>This is a BLINKITA learning framework informed by established creative, project and human-centred design briefing practices. The canvas is an educational planning template, not a legal contract or a substitute for specialist technical, legal or safety specifications where those are required.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-choose-format" aria-labelledby="academy-choose-format-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 02 · LESSON 01</span>
+          <h2 id="academy-choose-format-title">Choose the Right Format: Book, Brand, Media or Digital Product</h2>
+          <p>Choose the form that serves the real purpose of your idea, fits the way people will use it and gives you a sensible path to a first version.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">Once your Creative Brief is clear, a practical question comes next: what should this idea become? A book, a brand, a video series, a course, a website, an app or a service? It is easy to choose the format that looks exciting or familiar. A stronger decision begins with the result you want to create for the people who will use, read, watch or experience it.</p>
+
+            <div className="academy-format-principle">
+              <span>START WITH THE PURPOSE</span>
+              <strong>Do not choose a format because it is fashionable. Choose it because it is the most suitable way to deliver the intended value.</strong>
+              <p>The format is a means of delivery. It should support the audience, the task, the experience and the outcome described in your brief.</p>
+            </div>
+
+            <h3>1. Five useful creative formats</h3>
+            <p>These categories are starting points, not rigid boxes. A project may combine them over time. At the beginning, however, identify one primary format so that the first version stays focused.</p>
+            <div className="academy-format-cards">
+              <div className="academy-format-card">
+                <span>01 · BOOK &amp; PUBLISHING</span>
+                <strong>When knowledge or a story is best experienced through reading</strong>
+                <p>Books, ebooks, guides, workbooks, journals, reports and long-form written resources.</p>
+                <p><b>Works well when:</b> people need a structured explanation, a reference they can revisit, a narrative or a sequence they can read at their own pace.</p>
+                <p><b>First version:</b> a clear outline, a sample chapter or a short guide that tests the central promise.</p>
+              </div>
+              <div className="academy-format-card">
+                <span>02 · BRAND &amp; IDENTITY</span>
+                <strong>When people need to recognise, understand and distinguish an offer</strong>
+                <p>Brand strategy, positioning, naming, visual identity, voice, service identity and brand guidelines.</p>
+                <p><b>Works well when:</b> an organisation, product, practice or service needs a coherent identity and a clear relationship with its audience.</p>
+                <p><b>First version:</b> a positioning statement, audience definition, name direction and a small set of identity principles.</p>
+              </div>
+              <div className="academy-format-card">
+                <span>03 · MEDIA &amp; STORYTELLING</span>
+                <strong>When sound, image, movement or performance carries the message</strong>
+                <p>Video, podcast, audio programme, photography, animation, documentary, music and social media series.</p>
+                <p><b>Works well when:</b> tone of voice, demonstration, atmosphere, visual evidence or a human story is central to the experience.</p>
+                <p><b>First version:</b> a short script, audio sample, storyboard, pilot episode or one finished media piece.</p>
+              </div>
+              <div className="academy-format-card">
+                <span>04 · DIGITAL PRODUCT</span>
+                <strong>When people need to interact with a system to complete a task</strong>
+                <p>Websites, applications, online tools, platforms, digital workspaces and interactive services.</p>
+                <p><b>Works well when:</b> users need repeated interaction, personal data, saved progress, search, automation, collaboration or a task that cannot be served well by static content alone.</p>
+                <p><b>First version:</b> a user journey, clickable prototype or a small working feature that tests the essential task.</p>
+              </div>
+              <div className="academy-format-card academy-format-card-wide">
+                <span>05 · SERVICE, COURSE &amp; EXPERIENCE</span>
+                <strong>When value is delivered through guided participation or human support</strong>
+                <p>Consultations, workshops, retreats, learning programmes, memberships, facilitated experiences and structured services.</p>
+                <p><b>Works well when:</b> people need feedback, adaptation, accountability, practice, facilitation or a real-world experience.</p>
+                <p><b>First version:</b> a pilot session, small cohort, service outline or one clearly scoped experience.</p>
+              </div>
+            </div>
+
+            <h3>2. Ask what the audience actually needs to do</h3>
+            <p>Look beyond the name of the format. Describe the user's situation and the action they need to take. The distinction often makes the right direction much clearer.</p>
+            <div className="academy-format-needs">
+              <div><strong>UNDERSTAND</strong><p>They need an explanation, framework or reference they can revisit.</p><span>Consider a book, guide or course resource.</span></div>
+              <div><strong>RECOGNISE</strong><p>They need to understand who you are, what you offer and why it is distinct.</p><span>Consider a brand identity and clear presentation.</span></div>
+              <div><strong>EXPERIENCE</strong><p>They need to hear, see or feel a message or story.</p><span>Consider video, audio, photography or live media.</span></div>
+              <div><strong>COMPLETE A TASK</strong><p>They need to enter information, make choices, save progress or receive a result.</p><span>Consider a digital product or interactive tool.</span></div>
+              <div><strong>PRACTISE &amp; CHANGE</strong><p>They need guidance, feedback, repetition or support in real situations.</p><span>Consider a course, workshop or service.</span></div>
+            </div>
+
+            <h3>3. Website, app, course or book? Understand the difference</h3>
+            <p>Some formats overlap. A website can present a book, sell a service or host an application. A course may contain videos, written lessons and a community. The important distinction is the primary job the experience performs.</p>
+            <div className="academy-format-comparisons">
+              <div><strong>WEBSITE</strong><p>Primarily helps people discover, understand, navigate or access information and offers. It may include interactive features, but not every website needs to become an application.</p></div>
+              <div><strong>APPLICATION</strong><p>Primarily helps people perform tasks through interaction, such as creating, editing, organising, tracking or collaborating. It usually needs defined user flows and ongoing maintenance.</p></div>
+              <div><strong>ONLINE COURSE</strong><p>Primarily guides learning through outcomes, lessons, practice, feedback and progression. A collection of videos alone is not necessarily a complete learning experience.</p></div>
+              <div><strong>DIGITAL BOOK</strong><p>Primarily delivers structured written content for reading. It may include links or media, but does not need complex software to be useful.</p></div>
+            </div>
+
+            <h3>4. Compare the options before committing</h3>
+            <p>Use these questions to compare possible formats against the same project brief. The aim is not to find a universal winner. It is to make the trade-offs visible.</p>
+            <div className="academy-format-decision-grid">
+              <div><span>VALUE</span><strong>Does this format deliver the intended result?</strong><p>Can the audience get what they came for in this form?</p></div>
+              <div><span>ACCESS</span><strong>Can the intended audience use it?</strong><p>Consider devices, connectivity, language, disability access, time and confidence with technology.</p></div>
+              <div><span>INTERACTION</span><strong>How much interaction is genuinely needed?</strong><p>Do people mainly read or watch, or must they make choices, save data and complete workflows?</p></div>
+              <div><span>FEASIBILITY</span><strong>Can you create and maintain it?</strong><p>Consider skills, collaborators, budget, tools, time and technical dependencies.</p></div>
+              <div><span>TRUST &amp; RISK</span><strong>What responsibilities come with this format?</strong><p>Consider privacy, security, permissions, accuracy, safety and cultural context.</p></div>
+              <div><span>LEARNING</span><strong>Can you test the central assumption early?</strong><p>Can you show a sample, run a pilot or observe a real person using a simple version?</p></div>
+            </div>
+
+            <h3>5. Choose the smallest credible first version</h3>
+            <p>A first version should be small enough to create responsibly and substantial enough to test the question that matters. “Small” does not mean careless or incomplete in a way that misleads people. It means avoiding work that does not yet help you learn or deliver the core value.</p>
+            <div className="academy-format-first-version">
+              <div><span>BOOK</span><strong>Test the promise</strong><p>Prepare a chapter outline and a representative sample. Ask intended readers whether the content answers a real question and is easy to follow.</p></div>
+              <div><span>BRAND</span><strong>Test understanding</strong><p>Present a concise positioning statement and a small identity direction. Ask people what they believe the offer is and who it serves.</p></div>
+              <div><span>MEDIA</span><strong>Test the message</strong><p>Create one short pilot. Check whether the audience understands the message, remembers it and finds the format accessible.</p></div>
+              <div><span>DIGITAL PRODUCT</span><strong>Test the essential task</strong><p>Sketch the main user journey or build a prototype. Observe whether people can complete the key task without confusion.</p></div>
+              <div><span>SERVICE OR COURSE</span><strong>Test the experience</strong><p>Run a small, clearly scoped pilot. Observe participation, usefulness, practical outcomes and the support required.</p></div>
+            </div>
+            <p>Research on minimum viable products and prototyping emphasises learning from a deliberately limited version before committing to a full build. The right test may be a paper sketch, a clickable prototype, a pilot service or a working feature. Choose the least costly test that can still answer the important question. <a href="https://www.nngroup.com/articles/mvp-definition/" target="_blank" rel="noreferrer">Nielsen Norman Group: Minimum Viable Product ↗</a></p>
+
+            <h3>6. One idea can grow into a connected family of formats</h3>
+            <p>You do not have to build every format at once. A coherent project can expand in stages, with each new format serving a clear purpose.</p>
+            <div className="academy-format-ecosystem">
+              <div><span>CORE KNOWLEDGE</span><strong>A book or guide</strong><p>Organises the central knowledge.</p></div>
+              <b aria-hidden="true">+</b>
+              <div><span>PUBLIC PRESENCE</span><strong>A brand and website</strong><p>Helps people recognise and access the work.</p></div>
+              <b aria-hidden="true">+</b>
+              <div><span>EXPERIENCE</span><strong>Media or a course</strong><p>Helps people engage, practise and learn.</p></div>
+              <b aria-hidden="true">+</b>
+              <div><span>INTERACTION</span><strong>A digital product</strong><p>Supports ongoing tasks and personal progress.</p></div>
+            </div>
+            <p>This is one possible development path, not a required sequence. A book may be all a project ever needs. A service may be the strongest format from the beginning. A digital product should be chosen when interaction solves a real problem, not simply because software can be built.</p>
+
+            <h3>7. Your Format Selection Canvas</h3>
+            <div className="academy-format-canvas">
+              <span>BLINKITA · FORMAT SELECTION</span>
+              <div className="academy-format-canvas-grid">
+                <div><strong>THE INTENDED RESULT</strong><p>What should people be able to understand, experience or do?</p></div>
+                <div><strong>THE PRIMARY AUDIENCE</strong><p>Who will use this, and in what situation?</p></div>
+                <div><strong>THE ESSENTIAL ACTION</strong><p>What is the main thing they need to do?</p></div>
+                <div><strong>FORMAT OPTIONS</strong><p>Which two or three formats could deliver the result?</p></div>
+                <div><strong>WHY THIS FORMAT?</strong><p>What makes the preferred option suitable?</p></div>
+                <div><strong>TRADE-OFFS</strong><p>What will it require, limit or make more difficult?</p></div>
+                <div><strong>FIRST VERSION</strong><p>What is the smallest credible version worth testing?</p></div>
+                <div><strong>LEARNING QUESTION</strong><p>What do you need to discover before investing further?</p></div>
+              </div>
+              <div className="academy-format-canvas-final"><strong>YOUR FORMAT DECISION</strong><p>For this project, I will begin with __________ because __________. I will test it by __________.</p></div>
+            </div>
+
+            <h3>8. Check your decision</h3>
+            <div className="academy-format-checks">
+              <div><strong>PURPOSE FIT</strong><p>Does the format serve the goal in the Creative Brief?</p></div>
+              <div><strong>AUDIENCE FIT</strong><p>Can the intended people access and use it?</p></div>
+              <div><strong>RIGHT-SIZED</strong><p>Have you avoided unnecessary features and production work?</p></div>
+              <div><strong>RESPONSIBLE</strong><p>Can you meet the privacy, safety, quality and maintenance responsibilities?</p></div>
+              <div><strong>TESTABLE</strong><p>Can you gather meaningful feedback before expanding the project?</p></div>
+            </div>
+
+            <section className="academy-format-resources" aria-labelledby="academy-format-resources-title">
+              <div className="academy-format-resources-heading">
+                <span>FURTHER LEARNING · FORMAT &amp; PRODUCT DECISIONS</span>
+                <h3 id="academy-format-resources-title">Explore research and practical guidance</h3>
+                <p>These resources help distinguish an idea, a prototype, a digital product and a testable first version.</p>
+              </div>
+              <div className="academy-format-resource-links">
+                <a href="https://www.nngroup.com/articles/mvp-definition/" target="_blank" rel="noreferrer">Nielsen Norman Group · Minimum Viable Product: Definition ↗</a>
+                <a href="https://newsinitiative.withgoogle.com/digital-growth/startups-playbook/playbook/" target="_blank" rel="noreferrer">Google News Initiative · Startups Playbook: Build and measure an MVP ↗</a>
+                <a href="https://www.ideo.com/methodology/design-thinking" target="_blank" rel="noreferrer">IDEO · Design Thinking methodology ↗</a>
+                <a href="https://www.interaction-design.org/literature/topics/prototyping" target="_blank" rel="noreferrer">Interaction Design Foundation · Prototyping ↗</a>
+                <a href="https://www.nngroup.com/articles/mobile-first/" target="_blank" rel="noreferrer">Nielsen Norman Group · Mobile-first design ↗</a>
+              </div>
+            </section>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <ol>
+                <li>Return to the Creative Brief you prepared in the previous lesson.</li>
+                <li>Write down at least two possible formats for your idea.</li>
+                <li>Compare them using purpose, audience, interaction, feasibility, responsibility and learning.</li>
+                <li>Choose one primary format for the first version. Record why you chose it and what you are deliberately leaving out.</li>
+                <li>Define one small test that could show whether the format is working for the intended audience.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL NOTE</span>
+              <p>This lesson presents a practical BLINKITA decision framework informed by human-centred design, product design and prototyping literature. The format categories are educational groupings, not fixed industry definitions. An MVP is a learning approach, not a requirement that every project must launch an unfinished product.</p>
             </div>
           </article>
         </details>
