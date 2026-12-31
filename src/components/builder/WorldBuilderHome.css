@@ -305,3 +305,319 @@
     padding: 0 18px 22px;
   }
 }
+
+
+/* =========================================================
+   BLINKITA WORLD BUILDER — LUMINOUS MULTICOLOUR PALETTE
+   Inspired by the warm, colourful entry experience.
+   Keep the existing World Builder structure and behaviour.
+   ========================================================= */
+
+.world-builder-home {
+  --wb-bg: #f8f4ec;
+  --wb-bg-deep: #f1f0f4;
+  --wb-bg-soft: #edf5f3;
+  --wb-panel: rgba(255, 253, 248, .86);
+  --wb-panel-strong: rgba(255, 253, 249, .97);
+  --wb-line: rgba(107, 126, 145, .17);
+  --wb-line-strong: rgba(68, 153, 160, .34);
+  --wb-gold: #a97835;
+  --wb-gold-soft: #bd8a45;
+  --wb-gold-bright: #95652e;
+  --wb-text: #304b55;
+  --wb-text-soft: #607680;
+  --wb-text-muted: #819097;
+  --wb-green: #429b9a;
+  --wb-aqua: #4b9fa5;
+  --wb-coral: #c77f73;
+  --wb-lilac: #9185ad;
+  color: var(--wb-text);
+  background:
+    radial-gradient(ellipse at 7% 7%, rgba(244, 190, 112, .20), transparent 27%),
+    radial-gradient(ellipse at 91% 13%, rgba(92, 184, 190, .18), transparent 29%),
+    radial-gradient(ellipse at 13% 55%, rgba(174, 157, 202, .12), transparent 28%),
+    radial-gradient(ellipse at 88% 78%, rgba(224, 157, 139, .13), transparent 28%),
+    linear-gradient(180deg, #fbf7ef 0%, #f3f2f2 52%, #edf4f1 100%);
+}
+
+.world-builder-home .world-builder-hero {
+  border-color: rgba(255, 255, 255, .94);
+  background:
+    radial-gradient(ellipse at 80% 24%, rgba(91, 183, 190, .19), transparent 31%),
+    radial-gradient(ellipse at 72% 82%, rgba(193, 164, 207, .17), transparent 30%),
+    radial-gradient(ellipse at 12% 88%, rgba(235, 176, 132, .16), transparent 32%),
+    linear-gradient(118deg, rgba(255, 253, 247, .99) 0%, rgba(247, 242, 235, .97) 42%, rgba(235, 245, 242, .97) 100%);
+  box-shadow: 0 24px 66px rgba(67, 91, 100, .10), inset 0 1px 0 #fff;
+}
+
+.world-builder-home .world-builder-hero::before {
+  background: linear-gradient(115deg, transparent 0%, rgba(255,255,255,.72) 42%, rgba(255,255,255,.08) 68%, transparent 82%);
+}
+
+.world-builder-home .world-builder-eyebrow,
+.world-builder-home .world-builder-card-eyebrow,
+.world-builder-home .world-builder-name-field label {
+  color: var(--wb-gold);
+}
+
+.world-builder-home .world-builder-hero h1,
+.world-builder-home .world-builder-section-heading h2,
+.world-builder-home .world-builder-question-card h3,
+.world-builder-home .world-builder-intelligence-result h3,
+.world-builder-home .world-builder-evolution h2 {
+  color: #304b55;
+}
+
+.world-builder-home .world-builder-hero-description,
+.world-builder-home .world-builder-hero-support,
+.world-builder-home .world-builder-section-heading p,
+.world-builder-home .world-builder-question-prompt,
+.world-builder-home .world-builder-intelligence-result > p,
+.world-builder-home .world-builder-evolution p {
+  color: #607680;
+}
+
+.world-builder-home .world-builder-orbit-core {
+  border-color: rgba(75, 159, 165, .34);
+  background:
+    radial-gradient(circle at 35% 28%, rgba(255,255,255,.99), rgba(235,245,241,.94) 48%, rgba(244,231,224,.82) 100%);
+  box-shadow: 0 0 0 18px rgba(75,159,165,.055), 0 22px 52px rgba(67,91,100,.10);
+}
+
+.world-builder-home .world-builder-orbit-core::before {
+  border-color: rgba(193, 145, 83, .18);
+}
+
+.world-builder-home .world-builder-orbit-core strong {
+  color: #4b9fa5;
+}
+
+.world-builder-home .world-builder-orbit-core span,
+.world-builder-home .world-builder-orbit-core small {
+  color: #a97835;
+}
+
+.world-builder-home .world-builder-premium-card {
+  border-color: rgba(107,126,145,.17);
+  background:
+    radial-gradient(circle at 95% 8%, rgba(91,183,190,.09), transparent 28%),
+    linear-gradient(145deg, rgba(255,253,249,.98), rgba(246,243,239,.95));
+  color: #304b55;
+  box-shadow: 0 16px 42px rgba(67,91,100,.075), inset 0 1px 0 #fff;
+}
+
+.world-builder-home .world-builder-premium-card::before {
+  background:
+    radial-gradient(circle at 85% 10%, rgba(91,183,190,.10), transparent 28%),
+    radial-gradient(circle at 8% 92%, rgba(222,157,137,.07), transparent 26%);
+}
+
+.world-builder-home .world-builder-question-index > span,
+.world-builder-home .world-builder-question-index > strong {
+  color: #a97835;
+}
+
+.world-builder-home .world-builder-question-index > small {
+  color: #819097;
+}
+
+.world-builder-home .world-builder-question-navigation button {
+  color: #71838b;
+  border-color: rgba(107,126,145,.14);
+}
+
+.world-builder-home .world-builder-question-navigation button:hover,
+.world-builder-home .world-builder-question-navigation button.is-active,
+.world-builder-home .world-builder-question-navigation button.is-answered {
+  border-left-color: #4b9fa5;
+  background: linear-gradient(100deg, rgba(91,183,190,.12), rgba(193,164,207,.10));
+  color: #304b55;
+}
+
+.world-builder-home .world-builder-question-progress {
+  background: rgba(107,126,145,.15);
+}
+
+.world-builder-home .world-builder-question-progress > div {
+  background: linear-gradient(90deg, #d6a45f 0%, #d58c7c 48%, #58aeb0 100%);
+}
+
+.world-builder-home .world-builder-question-symbol {
+  border-color: rgba(75,159,165,.25);
+  background: linear-gradient(145deg, rgba(91,183,190,.13), rgba(193,164,207,.14), rgba(235,176,132,.12));
+  color: #a97835;
+}
+
+.world-builder-home .world-builder-question-card textarea,
+.world-builder-home .world-builder-name-input,
+.world-builder-home .world-builder-world-search input {
+  border-color: rgba(107,126,145,.22);
+  background: rgba(255,254,251,.96);
+  color: #304b55;
+  box-shadow: inset 0 1px 2px rgba(67,91,100,.025);
+}
+
+.world-builder-home .world-builder-question-card textarea:focus,
+.world-builder-home .world-builder-name-input:focus,
+.world-builder-home .world-builder-world-search input:focus {
+  border-color: rgba(75,159,165,.58);
+  box-shadow: 0 0 0 3px rgba(75,159,165,.10);
+}
+
+.world-builder-home .world-builder-question-card textarea::placeholder,
+.world-builder-home .world-builder-name-input::placeholder,
+.world-builder-home .world-builder-world-search input::placeholder {
+  color: #9aa5a8;
+}
+
+.world-builder-home .world-builder-name-field small {
+  color: #819097;
+}
+
+.world-builder-home .world-builder-primary-button {
+  border-color: rgba(75,159,165,.35);
+  background: linear-gradient(115deg, #398f91 0%, #4ba6a5 54%, #6b9fae 100%);
+  color: #fffefa;
+  box-shadow: 0 9px 24px rgba(61,145,149,.16);
+}
+
+.world-builder-home .world-builder-primary-button:hover {
+  background: linear-gradient(115deg, #327f83 0%, #42999b 54%, #628fa0 100%);
+  box-shadow: 0 12px 28px rgba(61,145,149,.22);
+}
+
+.world-builder-home .world-builder-secondary-button {
+  border-color: rgba(107,126,145,.22);
+  background: rgba(255,253,249,.96);
+  color: #526b75;
+}
+
+.world-builder-home .world-builder-secondary-button:hover {
+  border-color: rgba(75,159,165,.36);
+  background: #fff;
+}
+
+.world-builder-home .world-builder-section-card {
+  border-color: rgba(107,126,145,.17);
+  background: linear-gradient(145deg, rgba(255,253,249,.98), rgba(239,245,242,.94));
+  color: #304b55;
+  box-shadow: 0 12px 30px rgba(67,91,100,.06);
+}
+
+.world-builder-home .world-builder-section-card:nth-child(4n + 1) {
+  background: linear-gradient(145deg, #fffdf8, #f8eee3);
+}
+.world-builder-home .world-builder-section-card:nth-child(4n + 2) {
+  background: linear-gradient(145deg, #fffdf9, #edf5f3);
+}
+.world-builder-home .world-builder-section-card:nth-child(4n + 3) {
+  background: linear-gradient(145deg, #fffdf9, #f1edf6);
+}
+.world-builder-home .world-builder-section-card:nth-child(4n + 4) {
+  background: linear-gradient(145deg, #fffdf9, #f8eeeb);
+}
+
+.world-builder-home .world-builder-section-number,
+.world-builder-home .world-builder-section-card strong {
+  color: #526b75;
+}
+
+.world-builder-home .world-builder-section-icon {
+  color: #bf8950;
+}
+
+.world-builder-home .world-builder-section-card-footer {
+  color: #4b9fa5;
+}
+
+.world-builder-home .world-builder-living-card {
+  border-color: rgba(107,126,145,.16);
+  background: rgba(255,253,249,.97);
+  box-shadow: 0 12px 30px rgba(67,91,100,.07);
+}
+
+.world-builder-home .world-builder-living-card-info {
+  color: #304b55;
+  background: rgba(255,253,249,.98);
+}
+
+.world-builder-home .world-builder-world-search {
+  border-color: rgba(107,126,145,.18);
+  background: rgba(255,253,249,.86);
+  color: #526b75;
+}
+
+.world-builder-home .world-builder-status-filters button {
+  border-color: rgba(107,126,145,.18);
+  background: rgba(255,253,249,.84);
+  color: #71838b;
+}
+
+.world-builder-home .world-builder-status-filters button.is-active {
+  border-color: rgba(75,159,165,.38);
+  background: linear-gradient(120deg, rgba(91,183,190,.12), rgba(193,164,207,.12));
+  color: #304b55;
+}
+
+.world-builder-home .world-builder-status-filters button small {
+  color: #b47e45;
+}
+
+.world-builder-home .world-builder-empty-worlds {
+  border-color: rgba(145,133,173,.24);
+  background: linear-gradient(120deg, rgba(237,245,243,.72), rgba(244,239,247,.68), rgba(250,241,234,.65));
+}
+
+.world-builder-home .world-builder-empty-worlds-symbol {
+  color: #bd8950;
+}
+
+.world-builder-home .world-builder-empty-worlds h3 {
+  color: #304b55;
+}
+
+.world-builder-home .world-builder-empty-worlds p {
+  color: #687d85;
+}
+
+.world-builder-home .world-builder-evolution {
+  border: 1px solid rgba(255,255,255,.92);
+  background: linear-gradient(115deg, rgba(255,253,248,.97), rgba(238,245,243,.94) 52%, rgba(245,238,246,.92));
+  box-shadow: 0 14px 36px rgba(67,91,100,.07), inset 0 1px 0 #fff;
+}
+
+.world-builder-home .world-builder-evolution-line {
+  background: linear-gradient(90deg, transparent, #d2a05f 25%, #d58c7c 52%, #58aeb0 78%, transparent);
+}
+
+.world-builder-home .living-intelligence-panel {
+  border-color: rgba(107,126,145,.17);
+  color: #304b55;
+  background: linear-gradient(135deg, rgba(255,253,249,.92), rgba(237,245,243,.78), rgba(244,239,247,.72));
+}
+
+.world-builder-home .world-builder-status-card {
+  background: linear-gradient(115deg, rgba(255,253,249,.98), rgba(239,245,242,.94), rgba(248,239,233,.88));
+}
+
+.world-builder-home .world-builder-status-card h2 {
+  color: #304b55;
+}
+
+.world-builder-home .world-builder-status-card p {
+  color: #687d85;
+}
+
+@media (max-width: 760px) {
+  .world-builder-home {
+    background:
+      radial-gradient(ellipse at 5% 3%, rgba(244,190,112,.16), transparent 30%),
+      radial-gradient(ellipse at 95% 14%, rgba(92,184,190,.14), transparent 30%),
+      linear-gradient(180deg, #fbf7ef 0%, #f2f2f2 56%, #edf4f1 100%);
+  }
+  .world-builder-home .world-builder-hero {
+    background:
+      radial-gradient(ellipse at 85% 78%, rgba(193,164,207,.18), transparent 34%),
+      linear-gradient(145deg, rgba(255,253,247,.99), rgba(237,245,242,.97));
+  }
+}
