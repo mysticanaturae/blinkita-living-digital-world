@@ -617,43 +617,6 @@ export default function BlinkitaLivingWorlds() {
       </ExpandableSection>
 
 
-      {/* WORLD BUILDER */}
-
-      <ExpandableSection
-        className="living-worlds-create-disclosure"
-        eyebrow="SHAPE A NEW WORLD"
-        title="Your world can begin with an idea."
-        description="Start with a thought, a vision, a story or a question. Then give it a place to live."
-      >
-      <section className="living-worlds-create">
-
-        <div className="living-worlds-create-label">
-          SHAPE A NEW WORLD
-        </div>
-
-        <h2>
-          YOUR WORLD CAN BEGIN WITH AN IDEA.
-        </h2>
-
-        <p>
-          Start with a thought, a vision, a story or a question.
-          Then give it a place to live.
-        </p>
-
-        <button
-          type="button"
-          className="living-worlds-create-button"
-          onClick={() =>
-            navigate("/world/world-builder")
-          }
-        >
-          BEGIN WITH WORLD BUILDER →
-        </button>
-
-      </section>
-      </ExpandableSection>
-
-
       {/* PRINCIPLE */}
 
       <ExpandableSection
