@@ -803,7 +803,7 @@ export default function BlinkitaAcademy() {
       <section className="academy-featured-lesson" aria-labelledby="academy-daykeeper-story-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · PERSONAL TESTIMONY</span>
-          <h2 id="academy-daykeeper-story-title">The Keepers of Time: The Maya Ajq'ij and My Initiation as Saq I'x</h2>
+          <h2 id="academy-daykeeper-story-title">The Keepers of Time: The Maya Ajq'ijab' and My Initiation as Saq I'x</h2>
           <p>A personal story of learning, initiation and the living relationship between the Maya calendar and BLINKITA.</p>
         </div>
         <details className="academy-article">
