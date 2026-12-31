@@ -3316,3 +3316,54 @@
     padding: 15px 16px;
   }
 }
+
+
+/* Daykeeper lesson: clear visual hierarchy for the dimensions of living practice */
+.blinkita-academy .academy-daykeeper-principles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 27px;
+}
+.blinkita-academy .academy-daykeeper-principles > div {
+  min-width: 0;
+  padding: 17px 18px;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, .97), rgba(237, 244, 235, .9));
+}
+.blinkita-academy .academy-daykeeper-principles > div:nth-child(4) {
+  border-color: rgba(174, 143, 76, .3);
+  background: linear-gradient(120deg, rgba(248, 245, 232, .86), rgba(241, 246, 239, .92));
+}
+.blinkita-academy .academy-daykeeper-principles span {
+  display: block;
+  margin-bottom: 8px;
+  color: #a1844b;
+  font-size: .64rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-daykeeper-principles strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #19483f;
+  font: 400 1.05rem/1.3 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-daykeeper-principles p {
+  margin: 0;
+  color: #687f74;
+  font-size: .8rem;
+  line-height: 1.65;
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-daykeeper-principles {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 18px 0 22px;
+  }
+  .blinkita-academy .academy-daykeeper-principles > div {
+    padding: 14px 15px;
+  }
+}
