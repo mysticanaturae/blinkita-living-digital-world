@@ -153,25 +153,23 @@ export default function BlinkitaMethod() {
 
                 {methodDomains.map((domain) => (
 
-                    <article
+                    <details
                         key={domain.id}
                         className="method-domain-card"
                     >
-
-                        <span className="method-domain-number">
-                            {domain.number}
-                        </span>
-
-                        <span className="method-domain-title">
-                            {domain.title}
-                        </span>
-
-                        <span className="method-domain-description">
+                        <summary className="method-domain-summary">
+                            <span className="method-domain-number">
+                                {domain.number}
+                            </span>
+                            <span className="method-domain-title">
+                                {domain.title}
+                            </span>
+                            <span className="method-domain-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="method-domain-description">
                             {domain.description}
-                        </span>
-
-
-                    </article>
+                        </div>
+                    </details>
 
                 ))}
 
