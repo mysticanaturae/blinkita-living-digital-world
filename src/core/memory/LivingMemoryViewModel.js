@@ -33,6 +33,7 @@ function recordToView(record, layerId, index, fallbackTitle) {
             record.description ||
             record.content ||
             record.value ||
+            record.name ||
             dataMessage ||
             "A record exists, but it has no written description.",
         createdAt:
