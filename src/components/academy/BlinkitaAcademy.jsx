@@ -2194,9 +2194,9 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-astronomy" aria-labelledby="academy-astronomy-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 11</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 06</span>
           <h2 id="academy-astronomy-title">Maya Astronomy: Venus, the Sun and Celestial Cycles</h2>
-          <p>Explore how careful observation of the sky became connected with calendars, agriculture, ritual and historical records.</p>
+          <p>Explore the relationship between careful sky observation, calendar knowledge, seasonal life and the historical record.</p>
         </div>
         <details className="academy-article" open>
           <summary>
@@ -2205,60 +2205,103 @@ export default function BlinkitaAcademy() {
           </summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
-            <p className="academy-article-lead">For Maya communities, observing the sky was not separate from life on Earth. The movements and appearances of celestial bodies could be recorded, compared with calendar cycles and understood in relation to seasonal change, agriculture, ceremony and political history. The surviving evidence shows sophisticated observational and mathematical traditions, developed in different places and periods.</p>
+            <p className="academy-article-lead">The sky is a changing field of observable patterns. The Sun marks the passage of the year; the Moon changes phase; planets shift their positions against the background of stars. Across generations, Maya observers recorded and interpreted celestial cycles in ways connected with calendars, ritual, agriculture, political history and ideas about the living universe. To understand this knowledge, we need to read the evidence carefully and remember that Maya astronomy developed across different places and periods.</p>
 
-            <h3>1. Astronomy through observation</h3>
-            <p>Maya skywatchers observed the Sun, Moon, Venus and other visible celestial bodies with the unaided eye. They recorded recurring patterns and developed ways to relate those patterns to calendar counts. Their work did not depend on telescopes or modern instruments. It relied on sustained observation, mathematical knowledge, written records and the transmission of specialist learning.</p>
-            <p>It is important not to imagine one single astronomy shared identically by every Maya city or community. The evidence comes from different periods, regions and kinds of sources, including inscriptions, codices, architecture and contemporary research with Maya communities.</p>
+            <h3>1. What do we mean by Maya astronomy?</h3>
+            <p>Astronomy is the study of celestial objects and phenomena. In this lesson, the term Maya astronomy refers to documented practices of observing, recording, calculating and interpreting the sky in Maya societies. Evidence includes hieroglyphic inscriptions, surviving screenfold books known as codices, archaeological architecture, material remains and research conducted with contemporary Maya communities.</p>
+            <p>These sources do not all tell the same story. A table in a codex, an inscription on a monument, an architectural orientation and a contemporary community practice each need to be understood in their own context. Nor should we imagine one identical system shared by every Maya city, language group or historical period.</p>
+            <p>Ancient observers worked without modern telescopes. Their instruments included careful sighting, repeated observation, counting, mathematical procedures, written records and knowledge passed between specialists. The precision of some surviving cycles is evidence of sustained intellectual work, not a reason to assume that every astronomical question had one universal answer.</p>
 
-            <h3>2. Venus: morning star and evening star</h3>
-            <p>Venus is often the brightest planet in the sky. Depending on its position relative to the Sun, it can appear before sunrise as the morning star or after sunset as the evening star. It also passes through periods when it is too close to the Sun's glare to be seen. These changing appearances form a repeating cycle.</p>
-            <p>The Dresden Codex contains a celebrated Venus table. Its canonical period is 584 days, an approximation of Venus's average synodic cycle as seen from Earth. Five such periods are close to eight Haab' years of 365 days. This relationship made it possible to connect Venus observations with calendar counts.</p>
+            <h3>2. Venus: one planet, two appearances</h3>
+            <p>Venus is an inner planet: its orbit lies inside Earth's orbit. Seen from Earth, it never appears very far from the Sun. At different times it can be visible before sunrise in the eastern sky or after sunset in the western sky. These appearances are often called the morning star and the evening star. They are not two different objects; they are two phases of Venus's apparent cycle as Earth and Venus move around the Sun.</p>
+            <p>Modern astronomy distinguishes two periods that are easy to confuse. Venus takes about 224.7 Earth days to complete one orbit around the Sun. Its mean synodic period, the time between similar alignments as observed from Earth, is about 583.92 days. The Dresden Codex uses a canonical value of 584 days for this observable cycle.</p>
             <div className="academy-venus-cycle">
-              <span className="academy-writing-type-label">A CALENDAR RELATIONSHIP</span>
+              <span className="academy-writing-type-label">THE VENUS AND HAAB' RELATIONSHIP</span>
               <div className="academy-venus-equation">
-                <div><strong>5</strong><span>Venus periods</span><small>5 × 584 days</small></div>
+                <div><strong>5</strong><span>Venus cycles</span><small>5 × 584 = 2,920 days</small></div>
                 <b>≈</b>
-                <div><strong>8</strong><span>Haab' years</span><small>8 × 365 days</small></div>
+                <div><strong>8</strong><span>Haab' years</span><small>8 × 365 = 2,920 days</small></div>
               </div>
-              <p>Both totals equal 2,920 days using the canonical values. This is a useful approximation for calendar reckoning, not a claim that Venus follows a perfectly repeating orbit.</p>
+              <p>The canonical counts match exactly: 2,920 days. Using the modern mean synodic period, five Venus cycles total about 2,919.6 days. The small difference helps explain why correction procedures matter when a table is used over many repetitions.</p>
             </div>
-            <p>The Dresden table also includes a system of corrections. The actual mean synodic period of Venus is about 583.92 days, not exactly 584. Over repeated cycles, even a small difference accumulates. The table's correction information shows that its users were aware of the need to keep calculated patterns aligned with observation.</p>
+            <p>The Venus table in the Dresden Codex divides the canonical 584-day cycle into four visibility intervals. These are calculated periods in the table, not a promise that Venus will be visible for exactly the same number of days under every observing condition.</p>
+            <div className="academy-venus-intervals" role="list" aria-label="Canonical intervals in the Dresden Codex Venus table">
+              <div role="listitem"><strong>236</strong><span>Morning visibility</span></div>
+              <div role="listitem"><strong>90</strong><span>Invisibility near superior conjunction</span></div>
+              <div role="listitem"><strong>250</strong><span>Evening visibility</span></div>
+              <div role="listitem"><strong>8</strong><span>Invisibility near inferior conjunction</span></div>
+            </div>
+            <p>Added together, the four intervals equal 584 days. The codex also contains correction information. This matters because a calendar table is a model of recurring appearances, while the real sky does not repeat in perfectly identical whole-day blocks.</p>
 
-            <h3>3. The Sun and the seasonal year</h3>
-            <p>The Sun's annual path structures the seasons. In the tropics, the Sun can pass directly overhead at noon on two dates each year, known as zenith passages. The dates depend on latitude. In parts of the Maya region, these passages occur at times that can be relevant to the rainy and agricultural seasons.</p>
-            <p>Architectural orientations and calendar records provide evidence that solar movements mattered in particular Maya settings. But an alignment should not automatically be described as an observatory or a precise calendar device. Researchers consider the building's design, horizon, local geography, archaeological context and other possible explanations before drawing conclusions.</p>
+            <h3>3. The Sun: the daily path and the seasonal year</h3>
+            <p>The Sun appears to move across the sky each day because Earth rotates. Across the year, the place where it rises and sets shifts along the horizon, and its noon height changes. These regular changes can be observed without instruments and can help people recognize seasonal transitions.</p>
+            <p>At locations between the Tropic of Cancer and the Tropic of Capricorn, the Sun can pass directly overhead at local noon. This is called a solar zenith passage. At most locations within the tropics it happens twice each year; the dates depend on latitude. At the tropic itself there is one passage, and outside the tropics the noon Sun does not reach the zenith.</p>
+            <div className="academy-solar-zenith">
+              <span className="academy-writing-type-label">A SIMPLE WAY TO UNDERSTAND THE ZENITH</span>
+              <div className="academy-zenith-visual" role="img" aria-label="At solar zenith, the Sun is directly overhead and a vertical object casts no shadow at local noon">
+                <div className="academy-zenith-sun">☀</div>
+                <div className="academy-zenith-rays"></div>
+                <div className="academy-zenith-ground"></div>
+                <div className="academy-zenith-marker"></div>
+              </div>
+              <p>When the Sun is exactly overhead at local noon, a vertical object can cast no north–south shadow. This observable event occurs on different dates at different latitudes.</p>
+            </div>
+            <p>For some Maya communities, the timing of the Sun's zenith passages has been connected with seasonal and agricultural knowledge. The Smithsonian's Living Maya Time project describes how the Sun, corn and calendar are linked in particular Maya contexts. Such accounts should be read as situated knowledge, not as a rule that applies identically across the whole Maya region.</p>
+            <p>It is also important to distinguish a 365-day Haab' count from the modern tropical year, which averages about 365.2422 days. The Haab' is a calendar count of 365 days; without an intercalary correction, its dates gradually shift in relation to the seasonal year. A calendar can preserve a coherent count while the seasons continue to follow the Sun.</p>
 
-            <h3>4. The Moon and eclipse cycles</h3>
-            <p>The Moon's phases are another repeating pattern visible to the naked eye. The Dresden Codex includes a lunar series and tables associated with eclipse seasons. These records show how lunar and solar cycles could be tracked through sequences of days and related to the calendar.</p>
-            <p>An eclipse table should not be understood as a modern map predicting exactly where every eclipse will be visible. It can identify periods when eclipses are possible and organize recurring intervals. The historical meaning and use of individual tables remain subjects of scholarly study.</p>
+            <h3>4. Solstices, equinoxes and architectural orientations</h3>
+            <p>Solstices mark the points in the year when the Sun reaches its northernmost or southernmost apparent noon position. Equinoxes occur when the Sun crosses the celestial equator, and day and night are approximately equal in length. These are astronomical events that can be calculated for any location.</p>
+            <p>Some Maya buildings and architectural groups have orientations that relate to sunrise or sunset positions at particular times of year. The E-Group complexes are an important example in the archaeological discussion. Earlier interpretations often described them as precise devices for marking solstices and equinoxes. Later research has shown that the alignments are more varied: some may have observational functions, while ritual, landscape, agricultural and political meanings also need to be considered.</p>
+            <p>An alignment alone does not prove that a building was an observatory. Researchers examine the full archaeological setting, the horizon, the building's construction history, repeated patterns at other sites and alternative explanations before proposing a function. This is a useful example of how evidence and interpretation must be kept distinct.</p>
 
-            <h3>5. Sky knowledge, agriculture and ceremony</h3>
-            <p>Celestial observation could be relevant to practical and ceremonial life. Research on the Madrid Codex, for example, has examined connections between Venus, eclipse events, seasonal patterns and agricultural cycles. Such findings help us understand that astronomical records were not necessarily isolated technical tables. They could be embedded in almanacs and wider cultural frameworks.</p>
-            <p>At the same time, we should avoid reducing every astronomical record to farming, or assuming that every celestial event had the same meaning in every community. Interpretations depend on the particular text, image, date and historical setting.</p>
+            <h3>5. The Moon and eclipse cycles</h3>
+            <p>The Moon's changing phases are visible throughout the month. A lunar month measured from one similar phase to the next averages about 29.53 days. Because solar and lunar eclipses occur only when the Sun, Earth and Moon align near the nodes of the Moon's orbit, eclipses are possible during particular seasons rather than at every new or full Moon.</p>
+            <p>The Dresden Codex includes a lunar series and an eclipse-related table. Its sequences organize intervals associated with eclipse possibilities. They are evidence of careful calendrical and astronomical work, but they should not be mistaken for a modern map showing exactly where an eclipse will be visible. Predicting the possibility of an eclipse and calculating its visibility from a specific location are different tasks.</p>
+            <p>Research on the Madrid Codex has also explored how Venus observations, eclipse imagery and seasonal or agricultural references appear together in a particular almanac. This is a good reminder that astronomical tables could be embedded in wider cultural and ceremonial contexts.</p>
 
-            <h3>6. What this teaches us about living time</h3>
-            <p>The sky offered recurring patterns that could be observed over generations. Calendar knowledge connected those patterns with named days, seasonal cycles and historical records. This is one reason the study of Maya time cannot be separated neatly into mathematics, astronomy, culture and daily life.</p>
-            <p>In BLINKITA, the study of celestial cycles is an invitation to understand how people have observed and organized time. It is not a claim that a modern personal reading reproduces ancient Maya astronomy, nor that historical tables can be used as a substitute for contemporary astronomical calculations. We keep historical evidence, living tradition and personal interpretation clearly distinguished.</p>
+            <h3>6. Stars, the Milky Way and the limits of identification</h3>
+            <p>The Sun, Moon and planets are not the only objects that matter in the night sky. Stars form recognizable patterns, and the Milky Way is a striking feature of a dark sky. Research has explored the place of stellar groups and the Milky Way in Maya imagery, stories and cosmological ideas.</p>
+            <p>However, the evidence for the names and exact shapes of many ancient Maya constellations is incomplete. Some figures in codices have been compared with modern Western constellations, but these identifications remain debated. It would be misleading to take a modern constellation map, place it over an ancient image and present the match as certain.</p>
+            <p>The Paris Codex includes a group of celestial figures sometimes discussed in relation to a Maya constellation system. Their interpretation is complex, and scholarly proposals have changed over time. This is a valuable area of research precisely because it shows what can be asked of the evidence and where uncertainty remains.</p>
+
+            <h3>7. Reading the sky without mixing different systems</h3>
+            <p>Modern astronomy describes celestial positions and motions using observations, mathematical models and physical explanations. Historical Maya astronomy is studied through its own records, material evidence and cultural contexts. Contemporary Maya communities also hold living knowledge and practices that should be approached through their own voices and sources.</p>
+            <p>BLINKITA's contemporary actual-sky framework is a separate modern project. If we map the Sun's apparent path through present-day astronomical constellations or explore a thirteen-constellation model, we must identify the astronomical data, explain the boundaries and methods being used, and label our own interpretive choices. We must not imply that this modern framework is a recovered ancient Maya zodiac unless evidence establishes that specific historical connection.</p>
+            <p>Keeping these levels distinct does not make the study less meaningful. It gives each one room to be understood accurately: astronomy can describe the sky, historical research can investigate the past, living communities can speak from their own traditions, and a contemporary framework can be evaluated as a modern interpretation.</p>
+
+            <h3>8. A practical sky-observation exercise</h3>
+            <div className="academy-sky-observation">
+              <div><span>01 · CHOOSE A REFERENCE</span><strong>Start with a safe, clear view</strong><p>Choose a place with an open horizon. Never look directly at the Sun, including through binoculars, a camera or a telescope without certified solar equipment.</p></div>
+              <div><span>02 · RECORD THE CONDITIONS</span><strong>Write down place and time</strong><p>Note your location, date, local time, weather and which direction you are facing. The same sky event can look different from another latitude or horizon.</p></div>
+              <div><span>03 · OBSERVE A PATTERN</span><strong>Notice what changes</strong><p>Track the Moon's phase, the sunrise or sunset position, or Venus when it is safely visible away from the Sun's glare. Record what you actually see.</p></div>
+              <div><span>04 · CHECK AND REFLECT</span><strong>Compare observation with a source</strong><p>Use a reliable astronomical almanac or planetarium program to check your observation. Keep the observation separate from any personal meaning you choose to explore.</p></div>
+            </div>
 
             <div className="academy-reflection">
               <span>CHECK YOUR UNDERSTANDING</span>
               <ol>
-                <li>Why can Venus appear as both a morning star and an evening star?</li>
-                <li>What is the canonical 584-day Venus period in the Dresden Codex?</li>
-                <li>Why are five Venus periods often compared with eight Haab' years?</li>
-                <li>What are solar zenith passages, and why do their dates depend on location?</li>
-                <li>What can an eclipse table tell us, and what should we avoid assuming about it?</li>
+                <li>What is the difference between Venus's orbital period and its synodic period as seen from Earth?</li>
+                <li>Why does the Dresden Codex use a canonical Venus cycle of 584 days?</li>
+                <li>How do five canonical Venus cycles relate to eight 365-day Haab' years?</li>
+                <li>What is a solar zenith passage, and why does its date depend on latitude?</li>
+                <li>Why should an architectural alignment not automatically be called an observatory?</li>
+                <li>What can an eclipse table indicate, and what does it not necessarily tell us?</li>
+                <li>Why should we be cautious when identifying ancient Maya constellations?</li>
+                <li>How can we distinguish historical Maya astronomy from a modern BLINKITA interpretation?</li>
               </ol>
             </div>
             <div className="academy-lesson-sources">
-              <span>FURTHER READING · MAYA ASTRONOMY</span>
+              <span>FURTHER READING · MAYA ASTRONOMY AND THE OBSERVABLE SKY</span>
               <p><a href="https://spj.science.org/doi/10.1126/science.add1859" target="_blank" rel="noreferrer">What did the ancient Maya see in the stars? · Science / AAAS</a></p>
-              <p><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/64F93FB7E5D1F38CCAC409DF3739887A7/S1743921311002171a.pdf" target="_blank" rel="noreferrer">Astronomy and its Role in Ancient Mesoamerica · Cambridge University Press</a></p>
-              <p><a href="https://www.ictal.org/public/downloads-old/2013-2017/meso-urton.pdf" target="_blank" rel="noreferrer">When Was the Dresden Codex Venus Table Efficacious? · Harvey M. Bricker and Victoria R. Bricker</a></p>
+              <p><a href="https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content" target="_blank" rel="noreferrer">The Content of the Dresden Maya Codex · SLUB Dresden</a></p>
+              <p><a href="https://www.nasa.gov/solar-system/venus-facts/" target="_blank" rel="noreferrer">Venus: orbital and observational facts · NASA</a></p>
               <p><a href="https://www.cambridge.org/core/journals/ancient-mesoamerica/article/maya-astronomical-observations-and-the-agricultural-cycle-in-the-postclassic-madrid-codex/1903804B30278CD4FDD7A3B758AB0F64" target="_blank" rel="noreferrer">Maya Astronomical Observations and the Agricultural Cycle in the Postclassic Madrid Codex · Susan Milbrath</a></p>
-              <p><a href="https://www.scielo.org.mx/j/ecm/a/dkK4Nqbb8swmrRrPFwGZkvJ/" target="_blank" rel="noreferrer">Identification of Postclassic Maya Constellations from the Venus Pages of the Dresden Codex</a></p>
+              <p><a href="https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/astronomy-ritual-and-the-interpretation-of-maya-egroup-architectural-assemblages/E872AA5228F4BD8CEFD22E3FCC21F58E" target="_blank" rel="noreferrer">Astronomy, Ritual, and the Interpretation of Maya E-Group Architectural Assemblages · Aimers and Rice</a></p>
+              <p><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0250785" target="_blank" rel="noreferrer">Astronomical Aspects of Group E-Type Complexes · Šprajc and colleagues</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/transcripts/sun_corn_and_the_calendar.pdf" target="_blank" rel="noreferrer">Sun, Corn, and the Calendar · Smithsonian, Living Maya Time</a></p>
+              <p><a href="https://escholarship.org/uc/item/6cr1s6jd" target="_blank" rel="noreferrer">Discovering Discovery: Chich'en Itza, the Dresden Codex Venus Table and 10th Century Maya Astronomical Innovation · Gerardo Aldana</a></p>
             </div>
+            <p className="academy-article-editorial-note">Editorial note: This lesson distinguishes modern astronomical measurements, historical evidence from Maya sources, scholarly interpretations and contemporary BLINKITA ideas. The surviving evidence is incomplete, and interpretations of some celestial images and architectural alignments remain debated. No single account should be presented as the astronomy of all Maya peoples.</p>
           </article>
         </details>
       </section>
