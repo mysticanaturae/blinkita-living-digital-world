@@ -145,6 +145,33 @@ export const academyDomains = [
     number: "01",
     name: "BLINKITA BODY",
     essence: "The intelligence of the body, vitality and embodied wellbeing.",
+    programOutlines: [
+      {
+        id: "body-foundations",
+        name: "BODY INTELLIGENCE · KNOWLEDGE PROGRAM",
+        description: "A grounded introduction to body awareness, nourishment, movement, recovery and sustainable everyday habits.",
+        modules: [
+          { title: "Understanding Body Intelligence", lessons: ["The body as a source of information", "Body awareness and interoception", "Individual differences and personal context", "Observing patterns without judgement"] },
+          { title: "Nourishment & Conscious Eating", lessons: ["Foundations of balanced nourishment", "Hunger, fullness and eating awareness", "Food habits, culture and daily routines", "Building a realistic nourishment plan"] },
+          { title: "Movement & Everyday Vitality", lessons: ["Why regular movement matters", "Strength, mobility and cardiovascular movement", "Rest, recovery and adaptation", "Creating a sustainable movement rhythm"] },
+          { title: "Habits, Environment & Consistency", lessons: ["How habits take shape", "The role of sleep, stress and environment", "Working with motivation and setbacks", "Reviewing progress with compassion and evidence"] },
+          { title: "Personal Body-Wellbeing Plan", lessons: ["Recognising needs and boundaries", "Choosing realistic goals", "Designing a personal wellbeing routine", "Reviewing and adapting your plan"] }
+        ]
+      },
+      {
+        id: "magickal-vitality",
+        name: "ČAROVNIJA VITKOSTI · EXPERIENCE PROGRAM",
+        description: "A guided personal journey integrating body awareness, nourishment, movement, everyday habits and a more conscious relationship with the body. It does not promise a particular weight or medical outcome.",
+        modules: [
+          { title: "The Beginning · Your Personal Story", lessons: ["Your relationship with your body today", "The story behind your desired change", "What vitality means in your life", "Setting an intention that respects your body"] },
+          { title: "Reconnect with Your Body", lessons: ["Listening to body signals", "Awareness without criticism", "Rebuilding trust through small actions", "Creating a supportive daily check-in"] },
+          { title: "Nourish Yourself with Awareness", lessons: ["Understanding your everyday eating patterns", "Building balanced and satisfying meals", "Conscious eating in real-life situations", "Planning nourishment without rigid rules"] },
+          { title: "Movement as a Way of Living", lessons: ["Finding movement you can enjoy", "Building strength and everyday capacity", "Creating a realistic weekly rhythm", "Rest, recovery and consistency"] },
+          { title: "The Inner Patterns of Change", lessons: ["Recognising habits and triggers", "Working with all-or-nothing thinking", "Responding to setbacks without self-punishment", "Strengthening supportive routines"] },
+          { title: "Your Sustainable Vitality Blueprint", lessons: ["Bringing nourishment, movement and rest together", "Designing your personal routine", "Measuring progress beyond the scale", "Your next 30-day vitality plan"] }
+        ]
+      }
+    ],
     knowledge: [
       { title: "Body Intelligence", description: "Understand body awareness, everyday signals, movement and sustainable habits.", status: "coming-soon" },
       { title: "Nutrition & Conscious Eating", description: "Explore nourishment, food awareness and practical foundations for everyday eating.", status: "coming-soon" },
