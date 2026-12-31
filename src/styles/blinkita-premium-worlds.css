@@ -187,3 +187,46 @@
     animation-duration: .01ms !important;
   }
 }
+
+/* Creator Space and World Builder are routed outside PremiumWorldShell. */
+.creator-space,
+.world-builder-home,
+main[class*="world-builder"] {
+  color: var(--blinkita-ink) !important;
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(223,187,105,.17), transparent 30%),
+    linear-gradient(145deg, #f8f5e8, #edf4e9 55%, #e8f3ef) !important;
+}
+
+.creator-space [class*="card"],
+.creator-space [class*="panel"],
+.world-builder-premium-section,
+.world-builder-evolution-inner,
+.world-builder-empty-worlds,
+.world-builder-world-search,
+.world-builder-status-filters button,
+.world-builder-day-energy {
+  border-color: var(--blinkita-line) !important;
+  background: var(--blinkita-surface) !important;
+  color: var(--blinkita-ink) !important;
+  box-shadow: var(--blinkita-shadow) !important;
+}
+
+.creator-space h1, .creator-space h2, .creator-space h3,
+.creator-space p, .world-builder-premium-section h2,
+.world-builder-premium-section p {
+  color: var(--blinkita-ink) !important;
+}
+
+.world-builder-day-energy span,
+.world-builder-day-energy small {
+  color: var(--blinkita-ink-soft) !important;
+}
+
+.world-builder-day-energy strong {
+  color: var(--blinkita-green) !important;
+}
+
+.world-builder-time-divider {
+  background: linear-gradient(transparent, rgba(43,91,77,.22), transparent) !important;
+}
