@@ -1993,10 +1993,10 @@ export default function BlinkitaAcademy() {
             <p>Even within a named language, pronunciation, vocabulary and everyday usage can vary by region and community. A spelling used in one publication may differ from another because authors follow different orthographic conventions or represent different varieties. Before treating two words as equivalent, identify the language, variety and source.</p>
 
             <div className="academy-language-family-visual" role="group" aria-label="Examples of distinct languages in the Mayan language family">
-              <div><span>YUCATECAN</span><strong>Yucatec Maya</strong><small>Yucatán Peninsula and surrounding areas</small></div>
-              <div><span>Q'ANJOB'ALAN–CHUJEAN</span><strong>Q'eqchi'</strong><small>A distinct language with its own community and history</small></div>
+              <div><span>YUCATECAN</span><strong>Yucatec Maya · Mopan · Itza'</strong><small>Related languages of the Yucatecan branch</small></div>
+              <div><span>Q'EQCHI'AN</span><strong>Q'eqchi'</strong><small>A distinct branch with its own community and history</small></div>
               <div><span>K'ICHE'AN</span><strong>K'iche' · Kaqchikel · Tz'utujil</strong><small>Related languages, not interchangeable labels</small></div>
-              <div><span>OTHER MAYAN BRANCHES</span><strong>Mam · Mopan · Itza'</strong><small>Examples from a much wider linguistic landscape</small></div>
+              <div><span>MAMEAN</span><strong>Mam</strong><small>A distinct language with its own regional varieties</small></div>
             </div>
             <p className="academy-article-editorial-note">The groupings above are illustrative, not a complete language-family tree. Exact classification and spelling should be checked against specialist linguistic sources.</p>
 
