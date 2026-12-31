@@ -48,6 +48,7 @@ const academyLessonLinks = {
   "Your personal space and your creative journey": "academy-article-personal-space-journey",
   "How the 13 main spaces work together": "academy-article-thirteen-spaces",
   "Academy, Method and Studio: three different roles": "academy-article-academy-method-studio",
+  "Where your projects, knowledge and memories belong": "academy-article-projects-knowledge-memories",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -483,6 +484,84 @@ export default function BlinkitaAcademy() {
               <p><a href="/world/academy">Explore Academy</a> · <a href="/world/method">Open the Method</a> · <a href="/world/studio">Enter Studio</a></p>
             </div>
             <p className="academy-article-editorial-note">Capability note: this lesson describes the intended roles of the three spaces. The Academy contains learning content, the Method provides framework material and Studio currently offers project workspaces. Full AI-guided creation and automated publishing are still being developed.</p>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-projects-knowledge-memories" aria-labelledby="academy-projects-knowledge-memories-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · EXPLORE THE ECOSYSTEM · LESSON 03</span>
+          <h2 id="academy-projects-knowledge-memories-title">Where Your Projects, Knowledge and Memories Belong</h2>
+          <p>Give your work a home, keep the knowledge that supports it and make it easier to return to the decisions and discoveries that matter.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A project rarely lives in one document. It grows through ideas, research, drafts, decisions, resources, experiments and finished work. If those pieces are scattered, you spend your energy searching for them instead of developing the project. BLINKITA is designed to give different parts of that journey a clearer home.</p>
+
+            <h3>Start by separating five kinds of material</h3>
+            <p>Before choosing a space, ask what kind of thing you are trying to keep. A working project, a reference document, a personal reflection, a dated milestone and a finished resource are related, but they are not the same kind of record.</p>
+            <div className="academy-information-types">
+              <div><span>01 · WORK IN PROGRESS</span><strong>Projects</strong><p>The idea you are developing, its purpose, structure, drafts, tasks and next decisions.</p></div>
+              <div><span>02 · SUPPORTING KNOWLEDGE</span><strong>Resources</strong><p>Research, source material, learning notes, references and files you may need again.</p></div>
+              <div><span>03 · PERSONAL INSIGHT</span><strong>Reflections</strong><p>Your observations, questions, discoveries and thoughts about what is changing.</p></div>
+              <div><span>04 · CHANGE OVER TIME</span><strong>Milestones</strong><p>Important dates, completed steps, decisions and moments in the evolution of your work.</p></div>
+              <div><span>05 · FINISHED MATERIAL</span><strong>Outputs</strong><p>Manuscripts, designs, published links, deliverables and versions you want to preserve.</p></div>
+            </div>
+
+            <h3>Where each part belongs</h3>
+            <div className="academy-record-map">
+              <div><strong>STUDIO</strong><span>Develop the project</span><p>Workspaces, briefs, sections, drafts and project decisions.</p></div>
+              <div><strong>LIVING WORLDS</strong><span>See the wider picture</span><p>The worlds and projects you have started and their current development.</p></div>
+              <div><strong>LIBRARY</strong><span>Keep useful resources</span><p>Learning materials, references and documents you want to organise and revisit.</p></div>
+              <div><strong>LIVING MEMORY</strong><span>Return to what was saved</span><p>Records and memories connected with your world and its activity.</p></div>
+              <div><strong>TIMELINE</strong><span>Follow what changed</span><p>A chronological perspective on milestones, events and progress.</p></div>
+              <div><strong>CREATOR SPACE</strong><span>Keep your personal thread</span><p>Your identity, reflections, inner blueprint and personal creative journey.</p></div>
+            </div>
+
+            <h3>One project, several connected records</h3>
+            <p>Imagine that you are creating a book about a subject you have studied for years.</p>
+            <ol className="academy-project-journey">
+              <li><strong>Studio holds the active book project.</strong> Its purpose, intended reader, chapter structure, manuscript and current decisions belong with the work itself.</li>
+              <li><strong>Library holds supporting material.</strong> Research, source notes, reference documents and useful learning resources can be organised so you can find them again.</li>
+              <li><strong>Living Worlds gives you the overview.</strong> It helps you see the book as one of the creative worlds or projects you are developing.</li>
+              <li><strong>Living Memory preserves relevant records.</strong> Saved reflections and events can help you return to important thoughts and context.</li>
+              <li><strong>Timeline shows the sequence.</strong> You can understand how the project has moved through decisions and milestones over time.</li>
+              <li><strong>Creator Space keeps your personal perspective.</strong> You can record what the process means to you, what you are learning and how your direction is evolving.</li>
+            </ol>
+            <p>These spaces serve different purposes. You should not have to copy the entire manuscript into six places. The aim is to keep the project in its working home and connect it with the supporting information that helps you understand and continue it.</p>
+
+            <h3>A simple rule: save it where you will look for it</h3>
+            <ul>
+              <li>If you need to continue making it, keep it with the project in Studio.</li>
+              <li>If you need to consult it, organise it in Library.</li>
+              <li>If you need to remember a personal insight, save it as a reflection.</li>
+              <li>If you need to understand when something happened, look for its milestone or timeline record.</li>
+              <li>If you need to see the broader project landscape, return to Living Worlds.</li>
+            </ul>
+
+            <h3>What is already available, and what is still being connected</h3>
+            <p>The current BLINKITA spaces have different levels of functionality. Studio project workspaces can save project information locally in the browser. Creator Space and other areas include their own records and memory views. Living Worlds, Library, Living Memory and Timeline provide distinct places to explore and organise information.</p>
+            <p>However, do not assume that every item automatically synchronises across all spaces or is backed up to an online account. Full account-based storage, reliable cross-space linking, cloud synchronisation and a unified searchable record of every project and file are still part of the larger development direction. Keep separate copies of important work until those capabilities are implemented and verified.</p>
+            <p>This distinction matters. A clear information architecture is the foundation; dependable connections and persistence must be built and tested before they can be promised.</p>
+
+            <div className="academy-reflection">
+              <span>ORGANISE ONE THING YOU ARE WORKING ON</span>
+              <ol>
+                <li>What is the project or idea you want to keep developing?</li>
+                <li>Which documents, references or resources support it?</li>
+                <li>What important decisions or milestones have already happened?</li>
+                <li>Where would you expect to look first when you return to this work next week?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>VISIT THE RELATED SPACES</span>
+              <p><a href="/world/studio">Studio</a> · <a href="/world/living-worlds">Living Worlds</a> · <a href="/world/library">Library</a> · <a href="/world/living-memory">Living Memory</a> · <a href="/world/timeline">Timeline</a> · <a href="/world/creator">Creator Space</a></p>
+            </div>
           </article>
         </details>
       </section>
