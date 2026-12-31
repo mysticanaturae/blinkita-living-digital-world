@@ -4153,3 +4153,173 @@
     font-size: 0.8rem;
   }
 }
+
+
+/* Daily reflection lesson: distinguish knowledge, context and personal meaning */
+.academy-reflection-knowledge-map {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0 30px;
+}
+.academy-reflection-layer {
+  min-width: 0;
+  padding: 19px 17px;
+  border: 1px solid rgba(91, 123, 100, 0.17);
+  border-radius: 15px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-reflection-layer > span,
+.academy-reflection-journal-example > span {
+  display: block;
+  margin-bottom: 11px;
+  color: #987b43;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.academy-reflection-layer strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #315d4c;
+  font-size: 0.94rem;
+}
+.academy-reflection-layer p,
+.academy-reflection-journal-example p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.83rem;
+  line-height: 1.55;
+}
+.academy-reflection-fact { border-top: 3px solid #8da9a0; }
+.academy-reflection-context { border-top: 3px solid #b39a69; }
+.academy-reflection-personal { border-top: 3px solid #8aa17b; }
+.academy-reflection-journal-example {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0 28px;
+  padding: 20px;
+  border: 1px solid rgba(91, 123, 100, 0.17);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-reflection-journal-example > span {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+.academy-reflection-journal-example > div {
+  padding: 14px;
+  border-radius: 11px;
+  background: rgba(255,255,255,0.72);
+}
+.academy-reflection-journal-example strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #315d4c;
+  font-size: 0.69rem;
+  letter-spacing: 0.09em;
+}
+.academy-daily-reflection-media {
+  margin: 34px 0;
+  padding: 24px;
+  border: 1px solid rgba(91, 123, 100, 0.18);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-daily-reflection-media-heading {
+  max-width: 780px;
+  margin: 0 auto 18px;
+}
+.academy-daily-reflection-media-heading > span {
+  color: #987b43;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.academy-daily-reflection-media-heading h3 {
+  margin: 8px 0;
+  color: #315d4c;
+}
+.academy-daily-reflection-media-heading p,
+.academy-daily-reflection-media-note {
+  color: #68776b;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.academy-daily-reflection-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.academy-daily-reflection-video {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid rgba(91, 123, 100, 0.15);
+  border-radius: 14px;
+  background: rgba(255,255,255,0.76);
+}
+.academy-daily-reflection-video-frame {
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  background: #1d2b25;
+}
+.academy-daily-reflection-video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.academy-daily-reflection-video > strong {
+  display: block;
+  margin: 13px 0 6px;
+  color: #315d4c;
+  font-size: 0.9rem;
+}
+.academy-daily-reflection-video > p {
+  min-height: 62px;
+  margin: 0 0 10px;
+  color: #68776b;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.academy-daily-reflection-video > a {
+  color: #315d4c;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.academy-daily-reflection-media-note {
+  margin: 16px 0 0;
+  font-size: 0.75rem;
+}
+@media (max-width: 760px) {
+  .academy-reflection-knowledge-map {
+    grid-template-columns: 1fr;
+  }
+  .academy-daily-reflection-video-grid {
+    grid-template-columns: 1fr;
+  }
+  .academy-daily-reflection-video > p {
+    min-height: 0;
+  }
+}
+@media (max-width: 520px) {
+  .academy-reflection-layer {
+    padding: 16px 14px;
+  }
+  .academy-reflection-journal-example {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+  .academy-reflection-journal-example > span {
+    grid-column: auto;
+  }
+  .academy-daily-reflection-media {
+    padding: 17px 13px;
+    margin: 26px 0;
+  }
+}
