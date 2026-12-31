@@ -72,6 +72,7 @@ export const academyCurriculum = [
           "The Maya writing system: understanding hieroglyphs",
           "Maya astronomy: Venus, the Sun and celestial cycles",
           "Maya cosmovision: the Ceiba tree, the three worlds and the living universe",
+          "Yok'hah Maya and consciousness: the body and embodied awareness",
           "Using daily reflection without treating interpretation as certainty"
         ]
       }
