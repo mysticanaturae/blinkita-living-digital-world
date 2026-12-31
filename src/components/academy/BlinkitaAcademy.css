@@ -778,3 +778,54 @@
     font-size: .65rem;
   }
 }
+
+
+/* Twenty day-sign comparison table. */
+.blinkita-academy .academy-day-sign-table-wrap {
+  overflow-x: auto;
+  margin: 22px 0;
+  border: 1px solid rgba(53,111,91,.15);
+  border-radius: 13px;
+  background: rgba(255,255,255,.62);
+}
+.blinkita-academy .academy-day-sign-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #315d50;
+  font-size: .82rem;
+  text-align: left;
+}
+.blinkita-academy .academy-day-sign-table th {
+  padding: 12px 15px;
+  background: rgba(225,238,228,.8);
+  color: #a8752e;
+  font-size: .59rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+.blinkita-academy .academy-day-sign-table td {
+  padding: 9px 15px;
+  border-top: 1px solid rgba(53,111,91,.09);
+}
+.blinkita-academy .academy-day-sign-table td:first-child {
+  width: 58px;
+  color: #a8752e;
+  font-size: .7rem;
+  font-weight: 800;
+}
+.blinkita-academy .academy-day-sign-table td:nth-child(2) {
+  color: #19483f;
+  font-weight: 700;
+}
+.blinkita-academy .academy-day-sign-table tbody tr:hover {
+  background: rgba(225,238,228,.42);
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-day-sign-table {
+    font-size: .76rem;
+  }
+  .blinkita-academy .academy-day-sign-table th,
+  .blinkita-academy .academy-day-sign-table td {
+    padding: 9px 10px;
+  }
+}
