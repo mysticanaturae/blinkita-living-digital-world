@@ -2,6 +2,7 @@
 import "./BlinkitaAcademy.css";
 import ExpandableSection from "../shared/ExpandableSection";
 import academyCurriculum from "./academyCurriculum";
+import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 
 const academyPaths = [
   {
@@ -299,6 +300,7 @@ export default function BlinkitaAcademy() {
               </ol>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-living-digital-world" />
         </details>
       </section>
 
@@ -367,6 +369,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Founder story: This lesson describes the personal experiences and intentions behind BLINKITA. References to Maya knowledge are presented as part of the founder's learning journey and are not a claim to speak for all Maya peoples or communities.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-blinkita-idea" />
         </details>
       </section>
 
@@ -433,6 +436,7 @@ export default function BlinkitaAcademy() {
               <p>Visit <a href="/world/creator">Creator Space</a> to explore your personal blueprint and reflections, or open <a href="/world/studio">BLINKITA Studio</a> to start shaping a project.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-personal-space-journey" />
         </details>
       </section>
 
@@ -504,6 +508,7 @@ export default function BlinkitaAcademy() {
               <p>Return to the <a href="/ecosystem">BLINKITA ecosystem overview</a>, explore the <a href="/world/studio">Studio</a> or continue learning in the <a href="/world/academy">Academy</a>.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-thirteen-spaces" />
         </details>
       </section>
 
@@ -575,6 +580,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Capability note: this lesson describes the intended roles of the three spaces. The Academy contains learning content, the Method provides framework material and Studio currently offers project workspaces. Full AI-guided creation and automated publishing are still being developed.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-academy-method-studio" />
         </details>
       </section>
 
@@ -663,6 +669,7 @@ export default function BlinkitaAcademy() {
               <p><a href="/world/studio">Studio</a> · <a href="/world/living-worlds">Living Worlds</a> · <a href="/world/library">Library</a> · <a href="/world/living-memory">Living Memory</a> · <a href="/world/timeline">Timeline</a> · <a href="/world/creator">Creator Space</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-projects-knowledge-memories" />
         </details>
       </section>
 
@@ -739,6 +746,7 @@ export default function BlinkitaAcademy() {
               <p>Explore <a href="/world/academy">Academy</a> for learning, <a href="/world/method">Method</a> for the framework, <a href="/world/creator">Creator Space</a> for reflection or <a href="/world/studio">Studio</a> to begin shaping a project.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-choose-direction" />
         </details>
       </section>
 
@@ -821,6 +829,7 @@ export default function BlinkitaAcademy() {
               <p>Return to <a href="/world/academy">Academy</a> for your next lesson, use <a href="/world/creator">Creator Space</a> for personal reflection or open <a href="/world/studio">Studio</a> when your learning is connected to a project you want to develop.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-learning-intention" />
         </details>
       </section>
 
@@ -910,6 +919,7 @@ export default function BlinkitaAcademy() {
               </ol>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-practical-next-step" />
         </details>
       </section>
 
@@ -1014,6 +1024,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Terminology note: Tzolk'in is a Yucatec term; Chol Q'ij is used in K'iche'. Names, spellings and contemporary practices vary across Maya languages and communities. This introduction describes broad calendar structures and does not replace learning from specific Maya communities and practitioners.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-calendar-basics" />
         </details>
       </section>
 
@@ -1117,6 +1128,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Interpretive note: “Linear” and “cyclical” are analytical terms used to describe aspects of timekeeping. They should not be turned into a simple division between entire cultures or peoples. Maya communities, historical periods and calendar practices are diverse, and scholarly interpretations continue to develop.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-linear-cyclic-time" />
         </details>
       </section>
 
@@ -1232,6 +1244,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Terminology note: The word Tzolk'in is associated with Yucatec Maya usage; Chol Q'ij is the K'iche' term. The day-name list shown here follows a Yucatec-style sequence and should not be treated as a universal spelling or interpretation for all Maya communities.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-tzolkin-structure" />
         </details>
       </section>
 
@@ -1315,8 +1328,9 @@ export default function BlinkitaAcademy() {
         <p><a href="https://www.mesoweb.com/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
       </div>
     </article>
-  </details>
-</section>
+          <AcademyKnowledgeCheck lessonId="academy-article-number-day-relationship" />
+        </details>
+      </section>
 
 <section className="academy-featured-lesson academy-article-destination" id="academy-article-day-signs" aria-labelledby="academy-day-signs-title">
         <div className="academy-featured-lesson-heading">
@@ -1409,6 +1423,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.mesoweb.com/publications/Thompson/Thompson1950-text.pdf" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing · J. Eric S. Thompson, section on bars and dots</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-day-signs" />
         </details>
       </section>
 
@@ -1496,6 +1511,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.mesoweb.com/publications/Thompson/Thompson1950-text.pdf" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing · J. Eric S. Thompson, section on bars and dots</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-number-cycle" />
         </details>
       </section>
 
@@ -1576,6 +1592,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-reading-date" />
         </details>
       </section>
 
@@ -1667,6 +1684,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Terminology note: This lesson follows a Yucatec-based Haab' month-name sequence and identifies the Smithsonian spelling convention used for the reference list. Other historical spellings and contemporary Maya language forms exist. Wayeb' practices and meanings are not uniform across all Maya communities.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-haab" />
         </details>
       </section>
 
@@ -1763,6 +1781,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.mesoweb.com/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen and Helmke</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-long-count" />
         </details>
       </section>
 
@@ -1852,6 +1871,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://wayeb.org/download/Kettunen_Helmke_2020_Introduction_to_Maya_Hieroglyphs_17th_ed.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-calendar-round" />
         </details>
       </section>
 
@@ -1920,6 +1940,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://maya.nmai.si.edu/corn-and-maya-time" target="_blank" rel="noreferrer">Corn and Maya Time · Contemporary perspectives and practices</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-living-traditions" />
         </details>
       </section>
 
@@ -2016,6 +2037,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://sacredroad.org/ix/" target="_blank" rel="noreferrer">I'x · Saq' B'e cultural resource</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-daykeepers" />
         </details>
       </section>
 
@@ -2103,6 +2125,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://maya.nmai.si.edu/" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-source-literacy" />
         </details>
       </section>
 <section className="academy-featured-lesson academy-article-destination" id="academy-article-language-community" aria-labelledby="academy-language-community-title">
@@ -2196,6 +2219,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Editorial note: Language names, spellings and classifications can vary by source and community. This lesson offers an introduction to responsible learning; it is not a substitute for learning directly from speakers, language educators and knowledge holders.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-language-community" />
         </details>
       </section>
 
@@ -2321,6 +2345,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Editorial note: This lesson introduces the principles of Maya hieroglyphic writing; it is not a glyph-reading manual. Specific readings should be checked against current epigraphic research. Spellings and linguistic classifications may vary between scholarly sources.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-writing-system" />
         </details>
       </section>
 
@@ -2435,6 +2460,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Editorial note: This lesson distinguishes modern astronomical measurements, historical evidence from Maya sources, scholarly interpretations and contemporary BLINKITA ideas. The surviving evidence is incomplete, and interpretations of some celestial images and architectural alignments remain debated. No single account should be presented as the astronomy of all Maya peoples.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-astronomy" />
         </details>
       </section>
 
@@ -2597,6 +2623,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Editorial note: This lesson presents selected themes from particular historical and contemporary sources. It does not claim to describe one universal Maya cosmology. The identification of ancient world-tree images, the structure of cosmic levels and the meanings of directions remain subjects of contextual research and interpretation.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-cosmovision" />
         </details>
       </section>
 
@@ -2711,6 +2738,7 @@ export default function BlinkitaAcademy() {
             </div>
             <p className="academy-article-editorial-note">Editorial note: Yok'hah is presented here as the particular contemporary teaching framework associated with Hunbatz Men. Historical claims, linguistic explanations, comparative practices and personal experiences should be evaluated separately. This lesson does not present Hatha, mudra or chakra systems as universally documented ancient Maya practices, and it does not claim to represent all Maya communities.</p>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-yokhah" />
         </details>
       </section>
 
@@ -2824,6 +2852,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://americanindian.si.edu/collections-search/object/yt_ZGQZ3xLqOoQ" target="_blank" rel="noreferrer">The work of K'iche' Day Keepers · Smithsonian National Museum of the American Indian collection record</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-daily-reflection" />
         </details>
       </section>
 
@@ -2907,6 +2936,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-approaching-combinations" />
         </details>
       </section>
 
@@ -3019,6 +3049,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.ideou.com/blogs/inspiration/design-thinking-process" target="_blank" rel="noreferrer">The 7 Steps of the Design Thinking Process · IDEO U</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-recognise-idea" />
         </details>
       </section>
 
@@ -3182,6 +3213,7 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.ama.org/marketing-news/the-5-phases-of-design-thinking-2/" target="_blank" rel="noreferrer">The 5 Phases of Design Thinking · American Marketing Association</a></p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-define-problem-audience-purpose" />
         </details>
       </section>
 
@@ -3313,6 +3345,7 @@ export default function BlinkitaAcademy() {
               <p>This is a BLINKITA learning framework informed by established creative, project and human-centred design briefing practices. The canvas is an educational planning template, not a legal contract or a substitute for specialist technical, legal or safety specifications where those are required.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-creative-brief" />
         </details>
       </section>
 
@@ -3486,6 +3519,7 @@ export default function BlinkitaAcademy() {
               <p>This lesson presents a practical BLINKITA decision framework informed by human-centred design, product design and prototyping literature. The format categories are educational groupings, not fixed industry definitions. An MVP is a learning approach, not a requirement that every project must launch an unfinished product.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-choose-format" />
         </details>
       </section>
 
@@ -3698,6 +3732,7 @@ export default function BlinkitaAcademy() {
               <p>This lesson adapts established Work Breakdown Structure and project-scope concepts into a practical learning framework for creative projects. A simple personal project may need only a short outline. Larger, collaborative or regulated projects may require formal project controls, specialist review and more detailed documentation.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-break-project" />
         </details>
       </section>
 
@@ -3910,6 +3945,7 @@ export default function BlinkitaAcademy() {
               <p>MVP is a product-development concept and is not the right label for every creative project. A book, course, service or artistic work may be better described as a first edition, pilot, sample, introductory programme or initial release. The underlying discipline remains the same: define the first meaningful result, protect essential quality and learn before expanding the scope.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-realistic-first-version" />
         </details>
       </section>
 
@@ -4097,6 +4133,7 @@ export default function BlinkitaAcademy() {
               <p>Prototyping practices differ across creative fields. A manuscript draft, a visual mock-up, an interactive software prototype and a service role-play are not interchangeable artefacts. The shared principle is to choose a form that makes the idea concrete enough for the right kind of review, while being honest about what has and has not been tested.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-first-draft-prototype" />
         </details>
       </section>
 
@@ -4268,6 +4305,7 @@ export default function BlinkitaAcademy() {
               <p>Quality assurance varies by format, audience and risk. The checks in this lesson are a practical starting framework, not a certification or a substitute for specialist legal, security, accessibility, editorial or technical review where one is required. A project should be released only when it is fit for its intended use and its remaining limitations are understood.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-review-improve-prepare" />
         </details>
       </section>
 
@@ -4446,6 +4484,7 @@ export default function BlinkitaAcademy() {
               <p>Publishing, marketing, privacy, consumer protection, accessibility, tax, intellectual property and platform requirements differ by jurisdiction, format and business model. This lesson provides a general planning framework, not legal, financial or regulatory advice. Check the requirements that apply to your project and seek qualified guidance when needed. A release should be honest about what is available, what it can do and what remains in development.</p>
             </div>
           </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-publish-present-grow" />
         </details>
       </section>
 
