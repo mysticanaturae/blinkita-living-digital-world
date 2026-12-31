@@ -269,7 +269,7 @@ function deriveWorldName(answers = {}) {
     }
 
     const firstThought = seed
-        .split(/[.!?\\n]/)[0]
+        .split(/[.!?]/)[0]
         .trim();
 
     if (firstThought.length <= 48) {
@@ -522,12 +522,21 @@ export default function WorldBuilderHome() {
             nextAnswers
         );
 
+        const latestStored = getStoredWorldBuilder();
+        const nextWorldName = deriveWorldName(nextAnswers);
+
         saveWorldBuilder({
 
-            ...stored,
+            ...latestStored,
 
             answers:
                 nextAnswers,
+
+            worldName:
+                nextWorldName,
+
+            createdWorldId:
+                null,
 
             completed:
                 false,
@@ -535,11 +544,17 @@ export default function WorldBuilderHome() {
             analysis:
                 null,
 
+            completedAt:
+                null,
+
             startedAt:
-                stored.startedAt ||
+                latestStored.startedAt ||
                 new Date().toISOString()
 
         });
+
+        setWorldName(nextWorldName);
+        setCreationError("");
 
         setAnalysis(
             null
@@ -602,11 +617,23 @@ export default function WorldBuilderHome() {
             true
         );
 
+        const latestStored = getStoredWorldBuilder();
+        const finalWorldName =
+            worldName.trim() ||
+            latestStored.worldName ||
+            deriveWorldName(answers);
+
+        setWorldName(finalWorldName);
+        setCreationError("");
+
         saveWorldBuilder({
 
-            ...stored,
+            ...latestStored,
 
             answers,
+
+            worldName:
+                finalWorldName,
 
             completed:
                 true,
@@ -618,7 +645,7 @@ export default function WorldBuilderHome() {
                 new Date().toISOString(),
 
             startedAt:
-                stored.startedAt ||
+                latestStored.startedAt ||
                 new Date().toISOString()
 
         });
@@ -636,7 +663,12 @@ export default function WorldBuilderHome() {
 
         setActiveQuestion(0);
 
+        setWorldName("");
+        setCreationError("");
+
         saveWorldBuilder({
+
+            ...getStoredWorldBuilder(),
 
             ...DEFAULT_WORLD_BUILDER,
 
@@ -649,10 +681,65 @@ export default function WorldBuilderHome() {
 
 
     function goToLivingWorlds() {
+        const latestStored = getStoredWorldBuilder();
+        const finalAnalysis =
+            analysis ||
+            latestStored.analysis ||
+            buildIntelligenceAnalysis(answers);
 
-        window.location.href =
-            "/world/living-worlds";
+        const finalWorldName =
+            worldName.trim() ||
+            latestStored.worldName ||
+            deriveWorldName(answers);
 
+        let createdWorldId =
+            latestStored.createdWorldId || null;
+
+        try {
+            if (
+                !createdWorldId ||
+                !WorldRegistry.hasWorld(createdWorldId)
+            ) {
+                const currentState = getWorldState() || {};
+
+                const result = LivingWorldRuntime.createWorld({
+                    name: finalWorldName,
+                    essence: finalAnalysis.essence,
+                    purpose: finalAnalysis.purpose,
+                    transformation: finalAnalysis.possibility,
+                    audience: finalAnalysis.people,
+                    creatorId: currentState.creator?.id || null,
+                    creatorName: currentState.creator?.identity?.name || "",
+                    builderAnswers: { ...answers },
+                    builderAnalysis: finalAnalysis,
+                    origin: "world-builder"
+                });
+
+                createdWorldId = result.world.id;
+            }
+
+            saveWorldBuilder({
+                ...latestStored,
+                answers,
+                worldName: finalWorldName,
+                createdWorldId,
+                completed: true,
+                analysis: finalAnalysis,
+                completedAt:
+                    latestStored.completedAt ||
+                    new Date().toISOString(),
+                startedAt:
+                    latestStored.startedAt ||
+                    new Date().toISOString()
+            });
+
+            navigate("/living-worlds");
+        } catch (error) {
+            console.error("Living World creation failed:", error);
+            setCreationError(
+                "The Living World could not be created. Your answers are still saved."
+            );
+        }
     }
 
 
