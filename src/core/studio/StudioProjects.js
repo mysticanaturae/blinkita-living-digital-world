@@ -68,7 +68,7 @@ export const StudioProjects = {
       stage: "idea",
       createdAt: now,
       updatedAt: now,
-      ...(type === "book" ? { book: createBookWorkspace() } : {}),
+      ...(type === "book" ? { book: createBookWorkspace() } : { workspace: { purpose: "", audience: "", outcome: "", requirements: "", notes: "" } }),
       history: [{ id: `event-${Date.now()}`, type: "project_created", title: "Project created", createdAt: now }]
     };
     writeProjects([project, ...readProjects()]);
