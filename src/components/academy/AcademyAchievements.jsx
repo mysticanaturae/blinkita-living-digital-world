@@ -58,7 +58,7 @@ function printAchievement(program, learnerName) {
     .note{max-width:650px;margin:32px auto 0;font:10px/1.6 Arial,sans-serif;color:#7a877f}
     @media print{body{padding:0;background:white}.sheet{max-width:none;min-height:95vh;outline-offset:-18px;break-inside:avoid}}
   </style></head><body><main class="sheet"><div class="brand">BLINKITA ACADEMY™</div><div class="eyebrow">PERSONAL LEARNING ACHIEVEMENT RECORD</div><h1>Learning milestone</h1><p class="copy">This record recognises the learning progress documented by</p><div class="name">${safeName.replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]))}</div><p class="copy">for completing the learning requirements recorded for</p><div class="program">${program.title}</div><div class="rule"></div><p class="copy">${program.lessonsTotal} lessons marked complete · ${program.modulesTotal} module assessments passed</p><p class="date">Recorded on ${date}</p><p class="note">This is a personal learning achievement record generated from progress stored in the learner's browser. It is not an accredited qualification, externally verified certificate or independent assessment of submitted work.</p></main><script>window.onload=()=>window.print();</script></body></html>`;
-  const popup = window.open("", "_blank", "noopener,noreferrer");
+  const popup = window.open("", "_blank");
   if (!popup) {
     window.alert("Please allow pop-ups to print your learning achievement record.");
     return;
