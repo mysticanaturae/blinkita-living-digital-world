@@ -1454,7 +1454,7 @@ export default function WorldBuilderHome() {
                         )
                     )}
 
-                </div>div>
+                </div>
 
             </section>
             </ExpandableSection>
