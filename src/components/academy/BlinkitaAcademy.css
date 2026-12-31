@@ -3912,3 +3912,117 @@
     font-size: 0.7rem;
   }
 }
+
+
+/* Maya cosmovision lesson: credited photography and curated video learning */
+.academy-cosmo-photo {
+  max-width: 760px;
+  margin: 28px auto;
+  overflow: hidden;
+  border: 1px solid rgba(91, 123, 100, 0.18);
+  border-radius: 18px;
+  background: #fbfaf5;
+}
+.academy-cosmo-photo img {
+  display: block;
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+  object-position: center 42%;
+}
+.academy-cosmo-photo figcaption {
+  display: grid;
+  gap: 6px;
+  padding: 13px 16px 15px;
+  color: #68776b;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+.academy-cosmo-photo figcaption span:first-child {
+  color: #987b43;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.academy-cosmo-photo a,
+.academy-cosmo-video-links a {
+  color: #315d4c;
+  text-decoration: underline;
+  text-decoration-color: rgba(49, 93, 76, 0.35);
+  text-underline-offset: 3px;
+}
+.academy-cosmo-video-section {
+  margin: 34px 0;
+  padding: 24px;
+  border: 1px solid rgba(91, 123, 100, 0.18);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-cosmo-video-heading {
+  max-width: 760px;
+  margin: 0 auto 18px;
+}
+.academy-cosmo-video-heading > span {
+  color: #987b43;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.academy-cosmo-video-heading h3 {
+  margin: 8px 0;
+  color: #315d4c;
+}
+.academy-cosmo-video-heading p,
+.academy-cosmo-video-note {
+  color: #68776b;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+.academy-cosmo-video-frame {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 13px;
+  background: #1d2b25;
+  box-shadow: 0 12px 28px rgba(36, 57, 43, 0.12);
+}
+.academy-cosmo-video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.academy-cosmo-video-links {
+  display: grid;
+  gap: 10px;
+  max-width: 760px;
+  margin: 18px auto 0;
+}
+.academy-cosmo-video-links a {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(91, 123, 100, 0.15);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.academy-cosmo-video-note {
+  max-width: 760px;
+  margin: 14px auto 0;
+  font-size: 0.75rem;
+}
+@media (max-width: 680px) {
+  .academy-cosmo-photo img {
+    max-height: 320px;
+  }
+  .academy-cosmo-video-section {
+    padding: 17px 13px;
+    margin: 26px 0;
+  }
+  .academy-cosmo-video-heading h3 {
+    font-size: 1.15rem;
+  }
+  .academy-cosmo-video-links a {
+    font-size: 0.8rem;
+  }
+}
