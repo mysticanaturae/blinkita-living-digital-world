@@ -1564,60 +1564,35 @@ export default function WorldBuilderHome() {
                         </div>
 
 
-                        <div
-                            className="
-                                world-builder-evolution
-                                premium-evolution
-                            "
-                        >
-
+                        {(
+                            evolution.stage != null ||
+                            evolution.level != null
+                        ) && (
                             <div
                                 className="
-                                    evolution-label
+                                    world-builder-evolution
+                                    premium-evolution
                                 "
                             >
-                                CREATOR EVOLUTION
-                            </div>
-
-                            <div
-                                className="
-                                    evolution-state
-                                "
-                            >
-
-                                <div>
-
-                                    <span>
-                                        CURRENT STAGE
-                                    </span>
-
-                                    <strong>
-                                        {
-                                            evolution.stage ||
-                                            "Beginning"
-                                        }
-                                    </strong>
-
+                                <div className="evolution-label">
+                                    CREATOR EVOLUTION
                                 </div>
-
-                                <div>
-
-                                    <span>
-                                        LEVEL
-                                    </span>
-
-                                    <strong>
-                                        {
-                                            evolution.level ||
-                                            1
-                                        }
-                                    </strong>
-
+                                <div className="evolution-state">
+                                    {evolution.stage != null && (
+                                        <div>
+                                            <span>CURRENT STAGE</span>
+                                            <strong>{evolution.stage}</strong>
+                                        </div>
+                                    )}
+                                    {evolution.level != null && (
+                                        <div>
+                                            <span>LEVEL</span>
+                                            <strong>{evolution.level}</strong>
+                                        </div>
+                                    )}
                                 </div>
-
                             </div>
-
-                        </div>
+                        )}
 
 
                         <button
@@ -2188,9 +2163,7 @@ export default function WorldBuilderHome() {
                         <h3>Pause. Notice what draws you.</h3>
                         <p>Choose the card that catches your eye, or let the Oracle make the choice for you.</p>
                         <div className="oracle-premium-count">
-                            <div><strong>10</strong><span>AVAILABLE NOW</span></div>
-                            <i />
-                            <div><strong>190</strong><span>PLANNED COLLECTION</span></div>
+                            <div><strong>10</strong><span>ORIGINAL CARDS IN THIS EDITION</span></div>
                         </div>
                         <button type="button" className="oracle-premium-draw" onClick={drawCard}>
                             <span>✧</span> DRAW A CARD FOR ME
