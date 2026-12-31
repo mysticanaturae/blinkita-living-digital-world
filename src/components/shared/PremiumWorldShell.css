@@ -67,3 +67,17 @@
         box-sizing: border-box;
     }
 }
+
+
+/* BLINKITA premium world shell — shared light foundation */
+.premium-world-shell {
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(244, 194, 89, .13), transparent 27%),
+    radial-gradient(ellipse at 92% 12%, rgba(60, 169, 157, .11), transparent 30%),
+    linear-gradient(180deg, #f7f3e8 0%, #edf2e9 48%, #eaf1ec 100%);
+  color: #19483f;
+}
+
+.premium-world-content {
+  color: #19483f;
+}
