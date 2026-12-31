@@ -79,24 +79,6 @@ export default function AppRouter() {
 
 
 
-                {/* =================================
-                    LIVING PORTAL JOURNEY 
-                    ================================= */}
-
-
-                
-                {/* =================================
-                    LIVING WORLD ENTRY 
-                    ================================= */}
-
-
-                <Route
-                    path="/"
-                    element={<BlinkitaGenesis />}
-                />
-
-
-
                 {PortalRoutes.map((route) => {
 
 
