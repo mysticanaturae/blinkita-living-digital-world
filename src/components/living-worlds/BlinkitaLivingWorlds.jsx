@@ -8,32 +8,45 @@ import { WorldRegistry } from "../../core/registry/WorldRegistry";
 import { getWorldState } from "../../core/state/WorldState";
 
 
+const WORLD_STAGE_DETAILS = {
+  seed: { label: "SEED", icon: "🌱" },
+  growing: { label: "GROWING", icon: "🌿" },
+  living: { label: "LIVING", icon: "✦" },
+  thriving: { label: "THRIVING", icon: "∞" },
+  legacy: { label: "LEGACY", icon: "◈" }
+};
+
+
 function getWorldStage(world) {
-
-  return (
+  const rawStage =
+    world?.evolution?.stage ||
     world?.lifecycle?.id ||
+    world?.record?.status ||
     world?.status ||
-    "seed"
-  );
+    "seed";
 
+  const normalized = String(rawStage).toLowerCase();
+
+  const legacyAliases = {
+    beginning: "seed",
+    alive: "living",
+    evolving: "thriving",
+    completed: "legacy"
+  };
+
+  const stage = legacyAliases[normalized] || normalized;
+
+  return WORLD_STAGE_DETAILS[stage] ? stage : "seed";
 }
 
 
 function getWorldIcon(world) {
+  return WORLD_STAGE_DETAILS[getWorldStage(world)].icon;
+}
 
-  const stage = getWorldStage(world);
 
-  const icons = {
-    seed: "🌱",
-    beginning: "🌱",
-    growing: "🌿",
-    alive: "✦",
-    evolving: "∞",
-    completed: "◈"
-  };
-
-  return icons[stage] || "✦";
-
+function getWorldStageLabel(world) {
+  return WORLD_STAGE_DETAILS[getWorldStage(world)].label;
 }
 
 
@@ -391,76 +404,16 @@ export default function BlinkitaLivingWorlds() {
               ALL
             </button>
 
-            <button
-              type="button"
-              className={
-                stageFilter === "seed"
-                  ? "active"
-                  : ""
-              }
-              onClick={() =>
-                setStageFilter("seed")
-              }
-            >
-              🌱 SEED
-            </button>
-
-            <button
-              type="button"
-              className={
-                stageFilter === "growing"
-                  ? "active"
-                  : ""
-              }
-              onClick={() =>
-                setStageFilter("growing")
-              }
-            >
-              🌿 GROWING
-            </button>
-
-            <button
-              type="button"
-              className={
-                stageFilter === "alive"
-                  ? "active"
-                  : ""
-              }
-              onClick={() =>
-                setStageFilter("alive")
-              }
-            >
-              ✦ ALIVE
-            </button>
-
-            <button
-              type="button"
-              className={
-                stageFilter === "evolving"
-                  ? "active"
-                  : ""
-              }
-              onClick={() =>
-                setStageFilter("evolving")
-              }
-            >
-              ∞ EVOLVING
-            </button>
-
-            <button
-              type="button"
-              className={
-                stageFilter === "completed"
-                  ? "active"
-                  : ""
-              }
-              onClick={() =>
-                setStageFilter("completed")
-              }
-            >
-              ◈ COMPLETED
-            </button>
-
+            {Object.entries(WORLD_STAGE_DETAILS).map(([stage, details]) => (
+              <button
+                key={stage}
+                type="button"
+                className={stageFilter === stage ? "active" : ""}
+                onClick={() => setStageFilter(stage)}
+              >
+                {details.icon} {details.label}
+              </button>
+            ))}
           </div>
 
         </div>
@@ -545,7 +498,7 @@ export default function BlinkitaLivingWorlds() {
 
                     <span className="living-world-stage-badge">
                       {getWorldIcon(world)}{" "}
-                      {stage.toUpperCase()}
+                      {getWorldStageLabel(world)}
                     </span>
 
                   </button>
