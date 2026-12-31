@@ -1759,19 +1759,13 @@ export default function WorldBuilderHome() {
                     {/* IDENTITY · EVOLUTION
                         LIVES INSIDE PORTRAIT */}
 
-                    <div
-                        className="
-                            world-builder-identity-inline
-                        "
-                    >
+                    <details className="world-builder-identity-inline creator-identity-expand">
+                        <summary className="creator-identity-expand-summary">
+                            <span>MY IDENTITY · EVOLUTION</span>
+                            <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-identity-expand-content">
 
-                        <div
-                            className="
-                                world-builder-inline-heading
-                            "
-                        >
-                            MY IDENTITY · EVOLUTION
-                        </div>
 
 
                         <div
@@ -1795,7 +1789,8 @@ export default function WorldBuilderHome() {
                                 placeholder="Your name"
                             />
 
-                        </div>
+                            </div>
+                    </details>
 
 
                         <div
