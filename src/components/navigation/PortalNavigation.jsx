@@ -17,7 +17,6 @@ const spaces = [
   ["TIMELINE™", "/world/timeline"],
   ["LIBRARY™", "/world/library"],
   ["COMMUNITY™", "/world/community"],
-  ["BLINKITA ECOSYSTEM™", "/world/ecosystem"]
 ];
 
 export default function PortalNavigation() {
