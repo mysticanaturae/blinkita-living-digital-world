@@ -594,11 +594,7 @@ REVEAL DEEPER MEANING™
 
 
 function revealDeeperMeaning() {
-
-
-    setShowFullReading(true);
-
-
+    setShowFullReading((current) => !current);
 }
 
 
