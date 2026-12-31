@@ -1042,3 +1042,89 @@
     padding: 20px;
   }
 }
+
+
+/* Method domains: compact cards with optional detail. */
+.blinkita-method .method-domains {
+  align-items: start;
+}
+.blinkita-method .method-domain-card {
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  cursor: default;
+}
+.blinkita-method .method-domain-summary {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 30px;
+  align-items: center;
+  gap: 12px;
+  min-height: 82px;
+  padding: 17px 18px;
+  list-style: none;
+  cursor: pointer;
+}
+.blinkita-method .method-domain-summary::-webkit-details-marker {
+  display: none;
+}
+.blinkita-method .method-domain-summary::marker {
+  content: "";
+}
+.blinkita-method .method-domain-number {
+  margin: 0;
+  color: #a8752e;
+  font-size: .62rem;
+  letter-spacing: .12em;
+}
+.blinkita-method .method-domain-title {
+  margin: 0;
+  color: #19483f;
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.blinkita-method .method-domain-toggle {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border: 1px solid rgba(168,117,46,.24);
+  border-radius: 50%;
+  color: #a8752e;
+  background: rgba(190,151,82,.07);
+  font: 300 1.25rem/1 Arial, sans-serif;
+}
+.blinkita-method .method-domain-card[open] .method-domain-toggle {
+  font-size: 0;
+  background: rgba(49,141,128,.08);
+  transform: rotate(180deg);
+}
+.blinkita-method .method-domain-card[open] .method-domain-toggle::after {
+  content: "−";
+  font-size: 1.25rem;
+}
+.blinkita-method .method-domain-description {
+  margin: 0;
+  padding: 0 20px 20px 68px;
+  color: #687f74;
+  font-size: .81rem;
+  line-height: 1.65;
+}
+.blinkita-method .method-domain-summary:focus-visible {
+  outline: 3px solid rgba(189,139,56,.4);
+  outline-offset: -3px;
+}
+@media (max-width: 620px) {
+  .blinkita-method .method-domain-summary {
+    grid-template-columns: 30px minmax(0, 1fr) 28px;
+    min-height: 72px;
+    gap: 9px;
+    padding: 14px 13px;
+  }
+  .blinkita-method .method-domain-title {
+    font-size: .72rem;
+  }
+  .blinkita-method .method-domain-description {
+    padding: 0 14px 16px 52px;
+    font-size: .77rem;
+  }
+}
