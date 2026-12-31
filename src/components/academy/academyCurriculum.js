@@ -231,8 +231,105 @@ export const academyDomains = [
     ]
   },
   {
-    id: "time",
+    id: "soul",
     number: "03",
+    name: "BLINKITA SOUL",
+    essence: "Emotional intelligence, inner connection, self-worth, relationships and the human capacity to understand and work with emotions.",
+    programOutlines: [
+      {
+        id: "soul-emotional-intelligence",
+        name: "EMOTIONAL INTELLIGENCE & EMOTIONAL AWARENESS · KNOWLEDGE PROGRAM",
+        description: "A grounded introduction to recognising, understanding and responding to emotions. Learners explore emotional vocabulary, regulation, empathy and individual differences without treating emotions as infallible instructions or promising clinical outcomes.",
+        modules: [
+          { title: "Understanding Emotions", lessons: ["What emotions are and what they do", "The relationship between emotion, thought and body", "Primary, complex and mixed emotions", "Emotional vocabulary and naming experience"] },
+          { title: "Emotional Awareness & Regulation", lessons: ["Recognising emotional signals and triggers", "The difference between suppression and regulation", "Attention, reappraisal and choosing a response", "Building a personal emotional regulation toolkit"] },
+          { title: "Emotional Patterns & Personal Context", lessons: ["How learning and experience shape emotional responses", "Stress, context and individual differences", "Recognising recurring patterns without self-judgement", "When additional support may be helpful"] },
+          { title: "Empathy & Understanding Others", lessons: ["Perspective-taking and compassionate curiosity", "Listening without assuming you know another person's feelings", "Emotional contagion and co-regulation", "Boundaries and responsibility in relationships"] },
+          { title: "Emotional Intelligence in Everyday Life", lessons: ["Responding thoughtfully under pressure", "Communicating feelings and needs clearly", "Repairing misunderstandings and conflict", "Creating a practical emotional awareness plan"] }
+        ]
+      },
+      {
+        id: "soul-inner-connection",
+        name: "INNER CONNECTION & AUTHENTIC LIVING · EXPERIENCE PROGRAM",
+        description: "A reflective pathway for exploring personal values, self-worth, emotional needs, relationships and authenticity. Practices are educational and reflective, not psychotherapy or a substitute for mental-health care.",
+        modules: [
+          { title: "Reconnect with Yourself", lessons: ["Creating space for honest self-observation", "Identifying needs, values and personal priorities", "Distinguishing needs, preferences and expectations", "Building a compassionate personal check-in"] },
+          { title: "Self-Worth & Self-Respect", lessons: ["Separating worth from achievement and approval", "Recognising inner criticism and supportive self-talk", "Practising boundaries and self-respect", "Building trust through small consistent actions"] },
+          { title: "Emotional Expression & Communication", lessons: ["Finding words for complex feelings", "Expressing needs without blame", "Listening and responding with curiosity", "Navigating difficult conversations with care"] },
+          { title: "Relationships & Connection", lessons: ["Recognising patterns in relationships", "Giving and receiving support with consent", "Healthy boundaries and mutual responsibility", "Repair, accountability and relationship learning"] },
+          { title: "Living with Authenticity", lessons: ["Clarifying the values you want to live by", "Making choices that reflect your values", "Working with change, uncertainty and mixed feelings", "Creating your personal inner-connection practice"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "Emotional Intelligence", description: "Understand emotions, emotional awareness, regulation, empathy and the limits of popular emotional-intelligence models.", status: "coming-soon" },
+      { title: "Emotional Patterns & Self-Awareness", description: "Explore triggers, learned responses, personal context and non-judgemental emotional observation.", status: "coming-soon" },
+      { title: "Relationships, Empathy & Boundaries", description: "Study communication, perspective-taking, emotional contagion and healthy relational boundaries.", status: "coming-soon" },
+      { title: "Self-Worth & Authenticity", description: "Explore values, self-respect, identity and the difference between intrinsic worth and external approval.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Emotional Awareness Practices", description: "Guided reflection and practical exercises for naming emotions and noticing personal patterns.", status: "coming-soon" },
+      { title: "Inner Connection & Self-Respect", description: "A reflective journey into values, needs, boundaries and compassionate self-relationship.", status: "coming-soon" },
+      { title: "Relationships & Conscious Communication", description: "Practical exercises for listening, expressing needs and navigating everyday relational challenges.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "spirit",
+    number: "04",
+    name: "BLINKITA SPIRIT",
+    essence: "Spiritual philosophy, universal principles, consciousness, meaning and humanity's place in existence.",
+    programOutlines: [
+      {
+        id: "spirit-universal-principles",
+        name: "UNIVERSAL PRINCIPLES & SPIRITUAL PHILOSOPHY · KNOWLEDGE PROGRAM",
+        description: "Explore influential spiritual and philosophical teachings about universal principles, including Hermetic and Theosophical traditions. Historical sources, later interpretations, personal beliefs and scientific claims are clearly distinguished. No spiritual principle is presented as a scientifically established law without appropriate evidence.",
+        modules: [
+          { title: "What Are Universal Principles?", lessons: ["The meaning of a universal law, principle and teaching", "Natural laws, philosophical principles and spiritual beliefs", "How spiritual teachings are transmitted and interpreted", "Studying extraordinary claims with discernment"] },
+          { title: "Hermetic Philosophy & Its Historical Context", lessons: ["The historical sources associated with Hermeticism", "The Corpus Hermeticum and later Hermetic traditions", "The Kybalion: authorship, context and modern influence", "Comparing original sources with contemporary summaries"] },
+          { title: "Theosophy & Esoteric Systems", lessons: ["The emergence of modern Theosophy", "Alice Bailey and A Treatise on Cosmic Fire", "Cosmic, systemic and subsidiary laws in their source context", "Distinguishing historical teachings from later online lists"] },
+          { title: "The 105 Universal Laws: Source Investigation", lessons: ["Tracing the online collection called 105 Universal Laws", "Comparing versions, wording and attribution", "Classifying themes without inventing a single original source", "Building a referenced and critically annotated catalogue"] },
+          { title: "Living Principles with Discernment", lessons: ["Turning a philosophical principle into a reflective question", "Testing beliefs against experience and reliable information", "Personal responsibility, choice and ethical action", "Creating a personal philosophy without dogma"] }
+        ]
+      },
+      {
+        id: "spirit-consciousness-existence",
+        name: "SPIRITUAL CONSCIOUSNESS & THE HUMAN EXPERIENCE · KNOWLEDGE PROGRAM",
+        description: "A comparative and reflective exploration of spirit, soul, consciousness, meaning and human existence across selected philosophical and spiritual traditions. The program presents metaphysical positions as traditions or interpretations rather than settled scientific conclusions.",
+        modules: [
+          { title: "Spirit, Soul & Human Existence", lessons: ["How different traditions define spirit and soul", "Body, mind, soul and spirit as philosophical models", "Embodied life and the experience of being human", "Comparing materialist, dualist and spiritual perspectives"] },
+          { title: "Consciousness & the Mystery of Experience", lessons: ["What consciousness research investigates", "First-person experience and third-person observation", "Major philosophical approaches to consciousness", "Open questions and the limits of current knowledge"] },
+          { title: "Meaning, Purpose & Free Will", lessons: ["How people create and discover meaning", "Free will, agency and personal responsibility", "Karma and moral causation across traditions", "Purpose, service and ethical living"] },
+          { title: "Spiritual Traditions & Comparative Wisdom", lessons: ["Comparing spiritual traditions without flattening differences", "Contemplative, mystical and philosophical approaches", "Sacred texts, interpretation and historical context", "Respectful dialogue across worldviews"] },
+          { title: "Earthly Experience & Spiritual Integration", lessons: ["Spirituality within ordinary embodied life", "Nature, belonging and reverence across traditions", "Discernment, humility and spiritual authority", "Integrating meaning into everyday choices"] }
+        ]
+      },
+      {
+        id: "spirit-lived-practice",
+        name: "SPIRITUAL REFLECTION & LIVED PRACTICE · EXPERIENCE PROGRAM",
+        description: "A non-denominational collection of optional reflective practices including contemplation, prayer or intention where appropriate, personal ritual and nature-based reflection. Learners choose practices freely and respect their own beliefs and cultural boundaries.",
+        modules: [
+          { title: "Presence & Contemplation", lessons: ["Preparing a quiet and comfortable reflective space", "Practising attentive stillness in an accessible way", "Working with silence, questions and observation", "Closing and integrating a contemplative session"] },
+          { title: "Intention, Prayer & Reflection", lessons: ["Understanding intention as a personal practice", "Prayer across different spiritual and religious contexts", "Writing reflective questions and personal commitments", "Respecting belief, non-belief and individual choice"] },
+          { title: "Personal Ritual & Symbolic Meaning", lessons: ["What makes an action a personal ritual", "Using symbols without claiming universal meanings", "Designing a simple and respectful personal ritual", "Reflecting on meaning, consent and cultural context"] },
+          { title: "Nature, Gratitude & Everyday Reverence", lessons: ["Practising attentive presence in nature", "Gratitude without denying difficulty", "Creating small rituals of care and appreciation", "Connecting reflection with practical responsibility"] },
+          { title: "Integration & Personal Spiritual Philosophy", lessons: ["Reviewing practices that feel meaningful and appropriate", "Recognising spiritual bypassing and avoidance", "Translating insight into ethical everyday action", "Writing a personal statement of values and practice"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "Universal Principles & Spiritual Philosophy", description: "Explore Hermetic, Theosophical and other philosophical teachings with historical context and careful source attribution.", status: "coming-soon" },
+      { title: "The 105 Universal Laws · Research Catalogue", description: "Investigate the origins and variations of the 105-law lists before presenting them as a coherent collection.", status: "coming-soon" },
+      { title: "Consciousness, Spirit & Existence", description: "Compare philosophical and spiritual perspectives on consciousness, soul, spirit and embodied human life.", status: "coming-soon" },
+      { title: "Meaning, Karma & Personal Responsibility", description: "Study how different traditions understand purpose, ethical action, karma and free will.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Presence & Contemplation", description: "Optional practices for stillness, attentive reflection and personal discernment.", status: "coming-soon" },
+      { title: "Intention, Prayer & Personal Ritual", description: "A respectful collection of optional practices adaptable to different beliefs and worldviews.", status: "coming-soon" },
+      { title: "Nature, Gratitude & Spiritual Integration", description: "Bring reflection and personal meaning into ordinary embodied life and practical care.", status: "coming-soon" }
+    ]
+  },
+    id: "time",
+    number: "05",
     name: "BLINKITA TIME",
     essence: "Living time, celestial cycles, calendars and the relationship between Earth and sky.",
     programOutlines: [
@@ -277,7 +374,7 @@ export const academyDomains = [
   },
   {
     id: "life",
-    number: "04",
+    number: "06",
     name: "BLINKITA LIFE",
     essence: "Creation, purpose, meaningful work, relationships and lived experiences. Business strategy and digital implementation have their own dedicated learning domains.",
     programOutlines: [
@@ -340,7 +437,7 @@ export const academyDomains = [
   },
   {
     id: "digital",
-    number: "05",
+    number: "07",
     name: "BLINKITA DIGITAL",
     essence: "Digital intelligence, technology, AI and the ability to create responsibly in a connected world.",
     programOutlines: [
@@ -381,7 +478,7 @@ export const academyDomains = [
   },
   {
     id: "business",
-    number: "06",
+    number: "08",
     name: "BLINKITA BUSINESS",
     essence: "Entrepreneurship, business models, brand positioning, responsible operations and sustainable growth.",
     programOutlines: [
@@ -425,7 +522,7 @@ export const academyDomains = [
   },
   {
     id: "circle",
-    number: "07",
+    number: "09",
     name: "BLINKITA CIRCLE",
     essence: "Connection, shared wisdom and respectful integration across all BLINKITA learning domains.",
     programOutlines: [
