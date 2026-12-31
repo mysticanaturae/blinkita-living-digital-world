@@ -167,3 +167,26 @@
 .portal-navigation .portal-navigation-links a span {
   color: #986a32 !important;
 }
+
+
+/* Global navigation uses current BLINKITA spaces, not the legacy portal steps. */
+.portal-navigation {
+  width: min(1240px, calc(100% - 64px));
+}
+.portal-navigation-links a.is-active {
+  border-color: rgba(48, 139, 117, .42);
+  background: linear-gradient(135deg, rgba(225, 241, 234, .98), rgba(255, 253, 246, .98)) !important;
+  color: #19483f !important;
+  box-shadow: inset 3px 0 0 #bd8b38;
+}
+.portal-navigation-links a.is-active span {
+  color: #986a32 !important;
+}
+.portal-navigation-disclosure[open] {
+  box-shadow: 0 12px 30px rgba(37, 82, 66, .07), inset 0 1px 0 rgba(255,255,255,.95);
+}
+@media (max-width: 560px) {
+  .portal-navigation {
+    width: calc(100% - 24px);
+  }
+}
