@@ -4851,3 +4851,273 @@
     font-size: 0.8rem;
   }
 }
+
+
+/* From Idea to Creation — Lesson 03: clear creative brief */
+.academy-brief-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  margin: 24px 0 30px;
+}
+.academy-brief-flow > div {
+  min-width: 0;
+  padding: 17px 13px;
+  border: 1px solid rgba(91, 123, 100, 0.17);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-brief-flow span,
+.academy-brief-types span,
+.academy-brief-components span,
+.academy-brief-examples span {
+  display: block;
+  margin-bottom: 9px;
+  color: #987b43;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+.academy-brief-flow strong,
+.academy-brief-types strong,
+.academy-brief-components strong,
+.academy-brief-examples strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+  font-size: 0.85rem;
+}
+.academy-brief-flow p,
+.academy-brief-types p,
+.academy-brief-components p,
+.academy-brief-examples p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.79rem;
+  line-height: 1.55;
+}
+.academy-brief-flow > b {
+  color: #a68d5c;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+.academy-brief-types {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 26px;
+}
+.academy-brief-types > div {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 13px;
+  background: #fbfaf5;
+}
+.academy-brief-components {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 28px;
+}
+.academy-brief-components > div {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 13px;
+  background: linear-gradient(145deg, #fbfaf4, #f0f3e9);
+}
+.academy-brief-detail-levels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 26px;
+}
+.academy-brief-detail-levels > div {
+  padding: 16px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 13px;
+  background: #fbfaf5;
+}
+.academy-brief-detail-levels strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+.academy-brief-detail-levels p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+.academy-brief-examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 28px;
+}
+.academy-brief-examples > div {
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-creative-brief-canvas {
+  margin: 24px 0 30px;
+  padding: 22px;
+  border: 1px solid rgba(91, 123, 100, 0.22);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #f9f8ef, #eaf1e8);
+  box-shadow: 0 12px 30px rgba(42, 68, 50, 0.06);
+}
+.academy-creative-brief-canvas > span {
+  display: block;
+  margin-bottom: 15px;
+  color: #987b43;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+.academy-brief-canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.academy-brief-canvas-grid > div,
+.academy-brief-canvas-final {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid rgba(91, 123, 100, 0.12);
+  border-radius: 11px;
+  background: rgba(255,255,255,0.78);
+}
+.academy-brief-canvas-grid strong,
+.academy-brief-canvas-final strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+.academy-brief-canvas-grid p,
+.academy-brief-canvas-final p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.academy-brief-canvas-final {
+  margin-top: 10px;
+  border-color: rgba(152, 123, 67, 0.25);
+}
+.academy-brief-review {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 28px;
+}
+.academy-brief-review > div {
+  padding: 15px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 12px;
+  background: #fbfaf5;
+}
+.academy-brief-review > div:last-child {
+  grid-column: 1 / -1;
+}
+.academy-brief-review strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #315d4c;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+.academy-brief-review p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.academy-brief-resources {
+  margin: 32px 0;
+  padding: 23px;
+  border: 1px solid rgba(91, 123, 100, 0.18);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-brief-resources-heading {
+  margin-bottom: 16px;
+}
+.academy-brief-resources-heading > span {
+  color: #987b43;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.academy-brief-resources-heading h3 {
+  margin: 8px 0;
+  color: #315d4c;
+}
+.academy-brief-resources-heading p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+.academy-brief-resource-links {
+  display: grid;
+  gap: 9px;
+}
+.academy-brief-resource-links a {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(91, 123, 100, 0.15);
+  color: #315d4c;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: rgba(49, 93, 76, 0.35);
+  text-underline-offset: 3px;
+}
+@media (max-width: 900px) {
+  .academy-brief-components {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .academy-brief-detail-levels {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .academy-brief-flow {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .academy-brief-flow > b {
+    justify-self: center;
+    transform: rotate(90deg);
+  }
+  .academy-brief-types {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .academy-brief-components,
+  .academy-brief-examples,
+  .academy-brief-canvas-grid,
+  .academy-brief-review {
+    grid-template-columns: 1fr;
+  }
+  .academy-brief-review > div:last-child {
+    grid-column: auto;
+  }
+  .academy-creative-brief-canvas,
+  .academy-brief-resources {
+    padding: 16px 13px;
+  }
+  .academy-brief-resource-links a {
+    font-size: 0.79rem;
+  }
+}
