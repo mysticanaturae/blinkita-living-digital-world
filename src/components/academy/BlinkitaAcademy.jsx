@@ -172,6 +172,12 @@ export default function BlinkitaAcademy() {
                         <strong>{module.title}</strong>
                         <span className="academy-module-toggle" aria-hidden="true">+</span>
                       </summary>
+                      {module.outcome && (
+                        <div className="academy-module-learning">
+                          <div><span>MODULE LEARNING OUTCOME</span><p>{module.outcome}</p></div>
+                          <div><span>WHAT YOU WILL PRODUCE</span><p>{module.evidence}</p></div>
+                        </div>
+                      )}
                       <ol>
                         {module.lessons.map((lesson) => (
                           <li key={lesson}>
@@ -186,6 +192,59 @@ export default function BlinkitaAcademy() {
                     </details>
                   ))}
                 </div>
+                {program.id === "idea-to-creation" && (
+                  <section className="academy-creation-portfolio" aria-labelledby="academy-creation-portfolio-title">
+                    <div className="academy-creation-portfolio-heading">
+                      <span>PROGRAM COMPLETION · FINAL PROJECT</span>
+                      <h3 id="academy-creation-portfolio-title">Your Creation Portfolio</h3>
+                      <p>Bring the work from all three modules together. Your final project is an evidence-based record of how an idea became a considered first creation and what you intend to do next.</p>
+                    </div>
+                    <div className="academy-portfolio-principle">
+                      <strong>One learning journey. Many possible creations.</strong>
+                      <p>Your portfolio may document a book, brand, app, course, video, service, experience or another suitable project. You are assessed on the clarity and care of your process, not on choosing the same format as someone else.</p>
+                    </div>
+                    <h4>What your portfolio should contain</h4>
+                    <ol className="academy-portfolio-deliverables">
+                      <li><strong>01 · THE IDEA</strong><span>Your original idea, why it matters and the opportunity or need you want to explore.</span></li>
+                      <li><strong>02 · THE PEOPLE &amp; PURPOSE</strong><span>Your primary audience, the problem or opportunity, and the change your project intends to support.</span></li>
+                      <li><strong>03 · THE CREATIVE BRIEF</strong><span>A clear description of the project, its promise, boundaries, tone or approach and intended outcome.</span></li>
+                      <li><strong>04 · THE STRUCTURE</strong><span>Your chosen format, main deliverables, manageable work packages and priorities.</span></li>
+                      <li><strong>05 · THE FIRST VERSION</strong><span>A draft, prototype, sample, storyboard, identity concept, course outline or other tangible evidence of the work.</span></li>
+                      <li><strong>06 · THE REVIEW</strong><span>What you checked, what feedback or evidence you used, what you changed and why.</span></li>
+                      <li><strong>07 · THE NEXT STEP</strong><span>A realistic plan to publish, present, pilot, share or continue developing the work.</span></li>
+                    </ol>
+                    <h4>How your work is reviewed</h4>
+                    <p className="academy-portfolio-intro">Use these criteria to review your own portfolio or to guide feedback from a mentor. The focus is on visible evidence and thoughtful decisions, not subjective taste.</p>
+                    <div className="academy-portfolio-rubric">
+                      <div className="academy-portfolio-rubric-head"><span>REVIEW CRITERION</span><span>WHAT DEMONSTRATED WORK LOOKS LIKE</span></div>
+                      <div><strong>Purpose &amp; audience</strong><p>The project has a clear purpose and a defined audience or participant group. The need or opportunity is explained rather than assumed.</p></div>
+                      <div><strong>Creative direction</strong><p>The chosen format and approach fit the purpose. Key decisions have reasons, and the scope is realistic.</p></div>
+                      <div><strong>Structure &amp; feasibility</strong><p>The work is divided into manageable parts. Priorities, boundaries and practical constraints are visible.</p></div>
+                      <div><strong>First version</strong><p>A tangible draft or prototype communicates the central idea and allows someone to understand or try the intended experience.</p></div>
+                      <div><strong>Review &amp; improvement</strong><p>The creator checks quality, uses relevant feedback or evidence and can explain at least one meaningful improvement or justified decision to retain something.</p></div>
+                      <div><strong>Responsible next step</strong><p>The release, presentation or pilot plan considers audience access, rights, accessibility, support and the creator's actual capacity.</p></div>
+                    </div>
+                    <div className="academy-portfolio-levels">
+                      <div><span>NOT YET EVIDENT</span><p>A required part is missing or the evidence does not yet explain the decision.</p></div>
+                      <div><span>DEVELOPING</span><p>The element is present, but needs clarification, more evidence or a practical revision.</p></div>
+                      <div><span>DEMONSTRATED</span><p>The element is clear, appropriate to the project and supported by tangible evidence.</p></div>
+                      <div><span>THOUGHTFULLY DEVELOPED</span><p>The element is especially coherent, well tested or carefully adapted to its context.</p></div>
+                    </div>
+                    <div className="academy-portfolio-completion">
+                      <span>PROGRAM COMPLETION STANDARD</span>
+                      <strong>Ready to complete the program</strong>
+                      <p>All seven portfolio components are present. The purpose and audience are clear; a tangible first version exists; the creator has reviewed it and can explain the changes or decisions; and a realistic next step is documented. Each of the six review criteria should reach at least <em>Demonstrated</em>. A project does not need to be commercially launched or fully finished to meet this standard.</p>
+                    </div>
+                    <h4>Your final reflection</h4>
+                    <div className="academy-portfolio-reflection">
+                      <p>What changed between your first idea and the work you have now? Which decision had the greatest effect on the result? What did feedback or testing teach you? What will you do next, and what support or knowledge will you need?</p>
+                    </div>
+                    <div className="academy-portfolio-honesty">
+                      <strong>How this works inside BLINKITA today</strong>
+                      <p>This is the Academy's learning and self-review framework. It does not yet submit, grade or store a portfolio through an Academy assessment system. You can prepare the portfolio using your own documents or the available BLINKITA Studio workspaces, which currently save projects in this browser. Account sync, mentor assessment, AI assessment and automated publishing are not yet connected.</p>
+                    </div>
+                  </section>
+                )}
               </div>
             </details>
           ))}
