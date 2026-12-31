@@ -1354,7 +1354,7 @@ export default function BlinkitaAcademy() {
               <div><span>ONE</span><strong className="maya-numeral maya-numeral-one"><i /></strong><small>1 dot</small></div>
               <div><span>FIVE</span><strong className="maya-numeral maya-numeral-five"><i /></strong><small>1 bar</small></div>
               <div><span>TEN</span><strong className="maya-numeral maya-numeral-ten"><i /><i /></strong><small>2 bars</small></div>
-              <div><span>THIRTEEN</span><strong className="maya-numeral maya-numeral-thirteen"><b /><b /><i /><i /><i /></strong><small>2 bars + 3 dots</small></div>
+              <div><span>THIRTEEN</span><strong className="maya-numeral maya-numeral-thirteen"><i /><i /><i /><b /><b /></strong><small>2 bars + 3 dots</small></div>
             </div>
             <p>A shell-shaped sign is used for zero in Maya numerical writing. It is useful to know this broader notation, but it is not part of the ordinary 1–13 day coefficient sequence described in this lesson. Nor should the Tzolk'in's thirteen-position count be confused with the wider vigesimal, or base-twenty, place-value system used in many other numerical and calendrical contexts.</p>
 
