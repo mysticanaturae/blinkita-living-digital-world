@@ -829,3 +829,81 @@
     padding: 9px 10px;
   }
 }
+
+
+/* Tzolk'in thirteen-number cycle teaching visuals. */
+.blinkita-academy .academy-number-sequence {
+  margin: 22px 0;
+  padding: 17px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 14px;
+  background: rgba(255,255,255,.58);
+}
+.blinkita-academy .academy-number-sequence > span {
+  display: block;
+  margin-bottom: 12px;
+  color: #a8752e;
+  font-size: .59rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.blinkita-academy .academy-number-sequence-grid {
+  display: grid;
+  grid-template-columns: repeat(13, minmax(0, 1fr));
+  gap: 5px;
+}
+.blinkita-academy .academy-number-sequence-grid span {
+  display: grid;
+  place-items: center;
+  min-height: 38px;
+  border-radius: 8px;
+  background: rgba(225,238,228,.8);
+  color: #19483f;
+  font-size: .82rem;
+  font-weight: 700;
+}
+.blinkita-academy .academy-number-sequence > p {
+  margin: 11px 0 0;
+  color: #687f74;
+  font-size: .76rem;
+}
+.blinkita-academy .academy-number-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 20px 0;
+}
+.blinkita-academy .academy-number-examples > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 12px;
+  border: 1px solid rgba(53,111,91,.11);
+  border-radius: 10px;
+  background: rgba(255,255,255,.58);
+}
+.blinkita-academy .academy-number-examples strong {
+  color: #19483f;
+  font-size: .82rem;
+}
+.blinkita-academy .academy-number-examples span {
+  color: #a8752e;
+  font-size: .65rem;
+  white-space: nowrap;
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-number-sequence {
+    padding: 12px;
+  }
+  .blinkita-academy .academy-number-sequence-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+  .blinkita-academy .academy-number-examples {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .blinkita-academy .academy-number-examples > div {
+    padding: 9px;
+  }
+}
