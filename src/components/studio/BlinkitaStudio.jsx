@@ -166,6 +166,42 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   );
 }
 
+
+function ProjectWorkspace({ project, onUpdate, onClose }) {
+  const workspace = project.workspace || { purpose: "", audience: "", outcome: "", requirements: "", notes: "" };
+  const isApp = project.type === "app";
+  const type = STUDIO_CREATION_TYPES.find(item => item.id === project.type);
+  const [activeStage, setActiveStage] = useState(project.stage || "idea");
+  useEffect(() => { setActiveStage(project.stage || "idea"); }, [project.id, project.stage]);
+  function updateWorkspace(patch) { onUpdate({ workspace: { ...workspace, ...patch } }); }
+  function changeStage(stage) { setActiveStage(stage); onUpdate({ stage }); }
+  return (
+    <section className="studio-project-workspace" aria-labelledby="studio-project-workspace-title">
+      <div className="studio-project-workspace-topbar"><div>
+        <span className="studio-section-eyebrow">{type?.label || "CREATION"} · YOUR WORKSPACE</span>
+        <h2 id="studio-project-workspace-title">{project.title}</h2>
+        <p>{isApp ? "Shape your app from the first idea. Define what it should do, who it serves and what needs to be built." : "A dedicated space for your ideas, decisions and working material. Develop the project step by step."}</p>
+      </div><button type="button" className="studio-secondary-button" onClick={onClose}>← BACK TO MY CREATIONS</button></div>
+      <div className="studio-workspace-stage-panel"><span className="studio-section-eyebrow">YOUR CREATION PATH</span>
+        <div className="studio-workspace-stage-list">{STUDIO_STAGES.map((stage, index) => <button type="button" key={stage.id} className={"studio-workspace-stage " + (activeStage === stage.id ? "is-active" : "")} onClick={() => changeStage(stage.id)}><span>0{index + 1}</span><strong>{stage.label}</strong></button>)}</div>
+        <p className="studio-workspace-stage-hint">Choose a stage to focus your work. Your project and notes are saved in this browser.</p>
+      </div>
+      <div className="studio-workspace-grid"><div className="studio-workspace-main">
+        <div className="studio-workspace-section"><span className="studio-section-eyebrow">{isApp ? "APP FOUNDATION" : "PROJECT FOUNDATION"}</span><h3>{isApp ? "What are we building?" : "Give your idea direction."}</h3>
+          <label className="studio-field"><span>{isApp ? "WHAT PROBLEM SHOULD YOUR APP SOLVE?" : "WHAT IS THE PURPOSE OF THIS CREATION?"}</span><textarea rows={4} value={workspace.purpose} onChange={event => updateWorkspace({ purpose: event.target.value })} placeholder={isApp ? "Describe the need, challenge or opportunity your app will address..." : "Describe what you want to create and why it matters..."} /></label>
+          <label className="studio-field"><span>{isApp ? "WHO WILL USE THIS APP?" : "WHO IS THIS FOR?"}</span><textarea rows={3} value={workspace.audience} onChange={event => updateWorkspace({ audience: event.target.value })} placeholder="Describe the people this creation is intended to serve..." /></label>
+          <label className="studio-field"><span>{isApp ? "WHAT SHOULD THE APP MAKE POSSIBLE?" : "WHAT SHOULD THE FINAL RESULT ACHIEVE?"}</span><textarea rows={3} value={workspace.outcome} onChange={event => updateWorkspace({ outcome: event.target.value })} placeholder="What should someone be able to experience, understand or do?" /></label>
+        </div>
+        <div className="studio-workspace-section"><span className="studio-section-eyebrow">{isApp ? "FEATURES & EXPERIENCE" : "SCOPE & REQUIREMENTS"}</span><h3>{isApp ? "What should be inside the app?" : "What will this creation need?"}</h3>
+          <label className="studio-field"><span>{isApp ? "KEY FEATURES, PAGES OR SCREENS" : "IMPORTANT ELEMENTS, MATERIALS OR REQUIREMENTS"}</span><textarea rows={7} value={workspace.requirements} onChange={event => updateWorkspace({ requirements: event.target.value })} placeholder={isApp ? "List the features, pages, user journeys or tools you imagine. Start with a rough list..." : "Capture the elements, resources or decisions this project may need..."} /></label>
+        </div>
+      </div><aside className="studio-workspace-side"><div className="studio-workspace-section"><span className="studio-section-eyebrow">YOUR PROJECT NOTES</span><h3>Keep your thinking here.</h3>
+        <label className="studio-field"><span>IDEAS, DECISIONS & NEXT STEPS</span><textarea rows={14} value={workspace.notes} onChange={event => updateWorkspace({ notes: event.target.value })} placeholder="Add ideas, questions, decisions or anything you want to remember..." /></label>
+      </div><div className="studio-workspace-save"><span className="studio-save-dot" /> SAVED AUTOMATICALLY IN THIS BROWSER</div></aside></div>
+    </section>
+  );
+}
+
 export default function BlinkitaStudio() {
   const [projects, setProjects] = useState([]);
   const [form, setForm] = useState(EMPTY_FORM);
@@ -203,7 +239,7 @@ export default function BlinkitaStudio() {
     refreshProjects();
     setForm(EMPTY_FORM);
     setShowCreator(false);
-    if (project.type === "book") setOpenProjectId(project.id);
+    setOpenProjectId(project.id);
     setNotice("Your project has been saved in this browser.");
     window.setTimeout(() => setNotice(""), 4200);
   }
@@ -232,13 +268,22 @@ export default function BlinkitaStudio() {
         <p>Bring an idea. BLINKITA Studio gives it a place to grow, from the first thought to a creation ready to share with the world.</p>
       </section>
 
-      {openProject?.type === "book" ? (
-        <BookWorkspace
-          key={openProject.id}
-          project={openProject}
-          onUpdate={updates => updateProject(openProject.id, updates)}
-          onClose={() => setOpenProjectId(null)}
-        />
+      {openProject ? (
+        {openProject.type === "book" ? (
+          <BookWorkspace
+            key={openProject.id}
+            project={openProject}
+            onUpdate={updates => updateProject(openProject.id, updates)}
+            onClose={() => setOpenProjectId(null)}
+          />
+        ) : (
+          <ProjectWorkspace
+            key={openProject.id}
+            project={openProject}
+            onUpdate={updates => updateProject(openProject.id, updates)}
+            onClose={() => setOpenProjectId(null)}
+          />
+        )}
       ) : (
         <>
           <section className="studio-start-panel" aria-labelledby="studio-start-title">
@@ -333,7 +378,7 @@ export default function BlinkitaStudio() {
                       <div className="studio-project-card-bottom">
                         <small>Updated {new Date(project.updatedAt).toLocaleDateString()}</small>
                         <div className="studio-project-actions">
-                          {project.type === "book" && <button type="button" className="studio-text-button" onClick={() => setOpenProjectId(project.id)}>OPEN BOOK CREATOR →</button>}
+                          <button type="button" className="studio-text-button" onClick={() => setOpenProjectId(project.id)}>{project.type === "book" ? "OPEN BOOK CREATOR" : "OPEN PROJECT WORKSPACE"} →</button>
                           {stageIndex < STUDIO_STAGES.length - 1 && <button type="button" className="studio-text-button" onClick={() => advanceProject(project)}>MOVE TO {STUDIO_STAGES[stageIndex + 1].label} →</button>}
                           <button type="button" className="studio-delete-button" onClick={() => removeProject(project)}>DELETE</button>
                         </div>
