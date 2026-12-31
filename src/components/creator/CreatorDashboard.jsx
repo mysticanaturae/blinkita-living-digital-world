@@ -119,6 +119,15 @@ function getReadableTzolkinSign(sign) {
     return sign?.index === 2 ? "Zora (" + akbal + ")" : sign?.classic || "";
 }
 
+function getTzolkinKeywords(sign) {
+    const keywords = {
+        2: ["Inner world", "Renewal", "Emergence"],
+        14: ["Vision", "Perspective", "Possibility"],
+        17: ["Clarity", "Discernment", "Truth"]
+    };
+    return keywords[sign?.index] || [sign?.meaning || "Awareness", sign?.element || "Presence", "Expression"];
+}
+
 /*
 ====================================================
 LIVING TIME CALCULATION
@@ -1161,66 +1170,23 @@ export default function WorldBuilderHome() {
                 TODAY'S LIVING TIME
             ================================================= */}
 
-            <section
-                className="
-                    world-builder-day-energy
-                "
-            >
-
-                <div
-                    className="
-                        world-builder-time-panel
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-day-symbol
-                            calculated-tzolkin-symbol
-                        "
-                    >
-                        <TzolkinSignVisual
-                            sign={todayTzolkin.sign}
-                        />
+            <section className="world-builder-day-energy creator-today-energy">
+                <div className="world-builder-time-panel creator-today-panel">
+                    <div className="world-builder-day-symbol calculated-tzolkin-symbol">
+                        <TzolkinSignVisual sign={todayTzolkin.sign} />
                     </div>
-
-                    <div>
-
-                        <span>
-                            TODAY'S LIVING TIME
-                        </span>
-
-                        <small
-                            className="
-                                world-builder-gregorian-date
-                            "
-                        >
-                            {today.toLocaleDateString(
-                                "en-US",
-                                {
-                                    day: "2-digit",
-                                    month: "long",
-                                    year: "numeric"
-                                }
-                            )}
+                    <div className="creator-today-details">
+                        <span>TODAY'S LIVING TIME</span>
+                        <small className="world-builder-gregorian-date">
+                            {today.toLocaleDateString("en-US", { day: "2-digit", month: "long", year: "numeric" })}
                         </small>
-
-                        <strong>
-                            {todayTzolkin.tone}{" "}
-                            {getReadableTzolkinSign(todayTzolkin.sign)}
-                        </strong>
-
-                        <small>
-                            Kin {todayTzolkin.kin}
-                            {" · "}
-                            {todayTzolkin.sign.element}
-                        </small>
-
+                        <strong>{todayTzolkin.tone} {todayTzolkin.sign.classic}</strong>
+                        <small>Kin {todayTzolkin.kin} · {todayTzolkin.sign.meaning}</small>
+                        <div className="creator-sign-keywords">
+                            {getTzolkinKeywords(todayTzolkin.sign).map(word => <span key={word}>{word}</span>)}
+                        </div>
                     </div>
-
                 </div>
-
-
             </section>
 
             <section className="creator-birth-journey">
