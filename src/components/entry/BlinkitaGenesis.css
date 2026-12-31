@@ -18,7 +18,7 @@
 .genesis-background {
   position: absolute;
   inset: 0;
-  z-index: -2;
+  z-index: 0;
   background-image: url("/portal/images/Blinkita_OS_Intro.png");
   background-position: center;
   background-size: cover;
@@ -30,7 +30,7 @@
 .genesis-overlay {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   background:
     radial-gradient(ellipse at 50% 44%, rgba(250, 247, 230, .82) 0%, rgba(247, 245, 226, .68) 34%, rgba(231, 239, 220, .28) 68%, rgba(11, 58, 50, .16) 100%),
     linear-gradient(90deg, rgba(247, 245, 226, .38), rgba(247, 245, 226, .10), rgba(247, 245, 226, .38));
@@ -38,7 +38,7 @@
 
 .genesis-content {
   position: relative;
-  z-index: 2;
+  z-index: 1;
   width: min(850px, 94vw);
   display: flex;
   flex-direction: column;
