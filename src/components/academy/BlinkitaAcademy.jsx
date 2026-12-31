@@ -389,6 +389,79 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-reading-date-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 04</span>
+          <h2 id="academy-reading-date-title">Reading a Tzolk'in Date: Number, Day Sign and Calendar Sequence</h2>
+          <p>Learn to read a day combination, follow the sequence and understand what a calendar date does — and does not — tell you.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">A Tzolk'in date is written as a number together with a named day. Neither part is complete on its own. The number belongs to the repeating count from 1 to 13; the day name belongs to the repeating sequence of twenty. Read together, they identify one of the 260 combinations in the cycle.</p>
+
+            <h3>Read both parts together</h3>
+            <p>Take the example 7 Manik'. The number is 7. The day name is Manik'. The date is not simply “the seventh day” and it is not just “Manik'”. It is the combination of the seventh count with that particular position in the twenty-day sequence.</p>
+            <p>In this course, we write the number first and the Yucatec day name second. You may encounter different spelling conventions in books and resources. When studying a particular Maya language or community, use the form preferred by that source or community.</p>
+
+            <div className="academy-date-anatomy">
+              <span>ANATOMY OF A TZOLK'IN DATE</span>
+              <div className="academy-date-example">
+                <strong>7</strong>
+                <span>Manik'</span>
+              </div>
+              <div className="academy-date-labels">
+                <span>NUMBER · 1–13 COUNT</span>
+                <span>DAY NAME · 20-DAY SEQUENCE</span>
+              </div>
+            </div>
+
+            <h3>Follow the next day</h3>
+            <p>To find the next Tzolk'in date, advance both sequences by one position. Increase the number by one; move the day name to the next name in the twenty-day order. When the number reaches 13, return it to 1 on the following day. The day-name sequence continues forward without restarting at that point.</p>
+            <div className="academy-date-sequence">
+              <span>EXAMPLE · THE TRANSITION AFTER 13</span>
+              <div><strong>11 Chuwen</strong><small>Number 11 · Day name 11</small></div>
+              <div><strong>12 Eb'</strong><small>Number 12 · Day name 12</small></div>
+              <div><strong>13 Ben</strong><small>Number 13 · Day name 13</small></div>
+              <div className="academy-date-sequence-turn"><strong>1 Ix</strong><small>Number restarts · Day name advances</small></div>
+              <div><strong>2 Men</strong><small>Number 2 · Day name 15</small></div>
+            </div>
+            <p>This small sequence shows why both parts must be followed. After 13 Ben comes 1 Ix, not 1 Imix'. The number count has returned to 1, while the day-name sequence has moved from its thirteenth to its fourteenth position.</p>
+
+            <h3>Find a date's position in the cycle</h3>
+            <p>Each combination appears once during a complete 260-day cycle. To understand where a date sits, identify its number and day name, then follow both sequences. A date can be described by its position in the cycle without assigning it a personal or spiritual interpretation.</p>
+            <p>For example, if you know that today is 4 K'an, the next day is 5 Chikchan. The day after that is 6 Kimi. You do not need to know the Gregorian date to follow this internal calendar sequence.</p>
+
+            <h3>Calendar date and Gregorian date are different questions</h3>
+            <p>A Tzolk'in combination is a date within a repeating 260-day calendar. To connect it to a date in the Gregorian calendar, researchers and calendar practitioners use a correlation between calendar systems. Different correlation proposals exist. A conversion should therefore state which correlation constant and counting convention it uses.</p>
+            <p>Do not assume that a Tzolk'in combination alone specifies one unique Gregorian date: the same combination returns every 260 days. A reliable conversion also needs a defined point of reference and the chosen correlation method.</p>
+
+            <h3>Read first, interpret second</h3>
+            <p>When you encounter a Tzolk'in date in a book, calendar or daily reading, begin by identifying its two components. Check the language tradition and spelling. Then establish whether the accompanying interpretation comes from a documented Maya community, a historical source or a contemporary system.</p>
+            <p>This sequence of learning helps keep calendar mechanics clear while leaving room to study the ceremonial, cultural and interpretive dimensions with care.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What are the two components of a Tzolk'in date?</li>
+                <li>What comes after 13 Ben in the sequence used in this lesson?</li>
+                <li>Why does a Tzolk'in combination return again after 260 days?</li>
+                <li>What information is needed to convert a Tzolk'in date to a Gregorian date?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCES</span>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
