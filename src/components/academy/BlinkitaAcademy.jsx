@@ -297,7 +297,7 @@ export default function BlinkitaAcademy() {
           </summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
-            <figure className="academy-lesson-visual">
+            <figure className="academy-lesson-visual academy-blinkita-identity-visual">
               <img src="/portal/images/Blinkita_OS_Intro.png" alt="The BLINKITA digital world visual identity" loading="lazy" />
               <figcaption>A visual introduction to the idea of a connected digital world: different spaces, one evolving environment.</figcaption>
             </figure>
@@ -350,7 +350,7 @@ export default function BlinkitaAcademy() {
           </summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
-            <figure className="academy-lesson-visual">
+            <figure className="academy-lesson-visual academy-blinkita-identity-visual">
               <img src="/portal/images/Blinkita_OS_Intro.png" alt="BLINKITA visual identity representing a connected living digital ecosystem" loading="lazy" />
               <figcaption>BLINKITA brings together distinct fields of learning, personal development and creative work within one evolving ecosystem.</figcaption>
             </figure>
