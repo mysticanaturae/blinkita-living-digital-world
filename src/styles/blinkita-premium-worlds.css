@@ -454,3 +454,252 @@ main[class*="world-builder"] {
     transition: none;
   }
 }
+
+
+/* Living Portals: one shared premium frame, individual portal content preserved. */
+.premium-world-content .premium-portal-layout {
+  width: min(100% - 48px, 1120px);
+  min-height: 0;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 48px) 0 76px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 18px;
+  text-align: left;
+  color: var(--blinkita-ink);
+  background: transparent !important;
+}
+
+.premium-portal-layout .identity-widget {
+  width: min(100%, 1040px);
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 20px;
+  border: 1px solid var(--blinkita-line);
+  border-radius: 18px;
+  background: rgba(255,255,250,.78);
+  box-shadow: 0 10px 30px rgba(33,70,59,.06);
+  color: var(--blinkita-ink);
+  text-align: left;
+}
+
+.premium-portal-layout .identity-widget span {
+  padding: 7px 12px;
+  border: 1px solid rgba(43,91,77,.12);
+  border-radius: 999px;
+  background: rgba(74,158,154,.07);
+  color: var(--blinkita-ink-soft);
+  font-size: .78rem;
+}
+
+.premium-portal-layout .identity-widget .living-button,
+.premium-portal-layout .living-button,
+.premium-portal-layout .journey-button,
+.premium-portal-layout .reveal-button {
+  min-height: 44px;
+  padding: 11px 22px;
+  border: 1px solid rgba(35,120,106,.18);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #23786a, #4a9e9a);
+  color: #fff !important;
+  font-size: .84rem;
+  font-weight: 650;
+  box-shadow: 0 8px 20px rgba(35,120,106,.14);
+  cursor: pointer;
+}
+
+.premium-portal-layout button:disabled {
+  opacity: .48;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.premium-portal-layout .portal-content {
+  width: 100%;
+  min-width: 0;
+  align-items: stretch;
+}
+
+.premium-portal-layout .portal-template,
+.premium-portal-layout .living-portal-experience {
+  width: min(100%, 1040px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--blinkita-ink);
+  background: transparent !important;
+}
+
+.premium-portal-layout .portal-template .living-header {
+  margin: 0 0 8px;
+  text-align: left;
+}
+
+.premium-portal-layout .portal-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.premium-portal-layout .portal-main-card,
+.premium-portal-layout .portal-progress-card,
+.premium-portal-layout .portal-identity-window,
+.premium-portal-layout .portal-question-window,
+.premium-portal-layout .portal-choice-window,
+.premium-portal-layout .portal-deeper-reading-window,
+.premium-portal-layout .portal-atmosphere-window,
+.premium-portal-layout .portal-whisper-window,
+.premium-portal-layout .portal-message-window,
+.premium-portal-layout .portal-ritual-window,
+.premium-portal-layout .portal-awakening-window {
+  min-height: 0;
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid var(--blinkita-line);
+  border-radius: 22px;
+  background: rgba(255,255,250,.88) !important;
+  box-shadow: 0 12px 34px rgba(33,70,59,.065), inset 0 1px 0 rgba(255,255,255,.96);
+  color: var(--blinkita-ink);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.premium-portal-layout .portal-identity-window h2,
+.premium-portal-layout .portal-identity-window h3,
+.premium-portal-layout .portal-question-window h3,
+.premium-portal-layout .portal-atmosphere-window h3,
+.premium-portal-layout .portal-whisper-window h3,
+.premium-portal-layout .portal-message-window h3,
+.premium-portal-layout .portal-ritual-window h3,
+.premium-portal-layout .portal-awakening-window h3,
+.premium-portal-layout .portal-main-card h2,
+.premium-portal-layout .portal-progress-card h3 {
+  margin: 0 0 12px;
+  color: var(--blinkita-ink) !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.premium-portal-layout .portal-identity-window p,
+.premium-portal-layout .portal-question-window p,
+.premium-portal-layout .portal-atmosphere-window p,
+.premium-portal-layout .portal-whisper-window p,
+.premium-portal-layout .portal-message-window p,
+.premium-portal-layout .portal-ritual-window p,
+.premium-portal-layout .portal-awakening-window p,
+.premium-portal-layout .portal-progress-card p {
+  margin: 8px 0 0;
+  color: var(--blinkita-ink-soft) !important;
+  line-height: 1.72;
+  white-space: pre-line;
+}
+
+.premium-portal-layout .portal-image-window {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 2px 0;
+  overflow: hidden;
+  border: 1px solid rgba(198,151,67,.25);
+  border-radius: 20px;
+  background: rgba(255,255,250,.7);
+}
+
+.premium-portal-layout .portal-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.premium-portal-layout .portal-question-window textarea {
+  width: 100%;
+  min-height: 150px;
+  margin-top: 14px;
+  padding: 16px;
+  border: 1px solid rgba(43,91,77,.2);
+  border-radius: 15px;
+  background: rgba(255,255,252,.96);
+  color: var(--blinkita-ink);
+  font: inherit;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.premium-portal-layout .portal-choice-window {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.premium-portal-layout .portal-deeper-reading-window {
+  display: grid;
+  gap: 12px;
+}
+
+.premium-portal-layout .portal-deeper-reading-window > div {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--blinkita-line);
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.premium-portal-layout .portal-deeper-reading-window > div:last-child {
+  border-bottom: 0;
+}
+
+.premium-portal-layout .portal-deeper-reading-window h3 {
+  color: #a87932 !important;
+  font-size: .68rem;
+  font-family: inherit;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.premium-portal-layout .journey-progress {
+  color: var(--blinkita-ink);
+}
+
+.premium-portal-layout .journey-progress p {
+  margin: 8px 0;
+}
+
+@media (max-width: 680px) {
+  .premium-world-content .premium-portal-layout {
+    width: min(100% - 30px, 1120px);
+    padding-top: 22px;
+    padding-bottom: 52px;
+    gap: 12px;
+  }
+
+  .premium-portal-layout .identity-widget {
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .premium-portal-layout .identity-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .premium-portal-layout .identity-widget .living-button,
+  .premium-portal-layout .living-button,
+  .premium-portal-layout .journey-button,
+  .premium-portal-layout .reveal-button {
+    min-height: 42px;
+    padding: 10px 16px;
+  }
+
+  .premium-portal-layout .portal-choice-window {
+    flex-direction: column;
+  }
+
+  .premium-portal-layout .portal-choice-window button {
+    width: 100%;
+  }
+}
