@@ -2677,6 +2677,47 @@
 .world-builder-page .oracle-premium-stack:after { content:""; position:absolute; z-index:0; left:50%; top:54%; width:240px; height:36px; border-radius:50%; background:rgba(34,69,61,.16); filter:blur(22px); transform:translate(-50%,0); pointer-events:none; }
 .world-builder-page .oracle-stack-card-inner { position:relative; }
 .world-builder-page .oracle-stack-card:focus-visible { outline:2px solid #b99a60; outline-offset:5px; }
+
+/* Compact physical deck: the ten cards overlap as one gathered stack. */
+.world-builder-page .oracle-premium-stack { isolation:isolate; }
+.world-builder-page .oracle-stack-card {
+  position:absolute; left:50%; top:50%; width:clamp(132px,16vw,184px); height:278px;
+  padding:0; border:0; border-radius:13px; overflow:visible; background:transparent;
+  box-shadow:0 12px 26px rgba(37,62,56,.15); transform-origin:50% 50%;
+  transition:transform .32s cubic-bezier(.2,.75,.25,1),filter .32s; cursor:pointer;
+}
+.world-builder-page .oracle-stack-card:nth-child(1) { z-index:1; transform:translate(-50%,-50%) translate(-14px,5px) rotate(-1.4deg); }
+.world-builder-page .oracle-stack-card:nth-child(2) { z-index:2; transform:translate(-50%,-50%) translate(-11px,4px) rotate(-1.1deg); }
+.world-builder-page .oracle-stack-card:nth-child(3) { z-index:3; transform:translate(-50%,-50%) translate(-8px,3px) rotate(-.8deg); }
+.world-builder-page .oracle-stack-card:nth-child(4) { z-index:4; transform:translate(-50%,-50%) translate(-5px,2px) rotate(-.5deg); }
+.world-builder-page .oracle-stack-card:nth-child(5) { z-index:5; transform:translate(-50%,-50%) translate(-2px,1px) rotate(-.2deg); }
+.world-builder-page .oracle-stack-card:nth-child(6) { z-index:6; transform:translate(-50%,-50%) translate(2px,-1px) rotate(.2deg); }
+.world-builder-page .oracle-stack-card:nth-child(7) { z-index:7; transform:translate(-50%,-50%) translate(5px,-2px) rotate(.5deg); }
+.world-builder-page .oracle-stack-card:nth-child(8) { z-index:8; transform:translate(-50%,-50%) translate(8px,-3px) rotate(.8deg); }
+.world-builder-page .oracle-stack-card:nth-child(9) { z-index:9; transform:translate(-50%,-50%) translate(11px,-4px) rotate(1.1deg); }
+.world-builder-page .oracle-stack-card:nth-child(10) { z-index:10; transform:translate(-50%,-50%) translate(14px,-5px) rotate(1.4deg); }
+.world-builder-page .oracle-stack-card:hover,
+.world-builder-page .oracle-stack-card:focus-visible { z-index:30; transform:translate(-50%,-59%) translate(14px,-17px) rotate(0deg) scale(1.035); filter:drop-shadow(0 22px 24px rgba(34,74,65,.2)); }
+.world-builder-page .oracle-premium-stack:after { content:""; position:absolute; z-index:0; left:50%; top:54%; width:240px; height:36px; border-radius:50%; background:rgba(34,69,61,.16); filter:blur(22px); transform:translate(-50%,0); pointer-events:none; }
+.world-builder-page .oracle-stack-card:focus-visible { outline:2px solid #b99a60; outline-offset:5px; }
+@media(max-width:850px) {
+ .world-builder-page .oracle-stack-card { width:clamp(112px,22vw,160px); height:245px; }
+}
+@media(max-width:560px) {
+ .world-builder-page .oracle-stack-card { width:clamp(82px,22vw,118px); height:190px; border-radius:9px; }
+ .world-builder-page .oracle-stack-card:nth-child(1) { transform:translate(-50%,-50%) translate(-8px,4px) rotate(-1.1deg); }
+ .world-builder-page .oracle-stack-card:nth-child(2) { transform:translate(-50%,-50%) translate(-6px,3px) rotate(-.9deg); }
+ .world-builder-page .oracle-stack-card:nth-child(3) { transform:translate(-50%,-50%) translate(-5px,2px) rotate(-.7deg); }
+ .world-builder-page .oracle-stack-card:nth-child(4) { transform:translate(-50%,-50%) translate(-3px,2px) rotate(-.5deg); }
+ .world-builder-page .oracle-stack-card:nth-child(5) { transform:translate(-50%,-50%) translate(-1px,1px) rotate(-.2deg); }
+ .world-builder-page .oracle-stack-card:nth-child(6) { transform:translate(-50%,-50%) translate(1px,-1px) rotate(.2deg); }
+ .world-builder-page .oracle-stack-card:nth-child(7) { transform:translate(-50%,-50%) translate(3px,-2px) rotate(.5deg); }
+ .world-builder-page .oracle-stack-card:nth-child(8) { transform:translate(-50%,-50%) translate(5px,-2px) rotate(.7deg); }
+ .world-builder-page .oracle-stack-card:nth-child(9) { transform:translate(-50%,-50%) translate(6px,-3px) rotate(.9deg); }
+ .world-builder-page .oracle-stack-card:nth-child(10) { transform:translate(-50%,-50%) translate(8px,-4px) rotate(1.1deg); }
+ .world-builder-page .oracle-stack-card:hover,
+ .world-builder-page .oracle-stack-card:focus-visible { transform:translate(-50%,-59%) translate(8px,-14px) rotate(0deg) scale(1.035); }
+}
 BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
    A complete visual system for the whole Creator Space.
    ============================================================ */
