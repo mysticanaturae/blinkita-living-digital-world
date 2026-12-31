@@ -735,6 +735,71 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-living-traditions-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 09</span>
+          <h2 id="academy-living-traditions-title">Maya Calendar Traditions: History, Diversity and Living Knowledge</h2>
+          <p>Learn to distinguish ancient evidence, regional traditions and the knowledge carried by Maya communities today.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <figure className="academy-lesson-visual academy-living-traditions-visual">
+              <img src="/Slike-Maya/maya-calendar.png" alt="Maya calendar artwork used as a learning illustration" loading="lazy" />
+              <figcaption>A calendar image can introduce a subject, but no single diagram represents every Maya community, language or tradition.</figcaption>
+            </figure>
+            <p className="academy-article-lead">The Maya are not only a civilization of the past. Maya peoples live throughout Mesoamerica and across the world today. Their languages, knowledge systems, community life and cultural practices continue to develop, adapt and be taught across generations.</p>
+
+            <h3>1. There is no single, uniform Maya experience</h3>
+            <p>“Maya” refers to many peoples and communities with distinct histories and identities. More than thirty Mayan languages are spoken today. Communities across the Yucatán Peninsula, Guatemala, Belize, Chiapas and other parts of Mesoamerica share deep cultural and historical connections, but their languages, local histories and practices are not interchangeable.</p>
+            <p>This matters when studying calendars. A term, pronunciation, day name or ceremonial practice documented in one community should not automatically be presented as universal across all Maya peoples.</p>
+
+            <h3>2. Names can change across languages</h3>
+            <p>The 260-day sacred calendar is called Tzolk'in in Yucatec Maya and Chol Q'ij in K'iche'. These names belong to different languages and cultural settings. Other Maya languages and communities may use their own terms and ways of describing calendar knowledge.</p>
+            <p>When a lesson compares day names or spellings, it should identify the language and source being used. A comparison table is a learning aid, not proof that all communities pronounce, spell or interpret every day in the same way.</p>
+
+            <h3>3. Calendar knowledge is still lived</h3>
+            <p>The Smithsonian's Living Maya Time project documents contemporary calendar keepers, farmers and community ceremonies. In parts of the Guatemalan highlands, K'iche' Ajq'ijab' maintain and use the Chol Q'ij. The Wajxaqib' B'atz' ceremony marks a new cycle and can include the initiation of a new calendar keeper. In Yucatán, agricultural ceremonies and offerings are connected with the growing cycle of corn and the Haab'.</p>
+            <p>These examples come from particular communities. They should be understood in their own settings, rather than combined into a single imagined “Maya ceremony” or treated as identical practices throughout the Maya world.</p>
+
+            <h3>4. Ancient sources and living knowledge answer different questions</h3>
+            <p>Archaeological inscriptions, codices, colonial-era documents, linguistic research and contemporary testimony are different kinds of evidence. Each has strengths and limitations. An inscription can tell us how a date or event was recorded in a particular historical context. A living calendar keeper can explain how calendar knowledge is understood and practiced in their community today.</p>
+            <p>Neither source should be made to speak for every period or every community. Responsible study places evidence in context, names its source and makes clear when an interpretation is modern rather than directly documented in an ancient text.</p>
+
+            <h3>5. A respectful way to learn</h3>
+            <ul>
+              <li>Name the specific Maya language, community or region whenever the source identifies it.</li>
+              <li>Distinguish historical evidence from contemporary practice and personal interpretation.</li>
+              <li>Do not present one community's ceremony, teaching or terminology as universal.</li>
+              <li>Credit Maya scholars, knowledge keepers and community voices, not only outside researchers.</li>
+              <li>Be transparent when a modern system adapts, combines or reinterprets historical material.</li>
+            </ul>
+            <p>Learning about Maya calendars is not only learning a sequence of numbers and signs. It also means recognizing the people and communities who have carried knowledge forward, and approaching that knowledge with accuracy, humility and respect.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>Why is it inaccurate to speak of one uniform Maya calendar tradition?</li>
+                <li>What is the difference between the terms Tzolk'in and Chol Q'ij?</li>
+                <li>What can an ancient inscription tell us, and what might it not tell us about contemporary practice?</li>
+                <li>Why should a ceremony documented in one community not be described as universal?</li>
+                <li>How can you identify when a modern interpretation differs from historical evidence?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · MAYA VOICES AND RESEARCH</span>
+              <p><a href="https://maya.nmai.si.edu/maya" target="_blank" rel="noreferrer">The Maya · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/the-maya/maya-people" target="_blank" rel="noreferrer">The Maya People · Living Maya Time</a></p>
+              <p><a href="https://maya.nmai.si.edu/corn-and-maya-time/corn-and-calendar-traditions" target="_blank" rel="noreferrer">Corn and Calendar Traditions · Living Maya Time</a></p>
+              <p><a href="https://maya.nmai.si.edu/corn-and-maya-time" target="_blank" rel="noreferrer">Corn and Maya Time · Contemporary perspectives and practices</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
