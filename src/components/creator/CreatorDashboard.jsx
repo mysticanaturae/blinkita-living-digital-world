@@ -2062,6 +2062,12 @@ export default function WorldBuilderHome() {
                     </div>
                 </header>
 
+                <details className="oracle-premium-expand">
+                    <summary className="oracle-premium-expand-summary">
+                        <span>ENTER THE ORACLE</span>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="oracle-premium-expand-content">
                 <div className="oracle-premium-experience">
                     <div className="oracle-premium-invitation">
                         <span className="oracle-premium-overline">A MOMENT FOR YOURSELF</span>
@@ -2106,6 +2112,8 @@ export default function WorldBuilderHome() {
                         
                     </div>
                 </div>
+                    </div>
+                </details>
 
             </section>
 
