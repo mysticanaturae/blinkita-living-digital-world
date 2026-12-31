@@ -14,6 +14,7 @@ import {
 } from "../../core/tzolkin/TzolkinCalculator";
 
 import "./BlinkitaTimeline.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 
 function formatDate(value) {
@@ -88,18 +89,20 @@ export default function BlinkitaTimeline() {
                     THE LIVING TIMELINE
                 </h1>
 
-                <p>
-                    A chronological memory of what has happened,
-                    what has changed and how {worldName} continues to evolve.
-                </p>
-
-                <button
-                    type="button"
-                    className="timeline-refresh"
-                    onClick={refreshTimeline}
+                <ExpandableSection
+                    className="timeline-intro-disclosure"
+                    eyebrow="YOUR LIVING TIME"
+                    title="A record of what is changing"
+                    description={`A chronological memory of what has happened and how ${worldName} continues to evolve.`}
                 >
-                    ↻ REFRESH TIMELINE
-                </button>
+                    <button
+                        type="button"
+                        className="timeline-refresh"
+                        onClick={refreshTimeline}
+                    >
+                        ↻ REFRESH TIMELINE
+                    </button>
+                </ExpandableSection>
 
             </section>
 
@@ -137,6 +140,12 @@ export default function BlinkitaTimeline() {
 
                 <div className="timeline-content">
 
+                    <ExpandableSection
+                        className="timeline-tzolkin-disclosure"
+                        eyebrow="LIVING TIME · TZOLK’IN"
+                        title="Your time signatures"
+                        description="Connect your birth matrix with today's Tzolk'in and personal Living Time."
+                    >
                     <section className="tzolkin-section">
 
                         <div className="section-kicker">
@@ -233,8 +242,15 @@ export default function BlinkitaTimeline() {
                         </div>
 
                     </section>
+                    </ExpandableSection>
 
 
+                    <ExpandableSection
+                        className="timeline-journey-disclosure"
+                        eyebrow={`${worldName.toUpperCase()} · CHRONOLOGICAL RECORD`}
+                        title="Your journey through time"
+                        description="Real events and moments recorded by your Living World."
+                    >
                     <section className="journey-section">
 
                         <div className="section-kicker">
@@ -304,11 +320,18 @@ export default function BlinkitaTimeline() {
                         )}
 
                     </section>
+                    </ExpandableSection>
 
                 </div>
 
             ) : (
 
+                <ExpandableSection
+                    className="timeline-public-disclosure"
+                    eyebrow="PUBLIC TIMELINE"
+                    title="Shared timelines"
+                    description="Public timelines require explicit sharing permissions and connected accounts."
+                >
                 <section className="public-timeline">
 
                     <div className="public-empty">
@@ -331,10 +354,17 @@ export default function BlinkitaTimeline() {
                     </div>
 
                 </section>
+                </ExpandableSection>
 
             )}
 
 
+            <ExpandableSection
+                className="timeline-principle-disclosure"
+                eyebrow="THE LIVING TIME PRINCIPLE"
+                title="Time is what a Living World remembers and becomes."
+                description="It is not only what passes."
+            >
             <section className="timeline-principle">
 
                 <div className="timeline-principle-label">
@@ -347,6 +377,7 @@ export default function BlinkitaTimeline() {
                 </p>
 
             </section>
+            </ExpandableSection>
 
         </main>
     );
