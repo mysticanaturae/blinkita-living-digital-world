@@ -70,6 +70,7 @@ export const academyCurriculum = [
           "Historical sources, living traditions and modern systems",
           "Language, community and responsible cultural context",
           "The Maya writing system: understanding hieroglyphs",
+          "Maya astronomy: Venus, the Sun and celestial cycles",
           "Using daily reflection without treating interpretation as certainty"
         ]
       }
