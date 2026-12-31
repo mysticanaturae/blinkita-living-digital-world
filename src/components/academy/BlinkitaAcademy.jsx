@@ -1086,6 +1086,82 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+
+      <section className="academy-featured-lesson" aria-labelledby="academy-yokhah-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · EXPLORATION</span>
+          <h2 id="academy-yokhah-title">Yok'hah Maya &amp; Consciousness: The Body, the Living Universe and the Awakening of Awareness</h2>
+          <p>An introduction to embodied awareness and the particular teaching framework presented by Maya author Hunbatz Men.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE ARTICLE</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">What does it mean to be conscious? We often associate consciousness with thinking, remembering and analysing. Yet our experience of being alive also includes the body, breath, movement, perception and our relationship with the world around us. Exploring these dimensions invites us to consider awareness as something we practise, not simply something we think about.</p>
+
+            <h3>1. Beyond the activity of the mind</h3>
+            <p>We can spend much of the day inside our thoughts: revisiting the past, anticipating the future and interpreting what happens around us. At the same time, the body is continually offering information. We can notice our breathing, posture, tension, energy, senses and the way our surroundings affect us.</p>
+            <p>Becoming attentive to these experiences does not require us to reject thought. It means widening our attention so that thinking is one part of awareness rather than its only measure.</p>
+
+            <div className="academy-cosmovision-diagram academy-awareness-diagram" role="img" aria-label="A contemporary learning diagram showing attention connecting body, breath, movement and environment">
+              <span className="academy-cosmovision-diagram-label">A CONTEMPORARY LEARNING DIAGRAM</span>
+              <div className="academy-awareness-centre">AWARENESS</div>
+              <div className="academy-awareness-orbit">
+                <span>BODY</span><span>BREATH</span><span>MOVEMENT</span><span>ENVIRONMENT</span>
+              </div>
+              <p>A reflection model for learning, not an ancient Maya symbol or historical diagram.</p>
+            </div>
+
+            <h3>2. Yok'hah Maya in the work of Hunbatz Men</h3>
+            <p>Maya author and teacher Hunbatz Men presents Yok'hah in <em>Maya Yok'Hah Workbook: Awakening the Spirit of the Americas</em> as a structured field of practice and learning. The workbook brings together themes and exercises involving bodily movement, mudras, Hatha practices, meditation and consciousness.</p>
+            <p>This article offers an introductory perspective rather than a chapter-by-chapter account of the workbook. The specific exercises and explanations belong to Hunbatz Men's published teaching and should be studied in their original context.</p>
+            <p>It is also important to distinguish a particular author's teaching framework from the many diverse Maya traditions. A practice described by one modern teacher should not automatically be presented as a universal practice of all Maya peoples or as a complete reconstruction of ancient Maya life.</p>
+
+            <h3>3. The body as a place of experience</h3>
+            <p>Conscious movement can bring attention to sensations that are easy to overlook when we move automatically. A deliberate gesture asks us to notice direction, balance and intention. A posture changes how we organise the body. Quiet observation can make breathing and tension more apparent.</p>
+            <p>These experiences can be explored directly: What do I notice? What changes when I slow down? How does my attention shift when I move with intention? Such questions keep practice grounded in observation rather than requiring us to accept an explanation before we have explored the experience.</p>
+
+            <h3>4. Mudras, Hatha and chakras: understanding the wider context</h3>
+            <p>Hunbatz Men's workbook uses terms and practices such as mudra and Hatha, and discusses chakras and consciousness. These terms are also known from South Asian religious and philosophical traditions, where they have their own histories, meanings and systems of practice.</p>
+            <p>Their appearance in a modern work presented as Maya Yok'hah does not by itself establish that they were historically part of every ancient Maya tradition. We can study how Hunbatz Men brings these ideas together while keeping their cultural and historical contexts distinct.</p>
+            <p>This careful approach does not close down inquiry. It makes comparison more meaningful by asking where an idea comes from, how it is used and what evidence supports a historical connection.</p>
+
+            <h3>5. Time, cycles and attention</h3>
+            <p>Maya calendar traditions demonstrate sustained attention to recurring patterns in days, seasons and celestial movements. The Tzolk'in, for example, combines a cycle of thirteen numbers with a sequence of twenty day signs. Its historical structure can be studied through inscriptions, manuscripts and living calendar traditions.</p>
+            <p>Contemporary readers may also use calendar cycles as prompts for reflection. That personal use should be distinguished from the documented mechanics and historical meanings of the calendar. Both can be explored, provided we are clear about which kind of knowledge we are discussing.</p>
+
+            <h3>6. Awareness and our relationship with the living world</h3>
+            <p>Awareness is not only an inward experience. It can influence how we relate to other people, the land, plants, animals and the wider community. The question shifts from what we can take from the world to how we participate in it and what responsibilities follow from that relationship.</p>
+            <p>Maya communities are diverse, and their cosmologies and contemporary practices cannot be reduced to one universal philosophy. Still, studying particular Maya sources can invite us to reflect more carefully on interdependence, place, time and the conditions that sustain life.</p>
+
+            <h3>7. A practice of noticing</h3>
+            <p>Consciousness need not be treated as a final destination. It can be approached as an ongoing practice of observation, study, movement and reflection. We learn by paying attention, asking better questions and remaining willing to revise what we think we know.</p>
+            <p>Yok'hah Maya, as presented in Hunbatz Men's work, offers one particular pathway for exploring the relationship between the body and awareness. Its study also opens a wider conversation about the many ways human beings seek to understand themselves and their place in the living universe.</p>
+
+            <div className="academy-reflection">
+              <span>REFLECT ON YOUR EXPERIENCE</span>
+              <ol>
+                <li>Do you experience your body as a source of information and awareness?</li>
+                <li>What do you notice when you bring attention to breathing and movement?</li>
+                <li>How can you distinguish direct experience from an interpretation of that experience?</li>
+                <li>Why is it important to understand the cultural origins of practices and concepts?</li>
+                <li>How does greater awareness influence your relationship with the living world?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · YOK'HAH MAYA &amp; CONSCIOUSNESS</span>
+              <p>Hunbatz Men, <em>Maya Yok'Hah Workbook: Awakening the Spirit of the Americas</em>.</p>
+              <p>Hunbatz Men, <em>Secrets of Mayan Science/Religion</em> (1989).</p>
+              <p>Hunbatz Men, <em>The 8 Calendars of the Maya</em> (2009).</p>
+              <p><a href="https://maya.nmai.si.edu/" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Editorial note: This article introduces themes associated with Hunbatz Men's published teaching and places them in a wider discussion of embodied awareness. It does not claim that every concept discussed represents a universal or historically documented Maya tradition.</p>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
