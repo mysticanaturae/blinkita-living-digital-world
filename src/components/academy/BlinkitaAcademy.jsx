@@ -44,6 +44,7 @@ const academyPaths = [
 
 const academyLessonLinks = {
   "What is a Living Digital World?": "academy-article-living-digital-world",
+  "The idea behind BLINKITA": "academy-article-blinkita-idea",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -203,6 +204,74 @@ export default function BlinkitaAcademy() {
                 <li>What is one small step that would help you move forward?</li>
               </ol>
             </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-blinkita-idea" aria-labelledby="academy-blinkita-idea-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · FOUNDATION PROGRAM · LESSON 02</span>
+          <h2 id="academy-blinkita-idea-title">The Idea Behind BLINKITA</h2>
+          <p>Discover the questions, experiences and connections that shaped the BLINKITA vision.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <figure className="academy-lesson-visual">
+              <img src="/portal/images/Blinkita_OS_Intro.png" alt="BLINKITA visual identity representing a connected living digital ecosystem" loading="lazy" />
+              <figcaption>BLINKITA brings together distinct fields of learning, personal development and creative work within one evolving ecosystem.</figcaption>
+            </figure>
+
+            <p className="academy-article-lead">BLINKITA began with a simple but persistent question: what changes when we stop treating time, knowledge, the body and creativity as separate parts of life?</p>
+
+            <h3>A question that began with time</h3>
+            <p>The founder's curiosity about calendars and the experience of time began in childhood. The attraction was not only to dates and the organisation of days. It was also to the possibility that a calendar could offer a language for understanding the quality and character of a day.</p>
+            <p>In 2003, she encountered an article about the Maya Tzolk'in. The discovery connected with a question she had carried for years: could time be understood through recurring patterns as well as through the familiar sequence of dates? That encounter became the beginning of a long period of study, research and personal exploration.</p>
+
+            <h3>Learning through practice and relationship</h3>
+            <p>Her path expanded beyond calendar study into traditional Maya healing knowledge and body-based approaches to wellbeing. Training connected her with the work of Dr. Rosita Arvigo and the study of Maya abdominal massage and spiritual healing in Belize. In 2011, she travelled in Guatemala and received an initiation from the Maya daykeeper Tata Pedro Cruz, who gave her the name Saq I'x, associated in her account with the White Jaguar.</p>
+            <p>These experiences are part of the founder's personal story. They do not make her a representative of every Maya community or tradition. BLINKITA's educational work therefore aims to distinguish personal experience, living community knowledge, historical research and contemporary interpretation.</p>
+
+            <h3>From personal exploration to a wider framework</h3>
+            <p>Over time, several fields began to meet: the study of living time, body awareness, healing and wellbeing, creativity, learning and the practical work of building a meaningful life. The question was no longer only how to understand a calendar or a personal pattern. It became how to bring different kinds of knowledge into a coherent way of learning, creating and living.</p>
+            <p>BLINKITA is the framework that grew from that ongoing exploration. It is designed to connect inner understanding with practical action: to help people learn, organise their ideas, develop projects, preserve what matters and give their creations a place to evolve.</p>
+
+            <h3>Five elements of one connected ecosystem</h3>
+            <p>The BLINKITA vision is organised around four complementary fields and a central integrating space:</p>
+            <div className="academy-blinkita-pillars" role="list" aria-label="The four BLINKITA fields and their centre">
+              <div role="listitem"><strong>MIND</strong><span>Question assumptions, understand patterns and develop clear thinking.</span></div>
+              <div role="listitem"><strong>BODY</strong><span>Build awareness, wellbeing and a grounded relationship with the body.</span></div>
+              <div role="listitem"><strong>TIME</strong><span>Explore cycles, timing, attention and the way ideas unfold.</span></div>
+              <div role="listitem"><strong>LIFE</strong><span>Bring insight into relationships, choices, work and everyday experience.</span></div>
+              <div className="academy-blinkita-centre" role="listitem"><strong>BLINKITA</strong><span>The integrating space where learning becomes lived creation.</span></div>
+            </div>
+            <p>These fields are not meant to be isolated subjects or a rigid formula. They are different perspectives on a connected human experience. The centre represents the work of bringing them into relationship.</p>
+
+            <h3>Why an ecosystem, not just a collection of courses?</h3>
+            <p>Knowledge becomes more useful when it can be applied. A lesson may inspire a question. A question may become a personal reflection. A reflection may lead to a project. A project may require research, writing, design, collaboration or a new skill.</p>
+            <p>That is why BLINKITA is being developed as an ecosystem with different spaces for learning, method, creation, memory, resources and connection. Each space has a distinct purpose, while the wider structure is intended to help people move between them without losing the thread of their work.</p>
+
+            <h3>A living project, still unfolding</h3>
+            <p>BLINKITA is not presented as a finished system with every answer already settled. It continues to develop through study, practice, building, testing and the questions that arise along the way. Its foundations are intended to remain clear while its tools and learning experiences evolve.</p>
+            <p>The invitation is practical: begin with what matters to you, learn what you need, create something real and keep a record of what you discover. You do not have to adopt someone else's path. You can use the ecosystem to give your own work more clarity, continuity and direction.</p>
+
+            <div className="academy-reflection">
+              <span>TAKE A MOMENT TO REFLECT</span>
+              <ol>
+                <li>Which of the four fields, MIND, BODY, TIME or LIFE, is asking for your attention right now?</li>
+                <li>What knowledge or experience from one part of your life could support another?</li>
+                <li>What would you like to learn, develop or bring into the world through your own journey?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EXPLORE THE BLINKITA ECOSYSTEM</span>
+              <p>Continue with the <a href="/world/method">BLINKITA Method</a> to explore the framework, or visit the <a href="/world/studio">BLINKITA Studio</a> to begin shaping an idea.</p>
+            </div>
+            <p className="academy-article-editorial-note">Founder story: This lesson describes the personal experiences and intentions behind BLINKITA. References to Maya knowledge are presented as part of the founder's learning journey and are not a claim to speak for all Maya peoples or communities.</p>
           </article>
         </details>
       </section>
