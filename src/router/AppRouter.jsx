@@ -54,7 +54,11 @@ export default function AppRouter() {
 
     <Route
         path="/ecosystem"
-        element={<BlinkitaEcosystemMandala />}
+        element={
+            <PremiumWorldShell>
+                <BlinkitaEcosystemMandala />
+            </PremiumWorldShell>
+        }
     />
     <Route
     path="/world/ecosystem"
@@ -162,20 +166,12 @@ export default function AppRouter() {
 
 
                 <Route
-
-
                     path="/creator"
-
-
-                    element={<CreatorHouse />}
-
-
+                    element={<PremiumWorldShell showNavigation={false}><CreatorHouse /></PremiumWorldShell>}
                 />
-
                 <Route
-
                     path="/world/creator"
-                    element={<CreatorHouse />}
+                    element={<PremiumWorldShell showNavigation={false}><CreatorHouse /></PremiumWorldShell>}
                 />
 
 
@@ -194,27 +190,12 @@ export default function AppRouter() {
 
 
                 <Route
-
-
                     path="/world-dashboard"
-
-
-                    element={<WorldDashboard />}
-
-
+                    element={<PremiumWorldShell><WorldDashboard /></PremiumWorldShell>}
                 />
-
-
-
                 <Route
-
-
                     path="/world"
-
-
-                    element={<WorldDashboard />}
-
-
+                    element={<PremiumWorldShell><WorldDashboard /></PremiumWorldShell>}
                 />
 
 
@@ -225,7 +206,7 @@ export default function AppRouter() {
 
                 <Route
     path="/builder"
-    element={<WorldBuilderHome />}
+    element={<PremiumWorldShell showNavigation={false}><WorldBuilderHome /></PremiumWorldShell>}
 />
 
 <Route
@@ -336,14 +317,8 @@ export default function AppRouter() {
 
 
                 <Route
-
-
                     path="/lifecycle"
-
-
-                    element={<WorldLifecycleDashboard />}
-
-
+                    element={<PremiumWorldShell><WorldLifecycleDashboard /></PremiumWorldShell>}
                 />
 
 
@@ -353,12 +328,8 @@ export default function AppRouter() {
 
 
                 <Route
-
-
                     path="/timeline"
-                    element={<BlinkitaTimeline />}
-
-
+                    element={<PremiumWorldShell><BlinkitaTimeline /></PremiumWorldShell>}
                 />
 
 
@@ -368,14 +339,8 @@ export default function AppRouter() {
 
 
                 <Route
-
-
                     path="/resume"
-
-
-                    element={<WorldResume />}
-
-
+                    element={<PremiumWorldShell><WorldResume /></PremiumWorldShell>}
                 />
 
 
