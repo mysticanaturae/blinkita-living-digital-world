@@ -60,6 +60,9 @@ export default function BlinkitaLibrary() {
                 <h1>
                     A LIVING LIBRARY
                 </h1>
+                <p>
+                    A place to revisit knowledge, explore connected ideas and discover the creations emerging across the Blinkita ecosystem.
+                </p>
 
 
 
@@ -69,7 +72,7 @@ export default function BlinkitaLibrary() {
             <ExpandableSection
                 className="library-paths-disclosure"
                 eyebrow="YOUR LIVING KNOWLEDGE"
-                title="Explore the living library"
+                title="Choose what you want to explore"
                 description="Enter the field of knowledge, creations, ideas, systems and possibilities."
             >
             <section
