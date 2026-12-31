@@ -1437,6 +1437,41 @@ const academyQuestionBank = {
       "explanation": "Emotional intelligence includes recognising an emotion and choosing how to respond. A feeling does not excuse harmful behaviour."
     }
   ],
+  "academy-article-soul-emotion-thought-body": [
+    {
+      "question": "Which description best reflects the relationship between thoughts, emotions and bodily signals?",
+      "options": [
+        "Thoughts always happen first and cause every bodily response.",
+        "Bodily sensations always reveal the exact emotion and its cause.",
+        "They can influence one another in a reciprocal process shaped by context.",
+        "They are separate processes that do not interact."
+      ],
+      "correctIndex": 2,
+      "explanation": "Emotional experience is influenced by interacting appraisals, feelings, bodily processes, actions and context. There is no single sequence that explains every moment."
+    },
+    {
+      "question": "You notice a tight chest after reading a short message. What is the most careful conclusion?",
+      "options": [
+        "The sender is definitely angry with you.",
+        "The sensation is real, but its cause needs context and may have more than one explanation.",
+        "Your body has proved that the situation is dangerous.",
+        "You should ignore the sensation completely."
+      ],
+      "correctIndex": 1,
+      "explanation": "A bodily sensation can be useful information, but it does not identify its cause by itself. Consider context and seek healthcare advice for concerning symptoms."
+    },
+    {
+      "question": "What is the purpose of separating an observation from an interpretation?",
+      "options": [
+        "To deny your feelings and focus only on facts.",
+        "To prove that your first interpretation is always wrong.",
+        "To avoid asking other people for clarification.",
+        "To distinguish what is known from what is assumed, leaving room for more information."
+      ],
+      "correctIndex": 3,
+      "explanation": "Separating observation from interpretation supports curiosity and better-informed choices. It does not invalidate the emotional experience."
+    }
+  ],
   "academy-article-spirit-universal-principles": [
     {
       "question": "What is the key difference between a scientific law and a spiritual teaching?",
