@@ -116,7 +116,7 @@ function calculateTzolkin(year, month, day) {
 
 function getReadableTzolkinSign(sign) {
     const akbal = "Ak" + String.fromCharCode(39) + "b" + String.fromCharCode(39) + "al";
-    return sign?.index === 2 ? "Zora (" + akbal + ")" : sign?.classic || "";
+    return sign?.classic || "";
 }
 
 function getTzolkinKeywords(sign) {
@@ -1449,8 +1449,9 @@ export default function WorldBuilderHome() {
                         </div>
                         <div>
                             <span>MY LIVING TIME TODAY</span>
-                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${getReadableTzolkinSign(livingTimeToday.sign)}` : "Calculate your birth energy first"}</strong>
-                            <small>{livingTimeToday ? <>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</> : "Your personal daily connection will appear here."}</small>
+                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}` : "Calculate your birth energy first"}</strong>
+                            <small>{livingTimeToday ? <>Kin {livingTimeToday.kin} · {livingTimeToday.sign.meaning}</> : "Your personal daily connection will appear here."}</small>
+                            {livingTimeToday && <div className="creator-sign-keywords">{getTzolkinKeywords(livingTimeToday.sign).map(word => <span key={word}>{word}</span>)}</div>}
                         </div>
                     </div>
                 </div>
