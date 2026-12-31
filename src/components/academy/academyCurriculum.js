@@ -280,6 +280,34 @@ export const academyDomains = [
     number: "04",
     name: "BLINKITA LIFE",
     essence: "Creation, purpose, meaningful work, relationships and bringing ideas into the world.",
+    programOutlines: [
+      {
+        id: "life-creative-intelligence",
+        name: "CREATIVE INTELLIGENCE & CONSCIOUS ENTREPRENEURSHIP · KNOWLEDGE PROGRAM",
+        description: "A practical foundation for creative thinking, storytelling, ethical entrepreneurship, brand development and meaningful work. Learners develop ideas with a clear purpose, understand the people they serve and consider the real-world responsibilities of bringing work into the world.",
+        modules: [
+          { title: "Creative Intelligence & the Idea Process", lessons: ["Creative intelligence as a learnable process", "Observation, curiosity and connecting ideas", "Working with constraints and creative uncertainty", "Choosing an idea worth developing"] },
+          { title: "Storytelling, Writing & Communication", lessons: ["Finding the central message of a project", "Story structure and audience understanding", "Writing with clarity, voice and intention", "Communicating ideas across words and media"] },
+          { title: "From Knowledge to a Valuable Offer", lessons: ["Understanding needs, problems and opportunities", "Defining the people an offer is intended to serve", "Shaping a clear promise and realistic scope", "Testing assumptions through feedback and small experiments"] },
+          { title: "Conscious Entrepreneurship & Brand Foundations", lessons: ["What a business model describes", "Purpose, positioning and brand identity", "Ethical marketing, trust and transparent communication", "Pricing, resources and sustainable delivery"] },
+          { title: "Responsible Creation & Digital Presence", lessons: ["Intellectual property, permissions and attribution", "Privacy, accessibility and responsible use of AI", "Choosing channels and building a coherent digital presence", "Reviewing impact, quality and long-term responsibilities"] },
+          { title: "Life Direction & Meaningful Work", lessons: ["Clarifying values, strengths and priorities", "Connecting meaningful work with everyday life", "Making decisions under uncertainty", "Creating a realistic direction and review rhythm"] }
+        ]
+      },
+      {
+        id: "life-creation-practice",
+        name: "CREATION & LIFE DESIGN · EXPERIENCE PROGRAM",
+        description: "A guided application path for turning a meaningful idea into a tangible project, publication, brand or business direction. Learners work through practical drafts and decisions; publishing, external integrations and individual mentoring will be identified clearly when available.",
+        modules: [
+          { title: "Your Creative Direction", lessons: ["Choose the project you want to bring into the world", "Write a clear creative brief and intended outcome", "Identify your audience and the value you want to offer", "Create a realistic first-version plan"] },
+          { title: "Book & Publishing Studio", lessons: ["Shape a book concept and reader promise", "Build a chapter structure and manuscript plan", "Draft, edit and review your manuscript", "Prepare a publication-ready file and publishing checklist"] },
+          { title: "Brand & Visual Identity", lessons: ["Define the essence and positioning of your brand", "Develop a coherent visual direction", "Create core brand messages and content themes", "Review consistency across key brand touchpoints"] },
+          { title: "Business & Offer Development", lessons: ["Turn an idea into a clear offer", "Map delivery, resources and customer experience", "Set pricing assumptions and practical boundaries", "Create a simple launch and feedback plan"] },
+          { title: "Digital Creation & Project Delivery", lessons: ["Choose the right digital format for your goal", "Map the user or customer journey", "Plan, prototype and review a digital experience", "Prepare documentation, testing and a responsible release"] },
+          { title: "Life Design, Integration & Next Steps", lessons: ["Translate values into practical priorities", "Design supportive rhythms for meaningful work", "Review progress, capacity and changing circumstances", "Create your next 90-day action and learning plan"] }
+        ]
+      }
+    ],
     knowledge: [
       { title: "From Idea to Creation", description: "Define an idea, audience and purpose; choose a format; structure, prototype and review a project.", status: "available", programId: "idea-to-creation" },
       { title: "Creative Intelligence & Storytelling", description: "Explore writing, books, visual communication, media and creative process.", status: "coming-soon" },
