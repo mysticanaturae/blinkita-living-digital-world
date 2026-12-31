@@ -2,6 +2,7 @@ import React from "react";
 import academyCurriculum from "./academyCurriculum";
 import { ACADEMY_LESSON_PROGRESS_KEY, ACADEMY_PROGRESS_EVENT } from "./AcademyLessonProgress";
 import AcademyLearningRecords from "./AcademyLearningRecords";
+import AcademyAchievements from "./AcademyAchievements";
 
 const MODULE_STORAGE_KEY = "blinkita_academy_module_assessments_v1";
 const FINAL_STORAGE_KEY = "blinkita_academy_final_program_v1";
@@ -124,6 +125,7 @@ export default function AcademyProgressDashboard({ lessonLinks = {} }) {
         {expanded ? "HIDE PROGRAM DETAILS −" : "VIEW PROGRAM DETAILS +"}
       </button>
       <AcademyLearningRecords />
+      <AcademyAchievements lessonLinks={lessonLinks} />
 
       {expanded && (
         <div className="academy-progress-details">
