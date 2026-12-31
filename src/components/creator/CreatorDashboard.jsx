@@ -114,6 +114,11 @@ function calculateTzolkin(year, month, day) {
     };
 }
 
+function getReadableTzolkinSign(sign) {
+    const akbal = "Ak" + String.fromCharCode(39) + "b" + String.fromCharCode(39) + "al";
+    return sign?.index === 2 ? "Zora (" + akbal + ")" : sign?.classic || "";
+}
+
 /*
 ====================================================
 LIVING TIME CALCULATION
@@ -1202,7 +1207,7 @@ export default function WorldBuilderHome() {
 
                         <strong>
                             {todayTzolkin.tone}{" "}
-                            {todayTzolkin.sign.classic}
+                            {getReadableTzolkinSign(todayTzolkin.sign)}
                         </strong>
 
                         <small>
@@ -1384,11 +1389,11 @@ export default function WorldBuilderHome() {
 
                                         <h2>
                                             {birthMatrix.tone}{" "}
-                                            {birthMatrix.sign}
+                                            {birthMatrix.signIndex === 2 ? getReadableTzolkinSign(TZOLKIN_SIGNS[2]) : birthMatrix.sign}
                                         </h2>
 
                                         <p>
-                                            {birthMatrix.localSign}
+                                            {birthMatrix.signIndex === 2 ? "Zora" : birthMatrix.localSign}
                                             {" · "}
                                             {birthMatrix.element}
                                         </p>
@@ -1417,10 +1422,10 @@ export default function WorldBuilderHome() {
                                         Your birth energy is{" "}
                                         <strong>
                                             {birthMatrix.tone}{" "}
-                                            {birthMatrix.sign}
+                                            {birthMatrix.signIndex === 2 ? getReadableTzolkinSign(TZOLKIN_SIGNS[2]) : birthMatrix.sign}
                                         </strong>
                                         {" — "}
-                                        {birthMatrix.localSign},{" "}
+                                        {birthMatrix.signIndex === 2 ? "Zora" : birthMatrix.localSign},{" "}
                                         {birthMatrix.element}.
                                     </p>
 
@@ -1508,7 +1513,7 @@ export default function WorldBuilderHome() {
                         </div>
                         <div>
                             <span>MY LIVING TIME TODAY</span>
-                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}` : "Calculate your birth energy first"}</strong>
+                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${getReadableTzolkinSign(livingTimeToday.sign)}` : "Calculate your birth energy first"}</strong>
                             <small>{livingTimeToday ? <>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</> : "Your personal daily connection will appear here."}</small>
                         </div>
                     </div>
