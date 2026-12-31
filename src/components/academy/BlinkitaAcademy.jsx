@@ -47,6 +47,7 @@ const academyLessonLinks = {
   "The idea behind BLINKITA": "academy-article-blinkita-idea",
   "Your personal space and your creative journey": "academy-article-personal-space-journey",
   "How the 13 main spaces work together": "academy-article-thirteen-spaces",
+  "Academy, Method and Studio: three different roles": "academy-article-academy-method-studio",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -411,6 +412,77 @@ export default function BlinkitaAcademy() {
               <span>EXPLORE THE SPACES</span>
               <p>Return to the <a href="/ecosystem">BLINKITA ecosystem overview</a>, explore the <a href="/world/studio">Studio</a> or continue learning in the <a href="/world/academy">Academy</a>.</p>
             </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-academy-method-studio" aria-labelledby="academy-academy-method-studio-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · EXPLORE THE ECOSYSTEM · LESSON 02</span>
+          <h2 id="academy-academy-method-studio-title">Academy, Method and Studio: Three Different Roles</h2>
+          <p>Understand the difference between learning something, understanding a framework and putting an idea into practice.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A learning space, a method and a creative workspace can all contain useful knowledge. Their purpose is still different. When you understand the distinction, you know where to go next instead of searching through the whole ecosystem every time you have a question or an idea.</p>
+
+            <h3>ACADEMY · Learn and develop understanding</h3>
+            <p>The Academy is the educational space. It organises lessons, learning journeys and practical explanations so that you can build knowledge step by step. You may arrive with a question, follow a structured program, study a subject and use reflection questions to connect what you have learned with your own experience.</p>
+            <p>The Academy is not intended to create your project for you. Its role is to help you understand the subject, develop skills and make more informed choices. A lesson can give you a useful foundation before you begin a piece of work in Studio.</p>
+
+            <h3>METHOD · Understand the framework</h3>
+            <p>The Method explains the principles and relationships that shape the BLINKITA approach. It helps you see how different parts fit together, why a particular structure exists and how to think about the work as a connected whole.</p>
+            <p>Where a lesson teaches a subject, the Method offers a framework for interpreting and applying ideas. It is a reference point you can return to when you need orientation, consistency or a clearer understanding of the larger picture.</p>
+
+            <h3>STUDIO · Turn an idea into something real</h3>
+            <p>Studio is the creative workspace. It is where an idea becomes a working project: a book, an application, a brand, a design, media or another creation. You define the purpose, organise the parts, write and develop material, revise decisions and prepare the next version.</p>
+            <p>Studio should help people who do not have technical experience as well as those who already know their craft. The intention is to guide the process in understandable steps, while keeping the work and its decisions connected to the project.</p>
+
+            <div className="academy-three-roles">
+              <div><span>01</span><strong>ACADEMY</strong><b>What do I need to learn?</b><p>Knowledge, lessons, guided learning and skill development.</p></div>
+              <div><span>02</span><strong>METHOD</strong><b>How does the framework work?</b><p>Principles, relationships, structure and orientation.</p></div>
+              <div><span>03</span><strong>STUDIO</strong><b>What am I ready to create?</b><p>Projects, drafts, decisions, refinement and outputs.</p></div>
+            </div>
+
+            <h3>One example: creating a book</h3>
+            <p>Imagine that you want to write a book, but you have never written one before.</p>
+            <ol className="academy-example-steps">
+              <li><strong>Start in the Academy.</strong> Learn about book formats, audiences, structure, writing and editing. Build enough understanding to make your first decisions.</li>
+              <li><strong>Use the Method for orientation.</strong> Consider how your idea, intention, audience and creative process fit together. Use the framework to clarify what matters and what should guide the work.</li>
+              <li><strong>Develop the book in Studio.</strong> Create the project, define its purpose, organise chapters, write the manuscript, revise it and prepare the materials needed for publication.</li>
+            </ol>
+            <p>You may move between these spaces more than once. While writing, you might return to the Academy to learn a new skill or revisit the Method when the direction becomes unclear. That is not a detour. It is how learning and creation can strengthen each other.</p>
+
+            <h3>Another example: building a digital product</h3>
+            <p>If you want to create an app or digital product, the Academy can help you learn about user needs, product planning and digital concepts. The Method can help you organise the purpose and relationships within the idea. Studio is where you shape the product brief, features, user journey, design direction and development plan.</p>
+            <p>Technical services such as code hosting, databases and deployment belong behind the working process. The long-term intention is to make those connections easier to use without requiring every creator to become a software engineer. Those integrations must be implemented and tested before they can be treated as available features.</p>
+
+            <h3>How to choose where to go</h3>
+            <ul>
+              <li>If you are asking, “How does this work?” begin with the Academy.</li>
+              <li>If you are asking, “How do these parts connect?” explore the Method.</li>
+              <li>If you are asking, “How do I make this?” open Studio.</li>
+            </ul>
+            <p>You do not need to master the entire ecosystem before you begin. Choose the space that meets your current need, then move to another when the nature of your work changes.</p>
+
+            <div className="academy-reflection">
+              <span>PUT THE DISTINCTION INTO PRACTICE</span>
+              <ol>
+                <li>What is something you would like to learn or understand more deeply?</li>
+                <li>What principles or framework could help you organise that knowledge?</li>
+                <li>What would you like to create or change as a result?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>CHOOSE YOUR NEXT SPACE</span>
+              <p><a href="/world/academy">Explore Academy</a> · <a href="/world/method">Open the Method</a> · <a href="/world/studio">Enter Studio</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Capability note: this lesson describes the intended roles of the three spaces. The Academy contains learning content, the Method provides framework material and Studio currently offers project workspaces. Full AI-guided creation and automated publishing are still being developed.</p>
           </article>
         </details>
       </section>
