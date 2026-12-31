@@ -511,3 +511,17 @@
     padding: 0 10px 10px 55px;
   }
 }
+
+
+/* A short tone/sign meaning remains visible without opening either panel. */
+.living-time-summary-copy .living-time-summary-keywords {
+  display: block;
+  color: #657b83 !important;
+  font-size: .69rem;
+  font-weight: 550;
+  line-height: 1.35;
+  letter-spacing: .015em;
+}
+.living-time-detail-content small + small {
+  color: #526a73 !important;
+}
