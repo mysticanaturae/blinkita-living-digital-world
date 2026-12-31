@@ -1162,6 +1162,65 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+
+      <section className="academy-featured-lesson" aria-labelledby="academy-reflection-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 14</span>
+          <h2 id="academy-reflection-title">Using Daily Reflection with Care: Calendar Knowledge, Meaning and Personal Experience</h2>
+          <p>Learn to distinguish historical calendar knowledge, living practice and the meanings we create through personal reflection.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">A calendar can tell us how a day is counted. A tradition can give that day cultural and ceremonial meaning. A person can also use a calendar as a prompt for reflection. These are related ways of engaging with time, but they are not the same kind of knowledge. Keeping the distinction clear helps us learn with curiosity and respect.</p>
+
+            <h3>1. Begin with what can be established</h3>
+            <p>When studying a calendar date, first identify the calendar system, the sequence being used and the correlation that connects it to a Gregorian date. For the Tzolk'in, this includes the thirteen-number cycle and the twenty day signs. For the Haab', it includes its periods and the five-day Wayeb'. For the Long Count, it includes the positional notation and the correlation proposal being applied.</p>
+            <p>These are questions about calendar structure and calculation. They can be investigated through inscriptions, manuscripts, scholarly research and the knowledge of contemporary Maya calendar practitioners.</p>
+
+            <h3>2. Understand the cultural context</h3>
+            <p>Historical evidence does not always tell us how a calendar is practised today. Nor does one contemporary practice necessarily describe every Maya community. Different communities have their own languages, histories, ceremonial responsibilities and ways of transmitting knowledge.</p>
+            <p>When a source describes a particular day, ceremony or interpretation, ask who is speaking, where the knowledge comes from and which community or historical period it concerns. Naming the source is part of respecting the knowledge.</p>
+
+            <h3>3. Make room for personal reflection</h3>
+            <p>A person may choose to use a day sign, number or recurring calendar pattern as a question for self-observation. For example: What deserves my attention today? What relationship needs care? What am I learning through a repeated pattern? What action would express my values?</p>
+            <p>These questions can be useful without claiming that a calendar date determines a person's character, predicts an event or guarantees a particular outcome. Reflection is an invitation to notice and choose, not proof that the future has already been decided.</p>
+
+            <h3>4. Separate interpretation from prediction</h3>
+            <p>Interpretive systems can offer language for thinking about experience. But an interpretation should not be presented as a verified fact or a certain prediction. If a reading suggests a theme, treat it as a possibility to examine against lived experience rather than an instruction that must be obeyed.</p>
+            <p>This is especially important when discussing health, relationships, finances or major life decisions. A calendar reading cannot replace professional knowledge, practical judgement or direct communication with the people involved.</p>
+
+            <h3>5. Keep a record and revisit it</h3>
+            <p>One way to make reflection more meaningful is to write down the question, the date and what you actually observed. Return to the entry later. Did the question help you notice something? Did your understanding change? Which parts were useful, and which assumptions did not hold up?</p>
+            <p>Over time, a journal can reveal patterns in your own attention and choices. It does not prove that a calendar caused an event. It gives you a record with which to examine your experience honestly.</p>
+
+            <h3>6. A respectful way to learn</h3>
+            <p>Responsible study holds several forms of knowledge in view without collapsing them into one another: archaeological and historical evidence, contemporary Maya community knowledge, the interpretations of individual authors and a learner's personal reflections.</p>
+            <p>In BLINKITA, we approach living time through this combination of curiosity and discernment. We study the calendar carefully, listen to the people and sources connected with the traditions, and remain honest about where personal interpretation begins.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR APPROACH</span>
+              <ol>
+                <li>Can you explain the difference between a calendar calculation and a personal interpretation?</li>
+                <li>What information helps you identify the cultural or historical context of a source?</li>
+                <li>How can a daily question support reflection without becoming a prediction?</li>
+                <li>Why is it useful to record an observation and revisit it later?</li>
+                <li>What would help you remain open-minded while also evaluating a claim carefully?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · CALENDAR KNOWLEDGE &amp; LIVING TRADITION</span>
+              <p><a href="https://maya.nmai.si.edu/" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://www.mesoweb.com/resources/handbook/" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing: An Introduction · Harri Kettunen and Christophe Helmke</a></p>
+              <p><a href="https://www.maya-archaeology.org/" target="_blank" rel="noreferrer">Maya archaeology and epigraphy resources · Mesoweb</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
