@@ -88,6 +88,8 @@ export const academyCurriculum = [
     modules: [
       {
         title: "Find the Core",
+        outcome: "Define a meaningful project by explaining the idea, the people it is for, the need or opportunity it addresses and the change it aims to support.",
+        evidence: "A concise idea statement, a defined primary audience, a problem or opportunity statement and a completed creative brief.",
         lessons: [
           "Recognise the idea worth developing",
           "Define the problem, audience and purpose",
@@ -96,6 +98,8 @@ export const academyCurriculum = [
       },
       {
         title: "Give the Idea Structure",
+        outcome: "Translate the brief into a manageable plan, choose a format that fits the purpose and define a realistic first version.",
+        evidence: "A format decision with reasons, a project breakdown, a prioritised scope and a first-version plan with clear boundaries.",
         lessons: [
           "Choose the right format: book, brand, media or digital product",
           "Break a large project into manageable parts",
@@ -104,6 +108,8 @@ export const academyCurriculum = [
       },
       {
         title: "Create, Refine and Share",
+        outcome: "Produce a first version, review it against the original purpose, improve it using evidence and choose a responsible next step.",
+        evidence: "A draft or prototype, documented review and revisions, a release or presentation plan, and a practical next-step decision.",
         lessons: [
           "Build a first draft or prototype",
           "Review, improve and prepare your work",
