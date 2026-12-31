@@ -300,3 +300,27 @@
   .ecosystem-world-card, .ecosystem-heading { animation: none; transition: none; }
   .ecosystem-world-card:hover { transform: none; }
 }
+
+
+/* Portal gallery opens as one calm, expandable destination window */
+.ecosystem-mandala .ecosystem-portals-disclosure {
+  position: relative;
+  z-index: 1;
+  width: min(1440px, 100%);
+  margin: 0 auto;
+}
+
+.ecosystem-mandala .ecosystem-portals-disclosure .living-disclosure-content {
+  padding: 0 22px 24px;
+}
+
+.ecosystem-mandala .ecosystem-world-grid {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .ecosystem-mandala .ecosystem-portals-disclosure .living-disclosure-content {
+    padding: 0 12px 14px;
+  }
+}
