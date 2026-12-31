@@ -844,3 +844,69 @@
         padding-top: 110px !important;
     }
 }
+
+/* VISUAL IDENTITY REFRESH — warmer, brighter BLINKITA palette */
+.blinkita-os {
+  --os-bg: #f4f8ed;
+  --os-bg-deep: #e9f4ed;
+  --os-bg-soft: #fff8e8;
+  --os-panel: rgba(255,255,255,.82);
+  --os-panel-strong: rgba(255,255,255,.94);
+  --os-line: rgba(39,112,96,.16);
+  --os-line-strong: rgba(39,112,96,.32);
+  --os-indigo: #238f82;
+  --os-indigo-soft: #478f80;
+  --os-indigo-bright: #b8752d;
+  --os-text: #174a43;
+  --os-text-soft: rgba(30,76,68,.82);
+  --os-text-muted: rgba(30,76,68,.62);
+  color: var(--os-text);
+  background:
+    radial-gradient(circle at 8% 8%, rgba(255,205,112,.25), transparent 28%),
+    radial-gradient(circle at 92% 26%, rgba(77,190,177,.18), transparent 30%),
+    linear-gradient(180deg, #fff9ed 0%, #edf7ef 48%, #e8f5f3 100%);
+}
+.blinkita-os section:not(.os-hero)::before {
+  background: linear-gradient(90deg, transparent, rgba(44,130,112,.24), transparent);
+}
+.os-hero {
+  border-color: rgba(255,255,255,.58);
+  background:
+    linear-gradient(110deg, rgba(8,57,53,.74), rgba(12,85,78,.58)),
+    url("/portal/images/Blinkita_OS_Intro.png") center 42% / cover no-repeat;
+  box-shadow: 0 28px 80px rgba(26,83,71,.18), inset 0 1px 0 rgba(255,255,255,.3);
+}
+.os-hero h1, .os-hero .os-kicker, .os-hero .os-lead, .os-hero .os-sublead { color: #fffdf4; }
+.os-hero .os-kicker { color: #ffe0a0; }
+.os-hero .os-lead { text-shadow: 0 2px 18px rgba(0,0,0,.22); }
+.os-hero .os-sublead { color: rgba(255,250,233,.82); }
+.os-section-label { color: #a66b2b; }
+.os-flow, .os-dimension-card, .os-layer-card, .os-system-card, .os-principles article, .os-portal-card {
+  border-color: rgba(39,112,96,.15);
+  background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(245,250,241,.94));
+  box-shadow: 0 12px 34px rgba(34,89,76,.08), inset 0 1px 0 rgba(255,255,255,.95);
+}
+.os-dimension-card:hover, .os-layer-card:hover, .os-system-card:hover, .os-portal-card:hover {
+  border-color: rgba(39,143,126,.38);
+  background: linear-gradient(145deg, #fff, #f0faf4);
+  box-shadow: 0 20px 42px rgba(34,89,76,.13);
+}
+.os-flow span, .os-dimension-card h2, .os-layer-card h2, .os-system-card h2,
+.os-philosophy-flow strong, .os-sovereignty h2 { color: #174a43; }
+.os-flow b, .os-philosophy-flow span, .os-sovereignty-mark { color: #269b8c; }
+.os-card-number, .os-dimension-card h3, .os-layer-card h3,
+.os-dimension-card a, .os-layer-card a, .os-system-card span,
+.os-portal-card span { color: #b8752d; }
+.os-dimension-card p, .os-layer-card p, .os-system-card p,
+.os-philosophy p, .os-principles p, .os-portals-intro, .os-sovereignty p {
+  color: rgba(30,76,68,.78);
+}
+.os-portal-card { min-height: 90px; }
+.blinkita-os .living-intelligence-panel {
+  border-radius: 24px;
+}
+@media (max-width: 650px) {
+  .os-hero {
+    background-position: 56% center;
+  }
+}
