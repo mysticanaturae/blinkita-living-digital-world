@@ -269,7 +269,7 @@ export default function BlinkitaStudio() {
       </section>
 
       {openProject ? (
-        {openProject.type === "book" ? (
+        openProject.type === "book" ? (
           <BookWorkspace
             key={openProject.id}
             project={openProject}
@@ -283,7 +283,7 @@ export default function BlinkitaStudio() {
             onUpdate={updates => updateProject(openProject.id, updates)}
             onClose={() => setOpenProjectId(null)}
           />
-        )}
+        )
       ) : (
         <>
           <section className="studio-start-panel" aria-labelledby="studio-start-title">
