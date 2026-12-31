@@ -2941,3 +2941,73 @@
     font-size: 1rem;
   }
 }
+
+
+/* Calendar Round paired-date example */
+.blinkita-academy .academy-round-date-example {
+  margin: 21px 0 27px;
+  padding: 20px 22px;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, .97), rgba(237, 244, 235, .9));
+}
+.blinkita-academy .academy-round-date-example > span,
+.blinkita-academy .academy-round-date-parts small {
+  display: block;
+  color: #a1844b;
+  font-size: .66rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+.blinkita-academy .academy-round-date-parts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin: 17px 0 13px;
+}
+.blinkita-academy .academy-round-date-parts > div {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(94, 132, 111, .18);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .65);
+}
+.blinkita-academy .academy-round-date-parts strong {
+  color: #356b54;
+  font: 400 1.45rem/1.2 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-round-date-parts p {
+  margin: 0;
+  color: #56665c;
+  font-size: .82rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-round-date-parts > b {
+  color: #a1844b;
+  font-size: 1.2rem;
+  text-align: center;
+}
+.blinkita-academy .academy-round-date-example .academy-round-date-note {
+  margin: 0;
+  color: #56665c;
+  font-size: .84rem;
+  line-height: 1.65;
+}
+@media (max-width: 560px) {
+  .blinkita-academy .academy-round-date-example {
+    padding: 16px;
+  }
+  .blinkita-academy .academy-round-date-parts {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .blinkita-academy .academy-round-date-parts > b {
+    transform: rotate(90deg);
+  }
+  .blinkita-academy .academy-round-date-parts > div {
+    padding: 14px;
+  }
+}
