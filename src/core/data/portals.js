@@ -64,7 +64,7 @@ export const portals = [
             next: "invitation"
         },
 
-        path: "/",
+        path: "/arrival",
         order: 1
     },
 
