@@ -50,13 +50,14 @@ export default function BlinkitaAcademy() {
         </div>
 
         <h1>LEARN BY CREATING</h1>
+        <p>Start with the world you want to bring into existence. Discover the knowledge and skills that can help you shape it.</p>
 
       </section>
 
       <ExpandableSection
         className="academy-paths-disclosure"
         eyebrow="YOUR LEARNING PATH"
-        title="Start with what you want to create"
+        title="Choose what you want to learn"
         description="Choose the direction that matches the idea or skill you want to explore."
       >
         <section
