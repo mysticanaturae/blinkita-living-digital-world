@@ -4339,3 +4339,139 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     margin-top: 14px;
   }
 }
+
+
+/* CREATOR SPACE — one unified chapter for inner world and living time */
+.world-builder-page .creator-living-time-chapter {
+  position: relative;
+  width: min(1320px, calc(100% - 72px));
+  margin: 62px auto 78px;
+  padding: clamp(28px, 4.2vw, 54px);
+  overflow: hidden;
+  border: 1px solid rgba(174,145,91,.24);
+  border-radius: 30px;
+  background:
+    radial-gradient(ellipse at 92% 4%, rgba(91,177,164,.10), transparent 34%),
+    radial-gradient(ellipse at 5% 95%, rgba(221,211,180,.15), transparent 38%),
+    linear-gradient(145deg, rgba(255,255,251,.96), rgba(239,245,238,.94));
+  box-shadow: 0 22px 62px rgba(33,70,59,.075), inset 0 1px 0 rgba(255,255,255,.96);
+  color: #294c44;
+}
+.world-builder-page .creator-living-time-chapter > .creator-space-intro,
+.world-builder-page .creator-living-time-chapter > .creator-today-energy,
+.world-builder-page .creator-living-time-chapter > .creator-birth-journey {
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+.world-builder-page .creator-living-time-chapter .creator-space-intro {
+  margin-top: 0;
+  margin-bottom: 30px;
+  padding: 0 0 28px;
+  border-bottom: 1px solid rgba(174,145,91,.18);
+}
+.world-builder-page .creator-living-time-chapter .creator-space-intro-copy {
+  max-width: 760px;
+}
+.world-builder-page .creator-living-time-chapter .creator-intro-explanation {
+  max-width: 620px;
+}
+.world-builder-page .creator-living-time-chapter .creator-today-energy {
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+.world-builder-page .creator-living-time-chapter .creator-today-panel {
+  align-items: center;
+  gap: 30px;
+  min-height: 158px;
+  padding: 26px 30px;
+  border-radius: 20px;
+  box-shadow: none;
+}
+.world-builder-page .creator-living-time-chapter .creator-today-panel .world-builder-day-symbol,
+.world-builder-page .creator-living-time-chapter .creator-birth-today .world-builder-day-symbol {
+  flex: 0 0 104px;
+  width: 104px;
+  height: 104px;
+  margin: 0;
+}
+.world-builder-page .creator-living-time-chapter .tzolkin-sign-visual {
+  display: grid;
+  width: 76%;
+  height: 76%;
+  place-items: center;
+  margin: auto;
+}
+.world-builder-page .creator-living-time-chapter .tzolkin-sign-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.world-builder-page .creator-living-time-chapter .creator-birth-journey {
+  width: 100%;
+  margin: 0;
+}
+.world-builder-page .creator-living-time-chapter .creator-birth-journey-heading {
+  margin: 0 0 22px;
+}
+.world-builder-page .creator-living-time-chapter .creator-birth-journey > .world-builder-card {
+  width: 100%;
+  margin: 0;
+  box-shadow: none;
+}
+.world-builder-page .creator-living-time-chapter .creator-birth-today {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(174,145,91,.18);
+}
+.world-builder-page .creator-living-time-chapter .creator-birth-today .world-builder-time-panel {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding: 22px 26px;
+  border: 1px solid rgba(43,91,77,.10);
+  border-radius: 20px;
+  background: rgba(255,255,255,.62);
+  box-shadow: none;
+}
+.world-builder-page .creator-living-time-chapter .creator-birth-today .world-builder-time-panel > div:last-child {
+  min-width: 0;
+}
+.world-builder-page .creator-living-time-chapter .creator-sign-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.world-builder-page .creator-living-time-chapter .creator-sign-keywords span {
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .world-builder-page .creator-living-time-chapter {
+    width: calc(100% - 28px);
+    margin: 38px auto 54px;
+    padding: 24px 17px;
+    border-radius: 23px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-space-intro {
+    margin-bottom: 22px;
+    padding-bottom: 21px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-today-energy {
+    margin-bottom: 22px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-today-panel {
+    gap: 16px;
+    padding: 18px 16px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-today-panel .world-builder-day-symbol,
+  .world-builder-page .creator-living-time-chapter .creator-birth-today .world-builder-day-symbol {
+    flex-basis: 76px;
+    width: 76px;
+    height: 76px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-birth-today .world-builder-time-panel {
+    gap: 15px;
+    padding: 18px 15px;
+  }
+}
