@@ -7115,3 +7115,226 @@
   .academy-review-resources { padding: 16px 13px; }
   .academy-review-resource-links a { font-size: 0.79rem; }
 }
+
+
+/* From Idea to Creation — Module 03, Lesson 03: publish, present and grow */
+.academy-launch-principle {
+  margin: 24px 0 30px;
+  padding: 23px;
+  border: 1px solid rgba(152, 123, 67, 0.25);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f8f5e9, #edf3e9);
+}
+.academy-launch-principle > span,
+.academy-launch-message > span,
+.academy-launch-canvas > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #987b43;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+.academy-launch-principle > strong,
+.academy-launch-message > strong {
+  display: block;
+  color: #315d4c;
+  font-size: 1.08rem;
+  line-height: 1.5;
+}
+.academy-launch-principle p,
+.academy-launch-message p {
+  margin: 10px 0 0;
+  color: #68776b;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.academy-launch-paths,
+.academy-launch-outcomes,
+.academy-launch-channels,
+.academy-launch-format-grid,
+.academy-launch-copy,
+.academy-launch-first-experience,
+.academy-launch-measures,
+.academy-launch-learning-loop,
+.academy-launch-growth,
+.academy-launch-canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 28px;
+}
+.academy-launch-paths > div,
+.academy-launch-outcomes > div,
+.academy-launch-channels > div,
+.academy-launch-format-grid > div,
+.academy-launch-copy > div,
+.academy-launch-first-experience > div,
+.academy-launch-measures > div,
+.academy-launch-learning-loop > div,
+.academy-launch-growth > div,
+.academy-launch-canvas-grid > div {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid rgba(91, 123, 100, 0.15);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #fbfaf4, #eff3ea);
+}
+.academy-launch-paths span,
+.academy-launch-channels span,
+.academy-launch-format-grid span,
+.academy-launch-copy span,
+.academy-launch-measures span,
+.academy-launch-learning-loop span,
+.academy-launch-growth span,
+.academy-launch-sequence span {
+  display: block;
+  margin-bottom: 8px;
+  color: #987b43;
+  font-size: 0.63rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.academy-launch-paths strong,
+.academy-launch-outcomes strong,
+.academy-launch-channels strong,
+.academy-launch-format-grid strong,
+.academy-launch-copy strong,
+.academy-launch-first-experience strong,
+.academy-launch-measures strong,
+.academy-launch-learning-loop strong,
+.academy-launch-growth strong,
+.academy-launch-canvas-grid strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+.academy-launch-paths p,
+.academy-launch-outcomes p,
+.academy-launch-channels p,
+.academy-launch-format-grid p,
+.academy-launch-copy p,
+.academy-launch-first-experience p,
+.academy-launch-measures p,
+.academy-launch-learning-loop p,
+.academy-launch-growth p,
+.academy-launch-canvas-grid p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+.academy-launch-message {
+  margin: 22px 0 28px;
+  padding: 21px;
+  border: 1px solid rgba(91, 123, 100, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f8f7ef, #edf3e9);
+}
+.academy-launch-sequence {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 28px;
+}
+.academy-launch-sequence > div {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid rgba(91, 123, 100, 0.15);
+  border-radius: 12px;
+  background: #fbfaf5;
+}
+.academy-launch-sequence strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+  font-size: 0.82rem;
+}
+.academy-launch-sequence p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+.academy-launch-canvas {
+  margin: 24px 0 30px;
+  padding: 22px;
+  border: 1px solid rgba(91, 123, 100, 0.22);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #f9f8ef, #eaf1e8);
+  box-shadow: 0 12px 30px rgba(42, 68, 50, 0.06);
+}
+.academy-launch-canvas-grid {
+  margin: 0;
+}
+.academy-launch-canvas-grid > div {
+  background: rgba(255,255,255,0.82);
+}
+.academy-launch-canvas-grid strong {
+  font-size: 0.68rem;
+  letter-spacing: 0.07em;
+}
+.academy-launch-canvas-decision {
+  margin-top: 10px;
+  padding: 15px;
+  border: 1px solid rgba(152, 123, 67, 0.25);
+  border-radius: 11px;
+  background: rgba(255,255,255,0.82);
+}
+.academy-launch-canvas-decision strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+.academy-launch-canvas-decision p {
+  margin: 0;
+  color: #68776b;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+.academy-launch-resources {
+  display: grid;
+  gap: 9px;
+  margin: 20px 0 28px;
+  padding: 19px;
+  border: 1px solid rgba(91, 123, 100, 0.18);
+  border-radius: 15px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-launch-resources a {
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(91, 123, 100, 0.15);
+  color: #315d4c;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: rgba(49, 93, 76, 0.35);
+  text-underline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .academy-launch-format-grid { grid-template-columns: 1fr; }
+  .academy-launch-sequence { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .academy-launch-paths,
+  .academy-launch-outcomes,
+  .academy-launch-channels,
+  .academy-launch-copy,
+  .academy-launch-first-experience,
+  .academy-launch-measures,
+  .academy-launch-learning-loop,
+  .academy-launch-growth,
+  .academy-launch-canvas-grid {
+    grid-template-columns: 1fr;
+  }
+  .academy-launch-sequence { grid-template-columns: 1fr; }
+  .academy-launch-principle,
+  .academy-launch-message,
+  .academy-launch-canvas,
+  .academy-launch-resources { padding: 16px 13px; }
+  .academy-launch-resources a { font-size: 0.79rem; }
+}
