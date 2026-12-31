@@ -3914,3 +3914,104 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     margin-top: 28px;
   }
 }
+
+
+/* ============================================================
+   CREATOR SPACE — INNER INTELLIGENCE
+   Three distinct, persistent reflection spaces.
+   ============================================================ */
+.world-builder-page .creator-inner-intelligence {
+  width: min(1320px, calc(100% - 72px));
+  margin: 76px auto 82px;
+  padding: clamp(30px, 4.5vw, 58px);
+  border: 1px solid rgba(43,91,77,.14);
+  border-radius: 30px;
+  background:
+    radial-gradient(ellipse at 94% 4%, rgba(91,177,164,.12), transparent 32%),
+    linear-gradient(145deg, rgba(255,255,251,.88), rgba(237,245,237,.82));
+  box-shadow: 0 22px 60px rgba(33,70,59,.065), inset 0 1px 0 rgba(255,255,255,.95);
+}
+.world-builder-page .creator-inner-intelligence-heading {
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+.world-builder-page .creator-inner-intelligence-heading h2 {
+  margin: 12px 0 10px;
+  color: #173e39;
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 3.4vw, 3.1rem);
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+.world-builder-page .creator-inner-intelligence-heading p,
+.world-builder-page .creator-inner-intelligence-card p {
+  color: #71827a;
+  line-height: 1.75;
+}
+.world-builder-page .creator-inner-intelligence-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.world-builder-page .creator-inner-intelligence-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: 26px;
+  border: 1px solid rgba(43,91,77,.12);
+  border-radius: 22px;
+  background: rgba(255,255,252,.78);
+  box-shadow: 0 12px 34px rgba(33,70,59,.045);
+}
+.world-builder-page .creator-inner-card-index {
+  margin-bottom: 22px;
+  color: #a87932;
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+}
+.world-builder-page .creator-inner-intelligence-card h3 {
+  margin: 12px 0 4px;
+  color: #173e39;
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  letter-spacing: -.025em;
+}
+.world-builder-page .creator-inner-intelligence-card p {
+  min-height: 78px;
+  margin: 6px 0 18px;
+  font-size: .92rem;
+}
+.world-builder-page .creator-inner-intelligence-card textarea {
+  width: 100%;
+  min-height: 140px;
+  margin-top: auto;
+  padding: 15px 16px;
+  resize: vertical;
+  line-height: 1.65;
+}
+.world-builder-page .creator-inner-intelligence-card .world-builder-button {
+  width: 100%;
+  margin-top: 15px;
+}
+@media (max-width: 900px) {
+  .world-builder-page .creator-inner-intelligence-grid {
+    grid-template-columns: 1fr;
+  }
+  .world-builder-page .creator-inner-intelligence-card p {
+    min-height: 0;
+  }
+}
+@media (max-width: 700px) {
+  .world-builder-page .creator-inner-intelligence {
+    width: calc(100% - 32px);
+    margin: 48px auto 56px;
+    padding: 24px 18px;
+    border-radius: 24px;
+  }
+  .world-builder-page .creator-inner-intelligence-card {
+    padding: 22px;
+  }
+}
