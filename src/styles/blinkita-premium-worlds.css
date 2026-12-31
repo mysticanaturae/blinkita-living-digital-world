@@ -784,3 +784,82 @@ main[class*="world-builder"] {
 .premium-portal-layout .portal-identity-details p {
   margin-top: 8px;
 }
+
+
+/* WORLD DASHBOARD — personal overview, not another ecosystem landing page */
+.world-dashboard .living-header {
+  margin-bottom: 28px;
+}
+.world-dashboard .living-header .living-disclosure-eyebrow {
+  color: #a4773e;
+  letter-spacing: .2em;
+}
+.world-dashboard .living-header p {
+  max-width: 640px;
+}
+.world-dashboard .living-dashboard-stats {
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.world-dashboard .living-dashboard-stats > .living-card {
+  padding: 18px 21px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(255,255,251,.97), rgba(239,246,239,.92));
+  box-shadow: 0 7px 22px rgba(48,83,72,.055), inset 0 1px 0 rgba(255,255,255,.98);
+}
+.world-dashboard .living-dashboard-stats > .living-card span {
+  font-size: .58rem;
+  letter-spacing: .14em;
+}
+.world-dashboard .living-dashboard-stats > .living-card strong {
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+}
+.world-dashboard .living-dashboard-sections {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 13px;
+}
+.world-dashboard .living-dashboard-sections .living-disclosure {
+  min-width: 0;
+  height: fit-content;
+}
+.world-dashboard .living-dashboard-sections .living-disclosure-summary {
+  min-height: 82px;
+  padding: 19px 22px;
+}
+.world-dashboard .living-dashboard-sections .living-disclosure-content {
+  padding: 0 22px 22px;
+}
+.world-dashboard .living-dashboard-sections .living-button {
+  max-width: 100%;
+  white-space: normal;
+}
+@media (max-width: 680px) {
+  .world-dashboard .living-dashboard-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .world-dashboard .living-dashboard-stats > .living-card {
+    padding: 13px 10px;
+    gap: 6px;
+  }
+  .world-dashboard .living-dashboard-stats > .living-card span {
+    font-size: .49rem;
+    letter-spacing: .07em;
+    line-height: 1.35;
+  }
+  .world-dashboard .living-dashboard-stats > .living-card strong {
+    font-size: .9rem;
+  }
+  .world-dashboard .living-dashboard-sections {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .world-dashboard .living-dashboard-sections .living-disclosure-summary {
+    min-height: 72px;
+    padding: 16px 17px;
+  }
+  .world-dashboard .living-dashboard-sections .living-disclosure-content {
+    padding: 0 17px 18px;
+  }
+}
