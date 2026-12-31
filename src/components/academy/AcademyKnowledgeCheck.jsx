@@ -2,8 +2,11 @@ import React from "react";
 import academyQuestionBank from "./academyQuestionBank";
 
 function pickQuestions(lessonId) {
-  const pool = academyQuestionBank[lessonId] || [];
-  const shuffled = [...pool].sort(() => Math.random() - 0.5);
+  const shuffled = [...(academyQuestionBank[lessonId] || [])];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
+  }
   return shuffled.slice(0, Math.min(2, shuffled.length));
 }
 
