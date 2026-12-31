@@ -1,5 +1,6 @@
 ﻿import React from "react";
 import "./BlinkitaAcademy.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const academyPaths = [
   {
@@ -50,48 +51,50 @@ export default function BlinkitaAcademy() {
 
         <h1>LEARN BY CREATING</h1>
 
-        <p>
-          You do not need to know everything before you begin.
-          Start with what you want to create.
-        </p>
       </section>
 
-      <section
-        className="academy-paths"
-        aria-label="Blinkita Academy learning paths"
+      <ExpandableSection
+        className="academy-paths-disclosure"
+        eyebrow="YOUR LEARNING PATH"
+        title="Start with what you want to create"
+        description="Choose the direction that matches the idea or skill you want to explore."
       >
-        {academyPaths.map((path) => (
-          <button
-            key={path.id}
-            type="button"
-            className="academy-path-card"
-          >
-            <span className="academy-path-icon" aria-hidden="true">
-              {path.icon}
-            </span>
+        <section
+          className="academy-paths"
+          aria-label="Blinkita Academy learning paths"
+        >
+          {academyPaths.map((path) => (
+            <article
+              key={path.id}
+              className="academy-path-card"
+            >
+              <span className="academy-path-icon" aria-hidden="true">
+                {path.icon}
+              </span>
 
-            <span className="academy-path-title">
-              {path.title}
-            </span>
+              <span className="academy-path-title">
+                {path.title}
+              </span>
 
-            <span className="academy-path-description">
-              {path.description}
-            </span>
-          </button>
-        ))}
-      </section>
+              <span className="academy-path-description">
+                {path.description}
+              </span>
+            </article>
+          ))}
+        </section>
+      </ExpandableSection>
 
-      <section className="academy-principle">
-        <div className="academy-principle-label">
-          THE BLINKITA PRINCIPLE
-        </div>
-
-        <p>
-          You do not learn a tool first.
-          You learn what you are trying to create —
-          and the right tools become part of the journey.
+      <ExpandableSection
+        className="academy-principle-disclosure"
+        eyebrow="THE BLINKITA PRINCIPLE"
+        title="Learn what you are trying to create."
+        description="The right tools become part of the journey."
+      >
+        <p className="academy-principle-copy">
+          You do not need to learn every tool first. Begin with the creation
+          you want to bring into the world, then learn what helps you make it real.
         </p>
-      </section>
+      </ExpandableSection>
     </main>
   );
 }
