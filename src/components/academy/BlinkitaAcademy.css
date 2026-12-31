@@ -8723,3 +8723,66 @@
   .blinkita-academy .academy-learning-records { padding: 18px 15px; }
   .blinkita-academy .academy-learning-record-meta { display: grid; }
 }
+
+
+/* Personal lesson reflection notes. */
+.blinkita-academy .academy-lesson-reflection {
+  flex: 1 1 100%;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(53,111,91,.12);
+}
+.blinkita-academy .academy-lesson-reflection summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #286b5a;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .09em;
+  cursor: pointer;
+  list-style: none;
+}
+.blinkita-academy .academy-lesson-reflection summary::-webkit-details-marker { display: none; }
+.blinkita-academy .academy-lesson-reflection summary::marker { content: ""; }
+.blinkita-academy .academy-lesson-reflection summary span { color: #a8752e; font-size: 1rem; }
+.blinkita-academy .academy-lesson-reflection label {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  color: #587268;
+  font-size: .78rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-lesson-reflection textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 10px;
+  background: rgba(255,255,255,.78);
+  color: #19483f;
+  font: inherit;
+  resize: vertical;
+}
+.blinkita-academy .academy-lesson-reflection button {
+  margin-top: 9px;
+  padding: 9px 13px;
+  border: 1px solid rgba(40,107,90,.25);
+  border-radius: 999px;
+  background: rgba(49,141,128,.08);
+  color: #286b5a;
+  font-size: .63rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  cursor: pointer;
+}
+.blinkita-academy .academy-lesson-reflection small {
+  display: inline-block;
+  margin-left: 10px;
+  color: #4c806d;
+  font-size: .72rem;
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-lesson-reflection small { display: block; margin: 8px 0 0; }
+}
