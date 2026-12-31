@@ -2359,3 +2359,103 @@
     padding: 17px 18px;
   }
 }
+
+
+/* Turn curiosity into a practical next step lesson */
+.blinkita-academy .academy-curiosity-steps,
+.blinkita-academy .academy-curiosity-week,
+.blinkita-academy .academy-curiosity-next {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 27px;
+}
+.blinkita-academy .academy-curiosity-steps > div,
+.blinkita-academy .academy-curiosity-week > div,
+.blinkita-academy .academy-curiosity-next > div {
+  min-width: 0;
+  padding: 17px 19px;
+  border: 1px solid rgba(94, 132, 111, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, 0.97), rgba(237, 244, 235, 0.9));
+}
+.blinkita-academy .academy-curiosity-steps > div > span,
+.blinkita-academy .academy-curiosity-example > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #a1844b;
+  font-size: 0.67rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.blinkita-academy .academy-curiosity-steps strong,
+.blinkita-academy .academy-curiosity-week strong,
+.blinkita-academy .academy-curiosity-next strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #356b54;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.blinkita-academy .academy-curiosity-steps p,
+.blinkita-academy .academy-curiosity-week p,
+.blinkita-academy .academy-curiosity-next p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-curiosity-steps > div:first-child {
+  border-color: rgba(174, 143, 76, 0.32);
+}
+.blinkita-academy .academy-curiosity-steps > div:last-child {
+  grid-column: 1 / -1;
+}
+.blinkita-academy .academy-curiosity-example {
+  margin: 20px 0 25px;
+  padding: 19px 21px;
+  border: 1px solid rgba(94, 132, 111, 0.2);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, 0.97), rgba(237, 244, 235, 0.9));
+}
+.blinkita-academy .academy-curiosity-example ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.blinkita-academy .academy-curiosity-example li {
+  color: #56665c;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-curiosity-example li strong {
+  color: #356b54;
+}
+.blinkita-academy .academy-curiosity-week {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.blinkita-academy .academy-curiosity-next > div {
+  background: linear-gradient(145deg, rgba(248, 245, 232, 0.78), rgba(241, 246, 239, 0.92));
+}
+@media (max-width: 700px) {
+  .blinkita-academy .academy-curiosity-week {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .blinkita-academy .academy-curiosity-steps,
+  .blinkita-academy .academy-curiosity-next {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .blinkita-academy .academy-curiosity-steps > div:last-child {
+    grid-column: auto;
+  }
+  .blinkita-academy .academy-curiosity-steps > div,
+  .blinkita-academy .academy-curiosity-week > div,
+  .blinkita-academy .academy-curiosity-next > div,
+  .blinkita-academy .academy-curiosity-example {
+    padding: 15px 16px;
+  }
+}
