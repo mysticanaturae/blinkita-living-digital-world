@@ -1976,6 +1976,12 @@ export default function WorldBuilderHome() {
                         <p>Your saved reflections, insights and personal discoveries, gathered in one place.</p>
                     </div>
 
+                    <details className="creator-journal-archive">
+                        <summary className="creator-journal-archive-summary">
+                            <span>OPEN YOUR JOURNAL ARCHIVE</span>
+                            <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-journal-archive-content">
                     <div className="creator-journal-tools">
                         <label className="creator-journal-search">
                             <span className="sr-only">Search your journal</span>
@@ -2006,23 +2012,15 @@ export default function WorldBuilderHome() {
 
                     <div className="creator-reflection-history-list" role="region" aria-label="Saved journal entries" tabIndex="0">
                         {visibleCreatorJournalEntries.length > 0 ? visibleCreatorJournalEntries.map((entry, index) => (
-                            <details className="creator-reflection-history-entry creator-journal-entry" key={entry.id || entry.date || `journal-${index}`}>
-                                <summary className="creator-journal-entry-summary">
-                                    <span className="creator-journal-entry-copy">
-                                        <span className="creator-reflection-history-meta">
-                                            <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
-                                            <span>{String(entry.source || "REFLECTION").replaceAll("_", " ")}</span>
-                                            {entry.kin != null && <span>Kin {entry.kin}{entry.sign ? ` · ${entry.sign}` : ""}</span>}
-                                        </span>
-                                        <span className="creator-journal-entry-title">{entry.title || entry.question || "Personal reflection"}</span>
-                                        <span className="creator-journal-entry-preview">{String(entry.content || entry.answer || "").replace(/\\s+/g, " ").slice(0, 150)}{String(entry.content || entry.answer || "").length > 150 ? "…" : ""}</span>
-                                    </span>
-                                    <span className="creator-journal-entry-toggle" aria-hidden="true">+</span>
-                                </summary>
-                                <div className="creator-journal-entry-content">
-                                    <p>{entry.content || entry.answer}</p>
+                            <article className="creator-reflection-history-entry" key={entry.id || entry.date || `journal-${index}`}>
+                                <div className="creator-reflection-history-meta">
+                                    <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
+                                    <span>{String(entry.source || "REFLECTION").replaceAll("_", " ")}</span>
+                                    {entry.kin != null && <span>Kin {entry.kin}{entry.sign ? ` · ${entry.sign}` : ""}</span>}
                                 </div>
-                            </details>
+                                <h3>{entry.title || entry.question || "Personal reflection"}</h3>
+                                <p>{entry.content || entry.answer}</p>
+                            </article>
                         )) : (
                             <div className="creator-journal-empty">
                                 <strong>No entries found.</strong>
@@ -2030,6 +2028,8 @@ export default function WorldBuilderHome() {
                             </div>
                         )}
                     </div>
+                        </div>
+                    </details>
                 </section>
             )}
 
