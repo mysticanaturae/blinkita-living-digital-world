@@ -1954,19 +1954,26 @@ export default function WorldBuilderHome() {
             </section>
 
             <section className="creator-reflection-single">
-                <div className="creator-reflection-single-copy">
-                    <span className="world-builder-card-label">YOUR PERSONAL REFLECTION</span>
-                    <div className="daily-question-energy">
-                        <span className="daily-question-symbol">{todayTzolkin.sign.symbol}</span>
-                        <span>Kin {todayTzolkin.kin} · {todayTzolkin.sign.classic} · {todayTzolkin.sign.meaning}</span>
+                <details className="creator-personal-reflection">
+                    <summary className="creator-personal-reflection-summary">
+                        <span className="world-builder-card-label">YOUR PERSONAL REFLECTION</span>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="creator-personal-reflection-content">
+                        <div className="creator-reflection-single-copy">
+                            <div className="daily-question-energy">
+                                <span className="daily-question-symbol">{todayTzolkin.sign.symbol}</span>
+                                <span>Kin {todayTzolkin.kin} · {todayTzolkin.sign.classic} · {todayTzolkin.sign.meaning}</span>
+                            </div>
+                            <h2>{dailyQuestion}</h2>
+                            <p>One space for what you notice, what you are learning and what you want to remember. Your reflections are kept in your Personal Journey.</p>
+                        </div>
+                        <div className="creator-reflection-single-editor">
+                            <textarea value={dailyAnswer} onChange={event => setDailyAnswer(event.target.value)} placeholder="What are you noticing, questioning or discovering today?" rows="6" />
+                            <button type="button" className="world-builder-button" onClick={handleSaveDailyAnswer}>SAVE TO MY PERSONAL JOURNEY</button>
+                        </div>
                     </div>
-                    <h2>{dailyQuestion}</h2>
-                    <p>One space for what you notice, what you are learning and what you want to remember. Your reflections are kept in your Personal Journey.</p>
-                </div>
-                <div className="creator-reflection-single-editor">
-                    <textarea value={dailyAnswer} onChange={event => setDailyAnswer(event.target.value)} placeholder="What are you noticing, questioning or discovering today?" rows="6" />
-                    <button type="button" className="world-builder-button" onClick={handleSaveDailyAnswer}>SAVE TO MY PERSONAL JOURNEY</button>
-                </div>
+                </details>
             </section>
             {creatorJournalEntries.length > 0 && (
                 <section className="creator-reflection-history" aria-labelledby="creator-reflection-history-title">
