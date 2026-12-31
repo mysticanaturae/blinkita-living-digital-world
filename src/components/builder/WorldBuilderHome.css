@@ -1060,3 +1060,105 @@
     font-size: .64rem;
   }
 }
+
+
+/* LIVING WORLDS OVERVIEW — compact, live stage summary */
+.world-builder-home .world-builder-world-overview {
+  display: grid;
+  grid-template-columns: minmax(110px, .65fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  border: 1px solid rgba(107,126,145,.14);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255,255,253,.96), rgba(239,245,240,.88));
+}
+
+.world-builder-home .world-builder-world-overview-total {
+  display: grid;
+  gap: 5px;
+}
+
+.world-builder-home .world-builder-world-overview-total span {
+  color: #98703c;
+  font-size: .61rem;
+  font-weight: 750;
+  letter-spacing: .14em;
+}
+
+.world-builder-home .world-builder-world-overview-total strong {
+  color: #304b55;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.world-builder-home .world-builder-world-stage-counts {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.world-builder-home .world-builder-world-stage-count {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 0;
+  padding: 10px 5px;
+  border: 1px solid rgba(107,126,145,.12);
+  border-radius: 13px;
+  background: rgba(255,255,253,.78);
+}
+
+.world-builder-home .world-builder-world-stage-count > span {
+  font-size: .95rem;
+}
+
+.world-builder-home .world-builder-world-stage-count strong {
+  color: #304b55;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.world-builder-home .world-builder-world-stage-count small {
+  color: #71838a;
+  font-size: .53rem;
+  font-weight: 750;
+  letter-spacing: .06em;
+  text-align: center;
+}
+
+.world-builder-home .world-builder-world-overview > .world-builder-primary-button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin-top: 1px;
+}
+
+@media (max-width: 760px) {
+  .world-builder-home .world-builder-world-overview {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding: 14px;
+  }
+  .world-builder-home .world-builder-world-overview-total {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+  .world-builder-home .world-builder-world-stage-counts {
+    gap: 5px;
+  }
+  .world-builder-home .world-builder-world-stage-count {
+    padding: 9px 2px;
+    border-radius: 10px;
+  }
+  .world-builder-home .world-builder-world-stage-count small {
+    font-size: .47rem;
+    letter-spacing: .025em;
+  }
+  .world-builder-home .world-builder-world-overview > .world-builder-primary-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
