@@ -84,90 +84,154 @@ function getIntelligence(world) {
 
 
 
-function buildContext(world) {
+function buildContext(worldState) {
+    const activeWorld =
+        worldState?.livingWorld || {};
 
-    const memory =
-        getMemory(world);
+    const contextualWorld = {
+        ...activeWorld,
+        ...worldState,
 
-    const intelligence =
-        getIntelligence(world);
+        id:
+            activeWorld.id ||
+            worldState?.id ||
+            null,
 
-    const guidance =
-        WorldIntelligence.analyze(world);
+        identity:
+            activeWorld.identity ||
+            worldState?.identity ||
+            null,
 
+        status:
+            worldState?.status ||
+            activeWorld.status ||
+            null,
 
+        creationStage:
+            activeWorld.creationStage ||
+            null,
 
-    return {
+        lifecycle:
+            activeWorld.lifecycle ||
+            null,
 
-       world: {
+        seed:
+            activeWorld.seed ||
+            null,
 
-    id:
-        world?.id || null,
+        creator:
+            worldState?.creator ||
+            activeWorld.creator ||
+            null,
 
-    identity:
-        world?.identity || null,
+        evolution:
+            worldState?.evolution ||
+            activeWorld.evolution ||
+            null,
 
-    status:
-        world?.status || null,
+        journey:
+            worldState?.journey ||
+            activeWorld.journey ||
+            null,
 
-    creationStage:
-        world?.creationStage || null,
+        relationships:
+            worldState?.relationships ||
+            activeWorld.relationships ||
+            [],
 
-    lifecycle:
-        world?.lifecycle || null,
+        harmony:
+            worldState?.harmony ||
+            activeWorld.harmony ||
+            null,
 
-    seed:
-        world?.seed || null,
+        discovery:
+            worldState?.discovery ||
+            activeWorld.discovery ||
+            null,
 
-    creator:
-        world?.creator || null,
+        creations:
+            worldState?.creations ||
+            activeWorld.creations ||
+            [],
 
-    evolution:
-        world?.evolution || null,
+        authenticity:
+            worldState?.authenticity ||
+            activeWorld.authenticity ||
+            null,
 
-    journey:
-        world?.journey || null,
+        governance:
+            worldState?.governance ||
+            activeWorld.governance ||
+            null,
 
-    relationships:
-        world?.relationships || [],
+        decision:
+            worldState?.decision ||
+            activeWorld.decision ||
+            null,
 
-    harmony:
-        world?.harmony || null,
+        action:
+            worldState?.action ||
+            activeWorld.action ||
+            null,
 
-    discovery:
-        world?.discovery || null,
+        portalAnswers:
+            worldState?.portalAnswers ||
+            activeWorld.portalAnswers ||
+            {},
 
-    creations:
-        world?.creations || [],
+        portalResponses:
+            worldState?.portalResponses ||
+            activeWorld.portalResponses ||
+            {},
 
-    authenticity:
-        world?.authenticity || null,
+        memory:
+            worldState?.memory ||
+            activeWorld.memory ||
+            [],
 
-    governance:
-        world?.governance || null,
-
-    decision:
-        world?.decision || null,
-
-    action:
-        world?.action || null,
-
-    portalAnswers:
-        world?.portalAnswers || {},
-
-    portalResponses:
-        world?.portalResponses || {}
-
-},
-
-        memory,
-
-        intelligence,
-
-        guidance
-
+        intelligence:
+            worldState?.intelligence ||
+            activeWorld.intelligence ||
+            {}
     };
 
+    const memory =
+        getMemory(contextualWorld);
+
+    const intelligence =
+        getIntelligence(contextualWorld);
+
+    const guidance =
+        WorldIntelligence.analyze(
+            contextualWorld
+        );
+
+    return {
+        world: {
+            id: contextualWorld.id,
+            identity: contextualWorld.identity,
+            status: contextualWorld.status,
+            creationStage: contextualWorld.creationStage,
+            lifecycle: contextualWorld.lifecycle,
+            seed: contextualWorld.seed,
+            creator: contextualWorld.creator,
+            evolution: contextualWorld.evolution,
+            journey: contextualWorld.journey,
+            relationships: contextualWorld.relationships,
+            harmony: contextualWorld.harmony,
+            discovery: contextualWorld.discovery,
+            creations: contextualWorld.creations,
+            authenticity: contextualWorld.authenticity,
+            governance: contextualWorld.governance,
+            decision: contextualWorld.decision,
+            action: contextualWorld.action,
+            portalAnswers: contextualWorld.portalAnswers,
+            portalResponses: contextualWorld.portalResponses
+        },
+        memory,
+        intelligence,
+        guidance
+    };
 }
 
 
