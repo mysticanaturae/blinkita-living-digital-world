@@ -226,6 +226,7 @@ export function calculateTzolkin(date){
 
 
 
+    // GMT 584283 alignment: 2012-12-21 is 4 Ajaw, Kin 160.
     const kin = ((days + 159) % 260 + 260) % 260 + 1;
 
 
