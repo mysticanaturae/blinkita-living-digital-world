@@ -62,6 +62,7 @@ const academyLessonLinks = {
   "Reading a Tzolk'in Date: Number, Day Sign and Calendar Sequence": "academy-article-reading-date",
   "The Haab': understanding the 365-day solar calendar": "academy-article-haab",
   "The Long Count: understanding Maya historical time": "academy-article-long-count",
+  "The relationship between numbers and day signs": "academy-article-number-day-relationship",
   "The Calendar Round: how Tzolk'in and Haab' work together": "academy-article-calendar-round",
   "Maya calendar traditions: history, diversity and living knowledge": "academy-article-living-traditions",
   "The Keepers of Time: the Maya Ajq'ijab' and my initiation as Saq I'x": "academy-article-daykeepers",
@@ -1119,9 +1120,92 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson academy-article-destination" id="academy-article-day-signs" aria-labelledby="academy-day-signs-title">
+      
+<section className="academy-featured-lesson academy-article-destination" id="academy-article-number-day-relationship" aria-labelledby="academy-number-day-relationship-title">
+  <div className="academy-featured-lesson-heading">
+    <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 02 · LESSON 01</span>
+    <h2 id="academy-number-day-relationship-title">The Relationship Between Numbers and Day Signs</h2>
+    <p>Understand how two independent sequences move together to create the 260 unique day combinations of the Tzolk'in.</p>
+  </div>
+  <details className="academy-article" open>
+    <summary>
+      <span>READ THE LESSON</span>
+      <span className="academy-article-toggle" aria-hidden="true">+</span>
+    </summary>
+    <article className="academy-article-body">
+      <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+      <p className="academy-article-lead">A Tzolk'in date is formed by bringing together a number from 1 to 13 and one of twenty day names. These are two separate sequences. They advance together, but they do not have the same length and they do not restart at the same time.</p>
+
+      <h3>Two sequences moving at once</h3>
+      <p>The number sequence moves from 1 through 13 and then begins again at 1. The day-name sequence moves through twenty names in its established order and then returns to its beginning. Each new day advances both sequences by one step.</p>
+      <div className="academy-number-day-pair">
+        <div className="academy-number-day-track">
+          <span>NUMBER CYCLE · 1–13</span>
+          <div className="academy-number-day-numbers">
+            {Array.from({ length: 13 }, (_, i) => <b key={i}>{i + 1}</b>)}
+          </div>
+          <small>After 13, the number returns to 1.</small>
+        </div>
+        <div className="academy-number-day-track">
+          <span>DAY-NAME CYCLE · 20 NAMES</span>
+          <div className="academy-number-day-names">
+            <b>Imix'</b><b>Ik'</b><b>Ak'b'al</b><b>K'an</b><b>Chikchan</b><b>…</b><b>Ajaw</b>
+          </div>
+          <small>The day names continue through all twenty positions before returning to Imix'.</small>
+        </div>
+      </div>
+
+      <h3>How the combinations advance</h3>
+      <p>In a commonly used Yucatec-style sequence, the first few combinations are 1 Imix', 2 Ik', 3 Ak'b'al and 4 K'an. The number and the day name both move forward by one position each day. When the number reaches 13, it returns to 1 on the following day, while the day-name sequence continues forward.</p>
+      <div className="academy-number-day-sequence" aria-label="Example of consecutive Tzolk'in combinations">
+        <div><small>DAY 01</small><strong>1 Imix'</strong></div>
+        <div><small>DAY 02</small><strong>2 Ik'</strong></div>
+        <div><small>DAY 03</small><strong>3 Ak'b'al</strong></div>
+        <div><small>DAY 04</small><strong>4 K'an</strong></div>
+        <div><small>…</small><strong>…</strong></div>
+        <div><small>DAY 14</small><strong>1 Ix</strong></div>
+      </div>
+      <p>The example illustrates the mechanics of the count, not a universal spelling system. Day-name forms differ between Maya languages and scholarly transcription conventions. The Yucatec term Tzolk'in and the K'iche' term Chol Q'ij also belong to distinct living linguistic and cultural contexts.</p>
+
+      <h3>Why are there 260 combinations?</h3>
+      <p>The number sequence has thirteen positions and the day-name sequence has twenty. Because the two sequences advance together, the same number-name pairing returns only when both cycles have completed a whole number of rounds. Their first shared return occurs after the least common multiple of 13 and 20:</p>
+      <div className="academy-number-day-equation">
+        <div><strong>13</strong><span>positions in the number cycle</span></div>
+        <b>×</b>
+        <div><strong>20</strong><span>positions in the day-name cycle</span></div>
+        <b>=</b>
+        <div><strong>260</strong><span>unique day combinations</span></div>
+      </div>
+      <p>After 260 days, both sequences return to their starting positions together. This is why a particular combination, such as 1 Imix', repeats after 260 days rather than after 13 or 20 days alone.</p>
+
+      <h3>What this structure does and does not tell us</h3>
+      <p>The number is not simply an adjective attached to a day name. It is the current position in a repeating thirteen-day count. The day name is the current position in a separate twenty-name sequence. Reading the date accurately begins by recognising both parts and the way they advance together.</p>
+      <p>The mathematical structure is shared across descriptions of the 260-day cycle, while names, pronunciation, spelling, interpretation and contemporary practice vary among Maya communities. A calendar chart can help us follow the sequence, but it cannot replace the knowledge of the people and communities who maintain these traditions.</p>
+      <p>This lesson focuses on the calendar's structure. It does not assign a fixed personality, prediction or universal meaning to each number-name combination. Those questions require careful attention to specific traditions, sources and the context in which a reading is being made.</p>
+
+      <div className="academy-reflection">
+        <span>CHECK YOUR UNDERSTANDING</span>
+        <ol>
+          <li>How many positions are in the number sequence?</li>
+          <li>How many day names are in the sequence?</li>
+          <li>What advances on each new day?</li>
+          <li>Why does the same number-name pairing return after 260 days?</li>
+          <li>Why should we distinguish the mathematical structure from the interpretations found in particular living traditions?</li>
+        </ol>
+      </div>
+      <div className="academy-lesson-sources">
+        <span>FURTHER READING · SOURCES</span>
+        <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Smithsonian National Museum of the American Indian</a></p>
+        <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian educational resource</a></p>
+        <p><a href="https://www.mesoweb.com/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+      </div>
+    </article>
+  </details>
+</section>
+
+<section className="academy-featured-lesson academy-article-destination" id="academy-article-day-signs" aria-labelledby="academy-day-signs-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 02</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 02 · LESSON 04</span>
           <h2 id="academy-day-signs-title">The 20 Day Signs: Names, Languages and Cultural Context</h2>
           <p>Explore the Yucatec day-name sequence and its corresponding names in the K'iche' Chol Q'ij tradition.</p>
         </div>
@@ -1212,7 +1296,7 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-number-cycle" aria-labelledby="academy-number-cycle-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 03</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 02 · LESSON 02</span>
           <h2 id="academy-number-cycle-title">The 13 Numbers: Understanding the Number Cycle</h2>
           <p>Explore the counting sequence from 1 to 13 and how it moves together with the twenty day names.</p>
         </div>
@@ -1292,7 +1376,7 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-reading-date" aria-labelledby="academy-reading-date-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 04</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 02 · LESSON 03</span>
           <h2 id="academy-reading-date-title">Reading a Tzolk'in Date: Number, Day Sign and Calendar Sequence</h2>
           <p>Learn to read a day combination, follow the sequence and understand what a calendar date does — and does not — tell you.</p>
         </div>
