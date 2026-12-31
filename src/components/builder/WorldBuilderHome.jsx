@@ -29,10 +29,6 @@ import {
 import LivingIntelligencePanel
     from "../intelligence/LivingIntelligencePanel";
 
-import {
-    getWorldBuilderDeck
-} from "../../core/living-cards/WorldBuilderLivingCards";
-
 import "../../styles/world-builder.css";
 import "./WorldBuilderHome.css";
 import ExpandableSection from "../shared/ExpandableSection";
@@ -459,28 +455,6 @@ export default function WorldBuilderHome() {
 
     const [statusFilter, setStatusFilter] =
         useState("all");
-
-
-    const livingCards =
-        useMemo(
-            () => {
-
-                try {
-
-                    return (
-                        getWorldBuilderDeck() ||
-                        []
-                    );
-
-                } catch {
-
-                    return [];
-
-                }
-
-            },
-            []
-        );
 
 
     const currentQuestion =
@@ -1562,114 +1536,6 @@ export default function WorldBuilderHome() {
 
                         )
                     )}
-
-                </div>
-
-            </section>
-            </ExpandableSection>
-
-            <ExpandableSection
-                className="world-builder-cards-disclosure"
-                eyebrow="LIVING CARDS™"
-                title="Materials for your world"
-                description="Explore creative materials that can become part of your world’s architecture."
-            >
-<section
-                className="
-                    world-builder-cards-section
-                    world-builder-premium-section
-                "
-            >
-
-                <div
-                    className="
-                        world-builder-section-heading
-                    "
-                >
-
-                    <span
-                        className="
-                            world-builder-card-eyebrow
-                        "
-                    >
-                        LIVING CARDS™
-                    </span>
-
-                    <h2>
-                        Materials for Your World
-                    </h2>
-
-                    <p>
-                        Living Cards become creative materials
-                        you can bring into the architecture
-                        of your world.
-                    </p>
-
-                </div>
-
-
-                <div
-                    className="
-                        world-builder-card-deck-preview
-                    "
-                >
-
-                    {livingCards
-                        .slice(
-                            0,
-                            5
-                        )
-                        .map(
-                            (
-                                card,
-                                index
-                            ) => (
-
-                                <div
-                                    key={
-                                        card.id ||
-                                        index
-                                    }
-                                    className="
-                                        world-builder-living-card
-                                    "
-                                >
-
-                                    <div
-                                        className="
-                                            world-builder-living-card-image
-                                        "
-                                    >
-                                        {card.image ? (
-                                            <img
-                                                src={card.image}
-                                                alt={card.title || "Living Card"}
-                                            />
-                                        ) : (
-                                            <span>
-                                                {card.symbol || "✦"}
-                                            </span>
-                                        )}
-                                    </div>
-
-                                    <div
-                                        className="
-                                            world-builder-living-card-info
-                                        "
-                                    >
-                                        <small>
-                                            {String(card.number).padStart(3, "0")}
-                                        </small>
-
-                                        <strong>
-                                            {card.title || "Living Card"}
-                                        </strong>
-                                    </div>
-
-                                </div>
-
-                            )
-                        )}
 
                 </div>
 
