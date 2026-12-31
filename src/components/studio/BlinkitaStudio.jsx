@@ -1,5 +1,6 @@
 ﻿import React from "react";
 import "./BlinkitaStudio.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const studioActions = [
   {
@@ -36,32 +37,35 @@ export default function BlinkitaStudio() {
 
         <h1>CREATE</h1>
 
-        <p>
-          Your creative space for turning ideas into living creations.
-        </p>
       </section>
 
-      <section className="studio-actions" aria-label="Studio creative spaces">
-        {studioActions.map((action) => (
-          <button
-            key={action.id}
-            type="button"
-            className="studio-action-card"
-          >
-            <span className="studio-action-icon" aria-hidden="true">
-              {action.icon}
-            </span>
+      <ExpandableSection
+        className="studio-actions-disclosure"
+        eyebrow="YOUR CREATIVE SPACE"
+        title="Explore the studio"
+        description="A place for turning ideas into living creations. Choose the creative direction you want to explore."
+      >
+        <section className="studio-actions" aria-label="Studio creative spaces">
+          {studioActions.map((action) => (
+            <article
+              key={action.id}
+              className="studio-action-card"
+            >
+              <span className="studio-action-icon" aria-hidden="true">
+                {action.icon}
+              </span>
 
-            <span className="studio-action-title">
-              {action.title}
-            </span>
+              <span className="studio-action-title">
+                {action.title}
+              </span>
 
-            <span className="studio-action-description">
-              {action.description}
-            </span>
-          </button>
-        ))}
-      </section>
+              <span className="studio-action-description">
+                {action.description}
+              </span>
+            </article>
+          ))}
+        </section>
+      </ExpandableSection>
     </main>
   );
 }
