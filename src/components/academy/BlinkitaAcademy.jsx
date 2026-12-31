@@ -79,7 +79,8 @@ const academyLessonLinks = {
   "Write a clear creative brief": "academy-article-creative-brief",
   "Choose the right format: book, brand, media or digital product": "academy-article-choose-format",
   "Break a large project into manageable parts": "academy-article-break-project",
-  "Plan a realistic first version": "academy-article-realistic-first-version"
+  "Plan a realistic first version": "academy-article-realistic-first-version",
+  "Build a first draft or prototype": "academy-article-first-draft-prototype"
 };
 
 export default function BlinkitaAcademy() {
@@ -3751,6 +3752,193 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>EDITORIAL NOTE</span>
               <p>MVP is a product-development concept and is not the right label for every creative project. A book, course, service or artistic work may be better described as a first edition, pilot, sample, introductory programme or initial release. The underlying discipline remains the same: define the first meaningful result, protect essential quality and learn before expanding the scope.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-first-draft-prototype" aria-labelledby="academy-first-draft-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 03 · LESSON 01</span>
+          <h2 id="academy-first-draft-title">Build a First Draft or Prototype</h2>
+          <p>Turn the plan into something visible, tangible and ready to learn from.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">An idea becomes easier to understand when it takes a form that someone can see, read, experience or respond to. Your first draft or prototype is not a final performance. It is a working expression of the idea that helps you discover what is clear, what is missing and what needs to change.</p>
+
+            <div className="academy-prototype-principle">
+              <span>THE PURPOSE OF A FIRST DRAFT OR PROTOTYPE</span>
+              <strong>Make the idea tangible enough to learn something important from it.</strong>
+              <p>Choose the simplest form that can answer the question you have. You are not trying to impress people with polish. You are trying to make the central idea understandable and testable.</p>
+            </div>
+
+            <h3>1. Know what you are making</h3>
+            <p>People use the words draft, mock-up, sample, prototype, pilot and first release in different ways. They are related, but they do not mean exactly the same thing.</p>
+            <div className="academy-prototype-definitions">
+              <div><span>FIRST DRAFT</span><strong>An early version of the content or work</strong><p>A manuscript, script, lesson, brand story or other first complete attempt. It gives the creator material to review and improve.</p></div>
+              <div><span>MOCK-UP</span><strong>A visual representation</strong><p>Shows how something may look or be arranged. It can communicate layout and visual direction without working functionality.</p></div>
+              <div><span>PROTOTYPE</span><strong>A model used to explore or test</strong><p>Represents a concept, interaction, service or experience closely enough to investigate a particular question.</p></div>
+              <div><span>PILOT</span><strong>A limited real-world trial</strong><p>Tests delivery with selected participants in a defined setting, with support and clear learning goals.</p></div>
+            </div>
+            <p>A prototype may be a paper sketch, storyboard, role-play, sample chapter, clickable screen flow or simple coded interaction. It does not have to be a miniature finished product. GOV.UK guidance recommends choosing a prototype format that fits the question and using prototypes to explore designs before committing to production. <a href="https://www.gov.uk/service-manual/design/making-prototypes" target="_blank" rel="noreferrer">GOV.UK · Making prototypes ↗</a></p>
+
+            <h3>2. Start with a question, not with a tool</h3>
+            <p>Before opening a design application or writing pages of content, identify what you need to find out. A useful prototype has a learning purpose.</p>
+            <div className="academy-prototype-question-grid">
+              <div><strong>UNDERSTANDING</strong><p>Can someone understand the idea and its promise?</p></div>
+              <div><strong>STRUCTURE</strong><p>Does the sequence or organisation make sense?</p></div>
+              <div><strong>USABILITY</strong><p>Can a person complete the important task?</p></div>
+              <div><strong>FEASIBILITY</strong><p>Can we produce or deliver this with the resources available?</p></div>
+              <div><strong>DESIRABILITY</strong><p>Does it address a real need or create meaningful interest?</p></div>
+              <div><strong>DELIVERY</strong><p>Can the experience work in its intended context?</p></div>
+            </div>
+            <p>Choose one or two questions for the first attempt. If you try to test everything at once, you may not understand what the feedback is actually telling you.</p>
+
+            <h3>3. Choose the right level of detail</h3>
+            <p>Start with the least detailed form that can answer your question. Add detail only when it helps you investigate something that the simpler version cannot reveal.</p>
+            <div className="academy-prototype-fidelity">
+              <div><span>01 · LOW FIDELITY</span><strong>Sketch, outline or storyboard</strong><p>Fast to make and easy to change. Useful for exploring direction, structure, sequence and basic understanding.</p></div>
+              <div><span>02 · MEDIUM FIDELITY</span><strong>Structured draft or wireframe</strong><p>Shows more detail and relationships. Useful for reviewing content, navigation, hierarchy and a representative journey.</p></div>
+              <div><span>03 · HIGH FIDELITY</span><strong>Detailed sample or interactive model</strong><p>Looks or behaves more like the intended result. Useful when visual detail, interaction or realistic delivery needs to be examined.</p></div>
+            </div>
+            <p>Higher fidelity is not automatically better. A detailed model can take longer to change and may make people reluctant to question it. Early on, speed of learning is often more valuable than visual polish.</p>
+
+            <h3>4. Choose a first form for your kind of creation</h3>
+            <div className="academy-prototype-formats">
+              <div>
+                <span>BOOK &amp; WRITING</span><strong>Build a complete sample, not only a beautiful cover</strong>
+                <p>Create a working title, reader promise, table of contents and one representative section. The sample should reveal the voice, depth and reading experience. A short outline can test the structure before a full manuscript exists.</p>
+              </div>
+              <div>
+                <span>APP &amp; DIGITAL PRODUCT</span><strong>Show one complete user journey</strong>
+                <p>Sketch the key screens or create a clickable wireframe. Show how a person starts, completes the core task, receives a result and understands what happens to their information. A prototype may simulate features that are not yet connected to real services or data.</p>
+              </div>
+              <div>
+                <span>BRAND &amp; DESIGN</span><strong>Create a small, coherent identity sample</strong>
+                <p>Prepare a positioning statement, visual direction, typography and colour choices, a sample message and a few applications. Check whether the identity communicates the intended character consistently.</p>
+              </div>
+              <div>
+                <span>COURSE &amp; LEARNING</span><strong>Build one complete learning experience</strong>
+                <p>Draft one lesson with an outcome, explanation, visual, practice activity and a way to check understanding. Test whether a learner can follow it without needing the creator beside them.</p>
+              </div>
+              <div>
+                <span>VIDEO &amp; MEDIA</span><strong>Make a short proof of the story</strong>
+                <p>Use a storyboard, shot list, rough edit or short sample. Test the message, pacing, sound and visual language before producing the full piece.</p>
+              </div>
+              <div>
+                <span>SERVICE &amp; EXPERIENCE</span><strong>Walk through the experience</strong>
+                <p>Write the invitation, map the steps, prepare a sample conversation or role-play the service. Test the practical details, participant needs, boundaries and support.</p>
+              </div>
+            </div>
+
+            <h3>5. Make the core journey visible</h3>
+            <p>For a product or service, do not begin by modelling every screen, feature or possible situation. Show the essential journey from the user's perspective. For a book or course, show the sequence through which the reader or learner receives the promised value.</p>
+            <div className="academy-prototype-journey">
+              <div><span>01</span><strong>ARRIVE</strong><p>How does the person begin?</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>02</span><strong>ACT</strong><p>What do they need to do or explore?</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>03</span><strong>RECEIVE</strong><p>What useful result do they get?</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>04</span><strong>CONTINUE</strong><p>What is clear as the next step?</p></div>
+            </div>
+            <p>This is a learning model, not a mandatory sequence for every project. Adapt it to the real experience you are creating.</p>
+
+            <h3>6. Create the first version in a focused sequence</h3>
+            <div className="academy-prototype-steps">
+              <div><span>STEP 01</span><strong>Return to the brief</strong><p>Keep the audience, need, promise and first-version scope visible while you work.</p></div>
+              <div><span>STEP 02</span><strong>Select one question</strong><p>Write down what this draft or prototype must help you understand.</p></div>
+              <div><span>STEP 03</span><strong>Choose the simplest format</strong><p>Use paper, a document, a visual board, a sample, a role-play or a digital model as appropriate.</p></div>
+              <div><span>STEP 04</span><strong>Make the core complete</strong><p>Include enough of the essential experience to make the idea understandable. Avoid unrelated extras.</p></div>
+              <div><span>STEP 05</span><strong>Label assumptions</strong><p>Mark placeholder content, simulated features, unverified claims and decisions still to be made.</p></div>
+              <div><span>STEP 06</span><strong>Prepare it for review</strong><p>Check that someone can understand what they are seeing and what kind of feedback you need.</p></div>
+            </div>
+
+            <h3>7. Invite feedback without leading the answer</h3>
+            <p>When you share an early version, explain the context briefly, then let the person explore. If you explain every detail or rescue them whenever they hesitate, you may hide the very problem you need to discover.</p>
+            <div className="academy-prototype-feedback">
+              <div><strong>ASK OPEN QUESTIONS</strong><p>What do you think this is for? What would you do next? What feels unclear? What would you expect to happen?</p></div>
+              <div><strong>OBSERVE BEHAVIOUR</strong><p>Notice where people pause, misunderstand, skip, repeat an action or ask for help. Record what happened rather than interpreting too quickly.</p></div>
+              <div><strong>SEPARATE SIGNALS</strong><p>Distinguish a personal preference from a recurring problem, a misunderstanding, a missing requirement or a new opportunity.</p></div>
+              <div><strong>KEEP THE QUESTION OPEN</strong><p>Do not ask only whether someone likes it. Ask whether it helps them do, understand or experience what it promises.</p></div>
+            </div>
+            <p>For a small early test, a few carefully chosen participants can reveal important usability issues, but their reactions are not proof of market-wide demand. Be clear about who took part, what you asked them to do and what the test can or cannot tell you.</p>
+
+            <h3>8. Revise with evidence, not with every opinion</h3>
+            <p>Feedback is information to examine, not a list of instructions you must follow. Look for patterns and return to the original purpose. A useful revision may simplify the work, remove an unnecessary feature, clarify a message or change the structure.</p>
+            <div className="academy-prototype-iteration">
+              <div><span>MAKE</span><strong>Create a version</strong><p>Record what it is intended to show.</p></div>
+              <div><span>SHARE</span><strong>Let people experience it</strong><p>Give them a realistic task or question.</p></div>
+              <div><span>NOTICE</span><strong>Capture what happened</strong><p>Separate observation from interpretation.</p></div>
+              <div><span>REFINE</span><strong>Make a deliberate change</strong><p>State why the change is justified.</p></div>
+            </div>
+            <p>Keep a simple version record: date, what changed, why it changed, what evidence informed the decision and what still needs testing. This prevents the project from becoming a sequence of unexplained edits.</p>
+
+            <h3>9. Protect people and the integrity of the work</h3>
+            <p>Even an early draft or prototype deserves responsible handling. Do not use real personal data in a demonstration unless you have a valid reason and appropriate permission and safeguards. Make simulated functionality clear. Credit source material, secure permission for images and music where required, and do not present unverified claims as established facts.</p>
+            <p>For health, finance, legal, safety-critical or other high-impact contexts, involve qualified specialists and the relevant review before anyone relies on the result. A prototype can explore an idea, but it must not create a misleading impression that an untested service is safe or ready for use.</p>
+
+            <h3>10. Your First Draft &amp; Prototype Canvas</h3>
+            <div className="academy-first-draft-canvas">
+              <span>BLINKITA · MAKE THE IDEA TANGIBLE</span>
+              <div className="academy-first-draft-canvas-grid">
+                <div><strong>WHAT AM I MAKING?</strong><p>Book sample, wireframe, identity board, lesson, storyboard or service walkthrough?</p></div>
+                <div><strong>WHO WILL EXPERIENCE IT?</strong><p>Who is the intended reader, learner, user, client or participant?</p></div>
+                <div><strong>WHAT QUESTION WILL IT ANSWER?</strong><p>What important uncertainty do I need to explore?</p></div>
+                <div><strong>WHAT MUST BE INCLUDED?</strong><p>Which parts are necessary to make the central idea understandable?</p></div>
+                <div><strong>WHAT IS STILL AN ASSUMPTION?</strong><p>Which content, interaction, claim or feature is not yet verified?</p></div>
+                <div><strong>HOW WILL I REVIEW IT?</strong><p>Who can experience it, and what will I observe or ask?</p></div>
+                <div><strong>WHAT WILL I RECORD?</strong><p>Which feedback, decisions and version changes must be preserved?</p></div>
+                <div><strong>WHAT IS THE NEXT DECISION?</strong><p>What evidence will help me continue, revise, test again or stop?</p></div>
+              </div>
+              <div className="academy-first-draft-canvas-final"><strong>MY FIRST TANGIBLE RESULT</strong><p>Describe the exact draft or prototype you will create, the question it will help answer and the person who will experience it.</p></div>
+            </div>
+
+            <h3>11. Check your first draft or prototype</h3>
+            <div className="academy-first-draft-review">
+              <div><strong>UNDERSTANDABLE</strong><p>Can someone understand what the work is and what it is meant to do?</p></div>
+              <div><strong>FOCUSED</strong><p>Does it address the question you set out to explore?</p></div>
+              <div><strong>REPRESENTATIVE</strong><p>Does it show enough of the essential experience to make feedback meaningful?</p></div>
+              <div><strong>HONEST</strong><p>Are placeholders, simulated functions and unknowns clearly identified?</p></div>
+              <div><strong>REVIEWABLE</strong><p>Can someone experience it and give feedback relevant to your question?</p></div>
+              <div><strong>TRACEABLE</strong><p>Have you recorded the version, decisions and next steps?</p></div>
+            </div>
+
+            <section className="academy-first-draft-resources" aria-labelledby="academy-first-draft-resources-title">
+              <div className="academy-first-draft-resources-heading">
+                <span>FURTHER LEARNING · PROTOTYPING &amp; TESTING</span>
+                <h3 id="academy-first-draft-resources-title">Learn from established practice</h3>
+                <p>Explore guidance on choosing prototype formats, testing assumptions and improving ideas through feedback.</p>
+              </div>
+              <div className="academy-first-draft-resource-links">
+                <a href="https://www.gov.uk/service-manual/design/making-prototypes" target="_blank" rel="noreferrer">GOV.UK Service Manual · Making prototypes ↗</a>
+                <a href="https://www.gov.uk/guidance/test-learn-and-grow-playbook/designing-test-ideas-phase-3" target="_blank" rel="noreferrer">GOV.UK · Test, Learn and Grow: Designing test ideas ↗</a>
+                <a href="https://digitalpublicservices.gov.wales/guidance-and-standards/service-manual/designing-user-centred-services/prototyping%2C-testing-and-improving-your-ideas" target="_blank" rel="noreferrer">Digital Public Services Wales · Prototyping, testing and improving ideas ↗</a>
+                <a href="https://itk.mitre.org/prototyping/" target="_blank" rel="noreferrer">MITRE Innovation Toolkit · Prototyping ↗</a>
+              </div>
+            </section>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <ol>
+                <li>Open your Creative Brief, Project Breakdown Canvas and First Version Plan.</li>
+                <li>Choose one important question your project still needs to answer.</li>
+                <li>Create a low- or medium-fidelity draft or prototype that makes the central idea tangible.</li>
+                <li>Ask one or more suitable people to experience it, using a clear task or open questions.</li>
+                <li>Record observations, feedback, assumptions and the changes you decide to make.</li>
+                <li>Save the next version with a short note explaining what changed and why.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL NOTE</span>
+              <p>Prototyping practices differ across creative fields. A manuscript draft, a visual mock-up, an interactive software prototype and a service role-play are not interchangeable artefacts. The shared principle is to choose a form that makes the idea concrete enough for the right kind of review, while being honest about what has and has not been tested.</p>
             </div>
           </article>
         </details>
