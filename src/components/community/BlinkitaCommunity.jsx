@@ -112,13 +112,9 @@ export default function BlinkitaCommunity() {
                 description="Belonging grows through presence, relationship and contribution."
             >
 
-                <div className="community-principle-label">
-                    THE BLINKITA COMMUNITY PRINCIPLE
-                </div>
-
-                <p>
-                    Community is not a place we join.
-                    It is a living field we create together.
+                <p className="community-principle-copy">
+                    Community is not only a place we join. It takes shape through
+                    the relationships, ideas and creations we bring into connection.
                 </p>
 
             </ExpandableSection>
