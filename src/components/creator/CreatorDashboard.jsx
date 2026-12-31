@@ -1152,7 +1152,7 @@ export default function WorldBuilderHome() {
                 <div className="creator-heading-copy">
                     <span className="creator-eyebrow">BLINKITA · THE CREATOR DIMENSION</span>
                     <h1>CREATOR SPACE</h1>
-                    <p>Your identity. Your intelligence. Your living world.</p>
+                    <p>A private space for your ideas, patterns and next creations.</p>
                 </div>
                 <div className="creator-heading-index">
                     <span>01</span>
@@ -1163,11 +1163,11 @@ export default function WorldBuilderHome() {
             <section className="creator-space-intro">
                 <div className="creator-space-intro-copy">
                     <span className="creator-eyebrow">A SPACE THAT BEGINS WITH YOU</span>
-                    <h2>Everything you create begins with the one who creates.</h2>
+                    <h2>Make room for what is ready to take shape.</h2>
                     <p>
-                        This is your place to shape your creator identity, explore the patterns
-                        you carry, gather what matters and give your ideas room to become real.
-                        Your space grows as you do.
+                        Bring your personal pattern, reflections and creative work into one place.
+                        Return to notice what is changing, keep what matters and choose
+                        what you want to bring into the world next.
                     </p>
                 </div>
                 <div className="creator-space-intro-art" aria-hidden="true">
@@ -1713,13 +1713,11 @@ export default function WorldBuilderHome() {
                                     <div>
 
                                         <h2>
-                                            Your Living Starting Point
+                                            Your Tzolk’in Starting Point
                                         </h2>
 
                                         <p>
-                                            Your Birth Matrix reveals
-                                            the Tzolk’in energy you
-                                            entered this life with.
+                                            Explore the Tzolk’in signature connected with your date of birth.
                                         </p>
 
                                     </div>
@@ -1969,13 +1967,12 @@ export default function WorldBuilderHome() {
 
 
                     <h2>
-                        Your Living Intelligence
+                        Your way of seeing
                     </h2>
 
                     <p>
-                        This is where you can begin telling
-                        Blinkita how you think, notice,
-                        understand and make meaning.
+                        Give your questions, principles and observations a place to live. Capture
+                        the ideas and patterns that shape how you understand the world.
                     </p>
 
 
@@ -1989,7 +1986,7 @@ export default function WorldBuilderHome() {
                                 event.target.value
                             )
                         }
-                        placeholder="Tell Blinkita how you think, what you notice, what matters to you, or how you want to be understood..."
+                        placeholder="What do you notice? What do you question? Which principles guide the way you create?"
                         rows="6"
                     />
 
@@ -2064,12 +2061,12 @@ export default function WorldBuilderHome() {
                         <div>
 
                             <h2>
-                                Your creation is becoming real.
+                                Your milestones
                             </h2>
 
                             <p>
-                                Your achievements will appear
-                                here as your Living World evolves.
+                                Your meaningful steps and completed milestones will gather here as your
+                                Creator Space takes shape.
                             </p>
 
                         </div>
@@ -2125,12 +2122,12 @@ export default function WorldBuilderHome() {
                         <div>
 
                             <h2>
-                                The essence of your creation.
+                                The qualities you create from
                             </h2>
 
                             <p>
-                                Your Living World begins with
-                                the creator who brings it into being.
+                                Your chosen archetype is a starting point. Let it remind you of the qualities
+                                you want to bring into what you make.
                             </p>
 
                         </div>
@@ -2182,12 +2179,11 @@ export default function WorldBuilderHome() {
                         <div>
 
                             <h2>
-                                Your Creation Path
+                                Your current chapter
                             </h2>
 
                             <p>
-                                Your creation path will evolve
-                                as your ideas become Living Worlds.
+                                A simple marker of where you are now, and where your creative work may lead next.
                             </p>
 
                         </div>
@@ -2418,7 +2414,7 @@ export default function WorldBuilderHome() {
                             world-builder-memory-intro
                         "
                     >
-                        Tell Blinkita something you want remembered.
+                        Keep what matters close. Add a thought, intention or insight you want to return to.
                     </p>
 
 
@@ -2429,7 +2425,7 @@ export default function WorldBuilderHome() {
                                 event.target.value
                             )
                         }
-                        placeholder="Add something you want your Living World — and Blinkita AI — to remember about you..."
+                        placeholder="Write a thought, intention or insight you want to find again when you return..."
                         rows="6"
                     />
 
@@ -2472,8 +2468,8 @@ export default function WorldBuilderHome() {
                 <header className="oracle-premium-heading">
                     <div className="oracle-premium-heading-copy">
                         <span className="oracle-premium-eyebrow">BLINKITA · LIVING TIME ORACLE</span>
-                        <h2>Meet the message<br /><em>that meets you.</em></h2>
-                        <p>Ten living doorways into rhythm, awareness and the intelligence of your own experience.</p>
+                        <h2>Choose a card.<br /><em>Make space to listen.</em></h2>
+                        <p>A first collection of reflections on rhythm, rest, boundaries, presence and change.</p>
                     </div>
                     <div className="oracle-premium-today">
                         <span className="oracle-premium-today-symbol">{todayTzolkin.sign.symbol}</span>
@@ -2485,15 +2481,15 @@ export default function WorldBuilderHome() {
                 <div className="oracle-premium-experience">
                     <div className="oracle-premium-invitation">
                         <span className="oracle-premium-overline">A MOMENT FOR YOURSELF</span>
-                        <h3>Pause. Feel what draws you.</h3>
-                        <p>The cards are gathered here like a small living collection. Choose the one that catches your eye. Or close your eyes and let the Oracle make the choice.</p>
+                        <h3>What has your attention?</h3>
+                        <p>Take a moment with the deck. Choose the card you feel drawn to, or let the Oracle choose one for you.</p>
                         <div className="oracle-premium-count">
-                            <div><strong>10</strong><span>OPENING CARDS</span></div>
+                            <div><strong>10</strong><span>AVAILABLE NOW</span></div>
                             <i />
-                            <div><strong>190</strong><span>IN THE FULL COLLECTION</span></div>
+                            <div><strong>190</strong><span>PLANNED COLLECTION</span></div>
                         </div>
                         <button type="button" className="oracle-premium-draw" onClick={drawCard}>
-                            <span>✧</span> LET THE ORACLE CHOOSE
+                            <span>✧</span> DRAW A CARD FOR ME
                         </button>
                         <small className="oracle-premium-hint">Your card will open below, with its own image and reflection.</small>
                     </div>
@@ -2501,8 +2497,8 @@ export default function WorldBuilderHome() {
                     <div className="oracle-premium-deck-scene">
                         <div className="oracle-premium-deck-glow" />
                         <div className="oracle-premium-deck-caption">
-                            <span>THE FIRST TEN</span>
-                            <span>SELECT A CARD TO REVEAL</span>
+                            <span>THE FIRST EDITION · 10 CARDS</span>
+                            <span>CHOOSE A CARD TO TURN</span>
                         </div>
                         <div className="oracle-premium-stack" aria-label="Ten clickable BLINKITA Oracle cards">
                             {livingCards.map((card, index) => (
@@ -2526,12 +2522,12 @@ export default function WorldBuilderHome() {
                                 </button>
                             ))}
                         </div>
-                        <div className="oracle-premium-deck-footnote">A new perspective can begin with a single card.</div>
+                        <div className="oracle-premium-deck-footnote">One card. One point of attention. Begin there.</div>
                     </div>
                 </div>
 
                 <div className="oracle-premium-footer">
-                    <span>LISTEN</span><i /><span>CHOOSE</span><i /><span>RECEIVE</span><i /><span>CREATE</span>
+                    <span>PAUSE</span><i /><span>CHOOSE</span><i /><span>REFLECT</span><i /><span>RETURN</span>
                 </div>
             </section>
 
@@ -2544,7 +2540,7 @@ export default function WorldBuilderHome() {
             {selectedCard && (
                 <section className="oracle-reveal-section" aria-live="polite">
                     <div className="oracle-reveal-topline">
-                        <span>YOUR ORACLE MOMENT</span>
+                        <span>YOUR CARD</span>
                         <button type="button" onClick={closeOracle} aria-label="Close revealed card">CLOSE ×</button>
                     </div>
                     <div className="oracle-reveal-content">
@@ -2556,7 +2552,7 @@ export default function WorldBuilderHome() {
                             <span className="oracle-premium-eyebrow">BLINKITA · LIVING TIME ORACLE</span>
                             <span className="oracle-reveal-number">A CARD FOR THIS MOMENT</span>
                             <h2>{selectedCard.title}</h2>
-                            <p className="oracle-reveal-message">{selectedCard.reading || `Let ${selectedCard.title.toLowerCase()} become a moment of attention. Notice where this quality is already present in your life, and what it may be inviting you to experience more consciously today.`}</p>
+                            <p className="oracle-reveal-message">{selectedCard.reading || `Stay with the image for a moment. Notice the detail, word or feeling that stands out first. Begin your reflection there.`}</p>
                             <div className="oracle-reveal-today">{todayTzolkin.tone} {todayTzolkin.sign.classic} <span>·</span> TODAY'S LIVING TIME</div>
                             <button type="button" className="oracle-premium-draw" onClick={drawCard}>DRAW ANOTHER CARD <span>↗</span></button>
                         </div>
