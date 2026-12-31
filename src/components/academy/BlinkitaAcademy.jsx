@@ -81,7 +81,8 @@ const academyLessonLinks = {
   "Break a large project into manageable parts": "academy-article-break-project",
   "Plan a realistic first version": "academy-article-realistic-first-version",
   "Build a first draft or prototype": "academy-article-first-draft-prototype",
-  "Review, improve and prepare your work": "academy-article-review-improve-prepare"
+  "Review, improve and prepare your work": "academy-article-review-improve-prepare",
+  "Choose the next step: publish, present or grow": "academy-article-publish-present-grow"
 };
 
 export default function BlinkitaAcademy() {
@@ -4111,6 +4112,184 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>EDITORIAL NOTE</span>
               <p>Quality assurance varies by format, audience and risk. The checks in this lesson are a practical starting framework, not a certification or a substitute for specialist legal, security, accessibility, editorial or technical review where one is required. A project should be released only when it is fit for its intended use and its remaining limitations are understood.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-publish-present-grow" aria-labelledby="academy-publish-present-grow-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 03 · LESSON 03</span>
+          <h2 id="academy-publish-present-grow-title">Choose the Next Step: Publish, Present or Grow</h2>
+          <p>Bring your work into the world with a clear release, a meaningful introduction and a plan for what comes next.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A finished project needs a next step. That step might be publishing a book, releasing an app, presenting a new brand, opening a course, showing a film or inviting the first clients into a service. The right route depends on what you have made, who it is for and what you want the work to make possible.</p>
+
+            <div className="academy-launch-principle">
+              <span>THE MOMENT OF TRANSITION</span>
+              <strong>Creation makes the work possible. A thoughtful release helps the right people discover it, understand it and decide what to do next.</strong>
+              <p>Publication is not the same as demand, attention is not the same as trust, and a launch announcement is not a complete growth strategy. Each needs its own purpose and evidence.</p>
+            </div>
+
+            <h3>1. Choose the next step that fits the work</h3>
+            <p>Not every project needs a public launch. Some work should be shared privately with a client, presented to a partner, tested with a small group or kept as an internal tool. Choose the smallest responsible next step that creates useful contact with its intended audience.</p>
+            <div className="academy-launch-paths">
+              <div><span>PUBLISH</span><strong>Make the work available</strong><p>Release a book, article, course, digital product, website or app through an appropriate channel. The priority is access, accurate information and a reliable delivery experience.</p></div>
+              <div><span>PRESENT</span><strong>Help people understand its value</strong><p>Demonstrate a concept, pitch a proposal, show a portfolio, screen a film, host a preview or introduce a service to a defined audience.</p></div>
+              <div><span>GROW</span><strong>Develop what has evidence behind it</strong><p>Improve the offer, deepen distribution, build partnerships, add useful features or expand capacity in response to real demand and feedback.</p></div>
+            </div>
+            <p>These routes can overlap. A small public release may also be a presentation; a private pilot may lead to publication; an established product may grow through a new edition or a new audience.</p>
+
+            <h3>2. Define what a successful next step means</h3>
+            <p>Before choosing a platform or designing a campaign, write down the outcome you want. “Get attention” is too vague to guide decisions. Be specific about who should encounter the work and what meaningful action or response would follow.</p>
+            <div className="academy-launch-outcomes">
+              <div><strong>DISCOVERY</strong><p>The intended audience can find the work through a relevant channel.</p></div>
+              <div><strong>UNDERSTANDING</strong><p>People can quickly understand what it is, who it serves and what it offers.</p></div>
+              <div><strong>FIRST VALUE</strong><p>Someone can complete the central action, use the product or experience the work.</p></div>
+              <div><strong>RESPONSE</strong><p>You receive meaningful questions, feedback, enquiries, purchases or participation.</p></div>
+              <div><strong>CONTINUITY</strong><p>You can support the people who engage and learn what should happen next.</p></div>
+            </div>
+            <p>Choose one primary objective for the next release. Supporting objectives are useful, but too many competing goals make it difficult to know whether the step worked.</p>
+
+            <h3>3. Understand your audience and position the work clearly</h3>
+            <p>A launch message should help a real person recognise relevance. Explain the audience, the need or interest, the value offered and the next step. Avoid trying to speak to everyone or promising outcomes that you cannot substantiate.</p>
+            <div className="academy-launch-message">
+              <span>A SIMPLE POSITIONING FRAMEWORK</span>
+              <strong>For [the people this is intended for], this is [what the work is] that helps with [the need or desired outcome]. It is useful because [the relevant difference or approach].</strong>
+              <p>Use plain language. Add evidence, examples or a demonstration where possible. Be clear about limitations, requirements, pricing and what is not included.</p>
+            </div>
+            <p>Ask a few people from the intended audience to explain what they think the offer is after reading your description. If they misunderstand the purpose, improve the message before increasing promotion.</p>
+
+            <h3>4. Choose a channel that matches the audience</h3>
+            <p>The best channel is not automatically the most fashionable or the one with the largest audience. It is a place where the intended people can reasonably discover, evaluate and access your work.</p>
+            <div className="academy-launch-channels">
+              <div><span>OWNED CHANNELS</span><strong>Your website, store, email list or learning platform</strong><p>You control the core information and can maintain a reliable destination. You are responsible for keeping it current, accessible and secure.</p></div>
+              <div><span>PARTNER CHANNELS</span><strong>Collaborators, communities, institutions or retailers</strong><p>Partners can bring trust and relevant reach. Agree responsibilities, permissions, terms, timing and how enquiries or support are handled.</p></div>
+              <div><span>DISCOVERY CHANNELS</span><strong>Search, social platforms, media or events</strong><p>These can help new people encounter the work. Platform rules and reach can change, so avoid depending on one external channel alone.</p></div>
+              <div><span>DIRECT PRESENTATION</span><strong>Demonstrations, conversations, workshops or pitches</strong><p>Direct contact is useful for complex offers, early projects and services where questions and context matter.</p></div>
+            </div>
+            <p>Make the destination clear. If a post, interview or event introduces the work, where should someone go next? A single relevant landing page or contact route is often more helpful than a long list of disconnected links.</p>
+
+            <h3>5. Prepare the release package</h3>
+            <p>Prepare the materials that make the work understandable, accessible and deliverable. The exact package varies by format, but it should be complete enough for the intended channel and audience.</p>
+            <div className="academy-launch-format-grid">
+              <div><span>BOOK &amp; PUBLISHING</span><strong>Publication package</strong><p>Final manuscript and cover, proofed files, title and description, author details, metadata, rights and credits, format specifications, distribution route and reader support information.</p></div>
+              <div><span>APP &amp; DIGITAL PRODUCT</span><strong>Release package</strong><p>Production-ready build, tested onboarding, privacy information, support route, accessibility checks, release notes, monitoring, rollback or recovery plan and store or domain details.</p></div>
+              <div><span>BRAND &amp; DESIGN</span><strong>Identity package</strong><p>Approved identity files, usage guidance, colour and typography specifications, real-world examples, accessible assets, licensing details and handover files.</p></div>
+              <div><span>COURSE &amp; LEARNING</span><strong>Learning package</strong><p>Published lessons, learning outcomes, access instructions, working media and resources, captions or transcripts, learner support, pricing and participation terms.</p></div>
+              <div><span>VIDEO &amp; MEDIA</span><strong>Media package</strong><p>Final masters and delivery formats, captions, transcript, credits, thumbnail or poster, rights clearances, distribution specifications and a destination for the audience.</p></div>
+              <div><span>SERVICE &amp; EXPERIENCE</span><strong>Delivery package</strong><p>Offer description, scope, price and terms, booking or enquiry route, schedule, responsibilities, participant information, safety arrangements and support process.</p></div>
+            </div>
+
+            <h3>6. Plan the release in manageable stages</h3>
+            <p>A release is a sequence of decisions, not only a date. Work backwards from the intended availability and leave enough time for checks, approvals and unexpected corrections. The sequence below is a flexible framework, not a universal countdown.</p>
+            <div className="academy-launch-sequence">
+              <div><span>01 · PREPARE</span><strong>Confirm the offer</strong><p>Audience, purpose, scope, price or access terms, channel, responsibilities and release criteria.</p></div>
+              <div><span>02 · VALIDATE</span><strong>Test with a suitable group</strong><p>Check comprehension, delivery, core functionality and the support process. Fix serious issues first.</p></div>
+              <div><span>03 · ANNOUNCE</span><strong>Introduce the work</strong><p>Prepare the description, preview, demonstration, announcement and relevant partner communications.</p></div>
+              <div><span>04 · RELEASE</span><strong>Make it available</strong><p>Publish or present through the chosen route. Check the destination, access, payments or bookings where applicable.</p></div>
+              <div><span>05 · SUPPORT</span><strong>Look after early users</strong><p>Answer questions, monitor delivery, resolve issues and communicate honestly if something changes.</p></div>
+              <div><span>06 · REVIEW</span><strong>Learn and decide</strong><p>Compare the evidence with your objective. Keep, improve, pause or change the next step.</p></div>
+            </div>
+
+            <h3>7. Create a simple, honest launch message</h3>
+            <p>A useful announcement answers four questions: what is available, who it is for, why it may matter and what the reader can do next. It does not need exaggerated urgency, invented scarcity or claims that cannot be supported.</p>
+            <div className="academy-launch-copy">
+              <div><span>WHAT</span><strong>Name the work clearly.</strong><p>Use the title or offer name people will see on the destination page.</p></div>
+              <div><span>WHO</span><strong>Describe the intended audience.</strong><p>Help the right people recognise themselves without implying that everyone needs it.</p></div>
+              <div><span>WHY</span><strong>Explain the real value.</strong><p>Describe the experience, capability or outcome the work is designed to provide.</p></div>
+              <div><span>NEXT</span><strong>Give one clear action.</strong><p>Read, view, try, book, enrol, purchase, enquire or attend, as appropriate.</p></div>
+            </div>
+            <p>Use genuine testimonials only with permission and accurate context. Disclose paid partnerships or incentives where required. Do not invent endorsements, results, customer numbers or before-and-after claims. Make the terms and limitations easy to find.</p>
+
+            <h3>8. Make the first experience work</h3>
+            <p>Promotion creates an expectation. The first interaction should help the person reach the value they came for. A reader should be able to access the book; a learner should know how to begin; a customer should understand the purchase or booking process; an app user should be able to complete the main task.</p>
+            <div className="academy-launch-first-experience">
+              <div><strong>FIND</strong><p>Can the person locate the correct page, product or event?</p></div>
+              <div><strong>UNDERSTAND</strong><p>Are the offer, requirements, price and next step clear?</p></div>
+              <div><strong>ACCESS</strong><p>Do links, files, accounts, payments or bookings work as promised?</p></div>
+              <div><strong>SUCCEED</strong><p>Can the person complete the first meaningful action?</p></div>
+              <div><strong>GET HELP</strong><p>Is there a clear route for questions, errors or support?</p></div>
+            </div>
+            <p>For digital services, check monitoring, backups, security, privacy notices, incident response and support capacity before inviting a wider audience. For physical or in-person services, check staffing, logistics, safety and contingency arrangements. Never expand access beyond what you can responsibly deliver.</p>
+
+            <h3>9. Measure what matters after release</h3>
+            <p>Choose a small set of measures that relate to the objective. Numbers are useful only when you understand what they represent. Reach or views can show exposure; they do not prove that people understood, valued or used the work.</p>
+            <div className="academy-launch-measures">
+              <div><span>DISCOVERY</span><strong>Relevant reach</strong><p>Visits or enquiries from the intended audience, not only total impressions.</p></div>
+              <div><span>ACTIVATION</span><strong>First meaningful action</strong><p>Readers opening the material, learners beginning a lesson, users completing the core task or participants attending.</p></div>
+              <div><span>VALUE</span><strong>Useful outcomes</strong><p>Completion, repeat use, successful delivery, relevant purchases or progress towards the stated purpose.</p></div>
+              <div><span>QUALITY</span><strong>Friction and reliability</strong><p>Errors, complaints, refunds, support requests, accessibility barriers and delivery incidents.</p></div>
+              <div><span>CONTINUITY</span><strong>Return and relationship</strong><p>Repeat engagement, renewals, referrals or continued participation where appropriate.</p></div>
+            </div>
+            <p>Set a review period and record the starting point. Protect personal information: collect only what you need, explain how it will be used and respect applicable privacy requirements. Do not treat tracking as a substitute for direct conversations or observation.</p>
+
+            <h3>10. Listen, improve and decide what grows</h3>
+            <p>After release, compare what you expected with what actually happened. Speak with users, review support questions, observe behaviour and identify patterns. Some feedback will reveal a communication problem; some will reveal a product problem; some will be an individual preference. Investigate before making large changes.</p>
+            <div className="academy-launch-learning-loop">
+              <div><span>OBSERVE</span><strong>What happened?</strong><p>Gather feedback, behaviour, outcomes and operational evidence.</p></div>
+              <div><span>UNDERSTAND</span><strong>Why might it have happened?</strong><p>Look for recurring patterns and test competing explanations.</p></div>
+              <div><span>DECIDE</span><strong>What deserves a change?</strong><p>Prioritise by user value, risk, evidence and available capacity.</p></div>
+              <div><span>IMPROVE</span><strong>What will the next version do?</strong><p>Make a focused change and define how you will evaluate it.</p></div>
+            </div>
+            <p>Growth does not always mean adding more features or spending more on promotion. It may mean improving onboarding, making the offer clearer, strengthening support, reaching a better-matched audience, building a partnership or deciding not to continue a direction that lacks evidence.</p>
+
+            <h3>11. Build a sustainable next-step plan</h3>
+            <p>Choose a next step that fits the evidence and your capacity. A small project can grow through a sequence of well-chosen improvements. A project that is not ready to scale can remain valuable as a limited pilot, a portfolio piece or a learning experience.</p>
+            <div className="academy-launch-growth">
+              <div><span>STABILISE</span><strong>Make the current version dependable</strong><p>Resolve recurring problems, document the process and make support manageable.</p></div>
+              <div><span>DEEPEN</span><strong>Improve the core value</strong><p>Strengthen the most useful experience before adding unrelated features or offers.</p></div>
+              <div><span>EXTEND</span><strong>Reach a relevant next audience</strong><p>Test a new channel, partnership, language, format or audience segment carefully.</p></div>
+              <div><span>EXPAND</span><strong>Increase capacity responsibly</strong><p>Scale only when demand, quality, resources, rights and operational support can sustain it.</p></div>
+            </div>
+            <p>Keep a simple roadmap: what you learned, what you will change, why it matters, who is responsible and what evidence will tell you whether it worked. Revisit the roadmap when new information appears.</p>
+
+            <h3>12. Your Publish, Present &amp; Grow Canvas</h3>
+            <div className="academy-launch-canvas">
+              <span>BLINKITA · RELEASE &amp; GROWTH PLAN</span>
+              <div className="academy-launch-canvas-grid">
+                <div><strong>THE WORK</strong><p>What exactly are you releasing or presenting?</p></div>
+                <div><strong>THE AUDIENCE</strong><p>Who needs to discover or experience it?</p></div>
+                <div><strong>THE PURPOSE</strong><p>What meaningful next outcome do you want?</p></div>
+                <div><strong>THE CHANNEL</strong><p>Where will people find and access it?</p></div>
+                <div><strong>THE RELEASE PACKAGE</strong><p>Which files, information, permissions and support are ready?</p></div>
+                <div><strong>THE FIRST EXPERIENCE</strong><p>What is the first valuable action someone should complete?</p></div>
+                <div><strong>THE EVIDENCE</strong><p>Which small set of measures and conversations will inform you?</p></div>
+                <div><strong>THE NEXT ITERATION</strong><p>What will you improve, maintain, test or stop?</p></div>
+              </div>
+              <div className="academy-launch-canvas-decision"><strong>YOUR NEXT COMMITMENT</strong><p>Write one concrete next action, its owner, a realistic date and the evidence that will show it is complete.</p></div>
+            </div>
+
+            <h3>13. Further learning and practical guidance</h3>
+            <p>Explore these resources for service publication, iterative delivery, audience communication and responsible launch planning.</p>
+            <div className="academy-launch-resources">
+              <a href="https://www.gov.uk/service-manual/service-assessments/get-your-service-on-govuk" target="_blank" rel="noreferrer">GOV.UK Service Manual · Get your service on GOV.UK ↗</a>
+              <a href="https://www.gov.uk/government/publications/the-digital-data-and-technology-playbook/the-digital-data-and-technology-playbook-html" target="_blank" rel="noreferrer">UK Government · Digital, Data and Technology Playbook ↗</a>
+              <a href="https://www.gov.uk/service-manual/agile-delivery" target="_blank" rel="noreferrer">GOV.UK Service Manual · Agile delivery ↗</a>
+              <a href="https://www.w3.org/WAI/test-evaluate/" target="_blank" rel="noreferrer">W3C WAI · Test and evaluate accessibility ↗</a>
+              <a href="https://www.nsw.gov.au/sites/default/files/2023-06/Create-NSW-Creating-Income-Toolkit-Full-Version.pdf" target="_blank" rel="noreferrer">Create NSW · Creating Income Toolkit ↗</a>
+            </div>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <ol>
+                <li>Choose the project you have developed through this program.</li>
+                <li>Decide whether its next step is publication, presentation, a limited pilot or further development.</li>
+                <li>Write one clear outcome and identify the audience who should experience it.</li>
+                <li>Select the most relevant channel and prepare the release package.</li>
+                <li>Draft a short, honest announcement with one clear next action.</li>
+                <li>Define how you will support early users and collect meaningful feedback.</li>
+                <li>Choose a review date and one evidence-based improvement for the next version.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL NOTE</span>
+              <p>Publishing, marketing, privacy, consumer protection, accessibility, tax, intellectual property and platform requirements differ by jurisdiction, format and business model. This lesson provides a general planning framework, not legal, financial or regulatory advice. Check the requirements that apply to your project and seek qualified guidance when needed. A release should be honest about what is available, what it can do and what remains in development.</p>
             </div>
           </article>
         </details>
