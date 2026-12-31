@@ -17,7 +17,7 @@
 .ecosystem-portal-atmosphere {
   position: absolute;
   inset: 0;
-  z-index: -2;
+  z-index: 0;
   pointer-events: none;
 }
 
@@ -31,7 +31,7 @@
 }
 
 .ecosystem-portal-atmosphere {
-  z-index: -1;
+  z-index: 0;
   background:
     radial-gradient(ellipse at 8% 8%, rgba(242, 190, 81, .22), transparent 30%),
     radial-gradient(ellipse at 92% 18%, rgba(53, 166, 157, .20), transparent 32%),
@@ -39,6 +39,8 @@
 }
 
 .ecosystem-heading {
+  position: relative;
+  z-index: 1;
   width: min(900px, 100%);
   margin: 0 auto clamp(34px, 5vw, 58px);
   text-align: center;
@@ -74,6 +76,8 @@
 }
 
 .ecosystem-world-grid {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(14px, 1.8vw, 24px);
@@ -245,6 +249,8 @@
 }
 
 .ecosystem-footer {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
