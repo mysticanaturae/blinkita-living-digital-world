@@ -1,5 +1,6 @@
 ﻿import { useEffect, useRef, useState } from "react";
 import "./BlinkitaAI.css";
+import ExpandableSection from "../shared/ExpandableSection";
 import { LivingIntelligenceConversation } from "../../core/intelligence/LivingIntelligenceConversation";
 import { getWorldState } from "../../core/state/WorldState";
 
@@ -116,6 +117,9 @@ export default function BlinkitaAI() {
     setError("");
     setResponse("");
 
+    const questionDisclosure = document.querySelector(".ai-question-disclosure");
+    if (questionDisclosure) questionDisclosure.open = true;
+
     requestAnimationFrame(() => {
 
       questionSectionRef.current?.scrollIntoView({
@@ -231,6 +235,15 @@ export default function BlinkitaAI() {
       </section>
 
 
+      <ExpandableSection
+        className="ai-question-disclosure"
+        eyebrow={selectedMode.title}
+        title="Begin a conversation"
+        description={serviceReady
+          ? "Bring a question, idea or possibility into the conversation."
+          : "The AI provider is not connected yet. Your message will not be sent or stored."}
+        defaultOpen={serviceReady}
+      >
       <section
         className="ai-question"
         ref={questionSectionRef}
@@ -278,9 +291,17 @@ export default function BlinkitaAI() {
         )}
 
       </section>
+      </ExpandableSection>
 
 
       {(loading || response) && (
+        <ExpandableSection
+          className="ai-response-disclosure"
+          eyebrow="LIVING INTELLIGENCE™"
+          title="Your response"
+          description="The latest response from your conversation."
+          defaultOpen
+        >
         <section className="ai-response">
 
           <div className="ai-response-label">
@@ -298,9 +319,16 @@ export default function BlinkitaAI() {
           )}
 
         </section>
+        </ExpandableSection>
       )}
 
 
+      <ExpandableSection
+        className="ai-modes-disclosure"
+        eyebrow="CHOOSE YOUR MODE"
+        title="How would you like to work with intelligence?"
+        description="Choose the kind of support that fits what you want to explore."
+      >
       <section
         className="ai-modes"
         aria-label="Blinkita AI modes"
@@ -342,8 +370,15 @@ export default function BlinkitaAI() {
         ))}
 
       </section>
+      </ExpandableSection>
 
 
+      <ExpandableSection
+        className="ai-living-intelligence-disclosure"
+        eyebrow="MY LIVING INTELLIGENCE™"
+        title="What your world remembers"
+        description="Review the current awareness, saved memories and insights held by your Living World."
+      >
       <section className="ai-living-intelligence">
 
         <div className="ai-living-intelligence-label">
@@ -621,8 +656,15 @@ export default function BlinkitaAI() {
         </p>
 
       </section>
+      </ExpandableSection>
 
 
+      <ExpandableSection
+        className="ai-principle-disclosure"
+        eyebrow="THE BLINKITA AI PRINCIPLE"
+        title="AI helps you see more of what is possible."
+        description="It is not here to replace your intelligence."
+      >
       <section className="ai-principle">
 
         <div className="ai-principle-label">
@@ -635,6 +677,7 @@ export default function BlinkitaAI() {
         </p>
 
       </section>
+      </ExpandableSection>
 
     </main>
   );
