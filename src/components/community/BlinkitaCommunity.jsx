@@ -1,5 +1,6 @@
 ﻿import React from "react";
 import "./BlinkitaCommunity.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const communityPaths = [
     {
@@ -60,13 +61,16 @@ export default function BlinkitaCommunity() {
                     A LIVING COMMUNITY
                 </h1>
 
-                <p>
-                    A living field of people, relationships,
-                    creations and worlds becoming together.
-                </p>
+
 
             </section>
 
+            <ExpandableSection
+                className="community-paths-disclosure"
+                eyebrow="YOUR LIVING CONNECTIONS"
+                title="Explore the community"
+                description="Discover people, relationships, creators and shared worlds that are becoming together."
+            >
             <section
                 className="community-paths"
                 aria-label="Blinkita Community paths"
@@ -74,9 +78,8 @@ export default function BlinkitaCommunity() {
 
                 {communityPaths.map((path) => (
 
-                    <button
+                    <article
                         key={path.id}
-                        type="button"
                         className="community-path-card"
                     >
 
@@ -95,13 +98,19 @@ export default function BlinkitaCommunity() {
                             {path.description}
                         </span>
 
-                    </button>
+                    </article>
 
                 ))}
 
             </section>
+            </ExpandableSection>
 
-            <section className="community-principle">
+            <ExpandableSection
+                className="community-principle-disclosure"
+                eyebrow="THE BLINKITA COMMUNITY PRINCIPLE"
+                title="Community is a living field we create together."
+                description="Belonging grows through presence, relationship and contribution."
+            >
 
                 <div className="community-principle-label">
                     THE BLINKITA COMMUNITY PRINCIPLE
@@ -112,7 +121,7 @@ export default function BlinkitaCommunity() {
                     It is a living field we create together.
                 </p>
 
-            </section>
+            </ExpandableSection>
 
         </main>
     );
