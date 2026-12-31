@@ -989,7 +989,7 @@ activated &&
 
 className="reveal-button"
 
-
+aria-expanded={showFullReading}
 
 onClick={revealDeeperMeaning}
 
