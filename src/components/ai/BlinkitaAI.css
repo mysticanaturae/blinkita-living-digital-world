@@ -869,3 +869,285 @@
   opacity: 0.42;
   cursor: not-allowed;
 }
+
+
+/* BLINKITA AI — light premium expandable conversation */
+.blinkita-ai {
+  padding: 42px 24px 76px;
+  color: #19483f;
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(244,194,89,.15), transparent 30%),
+    radial-gradient(ellipse at 92% 18%, rgba(60,169,157,.12), transparent 32%),
+    linear-gradient(180deg, #f7f3e6 0%, #edf3e9 55%, #e9f1eb 100%);
+}
+
+.blinkita-ai::before {
+  display: none;
+}
+
+.ai-header {
+  margin-bottom: 22px;
+}
+
+.ai-kicker {
+  color: #a8752e;
+  font-size: .66rem;
+  font-weight: 800;
+  opacity: 1;
+}
+
+.ai-header h1 {
+  color: #17483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.25rem, 5.8vw, 4.4rem);
+  font-weight: 400;
+  letter-spacing: -.04em;
+  line-height: 1.05;
+  text-shadow: none;
+}
+
+.ai-header p {
+  color: #587268;
+  font-size: .9rem;
+  opacity: 1;
+}
+
+.ai-service-status {
+  color: #687f74;
+  border-color: rgba(53,111,91,.16);
+  background: rgba(255,255,250,.75);
+  opacity: 1;
+}
+
+.ai-service-status.is-connected {
+  color: #287f6f;
+}
+
+.ai-service-status.is-disconnected {
+  color: #8b672f;
+}
+
+.ai-question-disclosure,
+.ai-response-disclosure,
+.ai-modes-disclosure,
+.ai-living-intelligence-disclosure,
+.ai-principle-disclosure {
+  width: min(1120px, 100%);
+  margin: 0 auto 15px;
+}
+
+.ai-question {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.ai-question-label {
+  color: #a8752e;
+  font-weight: 800;
+  opacity: 1;
+}
+
+.ai-question h2 {
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.ai-input {
+  border-color: rgba(53,111,91,.18);
+  border-radius: 15px;
+  background: #fffef9;
+  color: #19483f;
+}
+
+.ai-input:focus {
+  border-color: rgba(48,139,117,.4);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(48,139,117,.06);
+}
+
+.ai-input::placeholder {
+  color: #8b9a91;
+}
+
+.ai-start-button {
+  border-color: rgba(53,111,91,.2);
+  background: linear-gradient(135deg, rgba(49,141,128,.12), rgba(189,139,56,.08));
+  color: #19483f;
+  font-size: .68rem;
+  font-weight: 800;
+}
+
+.ai-start-button:hover:not(:disabled) {
+  border-color: rgba(48,139,117,.36);
+  background: rgba(255,255,250,.95);
+}
+
+.ai-error {
+  color: #9b5145;
+}
+
+.ai-response {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #19483f;
+}
+
+.ai-response-label {
+  color: #a8752e;
+  font-size: .65rem;
+  font-weight: 800;
+}
+
+.ai-response-text,
+.ai-response-loading {
+  color: #587268;
+  line-height: 1.8;
+}
+
+.ai-modes {
+  width: 100%;
+  margin: 0;
+  gap: 12px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.ai-mode-card {
+  min-height: 155px;
+  padding: 20px;
+  border-color: rgba(53,111,91,.14);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(255,255,250,.96), rgba(234,243,234,.9));
+  color: #19483f;
+}
+
+.ai-mode-card:hover,
+.ai-mode-card.is-active {
+  border-color: rgba(48,139,117,.34);
+  background: #fffef8;
+}
+
+.ai-mode-icon {
+  color: #b47e2d;
+}
+
+.ai-mode-title {
+  color: #19483f;
+  font-size: .75rem;
+  font-weight: 800;
+}
+
+.ai-mode-description {
+  color: #687f74;
+  opacity: 1;
+  font-size: .76rem;
+  line-height: 1.5;
+}
+
+.ai-living-intelligence {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #19483f;
+}
+
+.ai-living-intelligence::before,
+.ai-living-intelligence::after {
+  display: none;
+}
+
+.ai-living-intelligence-label,
+.ai-living-intelligence .living-intelligence-item-label {
+  color: #a8752e;
+  opacity: 1;
+}
+
+.ai-living-intelligence-statement {
+  color: #587268;
+}
+
+.ai-living-intelligence .living-intelligence-panel {
+  border-color: rgba(53,111,91,.13);
+  border-radius: 17px;
+  background: rgba(237,245,237,.72);
+  box-shadow: none;
+}
+
+.ai-living-intelligence .living-intelligence-item-value,
+.ai-living-intelligence .living-intelligence-insight p,
+.ai-living-intelligence .living-intelligence-memory p {
+  color: #315f53;
+}
+
+.ai-living-world-memory {
+  border-color: rgba(53,111,91,.13);
+  border-radius: 17px;
+  background: rgba(255,255,250,.78);
+}
+
+.ai-living-world-memory-label,
+.ai-living-world-memory-item-top,
+.ai-living-world-memory-count {
+  color: #a8752e;
+}
+
+.ai-living-world-memory-intro,
+.ai-living-world-memory-message,
+.ai-living-world-memory-empty p,
+.ai-living-world-memory-empty span {
+  color: #687f74;
+}
+
+.ai-living-world-memory-item {
+  border-color: rgba(53,111,91,.12);
+  background: rgba(237,245,237,.55);
+}
+
+.ai-living-intelligence-identity {
+  color: #a8752e;
+}
+
+.ai-principle {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: left;
+}
+
+.ai-principle-label {
+  display: none;
+}
+
+.ai-principle p {
+  margin: 0;
+  color: #587268;
+  font-size: .9rem;
+  line-height: 1.8;
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .ai-modes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 680px) {
+  .blinkita-ai { padding: 30px 12px 58px; }
+  .ai-modes { grid-template-columns: 1fr; }
+  .ai-mode-card { min-height: 0; padding: 18px; }
+  .ai-living-intelligence .living-intelligence-panel { padding: 18px; }
+}
