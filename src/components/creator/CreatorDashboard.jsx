@@ -1053,6 +1053,33 @@ export default function WorldBuilderHome() {
     ====================================================
     */
 
+    function revealCard(card) {
+        if (!card) return;
+        setSelectedCard(card);
+        const oracleHistory = identity.oracleHistory || [];
+        updateWorldState({
+            creator: {
+                ...creator,
+                identity: {
+                    ...identity,
+                    oracleHistory: [
+                        ...oracleHistory,
+                        {
+                            cardId: card.id,
+                            title: card.title,
+                            date: new Date().toISOString(),
+                            purpose: readingPurpose,
+                            question: question.trim(),
+                            tone: todayTzolkin.tone,
+                            sign: todayTzolkin.sign.classic,
+                            kin: todayTzolkin.kin
+                        }
+                    ]
+                }
+            }
+        });
+    }
+
     function drawCard() {
 
         const seed =
@@ -1067,62 +1094,9 @@ export default function WorldBuilderHome() {
         const card =
             livingCards[index];
 
-        setSelectedCard(card);
+        revealCard(card);
 
-        const oracleHistory =
-            identity.oracleHistory ||
-            [];
 
-        const updatedCreator = {
-
-            ...creator,
-
-            identity: {
-
-                ...identity,
-
-                oracleHistory: [
-
-                    ...oracleHistory,
-
-                    {
-
-                        cardId:
-                            card.id,
-
-                        title:
-                            card.title,
-
-                        date:
-                            new Date().toISOString(),
-
-                        purpose:
-                            readingPurpose,
-
-                        question:
-                            question.trim(),
-
-                        tone:
-                            todayTzolkin.tone,
-
-                        sign:
-                            todayTzolkin.sign.classic,
-
-                        kin:
-                            todayTzolkin.kin
-
-                    }
-
-                ]
-
-            }
-
-        };
-
-        updateWorldState({
-            creator:
-                updatedCreator
-        });
     }
 
 
@@ -2495,93 +2469,69 @@ export default function WorldBuilderHome() {
                     <span className="oracle-atmosphere-star oracle-atmosphere-star-two">✧</span>
                 </div>
 
-                <header className="living-card-oracle-header oracle-deck-heading">
-                    <div>
-                        <span>BLINKITA · LIVING TIME ORACLE</span>
-                        <h2>A different way to meet the moment.</h2>
-                        <p>
-                            A 200-card journey through living time, inner awareness,
-                            creation and the intelligence of experience.
-                        </p>
+                <header className="oracle-premium-heading">
+                    <div className="oracle-premium-heading-copy">
+                        <span className="oracle-premium-eyebrow">BLINKITA · LIVING TIME ORACLE</span>
+                        <h2>Meet the message<br /><em>that meets you.</em></h2>
+                        <p>Ten living doorways into rhythm, awareness and the intelligence of your own experience.</p>
                     </div>
-                    <div className="living-card-oracle-energy oracle-today-seal">
-                        <span>{todayTzolkin.sign.symbol}</span>
-                        <small>{todayTzolkin.tone} {todayTzolkin.sign.classic}</small>
-                        <em>TODAY'S RHYTHM</em>
+                    <div className="oracle-premium-today">
+                        <span className="oracle-premium-today-symbol">{todayTzolkin.sign.symbol}</span>
+                        <span className="oracle-premium-today-label">TODAY'S LIVING TIME</span>
+                        <strong>{todayTzolkin.tone} {todayTzolkin.sign.classic}</strong>
                     </div>
                 </header>
 
-                <div className="oracle-deck-stage">
-                    <div className="oracle-deck-story">
-                        <span className="oracle-stage-kicker">THE LIVING DECK</span>
-                        <h3>Every card is a doorway.<br />Every encounter is your own.</h3>
-                        <p>
-                            Begin with the first ten cards, created as an open invitation
-                            into the language of Living Time. Choose a card that draws your
-                            attention, or let the Oracle choose one for you.
-                        </p>
-
-                        <div className="oracle-deck-status">
-                            <div className="oracle-deck-status-number">
-                                <strong>10</strong>
-                                <span>FREE INTRODUCTORY CARDS</span>
-                            </div>
-                            <div className="oracle-deck-status-divider" />
-                            <div className="oracle-deck-status-number">
-                                <strong>190</strong>
-                                <span>MORE CARDS TO COME</span>
-                            </div>
+                <div className="oracle-premium-experience">
+                    <div className="oracle-premium-invitation">
+                        <span className="oracle-premium-overline">A MOMENT FOR YOURSELF</span>
+                        <h3>Pause. Feel what draws you.</h3>
+                        <p>The cards are gathered here like a small living collection. Choose the one that catches your eye. Or close your eyes and let the Oracle make the choice.</p>
+                        <div className="oracle-premium-count">
+                            <div><strong>10</strong><span>OPENING CARDS</span></div>
+                            <i />
+                            <div><strong>190</strong><span>IN THE FULL COLLECTION</span></div>
                         </div>
-
-                        <button type="button" className="oracle-draw-button" onClick={drawCard}>
-                            <span>✧</span> DRAW A FREE CARD
+                        <button type="button" className="oracle-premium-draw" onClick={drawCard}>
+                            <span>✧</span> LET THE ORACLE CHOOSE
                         </button>
+                        <small className="oracle-premium-hint">Your card will open below, with its own image and reflection.</small>
                     </div>
 
-                    <div className="oracle-deck-visual oracle-deck-visual-live" aria-label="The first ten Living Time Oracle cards">
-                        <div className="oracle-deck-halo oracle-deck-halo-one" />
-                        <div className="oracle-deck-halo oracle-deck-halo-two" />
-                        <div className="oracle-card-feature">
-                            <img src="/oracle/free/blinkita-rhythm.png" alt="Rhythm — BLINKITA Living Time Oracle" />
-                            <span>YOUR FIRST TEN CARDS</span>
+                    <div className="oracle-premium-deck-scene">
+                        <div className="oracle-premium-deck-glow" />
+                        <div className="oracle-premium-deck-caption">
+                            <span>THE FIRST TEN</span>
+                            <span>SELECT A CARD TO REVEAL</span>
                         </div>
+                        <div className="oracle-premium-stack" aria-label="Ten clickable BLINKITA Oracle cards">
+                            {livingCards.map((card, index) => (
+                                <button
+                                    type="button"
+                                    key={card.id}
+                                    className={`oracle-stack-card oracle-stack-card-${index + 1}`}
+                                    style={{ "--stack-index": index }}
+                                    onClick={() => revealCard(card)}
+                                    aria-label={`Open Oracle card ${card.title}`}
+                                    title={card.title}
+                                >
+                                    <span className="oracle-stack-card-inner">
+                                        <span className="oracle-stack-orbit oracle-stack-orbit-one" />
+                                        <span className="oracle-stack-orbit oracle-stack-orbit-two" />
+                                        <span className="oracle-stack-sun">✺</span>
+                                        <span className="oracle-stack-wordmark">BLINKITA</span>
+                                        <span className="oracle-stack-submark">LIVING TIME ORACLE</span>
+                                        <span className="oracle-stack-number">{String(index + 1).padStart(2, "0")}</span>
+                                    </span>
+                                </button>
+                            ))}
+                        </div>
+                        <div className="oracle-premium-deck-footnote">A new perspective can begin with a single card.</div>
                     </div>
                 </div>
 
-                <div className="oracle-free-gallery">
-                    <div className="oracle-free-gallery-heading">
-                        <span>THE OPENING COLLECTION · 01–10</span>
-                        <p>Select a card to reveal your message.</p>
-                    </div>
-                    <div className="oracle-free-grid">
-                        {livingCards.map((card, index) => (
-                            <button
-                                type="button"
-                                key={card.id}
-                                className={`oracle-free-card ${selectedCard?.id === card.id ? "is-selected" : ""}`}
-                                onClick={() => setSelectedCard(card)}
-                                aria-label={`Reveal ${card.title}`}
-                            >
-                                <span className="oracle-free-card-image">
-                                    <img src={card.image} alt={card.title} loading="lazy" />
-                                </span>
-                                <span className="oracle-free-card-meta">
-                                    <small>{String(index + 1).padStart(2, "0")}</small>
-                                    <strong>{card.title}</strong>
-                                </span>
-                            </button>
-                        ))}
-                    </div>
-                </div>
-
-                <div className="oracle-deck-footer">
-                    <span>LISTEN</span>
-                    <i />
-                    <span>CHOOSE</span>
-                    <i />
-                    <span>RECEIVE</span>
-                    <i />
-                    <span>CREATE</span>
+                <div className="oracle-premium-footer">
+                    <span>LISTEN</span><i /><span>CHOOSE</span><i /><span>RECEIVE</span><i /><span>CREATE</span>
                 </div>
             </section>
 
@@ -2592,107 +2542,26 @@ export default function WorldBuilderHome() {
             ================================================= */}
 
             {selectedCard && (
-
-                <section
-                    className="
-                        living-card-result-section
-                    "
-                >
-
-                    <div
-                        className="
-                            living-card-result-inner
-                        "
-                    >
-
-                        <div
-                            className="
-                                living-card-result-heading
-                            "
-                        >
-
-                            <span>
-                                YOUR LIVING CARD
-                            </span>
-
-                            <small>
-                                {todayTzolkin.tone}{" "}
-                                {todayTzolkin.sign.classic}
-                            </small>
-
-                        </div>
-
-
-                        <div
-                            className="
-                                living-card-result-card
-                            "
-                        >
-
-
-                            <div
-                                className="
-                                    living-card-result-image-wrap
-                                "
-                            >
-
-                                <img
-                                    src={selectedCard.image}
-                                    alt={selectedCard.title}
-                                    className="
-                                        living-card-result-image
-                                    "
-                                />
-
-                            </div>
-
-                            <div
-                                className="
-                                    living-card-result-symbol
-                                "
-                            >
-                                {selectedCard.symbol}
-                            </div>
-
-
-                            <span
-                                className="
-                                    living-card-result-kicker
-                                "
-                            >
-                                BLINKITA LIVING CARD ORACLE™
-                            </span>
-
-
-                            <h2>
-                                {selectedCard.title}
-                            </h2>
-
-
-                            <strong>
-                                {selectedCard.essence}
-                            </strong>
-
-
-                            <p>
-                                {selectedCard.reading}
-                            </p>
-
-
-                            <button
-                                type="button"
-                                className="world-builder-oracle-button"
-                                onClick={drawCard}
-                            >
-                                DRAW ANOTHER CARD
-                            </button>
-
-                        </div>
-
+                <section className="oracle-reveal-section" aria-live="polite">
+                    <div className="oracle-reveal-topline">
+                        <span>YOUR ORACLE MOMENT</span>
+                        <button type="button" onClick={closeOracle} aria-label="Close revealed card">CLOSE ×</button>
                     </div>
-
+                    <div className="oracle-reveal-content">
+                        <div className="oracle-reveal-art">
+                            <div className="oracle-reveal-art-halo" />
+                            <img src={selectedCard.image} alt={selectedCard.title} />
+                        </div>
+                        <div className="oracle-reveal-copy">
+                            <span className="oracle-premium-eyebrow">BLINKITA · LIVING TIME ORACLE</span>
+                            <span className="oracle-reveal-number">A CARD FOR THIS MOMENT</span>
+                            <h2>{selectedCard.title}</h2>
+                            <p className="oracle-reveal-message">{selectedCard.reading || `Let ${selectedCard.title.toLowerCase()} become a moment of attention. Notice where this quality is already present in your life, and what it may be inviting you to experience more consciously today.`}</p>
+                            <div className="oracle-reveal-today">{todayTzolkin.tone} {todayTzolkin.sign.classic} <span>·</span> TODAY'S LIVING TIME</div>
+                            <button type="button" className="oracle-premium-draw" onClick={drawCard}>DRAW ANOTHER CARD <span>↗</span></button>
+                        </div>
+                    </div>
                 </section>
-
             )}
 
         </section>
