@@ -33,15 +33,16 @@ export default function BlinkitaStudio() {
   return (
     <main className="blinkita-studio">
       <section className="studio-header">
-        <div className="studio-kicker">BLINKITA STUDIO™</div>
+        <div className="studio-kicker">BLINKITA STUDIO™ · YOUR CREATIVE SPACE</div>
 
-        <h1>CREATE</h1>
+        <h1>YOUR CREATIVE STUDIO</h1>
+        <p>Give your ideas a place to take shape through words, visuals, video and creative tools.</p>
 
       </section>
 
       <ExpandableSection
         className="studio-actions-disclosure"
-        eyebrow="YOUR CREATIVE SPACE"
+        eyebrow="FOUR CREATIVE DIRECTIONS"
         title="Choose a creative direction"
         description="A place for turning ideas into living creations. Choose the creative direction you want to explore."
       >
