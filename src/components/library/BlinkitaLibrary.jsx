@@ -1,5 +1,6 @@
 ﻿import React from "react";
 import "./BlinkitaLibrary.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const libraryPaths = [
     {
@@ -60,14 +61,17 @@ export default function BlinkitaLibrary() {
                     A LIVING LIBRARY
                 </h1>
 
-                <p>
-                    A living field of knowledge, creations, ideas,
-                    systems and possibilities.
-                </p>
+
 
             </section>
 
 
+            <ExpandableSection
+                className="library-paths-disclosure"
+                eyebrow="YOUR LIVING KNOWLEDGE"
+                title="Explore the living library"
+                description="Enter the field of knowledge, creations, ideas, systems and possibilities."
+            >
             <section
                 className="library-paths"
                 aria-label="Blinkita Library paths"
@@ -75,9 +79,8 @@ export default function BlinkitaLibrary() {
 
                 {libraryPaths.map((path) => (
 
-                    <button
+                    <article
                         key={path.id}
-                        type="button"
                         className="library-path-card"
                     >
 
@@ -96,14 +99,20 @@ export default function BlinkitaLibrary() {
                             {path.description}
                         </span>
 
-                    </button>
+                    </article>
 
                 ))}
 
             </section>
+            </ExpandableSection>
 
 
-            <section className="library-principle">
+            <ExpandableSection
+                className="library-principle-disclosure"
+                eyebrow="THE BLINKITA LIBRARY PRINCIPLE"
+                title="Knowledge is something we keep alive."
+                description="The library is a living field, not a static storehouse."
+            >
 
                 <div className="library-principle-label">
                     THE BLINKITA LIBRARY PRINCIPLE
@@ -114,7 +123,7 @@ export default function BlinkitaLibrary() {
                     It is something we keep alive.
                 </p>
 
-            </section>
+            </ExpandableSection>
 
         </main>
     );
