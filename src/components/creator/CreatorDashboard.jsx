@@ -1306,11 +1306,19 @@ export default function WorldBuilderHome() {
                 <div className="creator-space-intro-copy">
                     <span className="creator-eyebrow">YOUR INNER WORLD · YOUR LIVING TIME</span>
                     <h2>Understand your patterns. Create from your own centre.</h2>
-                    <p>
-                        A personal space for your Birth Matrix, daily reflections and evolving ideas.
-                        Return to what matters, notice what is changing and give your next creation
-                        a place to begin.
-                    </p>
+                    <details className="creator-expandable-explanation creator-intro-explanation">
+                        <summary className="creator-expandable-summary">
+                            <span><small>Discover your personal space</small></span>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-expandable-content">
+                            <p>
+                                A personal space for your Birth Matrix, daily reflections and evolving ideas.
+                                Return to what matters, notice what is changing and give your next creation
+                                a place to begin.
+                            </p>
+                        </div>
+                    </details>
                 </div>
             </section>
 
@@ -1528,22 +1536,15 @@ export default function WorldBuilderHome() {
                                         </div>
                                     </details>
 
-                                    <div
-                                        className="
-                                            birth-energy-daily-message
-                                            world-builder-birth-daily-message
-                                        "
-                                    >
-
-                                        <span>
-                                            TODAY'S MESSAGE FOR YOUR BIRTH ENERGY
-                                        </span>
-
-                                        <p>
-                                            {birthEnergyMessage}
-                                        </p>
-
-                                    </div>
+                                    <details className="world-builder-birth-daily-message creator-expandable-explanation">
+                                        <summary className="creator-expandable-summary">
+                                            <span><strong>TODAY'S MESSAGE FOR YOUR BIRTH ENERGY</strong></span>
+                                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                                        </summary>
+                                        <div className="creator-expandable-content">
+                                            <p>{birthEnergyMessage}</p>
+                                        </div>
+                                    </details>
 
                                 </div>
 
@@ -1684,39 +1685,31 @@ export default function WorldBuilderHome() {
 
                     {/* AVATAR CHOICES */}
 
-                    <div
-                        className="
-                            world-builder-avatar-grid
-                        "
-                    >
-
-                        {creatorSymbols.map(
-                            avatar => (
-
-                                <button
-                                    key={avatar.name}
-                                    type="button"
-                                    className={
-                                        selectedAvatar ===
-                                        avatar.symbol
-                                            ? "avatar-choice active"
-                                            : "avatar-choice"
-                                    }
-                                    onClick={() =>
-                                        handleAvatarSelect(
-                                            avatar
-                                        )
-                                    }
-                                    title={avatar.name}
-                                    aria-label={avatar.name}
-                                >
-                                    {avatar.symbol}
-                                </button>
-
-                            )
-                        )}
-
-                    </div>
+                    <details className="creator-expandable-explanation creator-avatar-choices">
+                        <summary className="creator-expandable-summary">
+                            <span>
+                                <strong>Choose your creator archetype</strong>
+                                <small>Select the symbol that feels closest to your way of creating.</small>
+                            </span>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div className="creator-expandable-content">
+                            <div className="world-builder-avatar-grid">
+                                {creatorSymbols.map(avatar => (
+                                    <button
+                                        key={avatar.name}
+                                        type="button"
+                                        className={selectedAvatar === avatar.symbol ? "avatar-choice active" : "avatar-choice"}
+                                        onClick={() => handleAvatarSelect(avatar)}
+                                        title={avatar.name}
+                                        aria-label={avatar.name}
+                                    >
+                                        {avatar.symbol}
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+                    </details>
 
 
                     {/* AVATAR EXPLANATION */}
