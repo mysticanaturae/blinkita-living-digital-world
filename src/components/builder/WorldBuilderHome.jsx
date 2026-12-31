@@ -34,6 +34,8 @@ import {
 } from "../../core/living-cards/WorldBuilderLivingCards";
 
 import "../../styles/world-builder.css";
+import ExpandableSection from "../shared/ExpandableSection";
+import PortalNavigation from "../navigation/PortalNavigation";
 
 
 /*
@@ -789,11 +791,20 @@ export default function WorldBuilderHome() {
     ];
 
 
+    function openWorldBuilderExperience() {
+        const disclosure = document.getElementById("world-builder-experience-disclosure");
+        const experience = document.getElementById("world-builder-experience");
+        if (disclosure) disclosure.open = true;
+        experience?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+
     return (
 
         <main
             className="living-page world-builder-page world-builder-home"
         >
+            <PortalNavigation />
 
 
             {/* =================================================
@@ -889,6 +900,13 @@ export default function WorldBuilderHome() {
 
             </section>
 
+            <ExpandableSection
+                id="world-builder-experience-disclosure"
+                className="world-builder-experience-disclosure"
+                eyebrow="BEGIN YOUR WORLD"
+                title="From Seed to Living World"
+                description="Move through nine thoughtful prompts and let the first shape of your Living World emerge."
+            >
             <section
                 id="world-builder-experience"
                 className="
@@ -1398,8 +1416,22 @@ export default function WorldBuilderHome() {
                 )}
 
             </section>
+            </ExpandableSection>
 
-                        <LivingIntelligencePanel />
+                        <ExpandableSection
+                            className="world-builder-intelligence-disclosure"
+                            eyebrow="LIVING INTELLIGENCE™"
+                            title="Talk to your world"
+                            description="Explore how your world’s context and memory can support its evolution."
+                        >
+                            <LivingIntelligencePanel />
+                        </ExpandableSection>
+<ExpandableSection
+                className="world-builder-building-path-disclosure"
+                eyebrow="THE BUILDING PATH"
+                title="Explore the layers of a Living World"
+                description="Discover the seven connected layers through which your world can grow."
+            >
 <section
                 className="
                     world-builder-building-path
@@ -1533,8 +1565,15 @@ export default function WorldBuilderHome() {
                 </div>
 
             </section>
+            </ExpandableSection>
 
-            <section
+            <ExpandableSection
+                className="world-builder-cards-disclosure"
+                eyebrow="LIVING CARDS™"
+                title="Materials for your world"
+                description="Explore creative materials that can become part of your world’s architecture."
+            >
+<section
                 className="
                     world-builder-cards-section
                     world-builder-premium-section
@@ -1634,8 +1673,15 @@ export default function WorldBuilderHome() {
                 </div>
 
             </section>
+            </ExpandableSection>
 
-            <section
+            <ExpandableSection
+                className="world-builder-worlds-disclosure"
+                eyebrow="MY LIVING WORLDS"
+                title="Your worlds, gathered in one place"
+                description="Search your Living Worlds and explore their current stage."
+            >
+<section
                 className="
                     world-builder-living-worlds
                     world-builder-premium-section
@@ -1775,13 +1821,7 @@ export default function WorldBuilderHome() {
                         "
                         onClick={
                             () =>
-                                document
-                                    .getElementById(
-                                        "world-builder-experience"
-                                    )
-                                    ?.scrollIntoView({
-                                        behavior: "smooth"
-                                    })
+                                openWorldBuilderExperience()
                         }
                     >
                         Begin Your World
@@ -1793,8 +1833,15 @@ export default function WorldBuilderHome() {
                 </div>
 
             </section>
+            </ExpandableSection>
 
-            <section
+            <ExpandableSection
+                className="world-builder-evolution-disclosure"
+                eyebrow="WORLD BUILDER™"
+                title="Bring your world to life"
+                description="Return to your beginning and continue creating."
+            >
+<section
                 className="
                     world-builder-evolution
                     world-builder-premium-section
@@ -1843,6 +1890,7 @@ export default function WorldBuilderHome() {
                             setActiveQuestion(0);
                             setIsComplete(false);
                             setCreationError("");
+                            openWorldBuilderExperience();
                         }}
                     >
                         Start Building
@@ -1854,6 +1902,7 @@ export default function WorldBuilderHome() {
                 </div>
 
             </section>
+            </ExpandableSection>
 
 
         </main>
