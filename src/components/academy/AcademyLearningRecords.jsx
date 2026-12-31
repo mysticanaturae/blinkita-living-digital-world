@@ -10,6 +10,7 @@ function formatDate(value) {
 const labels = {
   lesson_completed: "Lesson completed",
   lesson_reopened: "Lesson marked incomplete",
+  lesson_reflection: "Personal learning note saved",
   module_assessment: "Module assessment",
   final_assessment: "Final knowledge assessment",
   portfolio_evidence: "Portfolio evidence updated",
