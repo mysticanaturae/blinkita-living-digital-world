@@ -1,423 +1,206 @@
+/* BLINKITA ECOSYSTEM — visual-first portal experience */
 .ecosystem-mandala {
-    min-height: 100vh;
-    width: 100vw;
-
-    background: #03050F;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    position: relative;
-    overflow: hidden;
+  --ecosystem-ink: #173c3b;
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  padding: clamp(32px, 5vw, 68px) clamp(18px, 4vw, 64px) 28px;
+  box-sizing: border-box;
+  color: var(--ecosystem-ink);
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(255, 211, 115, .34), transparent 32%),
+    radial-gradient(ellipse at 88% 20%, rgba(87, 207, 194, .28), transparent 34%),
+    linear-gradient(145deg, #fff8e8 0%, #e8f6ec 48%, #e4f5f5 100%);
 }
-
-
-/* ================================
-CENTRAL ECOSYSTEM SYMBOL
-================================ */
-
-.ecosystem-core {
-
-    position:absolute;
-
-    z-index:10;
-
-    width:320px;
-    height:320px;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    cursor:pointer;
-
+.ecosystem-portal-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: url("/portal/images/Blinkita_OS_Intro.png") center / cover no-repeat;
+  opacity: .12;
+  pointer-events: none;
 }
-
-
-.ecosystem-core img {
-
-    width:280px;
-    height:280px;
-
-    object-fit:contain;
-
-    transition:
-        transform 0.8s ease,
-        filter 0.8s ease;
-
+.ecosystem-portal-atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255,255,255,.66), transparent 52%),
+    linear-gradient(180deg, rgba(255,250,235,.28), rgba(225,246,239,.72));
+  pointer-events: none;
 }
-
-
-/* first click transformation */
-
-.ecosystem-core.opened img {
-
-    transform:scale(1.15);
-
-    filter:
-        drop-shadow(
-            0 0 35px rgba(255,255,255,0.35)
-        );
-
+.ecosystem-heading {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto clamp(30px, 4vw, 48px);
+  text-align: center;
 }
-
-
-
-/* ================================
-OUTER MANDALA
-================================ */
-
-.ecosystem-orbit {
-
-    position:relative;
-
-    width:850px;
-    height:850px;
-
-    display:flex;
-
-    align-items:center;
-    justify-content:center;
-
+.ecosystem-brand-mark {
+  display: block;
+  width: clamp(72px, 8vw, 104px);
+  height: clamp(72px, 8vw, 104px);
+  object-fit: contain;
+  margin: 0 auto 10px;
+  filter: drop-shadow(0 8px 18px rgba(31, 94, 81, .16));
 }
-
-
-
-/* ================================
-WORLD ICONS
-================================ */
-
-.ecosystem-world {
-
-    position:absolute;
-
-    width:120px;
-    height:120px;
-
-
-    display:flex;
-
-    align-items:center;
-    justify-content:center;
-
-
-    cursor:pointer;
-
-
-    transform:
-        translate(
-            var(--x),
-            var(--y)
-        );
-
-
-    transition:
-        transform 0.8s ease,
-        opacity 0.5s ease;
-
+.ecosystem-eyebrow {
+  color: #a66b20;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .25em;
 }
-
-
-
-.ecosystem-world img {
-
-    width:100%;
-    height:100%;
-
-
-    object-fit:contain;
-
-
-    transition:
-
-        transform 0.4s ease,
-
-        filter 0.4s ease;
-
+.ecosystem-heading h1 {
+  margin: 12px 0 10px;
+  color: #174c47;
+  font-size: clamp(2.25rem, 5.2vw, 4.8rem);
+  line-height: .98;
+  letter-spacing: -.055em;
+  font-weight: 750;
 }
-
-
-
-.ecosystem-world:hover img {
-
-    transform:scale(1.15);
-
-
-    filter:
-
-        drop-shadow(
-            0 0 25px rgba(255,255,255,0.45)
-        );
-
+.ecosystem-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #466b65;
+  font-size: clamp(.98rem, 1.5vw, 1.12rem);
+  line-height: 1.7;
 }
-
-
-
-/* ================================
-SELECTED WORLD - ENTER THE CENTER
-================================ */
-
-.ecosystem-world.selected {
-
-    z-index:50;
-
-    animation:
-
-        worldArrive
-
-        1.2s
-
-        cubic-bezier(.22,1,.36,1)
-
-        forwards;
-
+.ecosystem-world-grid {
+  position: relative;
+  width: min(1320px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
 }
-
-
-
-.ecosystem-world.selected img {
-
-    filter:
-
-        drop-shadow(
-            0 0 45px rgba(255,255,255,0.55)
-        );
-
+.ecosystem-world-card {
+  --portal-accent: #269b8c;
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 246px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 22px 21px 18px;
+  overflow: hidden;
+  border: 1px solid rgba(39, 111, 99, .15);
+  border-radius: 22px;
+  color: #194b45;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--portal-accent) 20%, transparent), transparent 54%),
+    rgba(255,255,255,.82);
+  box-shadow: 0 10px 28px rgba(30, 82, 70, .08), inset 0 1px 0 rgba(255,255,255,.9);
+  transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease, background .24s ease;
+  -webkit-tap-highlight-color: transparent;
 }
-
-
-
-@keyframes worldArrive {
-
-
-    0% {
-
-        transform:
-
-            translate(
-                var(--x),
-                var(--y)
-            )
-            scale(1);
-
-        opacity:1;
-
-    }
-
-
-    60% {
-
-        transform:
-
-            translate(
-                0,
-                0
-            )
-            scale(2.2);
-
-    }
-
-
-    100% {
-
-        transform:
-
-            translate(
-                0,
-                0
-            )
-            scale(2.8);
-
-        opacity:1;
-
-    }
-
+.ecosystem-world-card::after {
+  content: "";
+  position: absolute;
+  width: 112px;
+  height: 112px;
+  right: -42px;
+  top: -42px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--portal-accent) 36%, transparent);
+  box-shadow: 0 0 0 12px color-mix(in srgb, var(--portal-accent) 7%, transparent), 0 0 0 26px color-mix(in srgb, var(--portal-accent) 5%, transparent);
+  pointer-events: none;
 }
-
-/* =========================================
-MOBILE — FINAL MANDALA PROPORTIONS
-========================================= */
-
-@media (max-width: 768px) {
-
-    .ecosystem-mandala {
-        width: 100vw;
-        height: 100dvh;
-        min-height: 100dvh;
-        overflow: hidden;
-    }
-
-/* =====================================
-   12 OUTER WORLD CARDS
-   ===================================== */
-
-.ecosystem-world {
-    width: 60px !important;
-    height: 60px !important;
-
-   transform:
-    translate(
-        calc(var(--x) * 0.38),
-        calc(var(--y) * 0.38)
-    );
-
-    z-index: 20;
+.ecosystem-world-card:nth-child(4n + 1) { --portal-accent: #d98b36; }
+.ecosystem-world-card:nth-child(4n + 2) { --portal-accent: #358fbe; }
+.ecosystem-world-card:nth-child(4n + 3) { --portal-accent: #279b85; }
+.ecosystem-world-card:nth-child(4n + 4) { --portal-accent: #b85d76; }
+.ecosystem-world-card:hover,
+.ecosystem-world-card:focus-visible {
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--portal-accent) 48%, white);
+  background-color: rgba(255,255,255,.96);
+  box-shadow: 0 20px 42px rgba(30, 82, 70, .15), inset 0 1px 0 white;
+  outline: none;
 }
-
-
-/* =====================================
-   SELECTED WORLD — ABOVE THE CENTER
-   ===================================== */
-
-.ecosystem-world.selected {
-    z-index: 10000 !important;
-
-    animation:
-        worldArriveMobile
-        1.2s
-        cubic-bezier(.22,1,.36,1)
-        forwards;
+.ecosystem-card-art {
+  display: flex;
+  width: 82px;
+  height: 82px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 17px;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--portal-accent) 12%, white);
 }
-
-
-/* =====================================
-   CENTRAL BLINKITA ECOSYSTEM
-   ===================================== */
-
-.ecosystem-core {
-    position: absolute !important;
-
-    width: 240px !important;
-    height: 240px !important;
-
-    left: 50% !important;
-    top: 50% !important;
-
-    transform: translate(-50%, -50%) !important;
-
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-
-    z-index: 100 !important;
-
-    visibility: visible !important;
-    opacity: 1 !important;
+.ecosystem-card-art img {
+  display: block;
+  width: 74px;
+  height: 74px;
+  object-fit: contain;
+  transition: transform .28s ease;
 }
-
-.ecosystem-core img {
-    display: block !important;
-
-    width: 130px !important;
-    height: 130px !important;
-
-    object-fit: contain !important;
-
-    visibility: visible !important;
-    opacity: 1 !important;
+.ecosystem-world-card:hover .ecosystem-card-art img,
+.ecosystem-world-card:focus-visible .ecosystem-card-art img { transform: scale(1.08); }
+.ecosystem-card-name {
+  position: relative;
+  z-index: 1;
+  color: #174b45;
+  font-size: .82rem;
+  line-height: 1.35;
+  font-weight: 850;
+  letter-spacing: .045em;
 }
-
-
-/* =====================================
-   SELECTED CARD GLOW
-   ===================================== */
-
-.ecosystem-world.selected img {
-    filter:
-        drop-shadow(
-            0 0 28px rgba(255,255,255,0.55)
-        );
+.ecosystem-card-subtitle {
+  position: relative;
+  z-index: 1;
+  min-height: 2.8em;
+  margin-top: 6px;
+  color: #66817a;
+  font-size: .82rem;
+  line-height: 1.45;
 }
-
-
-/* =====================================
-   MOBILE WORLD ARRIVAL
-   ===================================== */
-
-@keyframes worldArriveMobile {
-
-    0% {
-        transform:
-            translate(
-                calc(var(--x) * 0.38),
-                calc(var(--y) * 0.38)
-            )
-            scale(1);
-    }
-
-    60% {
-        transform:
-            translate(0, 0)
-            scale(2.2);
-    }
-
-    100% {
-        transform:
-            translate(0, 0)
-            scale(2.8);
-    }
+.ecosystem-card-enter {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 16px;
+  color: var(--portal-accent);
+  font-size: .65rem;
+  font-weight: 850;
+  letter-spacing: .16em;
 }
-/* =========================================
-   ECOSYSTEM GENESIS PORTAL
-   ========================================= */
-
-.ecosystem-mandala::before {
-
-    content: "";
-
-    position: absolute;
-
-    inset: 0;
-
-    background-image:
-        linear-gradient(
-            rgba(3,5,15,.38),
-            rgba(3,5,15,.38)
-        ),
-        url("/portal/images/Blinkita_OS_Intro.png");
-
-    background-size: cover;
-
-    background-position: center;
-
-    background-repeat: no-repeat;
-
-    opacity: .42;
-
-    z-index: 0;
-
-    pointer-events: none;
-
+.ecosystem-card-enter span { font-size: 1rem; transition: transform .2s ease; }
+.ecosystem-world-card:hover .ecosystem-card-enter span { transform: translate(3px, -3px); }
+.ecosystem-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  width: min(1320px, 100%);
+  margin: 34px auto 0;
+  color: #69857e;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .17em;
 }
-
-
-/* =========================================
-   ECOSYSTEM PORTAL ATMOSPHERE
-   ========================================= */
-
-.ecosystem-mandala::after {
-
-    content: "";
-
-    position: absolute;
-
-    inset: 0;
-
-    background:
-        radial-gradient(
-            circle at center,
-            transparent 0%,
-            rgba(3,5,15,.12) 42%,
-            rgba(3,5,15,.72) 100%
-        );
-
-    z-index: 1;
-
-    pointer-events: none;
-
+@media (max-width: 1050px) {
+  .ecosystem-world-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-
-
+@media (max-width: 680px) {
+  .ecosystem-mandala { padding: 28px 14px 20px; }
+  .ecosystem-heading { margin-bottom: 26px; }
+  .ecosystem-brand-mark { width: 70px; height: 70px; }
+  .ecosystem-heading h1 { font-size: clamp(2.2rem, 10vw, 3.2rem); }
+  .ecosystem-heading p { max-width: 420px; font-size: .92rem; }
+  .ecosystem-world-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+  .ecosystem-world-card { min-height: 205px; padding: 15px 13px 14px; border-radius: 17px; }
+  .ecosystem-card-art { width: 66px; height: 66px; margin-bottom: 13px; border-radius: 16px; }
+  .ecosystem-card-art img { width: 60px; height: 60px; }
+  .ecosystem-card-name { font-size: .7rem; }
+  .ecosystem-card-subtitle { font-size: .72rem; }
+  .ecosystem-card-enter { font-size: .58rem; padding-top: 12px; }
+  .ecosystem-footer { flex-direction: column; align-items: center; text-align: center; font-size: .55rem; }
 }
-
+@media (prefers-reduced-motion: reduce) {
+  .ecosystem-world-card, .ecosystem-card-art img, .ecosystem-card-enter span { transition: none; }
+}
