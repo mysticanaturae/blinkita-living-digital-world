@@ -32,8 +32,8 @@
   inset: 0;
   z-index: 0;
   background:
-    radial-gradient(ellipse at 50% 44%, rgba(250, 247, 230, .82) 0%, rgba(247, 245, 226, .68) 34%, rgba(231, 239, 220, .28) 68%, rgba(11, 58, 50, .16) 100%),
-    linear-gradient(90deg, rgba(247, 245, 226, .38), rgba(247, 245, 226, .10), rgba(247, 245, 226, .38));
+    linear-gradient(105deg, rgba(5, 17, 39, .52) 0%, rgba(7, 29, 53, .26) 46%, rgba(8, 34, 55, .12) 100%),
+    radial-gradient(ellipse at 50% 48%, rgba(9, 28, 49, .04), rgba(5, 18, 37, .28) 100%);
 }
 
 .genesis-content {
@@ -45,10 +45,10 @@
   align-items: center;
   text-align: center;
   padding: clamp(30px, 5vw, 62px);
-  border: 1px solid rgba(255, 255, 255, .64);
+  border: 1px solid rgba(190, 221, 244, .34);
   border-radius: 30px;
-  background: rgba(255, 253, 240, .64);
-  box-shadow: 0 26px 90px rgba(24, 70, 58, .14), inset 0 1px 0 rgba(255,255,255,.8);
+  background: rgba(7, 25, 48, .34);
+  box-shadow: 0 26px 90px rgba(2, 12, 30, .24), inset 0 1px 0 rgba(255,255,255,.18);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   transform: translateY(14px);
@@ -58,7 +58,7 @@
 
 .genesis-kicker {
   margin-bottom: 22px;
-  color: #a46d2b;
+  color: #d8bd83;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: .34em;
@@ -66,18 +66,18 @@
 
 .genesis-content h1 {
   margin: 0;
-  color: #17463f;
+  color: #f4f8ff;
   font-size: clamp(32px, 5.2vw, 68px);
   line-height: 1.06;
   font-weight: 500;
   letter-spacing: -.045em;
-  text-shadow: 0 2px 18px rgba(255,255,255,.38);
+  text-shadow: 0 3px 28px rgba(0,0,0,.34);
 }
 
 .genesis-lead {
   max-width: 650px;
   margin: 28px 0 0;
-  color: #385c52;
+  color: rgba(240, 247, 255, .88);
   font-size: clamp(15px, 1.5vw, 18px);
   line-height: 1.75;
   font-weight: 400;
@@ -85,7 +85,7 @@
 
 .genesis-memory {
   margin: 22px 0 0;
-  color: #a16d31;
+  color: #e7c98e;
   font-size: 13px;
   line-height: 1.8;
   font-weight: 700;
