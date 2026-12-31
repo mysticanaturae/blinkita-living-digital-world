@@ -1828,9 +1828,11 @@ export default function WorldBuilderHome() {
                         className="
                             world-builder-primary-button
                         "
-                        onClick={
-                            goToLivingWorlds
-                        }
+                        onClick={() => {
+                            setActiveQuestion(0);
+                            setIsComplete(false);
+                            setCreationError("");
+                        }}
                     >
                         Start Building
                         <span>
