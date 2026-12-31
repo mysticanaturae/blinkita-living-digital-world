@@ -346,7 +346,37 @@ const creatorQuestions = [
     "What would you create if you trusted yourself more?",
     "What is changing inside your way of creating?",
     "What do you want your Living World to remember about today?",
-    "What possibility keeps returning to you?"
+    "What possibility keeps returning to you?",
+    "Which belief is shaping the way you see today's situation?",
+    "What are you holding onto simply because it is familiar?",
+    "Where would a little more clarity change your next step?",
+    "What truth have you been quietly recognising?",
+    "What deserves your attention, even if it is uncomfortable?",
+    "What thought would you like to meet with more curiosity?",
+    "What is your body asking you to notice?",
+    "Where could you soften your pace today?",
+    "What would genuine rest look like right now?",
+    "What sensation or feeling have you been overlooking?",
+    "What kind of movement would feel nourishing today?",
+    "What helps you feel at home in your body?",
+    "What deserves your energy in this season of life?",
+    "What can wait without losing its importance?",
+    "What would make today feel meaningfully lived?",
+    "Which small action would bring you closer to what matters?",
+    "What rhythm is supporting you, and what rhythm is draining you?",
+    "Where are you giving time to something that no longer fits?",
+    "What are you ready to bring into form?",
+    "What idea keeps asking for a little more space?",
+    "What would you like to experience more fully?",
+    "What connection in your life deserves more presence?",
+    "What possibility feels worth exploring without rushing?",
+    "What are you proud of that you rarely acknowledge?",
+    "What pattern are you beginning to recognise?",
+    "What surprised you about yourself recently?",
+    "What are you learning to trust in your own way?",
+    "What would change if you allowed yourself to begin imperfectly?",
+    "What do you want to carry forward from this moment?",
+    "What would you like your future self to thank you for?"
 ];
 
 /*
@@ -463,6 +493,9 @@ export default function WorldBuilderHome() {
 
     const [dailyAnswer, setDailyAnswer] =
         useState("");
+
+    const [showAllJournal, setShowAllJournal] =
+        useState(false);
 
 
     /*
@@ -636,8 +669,11 @@ export default function WorldBuilderHome() {
         ...savedJournalEvents,
         ...legacyJournalEntries
     ]
-        .sort((a, b) => new Date(b.date || b.createdAt || 0) - new Date(a.date || a.createdAt || 0))
-        .slice(0, 8);
+        .sort((a, b) => new Date(b.date || b.createdAt || 0) - new Date(a.date || a.createdAt || 0));
+
+    const visibleCreatorJournalEntries = showAllJournal
+        ? creatorJournalEntries
+        : creatorJournalEntries.slice(0, 5);
 
 
     /*
@@ -961,6 +997,7 @@ export default function WorldBuilderHome() {
             title: dailyQuestion,
             content: dailyAnswer,
             metadata: {
+                date: entry.date,
                 kin: todayTzolkin.kin,
                 sign: todayTzolkin.sign.classic,
                 tone: todayTzolkin.tone
@@ -1934,7 +1971,7 @@ export default function WorldBuilderHome() {
                         <p>Your saved reflections, insights and personal discoveries, gathered in one place.</p>
                     </div>
                     <div className="creator-reflection-history-list">
-                        {creatorJournalEntries.map((entry, index) => (
+                        {visibleCreatorJournalEntries.map((entry, index) => (
                             <article className="creator-reflection-history-entry" key={entry.id || entry.date || `journal-${index}`}>
                                 <div className="creator-reflection-history-meta">
                                     <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
@@ -1946,6 +1983,17 @@ export default function WorldBuilderHome() {
                             </article>
                         ))}
                     </div>
+                    {creatorJournalEntries.length > 5 && (
+                        <button
+                            type="button"
+                            className="creator-journal-view-toggle"
+                            onClick={() => setShowAllJournal(value => !value)}
+                        >
+                            {showAllJournal
+                                ? "SHOW RECENT ENTRIES"
+                                : `VIEW ALL ${creatorJournalEntries.length} ENTRIES`}
+                        </button>
+                    )}
                 </section>
             )}
 
