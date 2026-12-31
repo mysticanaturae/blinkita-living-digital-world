@@ -568,9 +568,97 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-long-count-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 07</span>
+          <h2 id="academy-long-count-title">The Long Count: Understanding Maya Historical Time</h2>
+          <p>Discover how Maya scribes recorded long stretches of time through a sequence of five units, from individual days to vast historical periods.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <figure className="academy-lesson-visual academy-long-count-visual">
+              <img src="/Slike-Maya/maya-calendar.png" alt="Maya calendar artwork from the BLINKITA learning collection" loading="lazy" />
+              <figcaption>The Long Count belongs to a wider Maya calendrical world in which linear historical reckoning and recurring calendar cycles were used together.</figcaption>
+            </figure>
+            <p className="academy-article-lead">The Long Count is a chronological count of days from a conventional starting point. While the Tzolk'in and Haab' move through repeating cycles, the Long Count provides a way to locate a day within a much longer sequence.</p>
+
+            <h3>1. Five units, from one day to vast periods</h3>
+            <p>The smallest unit is the k'in, one day. Twenty k'in make one uinal. The next step is unusual: eighteen uinal make one tun, or 360 days. From there, the count returns to groups of twenty.</p>
+            <div className="academy-long-count-units">
+              <div><small>1</small><strong>K'IN</strong><span>1 day</span></div>
+              <div><small>2</small><strong>UINAL</strong><span>20 days</span></div>
+              <div><small>3</small><strong>TUN</strong><span>360 days</span></div>
+              <div><small>4</small><strong>KATUN</strong><span>7,200 days</span></div>
+              <div><small>5</small><strong>BAKTUN</strong><span>144,000 days</span></div>
+            </div>
+            <p>The tun is the exception to a completely regular base-20 progression: it contains 18 uinal rather than 20. Its 360 days form a convenient approximation to a year, but a tun is not the same thing as the 365-day Haab'.</p>
+
+            <h3>2. How to read the five-part notation</h3>
+            <p>A Long Count date is commonly written as five numbers separated by dots. Read the positions from left to right: baktun, katun, tun, uinal and k'in.</p>
+            <div className="academy-long-count-example">
+              <span>EXAMPLE LONG COUNT DATE</span>
+              <strong>12.19.6.15.2</strong>
+              <div className="academy-long-count-place-labels">
+                <span>BAKTUN</span><span>KATUN</span><span>TUN</span><span>UINAL</span><span>K'IN</span>
+              </div>
+              <p>Each position tells you how many units of that size are included in the date.</p>
+            </div>
+            <p>The coefficients usually range from 0 to 19. The uinal position ranges from 0 to 17, because 18 uinal complete one tun and the count then carries into the next position.</p>
+
+            <h3>3. A worked example</h3>
+            <p>The Smithsonian National Museum of the American Indian gives January 1, 2000 as an example: <strong>12.19.6.15.2</strong>. Its five positions can be expanded into days:</p>
+            <div className="academy-long-count-calculation">
+              <div><span>12 baktun</span><strong>12 × 144,000</strong><b>1,728,000 days</b></div>
+              <div><span>19 katun</span><strong>19 × 7,200</strong><b>136,800 days</b></div>
+              <div><span>6 tun</span><strong>6 × 360</strong><b>2,160 days</b></div>
+              <div><span>15 uinal</span><strong>15 × 20</strong><b>300 days</b></div>
+              <div><span>2 k'in</span><strong>2 × 1</strong><b>2 days</b></div>
+              <div className="academy-long-count-sum"><span>TOTAL</span><strong>1,867,262 days</strong></div>
+            </div>
+            <p>This is the day count represented by the five positions relative to the Long Count's conventional starting point. A full calendar date is often accompanied by its Tzolk'in and Haab' positions, which add the familiar cyclical context.</p>
+
+            <h3>4. The starting point and the 13-baktun cycle</h3>
+            <p>In the widely used Goodman–Martínez–Thompson correlation, the Long Count's conventional creation-era starting date is associated with August 11, 3114 BCE in the proleptic Gregorian calendar. The corresponding initial Long Count is commonly written 13.0.0.0.0, together with 4 Ajaw 8 Kumk'u.</p>
+            <p>Thirteen baktun contain 1,872,000 days, approximately 5,125.366 tropical years. The completion of this cycle corresponded to December 21, 2012 under that correlation. This was not the end of Maya time, Maya culture or the world. The Long Count is a chronological system, and the count continues beyond a completed period.</p>
+            <p>Calendar correlations are scholarly reconstructions that connect Maya dates with the Gregorian calendar. Different correlation proposals exist, so a conversion should always state which correlation it uses.</p>
+
+            <h3>5. Linear chronology and cyclical time together</h3>
+            <p>The Long Count did not replace the Tzolk'in or Haab'. Maya inscriptions could combine a Long Count date with a Tzolk'in date and a Haab' date. The long count placed an event in a broader chronology; the cyclical calendars described its position within recurring patterns.</p>
+            <div className="academy-long-count-relationship">
+              <div><strong>LONG COUNT</strong><span>Chronological position</span></div>
+              <b>+</b>
+              <div><strong>TZOLK'IN</strong><span>260-day cycle</span></div>
+              <b>+</b>
+              <div><strong>HAAB'</strong><span>365-day cycle</span></div>
+            </div>
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What are the five Long Count units, in order?</li>
+                <li>Why does one tun contain 18 uinal rather than 20?</li>
+                <li>How many days are represented by one katun and one baktun?</li>
+                <li>Why should a Gregorian conversion name its correlation method?</li>
+                <li>How does the Long Count complement the Tzolk'in and Haab'?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCES</span>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/calendar/maya-calendar-converter" target="_blank" rel="noreferrer">Maya Calendar Converter · Living Maya Time, Smithsonian</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian educational resource</a></p>
+              <p><a href="https://www.mesoweb.com/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen and Helmke</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <section className="academy-featured-lesson" aria-labelledby="academy-calendar-round-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 06</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 08</span>
           <h2 id="academy-calendar-round-title">The Calendar Round: How Tzolk'in and Haab' Work Together</h2>
           <p>Two different cycles move together. Their meeting creates a larger pattern of 18,980 days.</p>
         </div>
