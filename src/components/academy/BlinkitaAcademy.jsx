@@ -1,7 +1,7 @@
 ﻿import React from "react";
 import "./BlinkitaAcademy.css";
 import ExpandableSection from "../shared/ExpandableSection";
-import academyCurriculum, { academyMembershipLevels } from "./academyCurriculum";
+import academyCurriculum, { academyMembershipLevels, academyDomains } from "./academyCurriculum";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 import AcademyModuleAssessment from "./AcademyModuleAssessment";
 import AcademyFinalAssessment from "./AcademyFinalAssessment";
@@ -205,6 +205,46 @@ export default function BlinkitaAcademy() {
             ))}
           </div>
           <p className="academy-membership-note"><strong>Current access:</strong> All lessons currently published in the Academy remain open while the learning levels are being developed. Membership payments, account-based permissions and paid-content unlocking are not connected yet. These cards describe the intended learning structure, not active subscriptions.</p>
+        </section>
+
+        <section className="academy-domains" aria-labelledby="academy-domains-title">
+          <div className="academy-domains-heading">
+            <span className="academy-curriculum-eyebrow">THE BLINKITA KNOWLEDGE &amp; EXPERIENCE ACADEMY</span>
+            <h3 id="academy-domains-title">Five pillars. Two ways to learn.</h3>
+            <p>Explore the five BLINKITA pillars through two connected learning paths. Knowledge Academy builds understanding. Experience Academy brings learning into practice.</p>
+          </div>
+          <div className="academy-domains-grid">
+            {academyDomains.map((domain) => (
+              <details className={`academy-domain-card academy-domain-${domain.id}`} key={domain.id}>
+                <summary>
+                  <span className="academy-domain-number">{domain.number}</span>
+                  <span className="academy-domain-main"><strong>{domain.name}</strong><small>{domain.essence}</small></span>
+                  <span className="academy-domain-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div className="academy-domain-content">
+                  <section className="academy-domain-track">
+                    <div className="academy-domain-track-heading"><span>01</span><div><strong>KNOWLEDGE ACADEMY</strong><small>Understand · Study · Explore</small></div></div>
+                    <ul>{domain.knowledge.map((item) => (
+                      <li key={item.title} className={item.status === "available" ? "is-available" : "is-coming-soon"}>
+                        <div><strong>{item.title}</strong><p>{item.description}</p></div>
+                        {item.status === "available" ? <span className="academy-domain-status available">AVAILABLE</span> : <span className="academy-domain-status">COMING SOON</span>}
+                      </li>
+                    ))}</ul>
+                  </section>
+                  <section className="academy-domain-track">
+                    <div className="academy-domain-track-heading"><span>02</span><div><strong>EXPERIENCE ACADEMY</strong><small>Practice · Apply · Experience</small></div></div>
+                    <ul>{domain.experience.map((item) => (
+                      <li key={item.title} className={item.status === "available" ? "is-available" : "is-coming-soon"}>
+                        <div><strong>{item.title}</strong><p>{item.description}</p></div>
+                        {item.status === "available" ? <span className="academy-domain-status available">AVAILABLE</span> : <span className="academy-domain-status">COMING SOON</span>}
+                      </li>
+                    ))}</ul>
+                  </section>
+                </div>
+              </details>
+            ))}
+          </div>
+          <p className="academy-domains-note">“Available” means the related learning content or framework is already represented in the current Academy. “Coming Soon” identifies planned content that has not yet been built into a complete Academy learning experience.</p>
         </section>
 
         <div className="academy-programs">
