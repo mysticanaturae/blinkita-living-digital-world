@@ -1401,6 +1401,41 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Body-focused attention should remain optional and flexible. Stop, adapt or orient outward if an exercise causes distress or discomfort."
     }
+  ],
+  "academy-article-soul-emotions-foundations": [
+    {
+      "question": "Which description best reflects a broad psychological understanding of emotion?",
+      "options": [
+        "A single feeling that is always caused by one external event.",
+        "A coordinated experience that may involve appraisal, subjective feeling, bodily change, expression and action readiness.",
+        "A bodily sensation that always reveals the truth about a situation.",
+        "A deliberate choice that people can switch off at will."
+      ],
+      "correctIndex": 1,
+      "explanation": "Many psychological models describe emotions as involving several related processes. Different theories emphasise different components."
+    },
+    {
+      "question": "What is the most useful distinction between an emotion and an interpretation?",
+      "options": [
+        "An emotion is an experience; an interpretation is the meaning we give to what happened.",
+        "An interpretation is always accurate, while an emotion is always misleading.",
+        "They are identical and cannot be explored separately.",
+        "An emotion should always determine the next action."
+      ],
+      "correctIndex": 0,
+      "explanation": "We can respect an emotional experience while remaining curious about whether our explanation of the situation is complete."
+    },
+    {
+      "question": "What is a constructive response to feeling angry?",
+      "options": [
+        "Suppress the feeling and pretend nothing happened.",
+        "Act immediately on the first impulse.",
+        "Notice the anger, consider its context and choose a response that respects boundaries and other people.",
+        "Assume the other person intended harm."
+      ],
+      "correctIndex": 2,
+      "explanation": "Emotional intelligence includes recognising an emotion and choosing how to respond. A feeling does not excuse harmful behaviour."
+    }
   ]
 };
 
