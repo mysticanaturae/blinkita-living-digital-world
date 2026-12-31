@@ -1,5 +1,6 @@
 ﻿import React from "react";
 import "./BlinkitaLivingEcosystem.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const ecosystemPaths = [
     {
@@ -117,62 +118,53 @@ export default function BlinkitaLivingEcosystem() {
                     A LIVING ECOSYSTEM
                 </h1>
 
-                <p>
-                    The Blinkita Ecosystem is a living system of worlds,
-                    creators, knowledge, time, memory, tools, experiences
-                    and possibilities designed to evolve together.
-                </p>
-
             </section>
 
-
-            <section
-                className="living-ecosystem-paths"
-                aria-label="Blinkita Ecosystem paths"
+            <ExpandableSection
+                className="living-ecosystem-paths-disclosure"
+                eyebrow="THE BLINKITA ECOSYSTEM"
+                title="Explore the connected spaces"
+                description="A living system of worlds, creators, knowledge, time, memory, tools and experiences designed to evolve together."
             >
-
-                {ecosystemPaths.map((path) => (
-
-                    <button
-                        key={path.id}
-                        type="button"
-                        className="living-ecosystem-card"
-                    >
-
-                        <span
-                            className="living-ecosystem-icon"
-                            aria-hidden="true"
+                <section
+                    className="living-ecosystem-paths"
+                    aria-label="Blinkita Ecosystem paths"
+                >
+                    {ecosystemPaths.map((path) => (
+                        <article
+                            key={path.id}
+                            className="living-ecosystem-card"
                         >
-                            {path.icon}
-                        </span>
+                            <span
+                                className="living-ecosystem-icon"
+                                aria-hidden="true"
+                            >
+                                {path.icon}
+                            </span>
 
-                        <span className="living-ecosystem-title">
-                            {path.title}
-                        </span>
+                            <span className="living-ecosystem-title">
+                                {path.title}
+                            </span>
 
-                        <span className="living-ecosystem-description">
-                            {path.description}
-                        </span>
+                            <span className="living-ecosystem-description">
+                                {path.description}
+                            </span>
+                        </article>
+                    ))}
+                </section>
+            </ExpandableSection>
 
-                    </button>
-
-                ))}
-
-            </section>
-
-
-            <section className="living-ecosystem-statement">
-
-                <div className="living-ecosystem-statement-label">
-                    THE BLINKITA ECOSYSTEM PRINCIPLE
-                </div>
-
-                <p>
+            <ExpandableSection
+                className="living-ecosystem-statement-disclosure"
+                eyebrow="THE BLINKITA ECOSYSTEM PRINCIPLE"
+                title="A living relationship between connected parts."
+                description="The ecosystem is more than a collection of separate spaces."
+            >
+                <p className="living-ecosystem-statement-copy">
                     A Living Ecosystem is not a collection of separate parts.
                     It is a living relationship between them.
                 </p>
-
-            </section>
+            </ExpandableSection>
 
         </main>
     );
