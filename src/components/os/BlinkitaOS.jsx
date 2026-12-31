@@ -325,7 +325,7 @@ export default function BlinkitaOS() {
             <LivingIntelligencePanel worldId="os" />
 
 <section className="os-portals">
-        <div className="os-section-label">THE 14 LIVING WORLDS™</div>
+        <div className="os-section-label">13 PORTALS. ONE ECOSYSTEM.</div>
 
         <p className="os-portals-intro">
           The OS is not a destination separated from the rest of BLINKITA.
