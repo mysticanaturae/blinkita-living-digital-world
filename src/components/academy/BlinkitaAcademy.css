@@ -3011,3 +3011,133 @@
     padding: 14px;
   }
 }
+
+
+/* Relationship between the Tzolk'in number and day-name cycles */
+.academy-number-day-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+.academy-number-day-track {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid rgba(91, 130, 107, 0.2);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fbfcf7, #f1f5ed);
+}
+.academy-number-day-track > span,
+.academy-number-day-sequence small,
+.academy-number-day-equation span {
+  display: block;
+  color: #718474;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.academy-number-day-numbers {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(24px, 1fr));
+  gap: 6px;
+  margin: 16px 0 12px;
+}
+.academy-number-day-numbers b {
+  display: grid;
+  min-height: 34px;
+  place-items: center;
+  border-radius: 8px;
+  background: #e4eee4;
+  color: #315e4b;
+  font-size: 0.88rem;
+}
+.academy-number-day-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 16px 0 12px;
+}
+.academy-number-day-names b {
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: #e8efeb;
+  color: #315e4b;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.academy-number-day-track small {
+  color: #66756a;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+.academy-number-day-sequence {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin: 20px 0;
+}
+.academy-number-day-sequence > div {
+  min-width: 0;
+  padding: 12px 8px;
+  border: 1px solid rgba(91, 130, 107, 0.18);
+  border-radius: 12px;
+  background: #fbfcf8;
+  text-align: center;
+}
+.academy-number-day-sequence strong {
+  display: block;
+  margin-top: 7px;
+  color: #315e4b;
+  font-size: clamp(0.78rem, 1.5vw, 1rem);
+}
+.academy-number-day-equation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 24px);
+  margin: 22px 0;
+  padding: 22px 16px;
+  border: 1px solid rgba(91, 130, 107, 0.2);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f8faf4, #edf4ee);
+  text-align: center;
+}
+.academy-number-day-equation > div {
+  min-width: 0;
+}
+.academy-number-day-equation strong {
+  display: block;
+  color: #285b45;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.1;
+}
+.academy-number-day-equation > b {
+  color: #b18c4d;
+  font-size: 1.3rem;
+}
+.academy-number-day-equation span {
+  margin-top: 7px;
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+@media (max-width: 680px) {
+  .academy-number-day-pair {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .academy-number-day-sequence {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .academy-number-day-equation {
+    gap: 8px;
+    padding: 18px 10px;
+  }
+  .academy-number-day-equation strong {
+    font-size: 1.5rem;
+  }
+  .academy-number-day-equation span {
+    font-size: 0.58rem;
+  }
+}
