@@ -5084,3 +5084,13 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 8px 6px 21px;
   }
 }
+
+/* Identity & Evolution — switch the plus to a minus while expanded */
+.world-builder-page .creator-identity-expand[open] .creator-expandable-toggle {
+  font-size: 0;
+  background: rgba(174,145,91,.1);
+}
+.world-builder-page .creator-identity-expand[open] .creator-expandable-toggle::after {
+  content: "−";
+  font-size: 1.3rem;
+}
