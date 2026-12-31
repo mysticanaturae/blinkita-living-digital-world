@@ -2493,3 +2493,64 @@
   .world-builder-page *::before,
   .world-builder-page *::after { scroll-behavior:auto !important;transition-duration:.01ms !important;animation-duration:.01ms !important; }
 }
+
+
+/* First ten free Living Time Oracle cards */
+.oracle-draw-button {
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  margin-top:26px;padding:15px 24px;border:1px solid rgba(190,145,65,.42);
+  border-radius:999px;background:linear-gradient(110deg,#e8d6a8,#c9a45f);
+  color:#173e39;font-size:.65rem;font-weight:700;letter-spacing:.16em;
+  box-shadow:0 10px 24px rgba(177,133,58,.16);cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.oracle-draw-button:hover { transform:translateY(-2px);box-shadow:0 14px 30px rgba(177,133,58,.24); }
+.oracle-draw-button span { font-size:1rem; }
+.oracle-deck-visual-live { min-height:390px; }
+.oracle-card-feature {
+  position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:14px;
+  width:min(100%,290px);transform:rotate(3deg);
+}
+.oracle-card-feature img {
+  display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;
+  border:7px solid rgba(255,255,255,.82);border-radius:18px;
+  box-shadow:0 28px 65px rgba(36,76,65,.22),0 0 0 1px rgba(190,145,65,.32);
+}
+.oracle-card-feature > span { color:#8a7957;font-size:.55rem;letter-spacing:.2em; }
+.oracle-free-gallery {
+  position:relative;z-index:1;margin:30px 0 0;padding:30px 0 8px;
+  border-top:1px solid rgba(43,91,77,.13);
+}
+.oracle-free-gallery-heading { display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:20px; }
+.oracle-free-gallery-heading > span { color:#a87932;font-size:.62rem;font-weight:700;letter-spacing:.2em; }
+.oracle-free-gallery-heading p { margin:0;color:#71827a;font-size:.82rem; }
+.oracle-free-grid { display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px; }
+.oracle-free-card {
+  display:flex;flex-direction:column;gap:12px;min-width:0;padding:0;border:0;background:transparent;
+  color:inherit;text-align:left;cursor:pointer;
+}
+.oracle-free-card-image {
+  position:relative;display:block;overflow:hidden;border-radius:13px;
+  background:linear-gradient(145deg,#f8f4e8,#dcebe2);
+  box-shadow:0 12px 28px rgba(36,76,65,.11);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.oracle-free-card-image img {
+  display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;
+}
+.oracle-free-card:hover .oracle-free-card-image,
+.oracle-free-card.is-selected .oracle-free-card-image {
+  transform:translateY(-5px);box-shadow:0 20px 38px rgba(36,76,65,.2),0 0 0 2px #c69743;
+}
+.oracle-free-card-meta { display:flex;align-items:center;gap:9px; }
+.oracle-free-card-meta small { color:#b58b4b;font-size:.56rem;letter-spacing:.1em; }
+.oracle-free-card-meta strong { overflow:hidden;color:#315b50;font-size:.7rem;letter-spacing:.08em;text-overflow:ellipsis;white-space:nowrap; }
+@media (max-width:900px) { .oracle-free-grid { grid-template-columns:repeat(3,minmax(0,1fr));gap:17px; } }
+@media (max-width:600px) {
+  .oracle-free-gallery-heading { display:block; }
+  .oracle-free-gallery-heading p { margin-top:7px; }
+  .oracle-free-grid { grid-template-columns:repeat(2,minmax(0,1fr));gap:15px; }
+  .oracle-free-card-meta strong { font-size:.62rem; }
+  .oracle-deck-visual-live { min-height:310px; }
+  .oracle-card-feature { width:min(68%,230px); }
+}
