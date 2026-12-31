@@ -2096,3 +2096,100 @@
     padding: 16px 17px;
   }
 }
+
+
+/* Project, knowledge and memory lesson */
+.blinkita-academy .academy-information-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 28px;
+}
+.blinkita-academy .academy-information-types > div {
+  padding: 17px 18px;
+  border: 1px solid rgba(94, 132, 111, 0.19);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, 0.97), rgba(237, 244, 235, 0.9));
+}
+.blinkita-academy .academy-information-types > div:last-child {
+  grid-column: 1 / -1;
+}
+.blinkita-academy .academy-information-types span {
+  display: block;
+  margin-bottom: 8px;
+  color: #a1844b;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+.blinkita-academy .academy-information-types strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #356b54;
+  font-size: 0.95rem;
+}
+.blinkita-academy .academy-information-types p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-record-map {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 28px;
+}
+.blinkita-academy .academy-record-map > div {
+  padding: 16px 18px;
+  border-left: 3px solid rgba(161, 132, 75, 0.65);
+  border-radius: 0 12px 12px 0;
+  background: rgba(241, 246, 239, 0.82);
+}
+.blinkita-academy .academy-record-map strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #356b54;
+  font-size: 0.77rem;
+  letter-spacing: 0.1em;
+}
+.blinkita-academy .academy-record-map span {
+  display: block;
+  margin-bottom: 6px;
+  color: #344b3d;
+  font-size: 0.91rem;
+  font-weight: 650;
+}
+.blinkita-academy .academy-record-map p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-project-journey {
+  display: grid;
+  gap: 12px;
+  padding-left: 1.4rem;
+  margin: 18px 0 25px;
+}
+.blinkita-academy .academy-project-journey li {
+  padding-left: 5px;
+  color: #56665c;
+  line-height: 1.7;
+}
+.blinkita-academy .academy-project-journey strong {
+  color: #356b54;
+}
+@media (max-width: 600px) {
+  .blinkita-academy .academy-information-types,
+  .blinkita-academy .academy-record-map {
+    grid-template-columns: 1fr;
+  }
+  .blinkita-academy .academy-information-types > div:last-child {
+    grid-column: auto;
+  }
+  .blinkita-academy .academy-information-types > div,
+  .blinkita-academy .academy-record-map > div {
+    padding: 15px 16px;
+  }
+}
