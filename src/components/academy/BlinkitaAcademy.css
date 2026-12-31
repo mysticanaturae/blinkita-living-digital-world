@@ -1741,3 +1741,69 @@
     font-size: 0.78rem;
   }
 }
+
+
+/* Academy curriculum navigation: reveal one selected article at a time. */
+.blinkita-academy .academy-article-destination {
+  display: none;
+  scroll-margin-top: 28px;
+}
+.blinkita-academy .academy-article-destination:target {
+  display: block;
+  animation: academy-article-arrive .24s ease-out;
+}
+.blinkita-academy .academy-article-destination:target > .academy-featured-lesson-heading {
+  margin-bottom: 18px;
+}
+.blinkita-academy .academy-article-destination:target .academy-article > summary {
+  display: none;
+}
+.blinkita-academy .academy-article-destination:target .academy-article {
+  display: block;
+}
+.blinkita-academy .academy-back-to-curriculum {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 22px;
+  color: #477c69;
+  font-size: .68rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+  text-decoration: none;
+}
+.blinkita-academy .academy-back-to-curriculum:hover {
+  color: #a8752e;
+}
+.blinkita-academy .academy-lesson-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #426e5d;
+  text-decoration: none;
+  transition: color .18s ease;
+}
+.blinkita-academy .academy-lesson-link:hover {
+  color: #a8752e;
+}
+.blinkita-academy .academy-lesson-link > span {
+  flex: 0 0 auto;
+  color: #a8752e;
+  font-size: .85rem;
+}
+.blinkita-academy .academy-lesson-upcoming {
+  color: #748078;
+}
+.blinkita-academy .academy-module ol li {
+  padding: 7px 0;
+}
+@keyframes academy-article-arrive {
+  from { opacity: .35; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blinkita-academy .academy-article-destination:target {
+    animation: none;
+  }
+}
