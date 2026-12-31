@@ -47,7 +47,8 @@ export const academyCurriculum = [
           "What is a calendar and what does it measure?",
           "Linear time, cycles and recurring patterns",
           "The structure of the 260-day Tzolk'in",
-          "The Haab': understanding the 365-day solar calendar"
+          "The Haab': understanding the 365-day solar calendar",
+          "The Calendar Round: how Tzolk'in and Haab' work together"
         ]
       },
       {
