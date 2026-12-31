@@ -1102,3 +1102,164 @@
     padding: 9px;
   }
 }
+
+
+/* Calendar Round lesson: image, cycle diagram and calculation. */
+.blinkita-academy .academy-calendar-round-figure {
+  margin: 4px 0 26px;
+  padding: 12px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 16px;
+  background: rgba(255,255,255,.65);
+}
+.blinkita-academy .academy-calendar-round-figure img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.blinkita-academy .academy-calendar-round-figure figcaption {
+  max-width: 760px;
+  margin: 10px auto 2px;
+  color: #718078;
+  font-size: .72rem;
+  line-height: 1.55;
+  text-align: center;
+}
+.blinkita-academy .academy-round-diagram {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 34px minmax(0,1fr);
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+  padding: 22px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 16px;
+  background: linear-gradient(135deg,rgba(255,255,255,.82),rgba(235,244,236,.72));
+}
+.blinkita-academy .academy-round-cycle {
+  display: flex;
+  min-height: 148px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 50%;
+  aspect-ratio: 1;
+  max-width: 190px;
+  justify-self: center;
+  width: 100%;
+  background: rgba(255,255,255,.72);
+}
+.blinkita-academy .academy-round-cycle > span,
+.blinkita-academy .academy-round-result > span {
+  color: #668276;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .11em;
+  text-align: center;
+}
+.blinkita-academy .academy-round-cycle strong {
+  color: #1d5145;
+  font: 400 2.2rem/1 Georgia, "Times New Roman", serif;
+}
+.blinkita-academy .academy-round-cycle small {
+  color: #718078;
+  font-size: .7rem;
+}
+.blinkita-academy .academy-round-haab {
+  border-color: rgba(174,129,57,.35);
+}
+.blinkita-academy .academy-round-haab strong {
+  color: #a8752e;
+}
+.blinkita-academy .academy-round-interweave {
+  color: #a8752e;
+  font: 400 1.7rem Georgia,serif;
+  text-align: center;
+}
+.blinkita-academy .academy-round-equals {
+  grid-column: 1 / -1;
+  color: #a8752e;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-align: center;
+}
+.blinkita-academy .academy-round-result {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 18px;
+  border: 1px solid rgba(174,129,57,.3);
+  border-radius: 12px;
+  background: rgba(190,151,82,.09);
+}
+.blinkita-academy .academy-round-result strong {
+  color: #93672c;
+  font: 400 2rem/1.1 Georgia,"Times New Roman",serif;
+}
+.blinkita-academy .academy-round-result small {
+  color: #718078;
+  font-size: .7rem;
+  text-align: center;
+}
+.blinkita-academy .academy-round-equation {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 8px;
+  margin: 20px 0;
+}
+.blinkita-academy .academy-round-equation > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px 12px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 10px;
+  background: rgba(255,255,255,.6);
+}
+.blinkita-academy .academy-round-equation strong {
+  color: #1d5145;
+  font: 400 1.25rem Georgia,"Times New Roman",serif;
+}
+.blinkita-academy .academy-round-equation span {
+  color: #718078;
+  font-size: .66rem;
+  line-height: 1.4;
+}
+.blinkita-academy .academy-round-equation .academy-round-total {
+  border-color: rgba(174,129,57,.3);
+  background: rgba(190,151,82,.08);
+}
+.blinkita-academy .academy-round-equation .academy-round-total strong {
+  color: #a8752e;
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-calendar-round-figure {
+    padding: 8px;
+  }
+  .blinkita-academy .academy-round-diagram {
+    gap: 6px;
+    padding: 13px 8px;
+  }
+  .blinkita-academy .academy-round-cycle {
+    min-height: 0;
+    max-width: 138px;
+  }
+  .blinkita-academy .academy-round-cycle > span {
+    font-size: .5rem;
+  }
+  .blinkita-academy .academy-round-cycle strong {
+    font-size: 1.65rem;
+  }
+  .blinkita-academy .academy-round-cycle small {
+    font-size: .61rem;
+  }
+  .blinkita-academy .academy-round-equation {
+    grid-template-columns: 1fr;
+  }
+}
