@@ -48,6 +48,7 @@ const academyPaths = [
 ];
 
 const academyLessonLinks = {
+  "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "Body awareness and interoception": "academy-article-body-awareness-interoception",
   "The body as a source of information": "academy-article-body-as-information",
@@ -4956,6 +4957,97 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-soul-emotions-foundations" />
           <AcademyLessonProgress lessonId="academy-article-soul-emotions-foundations" lessonTitle="What Emotions Are and What They Do" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-universal-principles" aria-labelledby="academy-spirit-principles-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 01 · LESSON 01</span>
+          <h2 id="academy-spirit-principles-title">The Meaning of a Universal Law, Principle and Teaching</h2>
+          <p>Before exploring spiritual laws, learn to distinguish a law of nature, a philosophical principle and a spiritual teaching.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">The phrase “universal law” appears in physics, philosophy, religion, esoteric writing and contemporary personal-development material. It can sound as if all these sources are describing the same kind of truth. They are not. A physical law, a moral principle and a spiritual teaching have different purposes, methods and standards of evidence. If we want to study them seriously, the first step is to ask what kind of statement we are reading.</p>
+
+            <h3>1. Three different uses of the word “law”</h3>
+            <p>A <strong>law of nature</strong> is a concept used in science to describe regularities or relationships in the natural world. Scientific laws are developed, tested and refined through observation, measurement, modelling and comparison with evidence. Their scope and limits matter. A scientific law is not simply a sentence that sounds universal or authoritative.</p>
+            <p>A <strong>philosophical principle</strong> is a general idea used to reason about questions such as knowledge, ethics, causation, identity or how we ought to live. It may be argued for, criticised and compared with other positions. Its strength depends on the quality of its reasoning and the assumptions it makes explicit.</p>
+            <p>A <strong>spiritual or religious teaching</strong> expresses a view about existence, consciousness, relationship, meaning or the sacred within a particular tradition or interpretive framework. It may be grounded in scripture, lineage, contemplative experience, a teacher’s writing or a community’s practice. It deserves to be understood in context rather than automatically treated as a scientific claim.</p>
+
+            <div className="academy-spirit-principle-map" role="img" aria-label="Diagram distinguishing laws of nature, philosophical principles and spiritual teachings by their purpose and ways of evaluation">
+              <span className="academy-spirit-principle-map-label">THREE CATEGORIES · THREE DIFFERENT QUESTIONS</span>
+              <div className="academy-spirit-principle-grid">
+                <div><span>01 · SCIENCE</span><strong>Law of nature</strong><p>What regularity is observed, measured and tested in the natural world?</p><small>Evidence · Measurement · Testing</small></div>
+                <div><span>02 · PHILOSOPHY</span><strong>Philosophical principle</strong><p>What idea guides reasoning, and how strong are its arguments and assumptions?</p><small>Reasoning · Debate · Interpretation</small></div>
+                <div><span>03 · SPIRITUALITY</span><strong>Spiritual teaching</strong><p>What does a tradition or author teach about existence, meaning or the sacred?</p><small>Source · Context · Tradition</small></div>
+              </div>
+              <p>These categories can overlap in a text, but they should not be treated as interchangeable. Each claim needs to be evaluated according to what it is claiming to be.</p>
+            </div>
+
+            <h3>2. Why the distinction matters</h3>
+            <p>Consider the statement “everything is connected”. It might be used as a metaphor for ecological interdependence, a philosophical claim about the nature of reality, a spiritual teaching about unity or a loose reference to scientific systems. Those uses are not identical. A scientific explanation of an ecological network does not automatically prove a metaphysical doctrine, and a spiritual experience of unity is not made meaningless because it is not a laboratory measurement.</p>
+            <p>Careful study allows different kinds of knowledge to be explored without forcing one to impersonate another. We can respect a spiritual tradition while asking where a teaching comes from. We can value personal experience while avoiding claims that go beyond what the experience can establish.</p>
+
+            <h3>3. A teaching is not universal simply because it is called universal</h3>
+            <p>Lists of “laws of the universe” differ across authors and websites. Some combine ideas from Hermetic, Theosophical, religious, philosophical and modern self-help sources. A title or numbered list does not, by itself, establish ancient origin, common authorship, agreement between traditions or scientific validation.</p>
+            <p>For example, Alice Bailey’s <em>A Treatise on Cosmic Fire</em> sets out a specific Theosophical framework: it names three cosmic laws and seven systemic laws in its introductory postulates, and discusses other subsidiary laws elsewhere in the work. That is a traceable structure within Bailey’s text. It should not be silently equated with every modern list of universal laws, including collections numbered to 105.</p>
+
+            <h3>4. Four questions to ask whenever you encounter a “universal law”</h3>
+            <ul>
+              <li><strong>Origin:</strong> Who first recorded or published this wording, and when?</li>
+              <li><strong>Context:</strong> Which tradition, author, discipline or community uses it?</li>
+              <li><strong>Meaning:</strong> What does the statement mean in its original context, rather than in a later summary?</li>
+              <li><strong>Status:</strong> Is it a measured scientific relationship, a philosophical argument, a spiritual belief, a metaphor or a personal interpretation?</li>
+            </ul>
+
+            <h3>5. A short practice: examine one principle before accepting it</h3>
+            <p>Choose one statement that you have encountered as a universal law. You do not need to agree or disagree with it yet. Write down its exact wording and complete these steps:</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Record the source.</strong> Save the author, title, publication date and link, if available.</li>
+              <li><strong>Find the context.</strong> Look for the original passage rather than relying only on a social-media image or copied list.</li>
+              <li><strong>Translate the claim into plain language.</strong> What is it actually saying?</li>
+              <li><strong>Identify its category.</strong> Is it scientific, philosophical, spiritual, metaphorical or unclear?</li>
+              <li><strong>Keep the question open.</strong> Note what supports the claim, what challenges it and what remains unknown.</li>
+            </ol>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>Create a first entry in your personal “Principles Research Journal”:</p>
+              <ol>
+                <li>The statement or principle, copied exactly.</li>
+                <li>The earliest source you can currently identify.</li>
+                <li>The tradition or discipline it belongs to, if known.</li>
+                <li>Your own interpretation, clearly marked as your interpretation.</li>
+                <li>One question that still needs investigation.</li>
+              </ol>
+              <p>This journal will become the foundation for the BLINKITA research catalogue. Accuracy is more valuable than collecting a large number of impressive-sounding laws.</p>
+            </div>
+
+            <h3>6. Key ideas to carry forward</h3>
+            <ul>
+              <li>“Law” has different meanings in science, philosophy and spiritual traditions.</li>
+              <li>A title does not establish the origin, authority or truth of a claim.</li>
+              <li>Historical context and original sources matter, especially when teachings are copied and re-labelled.</li>
+              <li>Personal experience can be meaningful without being presented as universal scientific proof.</li>
+              <li>Discernment does not require cynicism. It makes room for respect, curiosity and intellectual honesty.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://plato.stanford.edu/entries/laws-of-nature/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Laws of Nature ↗</a>
+              <a href="https://www.lucistrust.org/online_books/a_treatise_on_cosmic_fire_obooks/introductory_postulates" target="_blank" rel="noreferrer">Alice A. Bailey · A Treatise on Cosmic Fire: Introductory Postulates (primary text) ↗</a>
+              <a href="https://www.lucistrust.org/online_books/a_treatise_on_cosmic_fire_obooks/section_two_the_fire_mind_solar_fire/division_the_law_attraction" target="_blank" rel="noreferrer">Alice A. Bailey · A Treatise on Cosmic Fire: The Law of Attraction and subsidiary laws ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING NOTE</span>
+              <p>This lesson is educational. It presents spiritual and philosophical teachings for study and reflection, not as universally accepted scientific laws. Traditions differ, and learners are encouraged to consult original sources and represent other people’s beliefs accurately.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-universal-principles" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-universal-principles" lessonTitle="The meaning of a universal law, principle and teaching" />
         </details>
       </section>
 
