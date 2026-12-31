@@ -23,6 +23,10 @@ import {
 }
 from "../registry/WorldRegistry";
 
+import {
+    updateWorldState
+} from "../state/WorldState.js";
+
 
 
 
@@ -49,24 +53,26 @@ export function initializeRuntime(){
     if (
         existingState?.livingWorld
     ) {
+        const resumedState = updateWorldState({
+            lastActive: new Date().toISOString()
+        });
 
         WorldRegistry.registerWorld(
-            existingState.livingWorld
+            resumedState.livingWorld
         );
 
         console.log(
             "🌱 Living World Runtime Resumed",
-            existingState.livingWorld.id
+            resumedState.livingWorld.id
         );
 
         return {
             world:
-                existingState.livingWorld,
+                resumedState.livingWorld,
 
             state:
-                existingState
+                resumedState
         };
-
     }
 
     const result =
