@@ -1647,54 +1647,6 @@ export default function WorldBuilderHome() {
                         <div
                             className="
                                 world-builder-field
-                                world-builder-system-field
-                            "
-                        >
-
-                            <label>
-                                YOUR CREATOR ARCHETYPE
-                            </label>
-
-                            <div
-                                className="
-                                    world-builder-archetype-display
-                                "
-                            >
-
-                                <span
-                                    className="
-                                        archetype-symbol
-                                    "
-                                >
-                                    {selectedAvatarData.symbol}
-                                </span>
-
-                                <div>
-
-                                    <strong>
-                                        {
-                                            selectedAvatarData.name ||
-                                            archetype ||
-                                            "Explorer Creator"
-                                        }
-                                    </strong>
-
-                                    <small>
-                                        {
-                                            selectedAvatarData.meaning
-                                        }
-                                    </small>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-
-                        <div
-                            className="
-                                world-builder-field
                             "
                         >
 
