@@ -145,7 +145,7 @@ export const PortalRoutes = [
     {
         id: "living-world",
 
-        path: "/world",
+        path: "/living-world",
 
         component: LivingWorldPage,
 
