@@ -103,6 +103,28 @@ test("each Living World keeps an isolated snapshot and restores it when activate
     assert.equal(worldBState.creator.id, creatorId);
 });
 
+test("a Creator cannot activate a Living World owned by another Creator", () => {
+    const activeWorldId = getWorldState().livingWorld?.id;
+
+    WorldRegistry.registerWorld({
+        id: "world-owned-by-another-creator",
+        creatorId: "another-creator-id",
+        identity: { name: "Private World" },
+        stateSnapshot: {}
+    });
+
+    assert.equal(
+        activateWorldState("world-owned-by-another-creator"),
+        null
+    );
+
+    assert.equal(
+        getWorldState().livingWorld?.id,
+        activeWorldId
+    );
+});
+
+
 test("active world and registry stay synchronized after memory writes", () => {
     WorldRegistry.clear();
 
