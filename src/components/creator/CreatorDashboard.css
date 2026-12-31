@@ -4236,3 +4236,106 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 0 14px 14px;
   }
 }
+
+
+/* CREATOR SPACE — keep supporting copy and choices tucked away until requested */
+.world-builder-page .creator-intro-explanation {
+  max-width: 590px;
+  margin-top: 18px;
+  border-color: rgba(43,91,77,.12);
+  background: rgba(255,255,252,.48);
+}
+.world-builder-page .creator-intro-explanation .creator-expandable-summary {
+  padding: 11px 14px;
+}
+.world-builder-page .creator-intro-explanation .creator-expandable-content {
+  padding: 0 14px 13px;
+}
+.world-builder-page .creator-intro-explanation .creator-expandable-content p {
+  max-width: 650px;
+  margin: 0;
+  color: #536d64;
+  font-size: .9rem;
+  line-height: 1.75;
+}
+.world-builder-page .creator-intro-explanation .creator-expandable-summary small {
+  font-size: .78rem;
+}
+.world-builder-page .world-builder-birth-daily-message.creator-expandable-explanation {
+  margin-top: 22px;
+  padding: 0;
+  border: 1px solid rgba(91,129,111,.14);
+  border-radius: 14px;
+  background: rgba(255,255,255,.76);
+}
+.world-builder-page .world-builder-birth-daily-message .creator-expandable-summary {
+  padding: 15px 18px;
+}
+.world-builder-page .world-builder-birth-daily-message .creator-expandable-summary strong {
+  color: #a18452;
+  font: inherit;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.world-builder-page .world-builder-birth-daily-message .creator-expandable-content {
+  padding: 0 18px 17px;
+}
+.world-builder-page .world-builder-birth-daily-message .creator-expandable-content p {
+  color: #456257;
+  font: 1rem/1.65 Georgia, serif;
+}
+.world-builder-page .creator-avatar-choices {
+  margin-top: 26px;
+}
+.world-builder-page .creator-avatar-choices .creator-expandable-content {
+  padding-top: 2px;
+}
+.world-builder-page .creator-avatar-choices .world-builder-avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 0;
+}
+.world-builder-page .creator-avatar-choices .avatar-choice {
+  min-width: 0;
+  aspect-ratio: 1;
+  border: 1px solid rgba(91,129,111,.2);
+  border-radius: 12px;
+  background: rgba(236,243,235,.72);
+  color: #294c44;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+.world-builder-page .creator-avatar-choices .avatar-choice.active {
+  border-color: rgba(174,145,91,.7);
+  background: rgba(226,236,225,.92);
+  box-shadow: 0 0 0 2px rgba(174,145,91,.12);
+}
+.world-builder-page .creator-sign-keywords {
+  flex-wrap: nowrap;
+  gap: 7px;
+}
+.world-builder-page .creator-sign-keywords span {
+  white-space: nowrap;
+  min-height: 27px;
+  padding: 5px 10px;
+  font-size: .65rem;
+}
+@media (max-width: 700px) {
+  .world-builder-page .creator-avatar-choices .world-builder-avatar-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .world-builder-page .creator-sign-keywords {
+    gap: 5px;
+  }
+  .world-builder-page .creator-sign-keywords span {
+    padding: 5px 7px;
+    font-size: .59rem;
+    letter-spacing: 0;
+  }
+  .world-builder-page .creator-intro-explanation {
+    margin-top: 14px;
+  }
+}
