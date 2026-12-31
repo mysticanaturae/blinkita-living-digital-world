@@ -80,7 +80,8 @@ const academyLessonLinks = {
   "Choose the right format: book, brand, media or digital product": "academy-article-choose-format",
   "Break a large project into manageable parts": "academy-article-break-project",
   "Plan a realistic first version": "academy-article-realistic-first-version",
-  "Build a first draft or prototype": "academy-article-first-draft-prototype"
+  "Build a first draft or prototype": "academy-article-first-draft-prototype",
+  "Review, improve and prepare your work": "academy-article-review-improve-prepare"
 };
 
 export default function BlinkitaAcademy() {
@@ -3939,6 +3940,177 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>EDITORIAL NOTE</span>
               <p>Prototyping practices differ across creative fields. A manuscript draft, a visual mock-up, an interactive software prototype and a service role-play are not interchangeable artefacts. The shared principle is to choose a form that makes the idea concrete enough for the right kind of review, while being honest about what has and has not been tested.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-review-improve-prepare" aria-labelledby="academy-review-improve-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 03 · LESSON 02</span>
+          <h2 id="academy-review-improve-title">Review, Improve and Prepare Your Work</h2>
+          <p>Turn an early version into a coherent, reliable and considered piece of work.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">The first draft is not the finish line. It is the material you now examine. Good work becomes stronger through deliberate review: checking whether it fulfils its purpose, improving what is unclear, testing how it works and preparing it carefully for the people who will receive it.</p>
+
+            <div className="academy-review-principle">
+              <span>THE PURPOSE OF REVIEW</span>
+              <strong>Do not polish everything. Improve what matters to the person who will use, read, experience or rely on the work.</strong>
+              <p>Review is not endless perfectionism. It is a structured way to make the work more accurate, coherent, usable and ready for its intended next step.</p>
+            </div>
+
+            <h3>1. Return to the original promise</h3>
+            <p>Before correcting sentences, colours or buttons, compare the draft with the brief and first-version plan. Ask whether the work still serves the intended audience and delivers the central promise. A beautifully polished project can still be wrong if it solves the wrong problem.</p>
+            <div className="academy-review-alignment">
+              <div><span>THE AUDIENCE</span><strong>Who is this for?</strong><p>Does the work speak to the real needs, knowledge and context of the intended person?</p></div>
+              <div><span>THE PURPOSE</span><strong>What should it achieve?</strong><p>Can someone recognise the intended outcome and understand why it matters?</p></div>
+              <div><span>THE PROMISE</span><strong>Does it deliver?</strong><p>Does the actual experience match what the title, description or invitation promises?</p></div>
+              <div><span>THE SCOPE</span><strong>Is it still focused?</strong><p>Has unnecessary material crept in, or is an essential part still missing?</p></div>
+            </div>
+
+            <h3>2. Review in separate passes</h3>
+            <p>Trying to notice every kind of problem at once is inefficient. Use distinct review passes. Each pass has a different question and a different standard of quality.</p>
+            <div className="academy-review-passes">
+              <div><span>PASS 01</span><strong>Purpose &amp; structure</strong><p>Check the logic, sequence, completeness and relationship to the brief. Remove repetition and resolve gaps.</p></div>
+              <div><span>PASS 02</span><strong>Accuracy &amp; meaning</strong><p>Verify facts, calculations, names, dates, sources, permissions and claims. Mark uncertainty instead of disguising it.</p></div>
+              <div><span>PASS 03</span><strong>Clarity &amp; consistency</strong><p>Improve language, terminology, tone, visual hierarchy, navigation and repeated patterns.</p></div>
+              <div><span>PASS 04</span><strong>Use &amp; experience</strong><p>Test the real reading, learning, user or service journey. Look for friction, confusion and inaccessible steps.</p></div>
+              <div><span>PASS 05</span><strong>Technical &amp; production quality</strong><p>Check links, files, media, functionality, layout, performance and the requirements of the delivery format.</p></div>
+              <div><span>PASS 06</span><strong>Final proof &amp; handover</strong><p>Review the complete work in its final context, confirm approvals and prepare the correct release materials.</p></div>
+            </div>
+            <p>Separate passes help you avoid spending time perfecting a paragraph that may later be removed, or adjusting visual details before the structure is stable.</p>
+
+            <h3>3. Check the content and the evidence</h3>
+            <p>Accuracy is part of quality. Check factual statements against reliable sources, confirm that quotations and images are used with appropriate rights, and make sure references actually support the claims beside them. Distinguish established evidence, informed interpretation, personal experience and open questions.</p>
+            <div className="academy-review-evidence">
+              <div><strong>FACTS</strong><p>Names, dates, numbers, technical details and claims are checked against suitable sources.</p></div>
+              <div><strong>SOURCES</strong><p>Links work, attributions are complete and the cited material supports the statement.</p></div>
+              <div><strong>RIGHTS</strong><p>Text, images, audio, fonts and other assets have the necessary permissions or licences.</p></div>
+              <div><strong>TRANSPARENCY</strong><p>Assumptions, limitations, estimates and personal interpretations are clearly identified.</p></div>
+            </div>
+            <p>For cultural, historical, scientific or specialist material, ask a knowledgeable reviewer when the consequences of an error are significant. Do not turn a single source or personal interpretation into a universal claim.</p>
+
+            <h3>4. Edit for clarity, not just style</h3>
+            <p>Clear communication helps people understand and act. Remove unnecessary repetition, explain specialist terms, use headings that describe the content and put important information where people need it. Keep the voice consistent without forcing every sentence into the same rhythm.</p>
+            <div className="academy-review-editing">
+              <div><span>BEFORE</span><p>“The process of the completion of the registration should be undertaken by the user.”</p></div>
+              <div><span>AFTER</span><p>“Complete your registration.”</p></div>
+            </div>
+            <p>For visual work, clarity also means hierarchy: the viewer should understand what to notice first, what belongs together and what action or meaning follows. For a book or course, the reader should be able to follow the argument or learning sequence without guessing what comes next.</p>
+
+            <h3>5. Test the real experience</h3>
+            <p>Do not rely only on your own familiarity with the work. Ask someone from the intended audience to complete a realistic task, read a section or move through the experience. Observe what happens without explaining every step.</p>
+            <div className="academy-review-user-test">
+              <div><strong>GIVE A REAL TASK</strong><p>Ask the person to find information, complete a key action, understand a concept or use the sample as intended.</p></div>
+              <div><strong>OBSERVE WITHOUT RESCUING</strong><p>Notice hesitation, errors, unexpected choices and requests for clarification.</p></div>
+              <div><strong>ASK AFTERWARDS</strong><p>What did they expect? What was difficult? What helped? What remains unclear?</p></div>
+              <div><strong>RECORD THE CONTEXT</strong><p>Note who tested, what version they saw, what task they attempted and what limitations the test had.</p></div>
+            </div>
+            <p>Feedback is not a vote on personal taste. Look for evidence related to the purpose. A repeated misunderstanding deserves attention; one preference may simply be one person's preference. Decide deliberately which changes to accept, test further or decline.</p>
+
+            <h3>6. Check accessibility and inclusion</h3>
+            <p>Accessibility is not a decorative finishing touch. It affects whether people can perceive, understand and operate the work. Consider it during creation and review, not only at the end.</p>
+            <div className="academy-review-accessibility">
+              <div><span>PERCEIVABLE</span><strong>Can people access the information?</strong><p>Use readable contrast and type, meaningful text alternatives for informative images, captions or transcripts where needed, and do not rely on colour alone.</p></div>
+              <div><span>OPERABLE</span><strong>Can people use the controls?</strong><p>Check keyboard access, visible focus, sufficiently large targets, clear labels and predictable interaction.</p></div>
+              <div><span>UNDERSTANDABLE</span><strong>Can people follow the experience?</strong><p>Use clear language, consistent navigation, descriptive headings and helpful instructions and error messages.</p></div>
+              <div><span>ROBUST</span><strong>Does it work with different technologies?</strong><p>Use appropriate structure and semantics, and test with relevant browsers and assistive technologies.</p></div>
+            </div>
+            <p>For digital work, WCAG 2.2 organises accessibility guidance around four principles: perceivable, operable, understandable and robust. Automated tools can identify some problems, but they do not replace manual checks and testing with people. <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noreferrer">W3C · Web Content Accessibility Guidelines 2.2 ↗</a></p>
+
+            <h3>7. Test technical quality and reliability</h3>
+            <p>The checks depend on the format. A manuscript needs proofreading and file checks; an app needs functional and security testing; a video needs sound, picture and export checks; a course needs lesson access and working learning materials.</p>
+            <div className="academy-review-format-checks">
+              <div><span>BOOK &amp; DOCUMENT</span><strong>Read and inspect the final file</strong><p>Check spelling, layout, page breaks, headings, contents, images, captions, references, metadata and readability on the intended devices.</p></div>
+              <div><span>APP &amp; DIGITAL PRODUCT</span><strong>Test core functions and failure paths</strong><p>Check key journeys, data saving, permissions, errors, responsive layouts, browser behaviour, privacy and security requirements.</p></div>
+              <div><span>BRAND &amp; DESIGN</span><strong>Check consistency in real applications</strong><p>Review logo use, colours, typography, spacing, contrast, legibility, file formats and how the identity works at different sizes.</p></div>
+              <div><span>COURSE &amp; LEARNING</span><strong>Test the learner journey</strong><p>Check lesson sequence, links, media, captions, activities, instructions, assessment and whether the learning outcomes can be demonstrated.</p></div>
+              <div><span>VIDEO &amp; MEDIA</span><strong>Review the complete playback</strong><p>Check framing, pacing, sound levels, captions, spelling in titles, transitions, credits, export settings and playback on target devices.</p></div>
+              <div><span>SERVICE &amp; EXPERIENCE</span><strong>Rehearse the delivery</strong><p>Check timings, materials, responsibilities, participant communication, safety boundaries, accessibility and what happens if something goes wrong.</p></div>
+            </div>
+
+            <h3>8. Use a second pair of eyes</h3>
+            <p>Creators become familiar with their own work. That familiarity makes it easier to overlook missing words, broken links, confusing steps or assumptions that have never been explained. A second reviewer brings distance.</p>
+            <p>Give the reviewer context: who the work is for, what it should achieve, which version they are reviewing and what kind of feedback you need. Ask them to report issues clearly, ideally with the location, impact and suggested next step. For specialist or high-risk work, use a qualified reviewer rather than relying on general feedback.</p>
+
+            <h3>9. Decide what to fix first</h3>
+            <p>Not all issues have the same consequence. Prioritise problems that prevent the core task, mislead the audience, create safety or privacy risks, break essential functionality or make the work inaccessible. Then address major clarity and consistency issues before minor polish.</p>
+            <div className="academy-review-priority">
+              <div><span>CRITICAL</span><strong>Blocks use or creates serious risk</strong><p>Incorrect or unsafe information, privacy/security exposure, broken core journey, rights violation or a major accessibility barrier. Resolve before release.</p></div>
+              <div><span>HIGH</span><strong>Damages the main experience</strong><p>Important confusion, missing essential content, recurring errors or a significant quality problem. Resolve before the intended release.</p></div>
+              <div><span>MEDIUM</span><strong>Creates avoidable friction</strong><p>Inconsistency, unclear supporting material or a non-critical defect. Schedule a fix according to impact.</p></div>
+              <div><span>LOW</span><strong>Polish and preference</strong><p>Minor refinements that do not materially affect the purpose or safe use. Record them without delaying a sound release unnecessarily.</p></div>
+            </div>
+            <p>This is a practical triage model, not a formal universal severity standard. Any issue that creates a legal, safety, privacy or accessibility obligation must be handled according to the applicable requirements, regardless of its label.</p>
+
+            <h3>10. Prepare the final version and handover</h3>
+            <p>Once the work passes its review, prepare the correct deliverables. Confirm the file type, version, naming, metadata, licences, credits, approvals and delivery destination. Remove internal notes, placeholder content and test data that should not be included in the release.</p>
+            <div className="academy-review-release">
+              <div><span>01</span><strong>FINALISE</strong><p>Apply approved corrections and freeze the release candidate.</p></div>
+              <div><span>02</span><strong>VERIFY</strong><p>Check the final exported or published form, not only the working file.</p></div>
+              <div><span>03</span><strong>DOCUMENT</strong><p>Record version, date, approvals, sources, credits and known limitations.</p></div>
+              <div><span>04</span><strong>PACKAGE</strong><p>Prepare the correct files, supporting materials and handover notes.</p></div>
+              <div><span>05</span><strong>RELEASE</strong><p>Deliver or publish only through the agreed channel and permissions.</p></div>
+            </div>
+            <p>Keep the editable source files and a clear record of changes. A final PDF, video export or published page is not always enough to maintain a project responsibly. Preserve the working material, version history and relevant licences where appropriate.</p>
+
+            <h3>11. Your Review &amp; Release Canvas</h3>
+            <div className="academy-review-canvas">
+              <span>BLINKITA · QUALITY REVIEW</span>
+              <div className="academy-review-canvas-grid">
+                <div><strong>PURPOSE &amp; AUDIENCE</strong><p>Does the work fulfil the brief for the intended people?</p></div>
+                <div><strong>ACCURACY &amp; SOURCES</strong><p>Are facts, claims, calculations and references verified?</p></div>
+                <div><strong>STRUCTURE &amp; CLARITY</strong><p>Is the work coherent, readable and consistent?</p></div>
+                <div><strong>USER EXPERIENCE</strong><p>Can people complete the key journey or understand the content?</p></div>
+                <div><strong>ACCESSIBILITY</strong><p>Have relevant access needs and standards been checked?</p></div>
+                <div><strong>TECHNICAL QUALITY</strong><p>Do files, links, media and essential functions work?</p></div>
+                <div><strong>RIGHTS &amp; APPROVALS</strong><p>Are permissions, credits and required reviews complete?</p></div>
+                <div><strong>RELEASE PACKAGE</strong><p>Are final files, versions and handover notes ready?</p></div>
+              </div>
+              <div className="academy-review-canvas-decision"><strong>RELEASE DECISION</strong><p>Ready for the intended next step / Needs specific corrections / Requires further testing. Record the decision, reviewer and remaining limitations.</p></div>
+            </div>
+
+            <h3>12. Know when to stop refining</h3>
+            <p>Quality does not mean endless adjustment. Stop when the work fulfils its agreed purpose, critical issues are resolved, required checks and approvals are complete, and the remaining changes are low-impact refinements that do not justify delaying the next step. Keep a list of improvements for a later version.</p>
+            <div className="academy-review-stop-rule">
+              <strong>READY DOES NOT MEAN PERFECT.</strong>
+              <p>It means fit for the intended use, honest about its limitations, checked against the agreed criteria and supported by a clear next step.</p>
+            </div>
+
+            <section className="academy-review-resources" aria-labelledby="academy-review-resources-title">
+              <div className="academy-review-resources-heading">
+                <span>FURTHER LEARNING · QUALITY &amp; ACCESSIBILITY</span>
+                <h3 id="academy-review-resources-title">Explore established guidance</h3>
+                <p>Use these resources to deepen your approach to review, usability and accessible digital work.</p>
+              </div>
+              <div className="academy-review-resource-links">
+                <a href="https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility" target="_blank" rel="noreferrer">GOV.UK Service Manual · Testing for accessibility ↗</a>
+                <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noreferrer">W3C · WCAG 2.2 Recommendation ↗</a>
+                <a href="https://www.w3.org/WAI/test-evaluate/" target="_blank" rel="noreferrer">W3C WAI · Evaluating web accessibility ↗</a>
+                <a href="https://www.gov.uk/service-manual/service-standard/point-4-make-the-service-simple-to-use" target="_blank" rel="noreferrer">GOV.UK · Make the service simple to use ↗</a>
+                <a href="https://design.education.gov.uk/content-design/quality-and-assurance" target="_blank" rel="noreferrer">Department for Education · Quality and assurance ↗</a>
+              </div>
+            </section>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <ol>
+                <li>Take the draft or prototype you created in the previous lesson.</li>
+                <li>Review it against the original brief and first-version promise.</li>
+                <li>Complete separate passes for structure, accuracy, clarity, user experience and technical quality.</li>
+                <li>Ask a second person to review it or observe a suitable user completing a realistic task.</li>
+                <li>Prioritise the findings, make the important corrections and record what changed.</li>
+                <li>Prepare a release candidate with a version name, final files, credits and a short handover note.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL NOTE</span>
+              <p>Quality assurance varies by format, audience and risk. The checks in this lesson are a practical starting framework, not a certification or a substitute for specialist legal, security, accessibility, editorial or technical review where one is required. A project should be released only when it is fit for its intended use and its remaining limitations are understood.</p>
             </div>
           </article>
         </details>
