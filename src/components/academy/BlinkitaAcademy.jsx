@@ -1559,7 +1559,7 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-calendar-round" aria-labelledby="academy-calendar-round-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 08</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 01 · LESSON 06</span>
           <h2 id="academy-calendar-round-title">The Calendar Round: How Tzolk'in and Haab' Work Together</h2>
           <p>Two different cycles move together. Their meeting creates a larger pattern of 18,980 days.</p>
         </div>
@@ -1579,6 +1579,15 @@ export default function BlinkitaAcademy() {
 
             <h3>Two cycles, one date</h3>
             <p>A Calendar Round date combines a Tzolk'in date with a Haab' date. The first part identifies the day in the 260-day cycle; the second identifies the day and period in the 365-day cycle. Neither part replaces the other. Together they provide a more specific date within the repeating Calendar Round.</p>
+            <div className="academy-round-date-example">
+              <span>AN EXAMPLE OF A CALENDAR ROUND DATE</span>
+              <div className="academy-round-date-parts">
+                <div><small>TZOLK'IN</small><strong>4 Ajaw</strong><p>Number 4 + the day name Ajaw</p></div>
+                <b>+</b>
+                <div><small>HAAB'</small><strong>8 Kumk'u</strong><p>Day 8 + the Haab' period Kumk'u</p></div>
+              </div>
+              <p className="academy-round-date-note">Together, these two components form one Calendar Round date. The example 4 Ajaw 8 Kumk'u is also the traditional date associated with the beginning of the current creation in the Long Count framework described by the Smithsonian. It is shown here to illustrate the format, not as a date that identifies a unique day across all historical time.</p>
+            </div>
             <div className="academy-round-diagram" role="img" aria-label="The 260-day Tzolk'in and 365-day Haab' cycles interweave to form an 18,980-day Calendar Round">
               <div className="academy-round-cycle academy-round-tzolkin">
                 <span>THE TZOLK'IN</span>
@@ -1606,11 +1615,11 @@ export default function BlinkitaAcademy() {
               <div><strong>365 × 52</strong><span>52 complete Haab' counts</span></div>
               <div className="academy-round-total"><strong>= 18,980</strong><span>days until the same pairing returns</span></div>
             </div>
-            <p>Because 260 and 365 share a common factor of 5, the combined cycle is 18,980 days, not 260 multiplied by 365. That is 73 Tzolk'in cycles and 52 Haab' counts. The same pairing of a Tzolk'in date and a Haab' date returns after this interval.</p>
+            <p>Because 260 and 365 share a common factor of 5, the combined cycle is their least common multiple: (260 × 365) ÷ 5 = 18,980 days. That is 73 Tzolk'in cycles and 52 Haab' counts. The same pairing of a Tzolk'in date and a Haab' date returns after this interval.</p>
 
             <h3>What does “52 years” mean here?</h3>
             <p>The Calendar Round is often described as a 52-year cycle. More precisely, it is 52 Haab' counts of 365 days each, or 18,980 days. It is not exactly 52 modern tropical years, because a Haab' count is 365 days while the tropical year is slightly longer.</p>
-            <p>Within this cycle, a Calendar Round date identifies a day uniquely. To place dates across longer spans of history, Maya scribes also used the Long Count, which records elapsed time in a larger count of days.</p>
+            <p>Within one Calendar Round, a date combination identifies a single day. However, the same combination returns after 18,980 days. A Calendar Round date by itself therefore cannot tell us which 52-year cycle an event belongs to. To place dates across longer spans of history, Maya scribes also used the Long Count, which records elapsed time in a larger count of days.</p>
 
             <h3>A living calendar tradition</h3>
             <p>The Calendar Round is not simply a mathematical curiosity. The Smithsonian's Living Maya Time project describes the interweaving of the Tzolk'in and Haab' and documents how Maya calendar knowledge continues in living communities. Contemporary practice is diverse: names, languages, ceremonial contexts and ways of teaching the calendar are not identical everywhere.</p>
