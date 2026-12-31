@@ -5,6 +5,8 @@ import academyCurriculum from "./academyCurriculum";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 import AcademyModuleAssessment from "./AcademyModuleAssessment";
 import AcademyFinalAssessment from "./AcademyFinalAssessment";
+import AcademyLessonProgress from "./AcademyLessonProgress";
+import AcademyProgressDashboard from "./AcademyProgressDashboard";
 
 const academyPaths = [
   {
@@ -113,6 +115,8 @@ export default function BlinkitaAcademy() {
         <p>Start with the world you want to bring into existence. Discover the knowledge and skills that can help you shape it.</p>
 
       </section>
+
+      <AcademyProgressDashboard lessonLinks={academyLessonLinks} />
 
       <ExpandableSection
         className="academy-paths-disclosure"
@@ -305,6 +309,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-living-digital-world" />
+          <AcademyLessonProgress lessonId="academy-article-living-digital-world" lessonTitle="What is a Living Digital World?" />
         </details>
       </section>
 
@@ -374,6 +379,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Founder story: This lesson describes the personal experiences and intentions behind BLINKITA. References to Maya knowledge are presented as part of the founder's learning journey and are not a claim to speak for all Maya peoples or communities.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-blinkita-idea" />
+          <AcademyLessonProgress lessonId="academy-article-blinkita-idea" lessonTitle="The idea behind BLINKITA" />
         </details>
       </section>
 
@@ -441,6 +447,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-personal-space-journey" />
+          <AcademyLessonProgress lessonId="academy-article-personal-space-journey" lessonTitle="Your personal space and your creative journey" />
         </details>
       </section>
 
@@ -513,6 +520,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-thirteen-spaces" />
+          <AcademyLessonProgress lessonId="academy-article-thirteen-spaces" lessonTitle="How the 13 main spaces work together" />
         </details>
       </section>
 
@@ -585,6 +593,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Capability note: this lesson describes the intended roles of the three spaces. The Academy contains learning content, the Method provides framework material and Studio currently offers project workspaces. Full AI-guided creation and automated publishing are still being developed.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-academy-method-studio" />
+          <AcademyLessonProgress lessonId="academy-article-academy-method-studio" lessonTitle="Academy, Method and Studio: three different roles" />
         </details>
       </section>
 
@@ -674,6 +683,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-projects-knowledge-memories" />
+          <AcademyLessonProgress lessonId="academy-article-projects-knowledge-memories" lessonTitle="Where your projects, knowledge and memories belong" />
         </details>
       </section>
 
@@ -751,6 +761,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-choose-direction" />
+          <AcademyLessonProgress lessonId="academy-article-choose-direction" lessonTitle="Choose a meaningful direction" />
         </details>
       </section>
 
@@ -834,6 +845,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-learning-intention" />
+          <AcademyLessonProgress lessonId="academy-article-learning-intention" lessonTitle="Create your first learning intention" />
         </details>
       </section>
 
@@ -924,6 +936,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-practical-next-step" />
+          <AcademyLessonProgress lessonId="academy-article-practical-next-step" lessonTitle="Turn curiosity into a practical next step" />
         </details>
       </section>
 
@@ -1029,6 +1042,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Terminology note: Tzolk'in is a Yucatec term; Chol Q'ij is used in K'iche'. Names, spellings and contemporary practices vary across Maya languages and communities. This introduction describes broad calendar structures and does not replace learning from specific Maya communities and practitioners.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-calendar-basics" />
+          <AcademyLessonProgress lessonId="academy-article-calendar-basics" lessonTitle="What is a calendar and what does it measure?" />
         </details>
       </section>
 
@@ -1133,6 +1147,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Interpretive note: “Linear” and “cyclical” are analytical terms used to describe aspects of timekeeping. They should not be turned into a simple division between entire cultures or peoples. Maya communities, historical periods and calendar practices are diverse, and scholarly interpretations continue to develop.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-linear-cyclic-time" />
+          <AcademyLessonProgress lessonId="academy-article-linear-cyclic-time" lessonTitle="Linear time, cycles and recurring patterns" />
         </details>
       </section>
 
@@ -1249,6 +1264,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Terminology note: The word Tzolk'in is associated with Yucatec Maya usage; Chol Q'ij is the K'iche' term. The day-name list shown here follows a Yucatec-style sequence and should not be treated as a universal spelling or interpretation for all Maya communities.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-tzolkin-structure" />
+          <AcademyLessonProgress lessonId="academy-article-tzolkin-structure" lessonTitle="The 260-Day Tzolk'in: Understanding Its Structure" />
         </details>
       </section>
 
@@ -1333,6 +1349,7 @@ export default function BlinkitaAcademy() {
       </div>
     </article>
           <AcademyKnowledgeCheck lessonId="academy-article-number-day-relationship" />
+          <AcademyLessonProgress lessonId="academy-article-number-day-relationship" lessonTitle="The relationship between numbers and day signs" />
         </details>
       </section>
 
@@ -1428,6 +1445,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-day-signs" />
+          <AcademyLessonProgress lessonId="academy-article-day-signs" lessonTitle="The 20 Day Signs: Names, Languages and Cultural Context" />
         </details>
       </section>
 
@@ -1516,6 +1534,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-number-cycle" />
+          <AcademyLessonProgress lessonId="academy-article-number-cycle" lessonTitle="The 13 numbers: understanding the number cycle" />
         </details>
       </section>
 
@@ -1597,6 +1616,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-reading-date" />
+          <AcademyLessonProgress lessonId="academy-article-reading-date" lessonTitle="Reading a Tzolk'in date: number, day sign and calendar sequence" />
         </details>
       </section>
 
@@ -1689,6 +1709,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Terminology note: This lesson follows a Yucatec-based Haab' month-name sequence and identifies the Smithsonian spelling convention used for the reference list. Other historical spellings and contemporary Maya language forms exist. Wayeb' practices and meanings are not uniform across all Maya communities.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-haab" />
+          <AcademyLessonProgress lessonId="academy-article-haab" lessonTitle="The Haab': understanding the 365-day solar calendar" />
         </details>
       </section>
 
@@ -1786,6 +1807,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-long-count" />
+          <AcademyLessonProgress lessonId="academy-article-long-count" lessonTitle="The Long Count: understanding Maya historical time" />
         </details>
       </section>
 
@@ -1876,6 +1898,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-calendar-round" />
+          <AcademyLessonProgress lessonId="academy-article-calendar-round" lessonTitle="The Calendar Round: how Tzolk'in and Haab' work together" />
         </details>
       </section>
 
@@ -1945,6 +1968,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-living-traditions" />
+          <AcademyLessonProgress lessonId="academy-article-living-traditions" lessonTitle="Maya calendar traditions: history, diversity and living knowledge" />
         </details>
       </section>
 
@@ -2042,6 +2066,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-daykeepers" />
+          <AcademyLessonProgress lessonId="academy-article-daykeepers" lessonTitle="The Keepers of Time: the Maya Ajq'ijab' and my initiation as Saq I'x" />
         </details>
       </section>
 
@@ -2130,6 +2155,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-source-literacy" />
+          <AcademyLessonProgress lessonId="academy-article-source-literacy" lessonTitle="Historical sources, living traditions and modern systems" />
         </details>
       </section>
 <section className="academy-featured-lesson academy-article-destination" id="academy-article-language-community" aria-labelledby="academy-language-community-title">
@@ -2224,6 +2250,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Editorial note: Language names, spellings and classifications can vary by source and community. This lesson offers an introduction to responsible learning; it is not a substitute for learning directly from speakers, language educators and knowledge holders.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-language-community" />
+          <AcademyLessonProgress lessonId="academy-article-language-community" lessonTitle="Language, community and responsible cultural context" />
         </details>
       </section>
 
@@ -2350,6 +2377,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Editorial note: This lesson introduces the principles of Maya hieroglyphic writing; it is not a glyph-reading manual. Specific readings should be checked against current epigraphic research. Spellings and linguistic classifications may vary between scholarly sources.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-writing-system" />
+          <AcademyLessonProgress lessonId="academy-article-writing-system" lessonTitle="The Maya writing system: understanding hieroglyphs" />
         </details>
       </section>
 
@@ -2465,6 +2493,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Editorial note: This lesson distinguishes modern astronomical measurements, historical evidence from Maya sources, scholarly interpretations and contemporary BLINKITA ideas. The surviving evidence is incomplete, and interpretations of some celestial images and architectural alignments remain debated. No single account should be presented as the astronomy of all Maya peoples.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-astronomy" />
+          <AcademyLessonProgress lessonId="academy-article-astronomy" lessonTitle="Maya astronomy: Venus, the Sun and celestial cycles" />
         </details>
       </section>
 
@@ -2628,6 +2657,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Editorial note: This lesson presents selected themes from particular historical and contemporary sources. It does not claim to describe one universal Maya cosmology. The identification of ancient world-tree images, the structure of cosmic levels and the meanings of directions remain subjects of contextual research and interpretation.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-cosmovision" />
+          <AcademyLessonProgress lessonId="academy-article-cosmovision" lessonTitle="Maya cosmovision: the Ceiba tree, the three worlds and the living universe" />
         </details>
       </section>
 
@@ -2743,6 +2773,7 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">Editorial note: Yok'hah is presented here as the particular contemporary teaching framework associated with Hunbatz Men. Historical claims, linguistic explanations, comparative practices and personal experiences should be evaluated separately. This lesson does not present Hatha, mudra or chakra systems as universally documented ancient Maya practices, and it does not claim to represent all Maya communities.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-yokhah" />
+          <AcademyLessonProgress lessonId="academy-article-yokhah" lessonTitle="Yok'hah Maya and consciousness: the body and embodied awareness" />
         </details>
       </section>
 
@@ -2857,6 +2888,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-daily-reflection" />
+          <AcademyLessonProgress lessonId="academy-article-daily-reflection" lessonTitle="Using daily reflection with care: calendar knowledge, meaning and personal experience" />
         </details>
       </section>
 
@@ -2941,6 +2973,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-approaching-combinations" />
+          <AcademyLessonProgress lessonId="academy-article-approaching-combinations" lessonTitle="How to approach a day combination with care" />
         </details>
       </section>
 
@@ -3054,6 +3087,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-recognise-idea" />
+          <AcademyLessonProgress lessonId="academy-article-recognise-idea" lessonTitle="Recognise the idea worth developing" />
         </details>
       </section>
 
@@ -3218,6 +3252,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-define-problem-audience-purpose" />
+          <AcademyLessonProgress lessonId="academy-article-define-problem-audience-purpose" lessonTitle="Define the problem, audience and purpose" />
         </details>
       </section>
 
@@ -3350,6 +3385,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-creative-brief" />
+          <AcademyLessonProgress lessonId="academy-article-creative-brief" lessonTitle="Write a clear creative brief" />
         </details>
       </section>
 
@@ -3524,6 +3560,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-choose-format" />
+          <AcademyLessonProgress lessonId="academy-article-choose-format" lessonTitle="Choose the right format: book, brand, media or digital product" />
         </details>
       </section>
 
@@ -3737,6 +3774,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-break-project" />
+          <AcademyLessonProgress lessonId="academy-article-break-project" lessonTitle="Break a large project into manageable parts" />
         </details>
       </section>
 
@@ -3950,6 +3988,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-realistic-first-version" />
+          <AcademyLessonProgress lessonId="academy-article-realistic-first-version" lessonTitle="Plan a realistic first version" />
         </details>
       </section>
 
@@ -4138,6 +4177,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-first-draft-prototype" />
+          <AcademyLessonProgress lessonId="academy-article-first-draft-prototype" lessonTitle="Build a first draft or prototype" />
         </details>
       </section>
 
@@ -4310,6 +4350,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-review-improve-prepare" />
+          <AcademyLessonProgress lessonId="academy-article-review-improve-prepare" lessonTitle="Review, improve and prepare your work" />
         </details>
       </section>
 
@@ -4489,6 +4530,7 @@ export default function BlinkitaAcademy() {
             </div>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-publish-present-grow" />
+          <AcademyLessonProgress lessonId="academy-article-publish-present-grow" lessonTitle="Choose the next step: publish, present or grow" />
         </details>
       </section>
 
