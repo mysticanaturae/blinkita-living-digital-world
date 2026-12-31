@@ -60,6 +60,32 @@ function normalizeRecords(records, layerId, fallbackTitle) {
 }
 
 
+function dateValue(value) {
+    if (!value) {
+        return 0;
+    }
+
+    if (typeof value === "number") {
+        return value < 1000000000000
+            ? value * 1000
+            : value;
+    }
+
+    const timestamp = new Date(value).getTime();
+
+    return Number.isFinite(timestamp)
+        ? timestamp
+        : 0;
+}
+
+
+function newestFirst(records) {
+    return [...records].sort(
+        (a, b) => dateValue(b.createdAt) - dateValue(a.createdAt)
+    );
+}
+
+
 export function buildLivingMemoryLayers(worldState = {}) {
     const memoryEvents = Array.isArray(worldState.memory?.events)
         ? worldState.memory.events
@@ -73,10 +99,12 @@ export function buildLivingMemoryLayers(worldState = {}) {
     const discovery = worldState.discovery || {};
     const harmony = worldState.harmony || {};
 
-    const worldItems = normalizeRecords(
-        memoryEvents,
-        "world",
-        "World memory"
+    const worldItems = newestFirst(
+        normalizeRecords(
+            memoryEvents,
+            "world",
+            "World memory"
+        )
     );
 
     const creatorItems = [];
@@ -264,6 +292,10 @@ export function buildLivingMemoryLayers(worldState = {}) {
         });
     }
 
+    const orderedTimeItems = newestFirst(timeItems);
+    const orderedDiscoveryItems = newestFirst(discoveryItems);
+    const orderedHarmonyItems = newestFirst(harmonyItems);
+
     return [
         {
             id: "world",
@@ -284,7 +316,7 @@ export function buildLivingMemoryLayers(worldState = {}) {
             icon: "◌",
             title: "TIME MEMORY",
             description: "The moments, cycles and changes through which your world evolves.",
-            items: timeItems
+            items: orderedTimeItems
         },
         {
             id: "birth",
@@ -298,14 +330,14 @@ export function buildLivingMemoryLayers(worldState = {}) {
             icon: "◇",
             title: "DISCOVERY MEMORY",
             description: "What your world learns as it is explored.",
-            items: discoveryItems
+            items: orderedDiscoveryItems
         },
         {
             id: "harmony",
             icon: "⌘",
             title: "HARMONY MEMORY",
             description: "Patterns, relationships and connections that emerge over time.",
-            items: harmonyItems
+            items: orderedHarmonyItems
         }
     ];
 }
