@@ -9441,3 +9441,136 @@
     gap: 3px;
   }
 }
+
+
+/* BODY INTELLIGENCE · LESSON 01 */
+.blinkita-academy .academy-body-lesson .academy-article-body > h3 {
+  margin-top: 27px;
+}
+.blinkita-academy .academy-body-signal-model {
+  margin: 24px 0;
+  padding: 22px;
+  border: 1px solid rgba(57,133,107,.2);
+  border-radius: 15px;
+  background: linear-gradient(135deg, rgba(237,246,239,.95), rgba(250,248,239,.96));
+}
+.blinkita-academy .academy-body-model-label {
+  display: block;
+  margin-bottom: 15px;
+  color: #9b7136;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+.blinkita-academy .academy-body-model-steps {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);
+  align-items: center;
+  gap: 9px;
+}
+.blinkita-academy .academy-body-model-steps > div {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-height: 118px;
+  padding: 13px 11px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 10px;
+  background: rgba(255,255,255,.78);
+}
+.blinkita-academy .academy-body-model-steps > div > span {
+  color: #a8752e;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.blinkita-academy .academy-body-model-steps strong {
+  color: #315d50;
+  font-size: .72rem;
+  letter-spacing: .04em;
+}
+.blinkita-academy .academy-body-model-steps small {
+  color: #657b70;
+  font-size: .67rem;
+  line-height: 1.45;
+}
+.blinkita-academy .academy-body-model-steps > i {
+  color: #a8752e;
+  font-size: 1.05rem;
+  font-style: normal;
+}
+.blinkita-academy .academy-body-signal-model > p {
+  margin: 13px 0 0;
+  color: #71857b;
+  font-size: .68rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-body-observation-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 11px;
+  margin: 20px 0;
+}
+.blinkita-academy .academy-body-observation-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 16px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 11px;
+  background: rgba(239,245,239,.58);
+}
+.blinkita-academy .academy-body-observation-grid > div > span {
+  color: #9b7136;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.blinkita-academy .academy-body-observation-grid strong {
+  color: #315d50;
+  font-size: .82rem;
+  line-height: 1.45;
+}
+.blinkita-academy .academy-body-observation-grid p {
+  margin: 0;
+  color: #657b70;
+  font-size: .72rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-body-practice-steps {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+  padding-left: 23px;
+}
+.blinkita-academy .academy-body-practice-steps li {
+  padding-left: 4px;
+}
+.blinkita-academy .academy-body-practice-steps strong {
+  color: #315d50;
+}
+@media (max-width: 760px) {
+  .blinkita-academy .academy-body-model-steps {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+  .blinkita-academy .academy-body-model-steps > div {
+    min-height: auto;
+    grid-template-columns: 34px minmax(0,1fr);
+    align-items: baseline;
+  }
+  .blinkita-academy .academy-body-model-steps > div > span {
+    grid-row: span 2;
+  }
+  .blinkita-academy .academy-body-model-steps > i {
+    justify-self: center;
+    transform: rotate(90deg);
+  }
+  .blinkita-academy .academy-body-observation-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .blinkita-academy .academy-body-signal-model { padding: 14px; }
+  .blinkita-academy .academy-body-observation-grid > div { padding: 13px; }
+}
