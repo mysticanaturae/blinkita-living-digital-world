@@ -2468,8 +2468,8 @@ export default function WorldBuilderHome() {
                 <header className="oracle-premium-heading">
                     <div className="oracle-premium-heading-copy">
                         <span className="oracle-premium-eyebrow">BLINKITA · LIVING TIME ORACLE</span>
-                        <h2>Choose a card.<br /><em>Make space to listen.</em></h2>
-                        <p>A first collection of reflections on rhythm, rest, boundaries, presence and change.</p>
+                        <h2>A moment to listen.</h2>
+                        <p>Ten original reflections to help you notice what is asking for your attention.</p>
                     </div>
                     <div className="oracle-premium-today">
                         <span className="oracle-premium-today-symbol">{todayTzolkin.sign.symbol}</span>
@@ -2481,8 +2481,8 @@ export default function WorldBuilderHome() {
                 <div className="oracle-premium-experience">
                     <div className="oracle-premium-invitation">
                         <span className="oracle-premium-overline">A MOMENT FOR YOURSELF</span>
-                        <h3>What has your attention?</h3>
-                        <p>Take a moment with the deck. Choose the card you feel drawn to, or let the Oracle choose one for you.</p>
+                        <h3>Pause. Notice what draws you.</h3>
+                        <p>Choose the card that catches your eye, or let the Oracle make the choice for you.</p>
                         <div className="oracle-premium-count">
                             <div><strong>10</strong><span>AVAILABLE NOW</span></div>
                             <i />
@@ -2522,7 +2522,7 @@ export default function WorldBuilderHome() {
                                 </button>
                             ))}
                         </div>
-                        <div className="oracle-premium-deck-footnote">One card. One point of attention. Begin there.</div>
+                        
                     </div>
                 </div>
 
@@ -2553,7 +2553,7 @@ export default function WorldBuilderHome() {
                             <span className="oracle-reveal-number">A CARD FOR THIS MOMENT</span>
                             <h2>{selectedCard.title}</h2>
                             <p className="oracle-reveal-message">{selectedCard.reading || `Stay with the image for a moment. Notice the detail, word or feeling that stands out first. Begin your reflection there.`}</p>
-                            <div className="oracle-reveal-today">{todayTzolkin.tone} {todayTzolkin.sign.classic} <span>·</span> TODAY'S LIVING TIME</div>
+                            
                             <button type="button" className="oracle-premium-draw" onClick={drawCard}>DRAW ANOTHER CARD <span>↗</span></button>
                         </div>
                     </div>
