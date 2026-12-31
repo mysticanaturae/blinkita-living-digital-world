@@ -846,31 +846,16 @@ export default function WorldBuilderHome() {
 
 
                 <div
-                    className="
-                        world-builder-hero-orbit
-                    "
+                    className="world-builder-hero-art"
+                    aria-hidden="true"
                 >
-
-                    <div
-                        className="
-                            world-builder-orbit-core
-                        "
-                    >
-
-                        <span>
-                            WORLD
-                        </span>
-
-                        <strong>
-                            ∞
-                        </strong>
-
-                        <small>
-                            IN BECOMING
-                        </small>
-
-                    </div>
-
+                    <span className="world-builder-art-ring world-builder-art-ring-one" />
+                    <span className="world-builder-art-ring world-builder-art-ring-two" />
+                    <span className="world-builder-art-ring world-builder-art-ring-three" />
+                    <span className="world-builder-art-core" />
+                    <span className="world-builder-art-spark world-builder-art-spark-one" />
+                    <span className="world-builder-art-spark world-builder-art-spark-two" />
+                    <span className="world-builder-art-spark world-builder-art-spark-three" />
                 </div>
 
             </section>
