@@ -1743,7 +1743,7 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-living-traditions" aria-labelledby="academy-living-traditions-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 09</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 01</span>
           <h2 id="academy-living-traditions-title">Maya Calendar Traditions: History, Diversity and Living Knowledge</h2>
           <p>Learn to distinguish ancient evidence, regional traditions and the knowledge carried by Maya communities today.</p>
         </div>
@@ -1775,6 +1775,7 @@ export default function BlinkitaAcademy() {
             <h3>4. Ancient sources and living knowledge answer different questions</h3>
             <p>Archaeological inscriptions, codices, colonial-era documents, linguistic research and contemporary testimony are different kinds of evidence. Each has strengths and limitations. An inscription can tell us how a date or event was recorded in a particular historical context. A living calendar keeper can explain how calendar knowledge is understood and practiced in their community today.</p>
             <p>Neither source should be made to speak for every period or every community. Responsible study places evidence in context, names its source and makes clear when an interpretation is modern rather than directly documented in an ancient text.</p>
+            <p>Contemporary Maya people are not simply keepers of inherited customs. They are also scholars, teachers, artists, farmers, language activists, community leaders and creators working in the present. Maya communities research their own histories, strengthen language education, care for ancestral places and decide how knowledge is shared. A respectful account therefore includes contemporary Maya voices as authors and interpreters of their own experience, not only as subjects described by outside researchers.</p>
 
             <h3>5. A respectful way to learn</h3>
             <ul>
@@ -1800,6 +1801,7 @@ export default function BlinkitaAcademy() {
               <span>FURTHER READING · MAYA VOICES AND RESEARCH</span>
               <p><a href="https://maya.nmai.si.edu/maya" target="_blank" rel="noreferrer">The Maya · Smithsonian National Museum of the American Indian</a></p>
               <p><a href="https://maya.nmai.si.edu/the-maya/maya-people" target="_blank" rel="noreferrer">The Maya People · Living Maya Time</a></p>
+              <p><a href="https://maya.nmai.si.edu/maya" target="_blank" rel="noreferrer">The Maya Today · Living Maya Time</a></p>
               <p><a href="https://maya.nmai.si.edu/corn-and-maya-time/corn-and-calendar-traditions" target="_blank" rel="noreferrer">Corn and Calendar Traditions · Living Maya Time</a></p>
               <p><a href="https://maya.nmai.si.edu/corn-and-maya-time" target="_blank" rel="noreferrer">Corn and Maya Time · Contemporary perspectives and practices</a></p>
             </div>
