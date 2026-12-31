@@ -341,6 +341,67 @@ TODAY TZOLKIN
 */
 
 
+export function calculateLivingTime(birthMatrix, todayTzolkin) {
+    if (!birthMatrix || !todayTzolkin) {
+        return null;
+    }
+
+    const birthTone =
+        typeof birthMatrix.tone === "number"
+            ? birthMatrix.tone
+            : birthMatrix.tone?.number;
+
+    const todayTone =
+        typeof todayTzolkin.tone === "number"
+            ? todayTzolkin.tone
+            : todayTzolkin.tone?.number;
+
+    const birthSignIndex =
+        Number.isInteger(birthMatrix.signIndex)
+            ? birthMatrix.signIndex
+            : Number.isInteger(birthMatrix.sign?.index)
+                ? birthMatrix.sign.index
+                : tzolkinSigns.findIndex(
+                    item =>
+                        item.classic === birthMatrix.sign ||
+                        item.name === birthMatrix.sign
+                );
+
+    const todaySignIndex =
+        Number.isInteger(todayTzolkin.signIndex)
+            ? todayTzolkin.signIndex
+            : todayTzolkin.sign?.index;
+
+    if (
+        !Number.isInteger(birthTone) ||
+        birthTone < 1 ||
+        birthTone > 13 ||
+        !Number.isInteger(todayTone) ||
+        todayTone < 1 ||
+        todayTone > 13 ||
+        !Number.isInteger(birthSignIndex) ||
+        birthSignIndex < 0 ||
+        birthSignIndex >= 20 ||
+        !Number.isInteger(todaySignIndex) ||
+        todaySignIndex < 0 ||
+        todaySignIndex >= 20
+    ) {
+        return null;
+    }
+
+    const tone = ((birthTone + todayTone - 1) % 13) + 1;
+    const signIndex = (birthSignIndex + todaySignIndex + 1) % 20;
+    const sign = tzolkinSigns[signIndex];
+
+    return {
+        tone,
+        signIndex,
+        sign,
+        kin: ((tone - 1) * 20) + signIndex + 1
+    };
+}
+
+
 export function getTodayTzolkin(){
 
 
