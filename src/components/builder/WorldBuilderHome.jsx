@@ -11,11 +11,20 @@ WORLD BUILDER HOME
 */
 
 import { useMemo, useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 import {
     getWorldState,
     updateWorldState
 } from "../../core/state/WorldState";
+
+import {
+    LivingWorldRuntime
+} from "../../core/runtime/LivingWorldRuntime";
+
+import {
+    WorldRegistry
+} from "../../core/registry/WorldRegistry";
 
 import LivingIntelligencePanel
     from "../intelligence/LivingIntelligencePanel";
@@ -227,11 +236,48 @@ const BUILDING_LAYERS = [
 
 const DEFAULT_WORLD_BUILDER = {
     answers: {},
+    worldName: "",
+    createdWorldId: null,
     completed: false,
     analysis: null,
     startedAt: null,
     completedAt: null
 };
+
+
+function deriveWorldName(answers = {}) {
+    const explicitName = String(
+        answers.worldName ||
+        answers.name ||
+        answers.title ||
+        ""
+    ).trim();
+
+    if (explicitName) {
+        return explicitName.slice(0, 64);
+    }
+
+    const seed = String(
+        answers.seed ||
+        answers.invitation ||
+        answers.arrival ||
+        ""
+    ).trim();
+
+    if (!seed) {
+        return "Untitled Living World";
+    }
+
+    const firstThought = seed
+        .split(/[.!?\\n]/)[0]
+        .trim();
+
+    if (firstThought.length <= 48) {
+        return firstThought || "Untitled Living World";
+    }
+
+    return `${firstThought.slice(0, 45).trimEnd()}…`;
+}
 
 
 function getStoredWorldBuilder() {
@@ -363,6 +409,8 @@ function buildIntelligenceAnalysis(answers) {
 
 export default function WorldBuilderHome() {
 
+    const navigate = useNavigate();
+
     const stored =
         useMemo(
             () =>
@@ -388,6 +436,11 @@ export default function WorldBuilderHome() {
             stored.analysis || null
         );
 
+    const [worldName, setWorldName] = useState(
+        stored.worldName || deriveWorldName(stored.answers || {})
+    );
+
+    const [creationError, setCreationError] = useState("");
 
     const [isComplete, setIsComplete] =
         useState(
