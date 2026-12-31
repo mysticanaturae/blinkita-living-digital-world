@@ -1,6 +1,7 @@
 ﻿import React from "react";
 import "./BlinkitaMethod.css";
 import LivingIntelligencePanel from "../intelligence/LivingIntelligencePanel";
+import ExpandableSection from "../shared/ExpandableSection";
 
 const methodDomains = [
     {
@@ -125,24 +126,26 @@ export default function BlinkitaMethod() {
             </section>
 
 
-            <section
-                className="method-introduction"
-                aria-label="Blinkita Method introduction"
+            <ExpandableSection
+                className="method-introduction-disclosure"
+                eyebrow="THE METHOD"
+                title="An evolving body of knowledge"
+                description="The Blinkita Method™ is not a fixed instruction manual. It brings principles, frameworks, architectures and practices into one living body of work."
             >
-
-                <div className="method-introduction-label">
-                    THE METHOD
-                </div>
-
-                <p>
-                    The Blinkita Method™ is not a fixed instruction manual.
-                    It is an evolving body of knowledge, principles,
-                    frameworks, architectures and practices.
+                <p className="method-introduction-copy">
+                    It develops through observation, application, research and
+                    reflection, helping creators understand what they are building
+                    and how their Living Worlds™ can evolve with integrity.
                 </p>
+            </ExpandableSection>
 
-            </section>
 
-
+            <ExpandableSection
+                className="method-domains-disclosure"
+                eyebrow="THE BLINKITA METHOD"
+                title="Explore the method domains"
+                description="Fourteen connected areas support the knowledge, standards and practical application of the Method."
+            >
             <section
                 className="method-domains"
                 aria-label="Blinkita Method domains"
@@ -150,9 +153,8 @@ export default function BlinkitaMethod() {
 
                 {methodDomains.map((domain) => (
 
-                    <button
+                    <article
                         key={domain.id}
-                        type="button"
                         className="method-domain-card"
                     >
 
@@ -172,14 +174,36 @@ export default function BlinkitaMethod() {
                             →
                         </span>
 
-                    </button>
+                    </article>
 
                 ))}
 
             </section>
+            </ExpandableSection>
 
+            <ExpandableSection
+                className="method-intelligence-disclosure"
+                eyebrow="LIVING INTELLIGENCE™"
+                title="Talk to your world"
+                description="Explore the relationship between living context, conversation and memory."
+            >
+                <LivingIntelligencePanel worldId="method" />
+            </ExpandableSection>
 
-            <LivingIntelligencePanel worldId="method" />            <section className="method-principle">
+            <ExpandableSection
+                className="method-principle-disclosure"
+                eyebrow="THE BLINKITA METHOD PRINCIPLE"
+                title="A method helps creation become conscious."
+                description="It exists to support creation, not to control it."
+            >
+                <p className="method-principle-copy">
+                    A method does not exist to control creation. It exists to
+                    help creation become conscious, coherent and responsible.
+                </p>
+            </ExpandableSection>
+
+            {/* LEGACY PRINCIPLE SECTION REMOVED: now presented above */}
+            <section className="method-principle" hidden>
 
                 <div className="method-principle-label">
                     THE BLINKITA METHOD PRINCIPLE
