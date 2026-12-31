@@ -1773,7 +1773,7 @@ export default function WorldBuilderHome() {
                     <span className="world-builder-card-label">YOUR PERSONAL REFLECTION</span>
                     <div className="daily-question-energy">
                         <span className="daily-question-symbol">{todayTzolkin.sign.symbol}</span>
-                        <span>Kin {todayTzolkin.kin} · {todayTzolkin.sign.classic === "Ak'b'al" ? "Zora (Ak'b'al)" : todayTzolkin.sign.classic}</span>
+                        <span>Kin {todayTzolkin.kin} · {todayTzolkin.sign.classic}</span>
                     </div>
                     <h2>{dailyQuestion}</h2>
                     <p>One space for what you notice, what you are learning and what you want to remember. Your reflections are kept in your Personal Journey.</p>
