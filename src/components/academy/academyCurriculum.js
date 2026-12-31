@@ -132,4 +132,67 @@ export const academyCurriculum = [
   }
 ];
 
+export const academyMembershipLevels = [
+  {
+    id: "free-basic",
+    name: "FREE · BASIC",
+    promise: "Build a clear foundation and begin learning at your own pace.",
+    includes: [
+      "Start Here foundation learning journey",
+      "Core lessons and essential knowledge checks",
+      "Personal learning notes and progress overview",
+      "A clear route into the wider Academy"
+    ],
+    status: "FOUNDATION AVAILABLE"
+  },
+  {
+    id: "advanced",
+    name: "ADVANCED",
+    promise: "Develop deeper understanding through structured practice.",
+    includes: [
+      "Deeper subject modules and guided exercises",
+      "More detailed source work and critical thinking",
+      "Applied practice and knowledge assessments",
+      "A more structured learning pathway"
+    ],
+    status: "LEVEL IN DEVELOPMENT"
+  },
+  {
+    id: "premium",
+    name: "PREMIUM",
+    promise: "Explore complete learning journeys and develop substantial work.",
+    includes: [
+      "Full Academy program pathways",
+      "Expanded learning materials and practical resources",
+      "Advanced projects and portfolio development",
+      "Deeper integration between learning and creation"
+    ],
+    status: "PROGRAM EXPANSION IN DEVELOPMENT"
+  },
+  {
+    id: "vip",
+    name: "VIP",
+    promise: "Bring your learning into a more personal and supported space.",
+    includes: [
+      "Individual learning direction and tailored guidance",
+      "Personal feedback on selected work",
+      "Mentoring and dedicated support opportunities",
+      "A more personal learning experience"
+    ],
+    status: "PERSONAL SUPPORT MODEL IN DEVELOPMENT"
+  },
+  {
+    id: "pro",
+    name: "PRO",
+    promise: "Apply your knowledge with professional depth and responsibility.",
+    includes: [
+      "Professional application and advanced practice",
+      "A substantial evidence-based portfolio",
+      "Professional standards, ethics and quality review",
+      "A pathway for experienced practitioners and creators"
+    ],
+    status: "PROFESSIONAL PATHWAY IN DEVELOPMENT"
+  }
+];
+
 export default academyCurriculum;
