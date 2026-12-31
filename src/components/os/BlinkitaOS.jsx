@@ -328,8 +328,8 @@ export default function BlinkitaOS() {
         <div className="os-section-label">13 PORTALS. ONE ECOSYSTEM.</div>
 
         <p className="os-portals-intro">
-          The OS is not a destination separated from the rest of BLINKITA.
-          Its architecture becomes alive through the Worlds themselves.
+          Thirteen portals open into the living parts of BLINKITA.
+          The ecosystem connects them into one experience.
         </p>
 
         <div className="os-portal-grid">
