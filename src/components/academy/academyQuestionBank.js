@@ -1542,6 +1542,41 @@ const academyQuestionBank = {
       "explanation": "Separating observation from interpretation supports curiosity and better-informed choices. It does not invalidate the emotional experience."
     }
   ],
+  "academy-article-spirit-105-laws-origins": [
+    {
+      "question": "What does the Studypool copy establish about the attribution to Dr Jeanine?",
+      "options": [
+        "It independently proves Dr Jeanine wrote the original 105-law text.",
+        "It shows that a user-generated copy carries that attribution, but does not independently verify authorship.",
+        "It proves that Dr Jeanine and Nunchi Melchizadek are the same person.",
+        "It establishes the original publication date."
+      ],
+      "correctIndex": 1,
+      "explanation": "A user-uploaded document can preserve an attribution, but that alone does not verify the identity or authorship of the person named."
+    },
+    {
+      "question": "Why is the phrase “presented by” not sufficient proof of original authorship?",
+      "options": [
+        "Because presenters can never be authors.",
+        "Because all online attributions are false.",
+        "Because presenting, compiling, editing, uploading and originally writing a text can be different roles.",
+        "Because only printed books can have authors."
+      ],
+      "correctIndex": 2,
+      "explanation": "The role named by a source should be recorded accurately. More evidence is needed before treating a presenter or uploader as the original author."
+    },
+    {
+      "question": "What is the most accurate conclusion from the digital witnesses reviewed in this lesson?",
+      "options": [
+        "The original author and first publication date are fully established.",
+        "Alice Bailey definitely authored the complete list.",
+        "Every website is an independent confirmation of the same author.",
+        "Different attributions and unattributed copies circulate, while original authorship and first publication remain unverified."
+      ],
+      "correctIndex": 3,
+      "explanation": "The located pages document several versions and attributions, but they do not establish a verified origin or an authoritative original edition."
+    }
+  ],
   "academy-article-spirit-universal-principles": [
     {
       "question": "What is the key difference between a scientific law and a spiritual teaching?",
