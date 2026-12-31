@@ -2690,3 +2690,153 @@
     padding: 15px 16px;
   }
 }
+
+
+/* The 260-Day Tzolk'in: structural learning diagrams */
+.blinkita-academy .academy-tzolkin-two-sequences {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: 13px;
+  margin: 23px 0 28px;
+}
+.blinkita-academy .academy-tzolkin-two-sequences > div {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, .97), rgba(237, 244, 235, .9));
+}
+.blinkita-academy .academy-tzolkin-two-sequences > div > span {
+  display: block;
+  margin-bottom: 8px;
+  color: #a1844b;
+  font-size: .67rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+.blinkita-academy .academy-tzolkin-two-sequences > div > strong {
+  display: block;
+  margin-bottom: 13px;
+  color: #356b54;
+  font-size: 1rem;
+}
+.blinkita-academy .academy-tzolkin-number-run {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+}
+.blinkita-academy .academy-tzolkin-number-run i {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 8px;
+  background: rgba(255,255,255,.66);
+  color: #356b54;
+  font-size: .78rem;
+  font-style: normal;
+  font-weight: 700;
+}
+.blinkita-academy .academy-tzolkin-sign-run {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px 8px;
+}
+.blinkita-academy .academy-tzolkin-sign-run i {
+  color: #4e6255;
+  font-size: .75rem;
+  font-style: normal;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-tzolkin-two-sequences > div > p {
+  margin: 12px 0 0;
+  color: #647267;
+  font-size: .8rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-tzolkin-sequence-example {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0 27px;
+  padding: 17px;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, .97), rgba(237, 244, 235, .9));
+}
+.blinkita-academy .academy-tzolkin-sequence-example > div {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  text-align: center;
+}
+.blinkita-academy .academy-tzolkin-sequence-example > div > span {
+  color: #a1844b;
+  font-size: .62rem;
+  font-weight: 750;
+  letter-spacing: .09em;
+}
+.blinkita-academy .academy-tzolkin-sequence-example strong {
+  color: #356b54;
+  font-size: .95rem;
+}
+.blinkita-academy .academy-tzolkin-sequence-example > i {
+  color: #a1844b;
+  font-size: 1rem;
+  font-style: normal;
+}
+.blinkita-academy .academy-tzolkin-math {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin: 22px 0 27px;
+  padding: 22px;
+  border: 1px solid rgba(174, 143, 76, .3);
+  border-radius: 15px;
+  background: linear-gradient(120deg, rgba(248, 245, 232, .86), rgba(241, 246, 239, .92));
+  text-align: center;
+}
+.blinkita-academy .academy-tzolkin-math > span {
+  color: #8b7547;
+  font-size: .9rem;
+  font-weight: 650;
+  letter-spacing: .08em;
+}
+.blinkita-academy .academy-tzolkin-math > strong {
+  color: #356b54;
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+.blinkita-academy .academy-tzolkin-math > p {
+  margin: 0;
+  color: #56665c;
+  font-size: .86rem;
+}
+@media (max-width: 700px) {
+  .blinkita-academy .academy-tzolkin-two-sequences {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+}
+@media (max-width: 560px) {
+  .blinkita-academy .academy-tzolkin-two-sequences > div {
+    padding: 16px;
+  }
+  .blinkita-academy .academy-tzolkin-sequence-example {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    padding: 15px;
+  }
+  .blinkita-academy .academy-tzolkin-sequence-example > i {
+    transform: rotate(90deg);
+    justify-self: center;
+  }
+  .blinkita-academy .academy-tzolkin-sequence-example > div {
+    padding: 5px;
+  }
+  .blinkita-academy .academy-tzolkin-math {
+    padding: 18px;
+  }
+}
