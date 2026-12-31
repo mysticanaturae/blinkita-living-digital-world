@@ -60,6 +60,14 @@ export default function AcademyLessonProgress({ lessonId, lessonTitle }) {
         <p>Your completion status is saved in this browser and can be changed whenever you revisit the lesson.</p>
       </div>
       <button type="button" onClick={toggle}>{completed ? "MARK AS INCOMPLETE" : "MARK LESSON COMPLETE"}</button>
+      <details className="academy-lesson-reflection">
+        <summary>{note ? "EDIT YOUR LEARNING NOTE" : "ADD A PERSONAL LEARNING NOTE"} <span aria-hidden="true">+</span></summary>
+        <label>What stood out, what changed in your understanding, or what would you like to explore next?
+          <textarea value={note} onChange={event => { setNote(event.target.value); setNoteSaved(false); }} rows={3} placeholder="Write a note for your future self..." />
+        </label>
+        <button type="button" onClick={saveNote}>SAVE LEARNING NOTE</button>
+        {noteSaved && <small role="status">Your note is saved in this browser.</small>}
+      </details>
     </section>
   );
 }
