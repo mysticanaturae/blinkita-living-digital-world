@@ -73,7 +73,8 @@ const academyLessonLinks = {
   "Maya astronomy: Venus, the Sun and celestial cycles": "academy-article-astronomy",
   "Maya cosmovision: the Ceiba tree, the three worlds and the living universe": "academy-article-cosmovision",
   "Yok'hah Maya and consciousness: the body and embodied awareness": "academy-article-yokhah",
-  "Using daily reflection with care: calendar knowledge, meaning and personal experience": "academy-article-daily-reflection"
+  "Using daily reflection with care: calendar knowledge, meaning and personal experience": "academy-article-daily-reflection",
+  "Recognise the idea worth developing": "academy-article-recognise-idea"
 };
 
 export default function BlinkitaAcademy() {
@@ -2762,6 +2763,108 @@ export default function BlinkitaAcademy() {
               <p><a href="https://upcolorado.com/media/acfupload/9780870819969.pdf" target="_blank" rel="noreferrer">Maya Daykeeping: Three Calendars from Highland Guatemala · John M. Weeks</a></p>
               <p><a href="https://www.nightfirefilms.org/breakingthemayacode/interviews/TedlocksTRANSCRIPT.pdf" target="_blank" rel="noreferrer">Barbara and Dennis Tedlock interview · The role of the daykeeper in a Highland Maya community</a></p>
               <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-recognise-idea" aria-labelledby="academy-recognise-idea-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 01 · LESSON 01</span>
+          <h2 id="academy-recognise-idea-title">Recognise the Idea Worth Developing</h2>
+          <p>Learn to recognise the idea that deserves your attention, understand why it matters and decide what is worth exploring next.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A strong project rarely begins with a perfect plan. It often begins with a question you keep returning to, a problem you notice repeatedly, a possibility you cannot quite let go of or a wish to make something that does not yet exist. The first task is not to rush into building. It is to understand what is asking for your attention.</p>
+
+            <div className="academy-idea-signal-map" aria-label="Four signals that can help identify an idea worth exploring">
+              <div><span>01</span><strong>ENERGY</strong><p>What keeps attracting your curiosity?</p></div>
+              <div><span>02</span><strong>MEANING</strong><p>Why does this matter to you or someone else?</p></div>
+              <div><span>03</span><strong>NEED</strong><p>What experience, question or unmet need does it connect with?</p></div>
+              <div><span>04</span><strong> POSSIBILITY</strong><p>What small part could you explore in real life?</p></div>
+            </div>
+
+            <h3>1. Notice the idea that keeps returning</h3>
+            <p>Some ideas appear once and disappear. Others return in different forms over weeks, months or years. Notice what you read about, what you naturally discuss, what you sketch in the margins and what you wish existed. Repetition is a useful signal of interest, but it is not proof that an idea is ready to become a project.</p>
+            <p>Write down the idea in ordinary language. Do not worry about naming the product, choosing a business model or designing the final result. At this stage, you are collecting the first honest version of the thought.</p>
+
+            <h3>2. Separate the idea from its first solution</h3>
+            <p>People often describe an idea as a finished solution: “I want an app”, “I want to write a book”, “I need a website”. Those formats may be right, but first ask what sits underneath them.</p>
+            <div className="academy-idea-reframe">
+              <div><span>FIRST SOLUTION</span><strong>I want to create an app.</strong></div>
+              <div className="academy-idea-reframe-arrow" aria-hidden="true">↓</div>
+              <div><span>UNDERLYING INTENTION</span><strong>I want people to organise their knowledge and find it again when they need it.</strong></div>
+            </div>
+            <p>When you understand the intention, you can compare several ways to serve it. Perhaps an app is appropriate. Perhaps a simple guide, a workshop, a website or a well-designed collection of resources would be a better first step. Stay open long enough to discover the real opportunity.</p>
+
+            <h3>3. Ask who it matters to</h3>
+            <p>An idea can matter deeply to you, to other people or to both. Identify whose experience you want to improve, whose question you want to answer or whose imagination you want to engage. Be specific enough to picture a real person rather than an abstract audience called “everyone”.</p>
+            <p>If the idea is intended to help others, do not assume you already know what they need. Talk with people, observe the context and look for evidence. Human-centred design approaches, such as those taught by IDEO and Stanford's d.school, begin by understanding people and the challenge before settling on a solution. These are useful contemporary methods, not a universal formula for every kind of creative work.</p>
+
+            <h3>4. Use the five-question idea check</h3>
+            <div className="academy-idea-check">
+              <div><span>01 · INTEREST</span><strong>Would I still care about this after the excitement of a new idea has passed?</strong></div>
+              <div><span>02 · PURPOSE</span><strong>Can I explain why this should exist in one or two clear sentences?</strong></div>
+              <div><span>03 · PEOPLE</span><strong>Who might use it, learn from it, enjoy it or benefit from it?</strong></div>
+              <div><span>04 · REALITY</span><strong>What do I know, what am I assuming and what do I need to find out?</strong></div>
+              <div><span>05 · FIRST TEST</span><strong>What is the smallest action that could teach me something useful?</strong></div>
+            </div>
+            <p>This is not a scoring system. An idea does not need five perfect answers to deserve exploration. The questions help reveal what is clear, what is uncertain and what needs attention before you invest heavily.</p>
+
+            <h3>5. Choose curiosity over premature commitment</h3>
+            <p>You do not have to decide immediately whether an idea will become a book, a brand, a course, a digital product or a business. You also do not need to promise yourself that you will finish it. Give yourself a small period of exploration with a clear question and a modest next step.</p>
+            <p>For example, if you are thinking about a book, spend an hour collecting the questions you want it to answer and speak with one potential reader. If you are imagining an app, sketch the one task it should make easier and ask someone to walk you through how they currently do that task. If you are considering a retreat or service, describe the experience and ask what would make it genuinely useful and safe for the people attending.</p>
+
+            <h3>6. Turn the idea into a first exploration brief</h3>
+            <div className="academy-idea-brief">
+              <span>YOUR FIRST IDEA BRIEF</span>
+              <div><strong>THE IDEA</strong><p>What do I want to explore?</p></div>
+              <div><strong>WHY IT MATTERS</strong><p>Why does this feel worth my attention?</p></div>
+              <div><strong>WHO IT IS FOR</strong><p>Whose experience, question or need is connected to it?</p></div>
+              <div><strong>WHAT I KNOW</strong><p>Which parts are based on experience or evidence?</p></div>
+              <div><strong>WHAT I NEED TO LEARN</strong><p>Which assumptions or unanswered questions remain?</p></div>
+              <div><strong>MY SMALLEST NEXT STEP</strong><p>What can I do in the next 30–60 minutes?</p></div>
+            </div>
+            <p>Keep this brief simple. It is a starting point you can revise as you learn. The purpose is to move from a vague feeling to a question you can actually explore.</p>
+
+            <section className="academy-idea-video-section" aria-labelledby="academy-idea-video-title">
+              <div className="academy-idea-video-heading">
+                <span>WATCH · IDEO U</span>
+                <h3 id="academy-idea-video-title">What Is Design Thinking?</h3>
+                <p>A short introduction to creative problem-solving that starts with human needs, exploration and experimentation.</p>
+              </div>
+              <div className="academy-idea-video-frame">
+                <iframe src="https://www.youtube-nocookie.com/embed/ldYzbV0NDp8" title="What is Design Thinking? — IDEO U" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+              </div>
+              <div className="academy-idea-resource-links">
+                <a href="https://dschool.stanford.edu/tools/design-thinking-bootleg" target="_blank" rel="noreferrer">EXPLORE · Stanford d.school Design Thinking Bootleg — practical methods and downloadable cards ↗</a>
+                <a href="https://designthinking.ideo.com/process" target="_blank" rel="noreferrer">READ · IDEO's design thinking process — framing questions, gathering inspiration and exploring possibilities ↗</a>
+                <a href="https://designthinking.ideo.com/resources/brainstorming" target="_blank" rel="noreferrer">PRACTISE · IDEO brainstorming — a short introduction to generating a range of ideas ↗</a>
+              </div>
+              <p className="academy-idea-video-note">These resources introduce contemporary design methods. Use them as tools for exploration, adapt them to your project and keep your own creative purpose at the centre.</p>
+            </section>
+
+            <div className="academy-reflection">
+              <span>YOUR FIRST ACTION</span>
+              <ol>
+                <li>Write down one idea that has been returning to you.</li>
+                <li>Describe the intention behind it without choosing a format yet.</li>
+                <li>Identify one person or group whose experience is connected to it.</li>
+                <li>Choose one small action that will help you learn more this week.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · CREATIVE DISCOVERY &amp; HUMAN-CENTRED DESIGN</span>
+              <p><a href="https://dschool.stanford.edu/tools/design-thinking-bootleg" target="_blank" rel="noreferrer">Design Thinking Bootleg · Stanford d.school</a></p>
+              <p><a href="https://designthinking.ideo.com/process" target="_blank" rel="noreferrer">Design Thinking · IDEO</a></p>
+              <p><a href="https://designthinking.ideo.com/resources/brainstorming" target="_blank" rel="noreferrer">Brainstorming · IDEO</a></p>
+              <p><a href="https://www.ideou.com/blogs/inspiration/design-thinking-process" target="_blank" rel="noreferrer">The 7 Steps of the Design Thinking Process · IDEO U</a></p>
             </div>
           </article>
         </details>
