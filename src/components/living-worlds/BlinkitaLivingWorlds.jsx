@@ -250,11 +250,11 @@ export default function BlinkitaLivingWorlds() {
             </div>
 
             <div className="quick-world-title">
-              Unnamed World
+              Create a Living World
             </div>
 
             <div className="quick-world-description">
-              A new Living World begins as a possibility.
+              Begin with an idea and give it a place to become.
             </div>
 
             <div className="living-world-enter">
