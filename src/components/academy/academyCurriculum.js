@@ -1,6 +1,8 @@
 export const academyCurriculum = [
   {
     id: "start-here",
+    membershipLevel: "FREE · BASIC",
+    membershipLevelId: "free-basic",
     number: "01",
     level: "FOUNDATION PROGRAM",
     title: "START HERE",
@@ -41,6 +43,8 @@ export const academyCurriculum = [
   },
   {
     id: "living-time",
+    membershipLevel: "ADVANCED",
+    membershipLevelId: "advanced",
     number: "02",
     level: "KNOWLEDGE PROGRAM",
     title: "LIVING TIME FOUNDATIONS",
@@ -92,6 +96,8 @@ export const academyCurriculum = [
   },
   {
     id: "idea-to-creation",
+    membershipLevel: "PREMIUM",
+    membershipLevelId: "premium",
     number: "03",
     level: "PRACTICAL CREATION PROGRAM",
     title: "FROM IDEA TO CREATION",
@@ -138,10 +144,10 @@ export const academyMembershipLevels = [
     name: "FREE · BASIC",
     promise: "Build a clear foundation and begin learning at your own pace.",
     includes: [
-      "Start Here foundation learning journey",
-      "Core lessons and essential knowledge checks",
-      "Personal learning notes and progress overview",
-      "A clear route into the wider Academy"
+      "Complete START HERE foundation program",
+      "Three guided modules on the BLINKITA ecosystem",
+      "Core lessons, knowledge checks and personal learning notes",
+      "Learning progress overview and a clear next step"
     ],
     status: "FOUNDATION AVAILABLE"
   },
@@ -150,10 +156,10 @@ export const academyMembershipLevels = [
     name: "ADVANCED",
     promise: "Develop deeper understanding through structured practice.",
     includes: [
-      "Deeper subject modules and guided exercises",
-      "More detailed source work and critical thinking",
-      "Applied practice and knowledge assessments",
-      "A more structured learning pathway"
+      "Everything in FREE · BASIC",
+      "Complete LIVING TIME FOUNDATIONS program",
+      "Tzolk'in, Haab', Long Count and Calendar Round",
+      "Source literacy, cultural context and guided knowledge assessments"
     ],
     status: "LEVEL IN DEVELOPMENT"
   },
@@ -162,10 +168,10 @@ export const academyMembershipLevels = [
     name: "PREMIUM",
     promise: "Explore complete learning journeys and develop substantial work.",
     includes: [
-      "Full Academy program pathways",
-      "Expanded learning materials and practical resources",
-      "Advanced projects and portfolio development",
-      "Deeper integration between learning and creation"
+      "Everything in FREE · BASIC and ADVANCED",
+      "Complete FROM IDEA TO CREATION program",
+      "Practical project work, first drafts and prototypes",
+      "Creation Portfolio, module assessments and final self-review"
     ],
     status: "PROGRAM EXPANSION IN DEVELOPMENT"
   },
@@ -174,10 +180,10 @@ export const academyMembershipLevels = [
     name: "VIP",
     promise: "Bring your learning into a more personal and supported space.",
     includes: [
-      "Individual learning direction and tailored guidance",
-      "Personal feedback on selected work",
-      "Mentoring and dedicated support opportunities",
-      "A more personal learning experience"
+      "A personal learning direction based on your goals",
+      "Individual mentoring sessions and feedback",
+      "Guidance on selected learning or creative projects",
+      "Dedicated support, subject to a clearly defined mentoring agreement"
     ],
     status: "PERSONAL SUPPORT MODEL IN DEVELOPMENT"
   },
@@ -186,10 +192,10 @@ export const academyMembershipLevels = [
     name: "PRO",
     promise: "Apply your knowledge with professional depth and responsibility.",
     includes: [
-      "Professional application and advanced practice",
-      "A substantial evidence-based portfolio",
+      "Advanced professional application of Academy knowledge",
+      "Evidence-based portfolio and project case studies",
       "Professional standards, ethics and quality review",
-      "A pathway for experienced practitioners and creators"
+      "A pathway for practitioners, educators and creators"
     ],
     status: "PROFESSIONAL PATHWAY IN DEVELOPMENT"
   }
