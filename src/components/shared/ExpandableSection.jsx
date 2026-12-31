@@ -7,8 +7,11 @@ export default function ExpandableSection({
   children,
   className = "",
   defaultOpen = false,
+  titleAs = "h2",
   id
 }) {
+  const TitleTag = titleAs;
+
   return (
     <details
       id={id}
@@ -18,7 +21,7 @@ export default function ExpandableSection({
       <summary className="living-disclosure-summary">
         <span className="living-disclosure-heading">
           {eyebrow && <span className="living-disclosure-eyebrow">{eyebrow}</span>}
-          <strong>{title}</strong>
+          <TitleTag>{title}</TitleTag>
           {description && <small>{description}</small>}
         </span>
         <span className="living-disclosure-toggle" aria-hidden="true">+</span>
