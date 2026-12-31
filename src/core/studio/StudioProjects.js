@@ -39,6 +39,20 @@ export const STUDIO_CREATION_TYPES = [
   { id: "other", label: "Something else", description: "A creation that does not fit a category yet.", icon: "＋" }
 ];
 
+function createBookWorkspace() {
+  return {
+    subtitle: "",
+    audience: "",
+    promise: "",
+    voice: "",
+    chapters: [
+      { id: "chapter-introduction", title: "Introduction", purpose: "Welcome the reader and explain why this book matters.", draft: "" },
+      { id: "chapter-one", title: "Chapter 1", purpose: "", draft: "" },
+      { id: "chapter-conclusion", title: "Conclusion", purpose: "Bring the central ideas together and leave the reader with a meaningful next step.", draft: "" }
+    ]
+  };
+}
+
 export const StudioProjects = {
   list() {
     return readProjects().sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
@@ -54,6 +68,7 @@ export const StudioProjects = {
       stage: "idea",
       createdAt: now,
       updatedAt: now,
+      ...(type === "book" ? { book: createBookWorkspace() } : {}),
       history: [{ id: `event-${Date.now()}`, type: "project_created", title: "Project created", createdAt: now }]
     };
     writeProjects([project, ...readProjects()]);
