@@ -9092,3 +9092,69 @@
   font-weight: 800;
   letter-spacing: .1em;
 }
+
+
+/* Expandable learning outcomes and transparent advancement standards. */
+.blinkita-academy .academy-membership-requirements {
+  margin-top: 13px;
+  border-top: 1px solid rgba(53,111,91,.14);
+}
+.blinkita-academy .academy-membership-requirements > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 0 2px;
+  color: #286b5a;
+  cursor: pointer;
+  list-style: none;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+}
+.blinkita-academy .academy-membership-requirements > summary::-webkit-details-marker { display: none; }
+.blinkita-academy .academy-membership-requirements > summary span:last-child {
+  color: #a8752e;
+  font-size: .9rem;
+}
+.blinkita-academy .academy-membership-requirements[open] > summary span:last-child { transform: rotate(45deg); }
+.blinkita-academy .academy-membership-requirements-content {
+  display: grid;
+  gap: 12px;
+  padding: 12px 0 3px;
+}
+.blinkita-academy .academy-membership-requirements-content > div {
+  padding-left: 10px;
+  border-left: 2px solid rgba(168,117,46,.35);
+}
+.blinkita-academy .academy-membership-requirements-content strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #9b7136;
+  font-size: .55rem;
+  letter-spacing: .07em;
+}
+.blinkita-academy .academy-membership-requirements-content p,
+.blinkita-academy .academy-membership-requirements-content ol {
+  margin: 0;
+  color: #687f74;
+  font-size: .66rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-membership-requirements-content ol {
+  display: grid;
+  gap: 5px;
+  padding-left: 17px;
+}
+.blinkita-academy .academy-membership-requirements-content li {
+  padding-left: 0;
+  color: #687f74;
+  font-size: .66rem;
+}
+.blinkita-academy .academy-membership-requirements-content li::before { display: none; }
+@media (max-width: 700px) {
+  .blinkita-academy .academy-membership-requirements-content { gap: 10px; }
+  .blinkita-academy .academy-membership-requirements-content p,
+  .blinkita-academy .academy-membership-requirements-content ol,
+  .blinkita-academy .academy-membership-requirements-content li { font-size: .72rem; }
+}
