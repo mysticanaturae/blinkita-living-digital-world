@@ -4790,3 +4790,39 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 0 10px 12px;
   }
 }
+
+
+/* Personal Reflection — keep only its title visible until expanded */
+.world-builder-page .creator-personal-reflection {
+  width: 100%;
+}
+.world-builder-page .creator-personal-reflection-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+  list-style: none;
+}
+.world-builder-page .creator-personal-reflection-summary::-webkit-details-marker {
+  display: none;
+}
+.world-builder-page .creator-personal-reflection-summary::marker {
+  content: "";
+}
+.world-builder-page .creator-personal-reflection-content {
+  padding-top: 20px;
+}
+.world-builder-page .creator-personal-reflection[open] .creator-journal-archive-toggle {
+  font-size: 0;
+  background: rgba(174,145,91,.1);
+}
+.world-builder-page .creator-personal-reflection[open] .creator-journal-archive-toggle::after {
+  content: "−";
+  font-size: 1.3rem;
+}
+.world-builder-page .creator-personal-reflection-summary:focus-visible {
+  outline: 2px solid rgba(174,145,91,.7);
+  outline-offset: 5px;
+  border-radius: 8px;
+}
