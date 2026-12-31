@@ -46,13 +46,6 @@ export default function BlinkitaEcosystemMandala() {
               <span className="ecosystem-card-category">{world.category}</span>
               <span className="ecosystem-card-number">{String(index + 1).padStart(2, "0")}</span>
             </span>
-            <span className="ecosystem-card-symbol">
-              <img
-                src={`/portal/icons/master_brand_icons/${world.icon}`}
-                alt=""
-                loading={index > 5 ? "lazy" : "eager"}
-              />
-            </span>
             <span className="ecosystem-card-name">{world.name}</span>
             <span className="ecosystem-card-description">{world.description}</span>
             <span className="ecosystem-card-enter">ENTER WORLD <span aria-hidden="true">↗</span></span>
