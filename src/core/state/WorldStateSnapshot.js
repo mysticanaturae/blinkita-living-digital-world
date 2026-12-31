@@ -33,6 +33,19 @@ function isRecord(value) {
 }
 
 
+function cloneSerializable(value) {
+    if (value === undefined) {
+        return undefined;
+    }
+
+    try {
+        return JSON.parse(JSON.stringify(value));
+    } catch {
+        return value;
+    }
+}
+
+
 function memoryEventsFrom(value) {
     if (Array.isArray(value?.events)) {
         return value.events;
@@ -135,7 +148,7 @@ export function createWorldStateSnapshot(worldState = {}) {
 
     WORLD_STATE_FIELDS.forEach(field => {
         if (worldState[field] !== undefined) {
-            snapshot[field] = worldState[field];
+            snapshot[field] = cloneSerializable(worldState[field]);
         }
     });
 
