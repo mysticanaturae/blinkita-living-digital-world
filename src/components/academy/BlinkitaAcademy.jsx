@@ -86,6 +86,19 @@ const academyLessonLinks = {
 };
 
 export default function BlinkitaAcademy() {
+  React.useEffect(() => {
+    const openArticleFromHash = () => {
+      const id = window.location.hash.slice(1);
+      if (!id.startsWith("academy-article-")) return;
+      const target = document.getElementById(id);
+      const article = target?.querySelector("details.academy-article");
+      if (article) article.open = true;
+    };
+    openArticleFromHash();
+    window.addEventListener("hashchange", openArticleFromHash);
+    return () => window.removeEventListener("hashchange", openArticleFromHash);
+  }, []);
+
   return (
     <main className="blinkita-academy">
       <section className="academy-header">
@@ -163,7 +176,7 @@ export default function BlinkitaAcademy() {
                         {module.lessons.map((lesson) => (
                           <li key={lesson}>
                             {academyLessonLinks[lesson] ? (
-                              <a className="academy-lesson-link" href={`#${academyLessonLinks[lesson]}`}>{lesson}<span aria-hidden="true">↗</span></a>
+                              <a className="academy-lesson-link" href={`#${academyLessonLinks[lesson]}`} onClick={() => { const target = document.getElementById(academyLessonLinks[lesson]); const article = target?.querySelector("details.academy-article"); if (article) article.open = true; }}>{lesson}<span aria-hidden="true">↗</span></a>
                             ) : (
                               <span className="academy-lesson-upcoming"><span>{lesson}</span><small>COMING SOON</small></span>
                             )}
@@ -185,7 +198,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-first-lesson-title">What is a Living Digital World?</h2>
           <p>A starting point for understanding the idea behind the BLINKITA ecosystem.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -236,7 +249,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-blinkita-idea-title">The Idea Behind BLINKITA</h2>
           <p>Discover the questions, experiences and connections that shaped the BLINKITA vision.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -304,7 +317,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-personal-space-title">Your Personal Space and Your Creative Journey</h2>
           <p>Learn how to give your ideas, reflections and projects a place to develop, and how to return to your work with greater clarity.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -370,7 +383,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-thirteen-spaces-title">How the 13 Main Spaces Work Together</h2>
           <p>Meet the thirteen connected spaces of BLINKITA and understand the different roles they play in one creative ecosystem.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -441,7 +454,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-academy-method-studio-title">Academy, Method and Studio: Three Different Roles</h2>
           <p>Understand the difference between learning something, understanding a framework and putting an idea into practice.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -512,7 +525,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-projects-knowledge-memories-title">Where Your Projects, Knowledge and Memories Belong</h2>
           <p>Give your work a home, keep the knowledge that supports it and make it easier to return to the decisions and discoveries that matter.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -520,6 +533,16 @@ export default function BlinkitaAcademy() {
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">A project rarely lives in one document. It grows through ideas, research, drafts, decisions, resources, experiments and finished work. If those pieces are scattered, you spend your energy searching for them instead of developing the project. BLINKITA is designed to give different parts of that journey a clearer home.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">A connected project archive</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>PROJECT</span><strong>The work being developed</strong><p>Its purpose, scope, drafts and deliverables.</p></div>
+                <div className="academy-lesson-map-card"><span>KNOWLEDGE</span><strong>The material that informs it</strong><p>Research, references, sources and learning.</p></div>
+                <div className="academy-lesson-map-card"><span>MEMORY</span><strong>What happened along the way</strong><p>Reflections, milestones and important context.</p></div>
+                <div className="academy-lesson-map-card"><span>DECISIONS</span><strong>Why the direction changed</strong><p>Choices, reasons, versions and next steps.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
 
             <h3>Start by separating five kinds of material</h3>
             <p>Before choosing a space, ask what kind of thing you are trying to keep. A working project, a reference document, a personal reflection, a dated milestone and a finished resource are related, but they are not the same kind of record.</p>
@@ -590,7 +613,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-choose-direction-title">Choose a Meaningful Direction</h2>
           <p>You do not need to know your whole destination. Begin by recognising what matters enough to take one honest step.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -599,6 +622,16 @@ export default function BlinkitaAcademy() {
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
 
             <p className="academy-article-lead">When you enter a new learning environment, it is easy to feel that you should explore everything at once. But a useful beginning rarely comes from doing more. It comes from knowing what deserves your attention now.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">A simple way to choose a direction</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>NOTICE</span><strong>What is present?</strong><p>Interests, questions, needs and available energy.</p></div>
+                <div className="academy-lesson-map-card"><span>EXPLORE</span><strong>What deserves attention?</strong><p>Look at a few possibilities without committing to all of them.</p></div>
+                <div className="academy-lesson-map-card"><span>CHOOSE</span><strong>What matters now?</strong><p>Select one meaningful direction for this period.</p></div>
+                <div className="academy-lesson-map-card"><span>BEGIN</span><strong>What is the first step?</strong><p>Choose an action small enough to complete.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
 
             <h3>Direction is not the same as a fixed plan</h3>
             <p>A direction gives your attention somewhere meaningful to go. It does not require you to predict every stage, choose a permanent identity or commit to a finished outcome before you have learned enough.</p>
@@ -656,7 +689,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-learning-intention-title">Create Your First Learning Intention</h2>
           <p>Turn a meaningful direction into a simple statement that can guide what you learn, practise and return to.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -665,6 +698,17 @@ export default function BlinkitaAcademy() {
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
 
             <p className="academy-article-lead">A direction tells you where you want to move. A learning intention helps you decide what you want to understand or become more capable of along the way. It gives your attention a practical focus without turning learning into a rigid promise.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">Build a useful learning intention</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>FOCUS</span><strong>What do I want to understand?</strong><p>Name one topic or capability.</p></div>
+                <div className="academy-lesson-map-card"><span>OUTCOME</span><strong>What will I be able to do?</strong><p>Describe a visible result.</p></div>
+                <div className="academy-lesson-map-card"><span>PRACTICE</span><strong>How will I learn it?</strong><p>Choose an activity or small project.</p></div>
+                <div className="academy-lesson-map-card"><span>EVIDENCE</span><strong>How will I recognise progress?</strong><p>Identify something you can show, explain or make.</p></div>
+                <div className="academy-lesson-map-card"><span>REVIEW</span><strong>What will I adjust?</strong><p>Reflect and choose the next learning step.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
 
             <h3>An intention is a guide, not a performance target</h3>
             <p>A useful learning intention is personal, clear and flexible. It describes what you want to explore and why it matters. It does not need to sound impressive, and it is not a test of your discipline or worth.</p>
@@ -727,7 +771,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-practical-next-step-title">Turn Curiosity into a Practical Next Step</h2>
           <p>Move from wondering about something to learning through one clear, manageable action.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -816,7 +860,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-calendar-basics-title">What Is a Calendar and What Does It Measure?</h2>
           <p>Understand how people organise days, observe recurring cycles and give time a shared structure.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -920,7 +964,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-linear-cyclic-title">Linear Time, Cycles and Recurring Patterns</h2>
           <p>Explore two ways of organising time, and discover how sequence and recurrence can exist together.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1023,7 +1067,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-tzolkin-lesson-title">The 260-Day Tzolk'in: Understanding Its Structure</h2>
           <p>Discover how two continuously moving sequences create 260 distinct day combinations.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1139,7 +1183,7 @@ export default function BlinkitaAcademy() {
     <h2 id="academy-number-day-relationship-title">The Relationship Between Numbers and Day Signs</h2>
     <p>Understand how two independent sequences move together to create the 260 unique day combinations of the Tzolk'in.</p>
   </div>
-  <details className="academy-article" open>
+  <details className="academy-article">
     <summary>
       <span>READ THE LESSON</span>
       <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1221,7 +1265,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-day-signs-title">The 20 Day Signs: Names, Languages and Cultural Context</h2>
           <p>Explore the Yucatec day-name sequence and its corresponding names in the K'iche' Chol Q'ij tradition.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1315,7 +1359,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-number-cycle-title">The 13 Numbers: Understanding the Number Cycle</h2>
           <p>Explore the counting sequence from 1 to 13 and how it moves together with the twenty day names.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1402,7 +1446,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-reading-date-title">Reading a Tzolk'in Date: Number, Day Sign and Calendar Sequence</h2>
           <p>Learn to read a day combination, follow the sequence and understand what a calendar date does — and does not — tell you.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1482,7 +1526,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-haab-title">The Haab': Understanding the 365-Day Solar Calendar</h2>
           <p>Learn how eighteen twenty-day periods and the five-day Wayeb' form the 365-day Haab' count.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1573,7 +1617,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-long-count-title">The Long Count: Understanding Maya Historical Time</h2>
           <p>Discover how Maya scribes recorded long stretches of time through a sequence of five units, from individual days to vast historical periods.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1669,7 +1713,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-calendar-round-title">The Calendar Round: How Tzolk'in and Haab' Work Together</h2>
           <p>Two different cycles move together. Their meeting creates a larger pattern of 18,980 days.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1758,7 +1802,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-living-traditions-title">Maya Calendar Traditions: History, Diversity and Living Knowledge</h2>
           <p>Learn to distinguish ancient evidence, regional traditions and the knowledge carried by Maya communities today.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1826,7 +1870,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-daykeeper-story-title">The Keepers of Time: The Maya Ajq'ijab' and My Initiation as Saq I'x</h2>
           <p>Understand the work of Maya daykeepers, the responsibilities carried through living traditions and the personal experience that became one of BLINKITA's roots.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -1835,6 +1879,16 @@ export default function BlinkitaAcademy() {
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
 
             <p className="academy-article-lead">A calendar can be studied as a system of numbers and names. It can also be carried as a living body of knowledge, responsibility and relationship. In several Maya communities of Guatemala, the people known as Ajq'ijab' help keep that knowledge alive. My own relationship with this tradition changed profoundly in 2011, when I travelled in Guatemala with the Maya Ajq'ij Tata Pedro Cruz and received the name Saq I'x.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">Learning about daykeeping with cultural context</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>CALENDAR KNOWLEDGE</span><strong>A body of specialised knowledge</strong><p>Calendar cycles, day names and ways of counting.</p></div>
+                <div className="academy-lesson-map-card"><span>COMMUNITY</span><strong>Knowledge held in relationship</strong><p>Practices and responsibilities differ among Maya communities.</p></div>
+                <div className="academy-lesson-map-card"><span>CEREMONIAL PRACTICE</span><strong>Work shaped by tradition</strong><p>Ceremony, prayer, divination or guidance in particular contexts.</p></div>
+                <div className="academy-lesson-map-card"><span>RESPONSIBILITY</span><strong>Care in learning and representation</strong><p>Do not assume one person's experience describes every tradition.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
 
             <h3>Who are the Maya Ajq'ijab'?</h3>
             <p>Ajq'ij is a K'iche' term commonly translated as “daykeeper” or “keeper of the days”. Ajq'ijab' is its plural form. The word is useful, but the English translation does not describe the full scope of the role. In highland Maya communities, an Ajq'ij is a trained calendar practitioner whose knowledge may include the Cholq'ij, the 260-day sacred calendar, ceremonial practice, divination, prayer, guidance and forms of healing or community service.</p>
@@ -1912,11 +1966,21 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-source-literacy-title">Historical Sources, Living Traditions and Modern Systems</h2>
           <p>Learn how to recognise what a source can tell you, what it cannot establish and when a modern interpretation begins.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">When we study the Maya calendar, we encounter many kinds of information: carved inscriptions, surviving books, colonial-era documents, archaeological evidence, language research, contemporary Maya teachings and modern spiritual or astrological systems. They may speak about related subjects, but they are not interchangeable sources. The first skill of responsible study is learning to ask what kind of evidence we are looking at.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">Four kinds of source to distinguish</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>MATERIAL EVIDENCE</span><strong>Objects, sites and inscriptions</strong><p>What survives physically and what can be examined.</p></div>
+                <div className="academy-lesson-map-card"><span>HISTORICAL RECORDS</span><strong>Codices and written accounts</strong><p>Documents with particular dates, authors and contexts.</p></div>
+                <div className="academy-lesson-map-card"><span>LIVING KNOWLEDGE</span><strong>Contemporary Maya voices</strong><p>Community knowledge, language, practice and scholarship.</p></div>
+                <div className="academy-lesson-map-card"><span>MODERN INTERPRETATION</span><strong>Later analysis and new systems</strong><p>Interpretations that should be identified and attributed.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
             <h3>1. Start by identifying the source</h3>
             <p>A source has an origin, a creator, a date or historical setting, an intended audience and a particular purpose. Before accepting a claim, ask: Who produced this material? When? In which language? For whom? What evidence did the author use? Is the source reporting an observation, interpreting evidence, transmitting a community teaching or presenting a personal system?</p>
             <p>The same statement can carry a different weight depending on where it comes from. A translation of an ancient inscription, a community practitioner’s explanation of a ceremony and a modern author’s personal reading are all worth identifying accurately, but they answer different kinds of questions.</p>
@@ -1988,7 +2052,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-language-community-title">Language, Community and Responsible Cultural Context</h2>
           <p>Understand the diversity of Maya languages, the living communities who speak them and the responsibility that comes with learning from cultural knowledge.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2082,7 +2146,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-writing-system-title">The Maya Writing System: Understanding Hieroglyphs</h2>
           <p>Explore how Maya scribes recorded language, history, dates and knowledge, and learn what scholars can and cannot yet read.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2207,7 +2271,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-astronomy-title">Maya Astronomy: Venus, the Sun and Celestial Cycles</h2>
           <p>Explore the relationship between careful sky observation, calendar knowledge, seasonal life and the historical record.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2321,7 +2385,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-cosmovision-title">Maya Cosmovision: The Ceiba Tree, the Three Worlds and the Living Universe</h2>
           <p>Explore how particular Maya sources describe the cosmos, sacred space, the world tree and relationships between human life and the wider universe.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2483,7 +2547,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-yokhah-title">Yok'hah Maya &amp; Consciousness: The Body, the Living Universe and the Awakening of Awareness</h2>
           <p>An introduction to embodied awareness and the particular teaching framework presented by Maya author Hunbatz Men.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE ARTICLE</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2598,7 +2662,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-reflection-title">Using Daily Reflection with Care: Calendar Knowledge, Meaning and Personal Experience</h2>
           <p>Learn to distinguish historical calendar knowledge, living practice and the meanings we create through personal reflection.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2710,7 +2774,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-approaching-combinations-title">How to Approach a Day Combination with Care</h2>
           <p>Learn to distinguish calendar structure, cultural knowledge, documented practice and personal reflection.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2719,6 +2783,17 @@ export default function BlinkitaAcademy() {
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
 
             <p className="academy-article-lead">A Tzolk'in combination can be read as a calendrical fact. Understanding what it means within a particular tradition requires more context. The number and day name are the beginning of the inquiry, not permission to assign a universal personality, prediction or instruction to everyone who encounters that date.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">Five layers for approaching a day combination</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>STRUCTURE</span><strong>What is the calendar date?</strong><p>Identify the number, day sign and calendar system.</p></div>
+                <div className="academy-lesson-map-card"><span>LANGUAGE</span><strong>What do the names tell us?</strong><p>Check language, spelling and translation context.</p></div>
+                <div className="academy-lesson-map-card"><span>HISTORY</span><strong>What is documented?</strong><p>Separate inscriptions and scholarship from assumptions.</p></div>
+                <div className="academy-lesson-map-card"><span>LIVING PRACTICE</span><strong>How is it understood in context?</strong><p>Recognise community-specific knowledge and practice.</p></div>
+                <div className="academy-lesson-map-card"><span>REFLECTION</span><strong>What does it mean to me?</strong><p>Keep personal interpretation distinct from historical claims.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
 
             <h3>Begin with what can be established</h3>
             <p>First identify the calendar tradition and the form of the date. Is the source using the Yucatec names commonly presented as the Tzolk'in, or the K'iche' Chol Q'ij? Which spelling convention does it follow? Is the number-day combination being discussed as a position in the 260-day sequence, as part of a historical inscription, or within a living ceremonial practice?</p>
@@ -2782,7 +2857,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-recognise-idea-title">Recognise the Idea Worth Developing</h2>
           <p>Learn to recognise the idea that deserves your attention, understand why it matters and decide what is worth exploring next.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2790,6 +2865,16 @@ export default function BlinkitaAcademy() {
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">A strong project rarely begins with a perfect plan. It often begins with a question you keep returning to, a problem you notice repeatedly, a possibility you cannot quite let go of or a wish to make something that does not yet exist. The first task is not to rush into building. It is to understand what is asking for your attention.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">From first spark to a testable idea</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>SPARK</span><strong>What keeps returning?</strong><p>Notice the question, interest or possibility.</p></div>
+                <div className="academy-lesson-map-card"><span>NEED</span><strong>Why might it matter?</strong><p>Look for a real need, curiosity or opportunity.</p></div>
+                <div className="academy-lesson-map-card"><span>PEOPLE</span><strong>Who is it relevant to?</strong><p>Identify people who may benefit or participate.</p></div>
+                <div className="academy-lesson-map-card"><span>SMALL TEST</span><strong>What can I explore first?</strong><p>Choose a low-risk action that can teach you something.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
 
             <div className="academy-idea-signal-map" aria-label="Four signals that can help identify an idea worth exploring">
               <div><span>01</span><strong>ENERGY</strong><p>What keeps attracting your curiosity?</p></div>
@@ -2884,7 +2969,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-define-problem-title">Define the Problem, Audience and Purpose</h2>
           <p>Turn an interesting idea into a focused challenge grounded in real people, a meaningful need and a clear reason to create.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -2892,6 +2977,16 @@ export default function BlinkitaAcademy() {
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">An idea can be exciting and still be unclear. You may know what you want to make, but not yet understand whose experience it should serve, what need it responds to or what difference it is meant to make. This lesson helps you define those foundations before you choose features, chapters, colours, platforms or a business model.</p>
+            <figure className="academy-lesson-map">
+              <div className="academy-lesson-map-heading">Clarify the challenge before choosing a solution</div>
+              <div className="academy-lesson-map-grid">
+                <div className="academy-lesson-map-card"><span>SIGNAL</span><strong>What are you noticing?</strong><p>Describe the visible problem without assuming its cause.</p></div>
+                <div className="academy-lesson-map-card"><span>PEOPLE</span><strong>Who experiences it?</strong><p>Identify the people and their context.</p></div>
+                <div className="academy-lesson-map-card"><span>NEED</span><strong>What is missing or difficult?</strong><p>Explore the underlying need with evidence.</p></div>
+                <div className="academy-lesson-map-card"><span>PURPOSE</span><strong>What should improve?</strong><p>Define the change your project aims to support.</p></div>
+              </div>
+              <figcaption>Learning diagram · A modern educational aid created for this lesson, not a historical Maya diagram.</figcaption>
+            </figure>
 
             <div className="academy-problem-equation" aria-label="A clear project foundation connects people, need and purpose">
               <div><span>01</span><strong>PEOPLE</strong><p>Whose experience are we considering?</p></div>
@@ -3037,7 +3132,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-creative-brief-title">Write a Clear Creative Brief</h2>
           <p>Bring your idea, audience, purpose and project boundaries into one practical document that can guide the work from first concept to finished result.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -3168,7 +3263,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-choose-format-title">Choose the Right Format: Book, Brand, Media or Digital Product</h2>
           <p>Choose the form that serves the real purpose of your idea, fits the way people will use it and gives you a sensible path to a first version.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -3341,7 +3436,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-break-project-title">Break a Large Project into Manageable Parts</h2>
           <p>Turn the whole project into a clear structure of deliverables, components and manageable work packages, without losing sight of the finished result.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -3553,7 +3648,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-realistic-version-title">Plan a Realistic First Version</h2>
           <p>Choose what belongs in the first useful release, what can wait and how to match your ambition to the time, resources and capacity you actually have.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -3766,7 +3861,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-first-draft-title">Build a First Draft or Prototype</h2>
           <p>Turn the plan into something visible, tangible and ready to learn from.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
@@ -3953,7 +4048,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-review-improve-title">Review, Improve and Prepare Your Work</h2>
           <p>Turn an early version into a coherent, reliable and considered piece of work.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
@@ -4124,7 +4219,7 @@ export default function BlinkitaAcademy() {
           <h2 id="academy-publish-present-grow-title">Choose the Next Step: Publish, Present or Grow</h2>
           <p>Bring your work into the world with a clear release, a meaningful introduction and a plan for what comes next.</p>
         </div>
-        <details className="academy-article" open>
+        <details className="academy-article">
           <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
