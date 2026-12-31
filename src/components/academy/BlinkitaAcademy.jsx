@@ -3,6 +3,7 @@ import "./BlinkitaAcademy.css";
 import ExpandableSection from "../shared/ExpandableSection";
 import academyCurriculum from "./academyCurriculum";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
+import AcademyModuleAssessment from "./AcademyModuleAssessment";
 
 const academyPaths = [
   {
@@ -190,6 +191,7 @@ export default function BlinkitaAcademy() {
                           </li>
                         ))}
                       </ol>
+                      <AcademyModuleAssessment moduleKey={`${program.id}-${index}`} moduleTitle={module.title} />
                     </details>
                   ))}
                 </div>
