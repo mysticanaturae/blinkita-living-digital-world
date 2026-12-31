@@ -48,6 +48,7 @@ const academyPaths = [
 ];
 
 const academyLessonLinks = {
+  "Body awareness and interoception": "academy-article-body-awareness-interoception",
   "The body as a source of information": "academy-article-body-as-information",
   "What is a Living Digital World?": "academy-article-living-digital-world",
   "The idea behind BLINKITA": "academy-article-blinkita-idea",
@@ -4748,6 +4749,119 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-body-as-information" />
           <AcademyLessonProgress lessonId="academy-article-body-as-information" lessonTitle="The body as a source of information" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-body-lesson academy-body-lesson-two" id="academy-article-body-awareness-interoception" aria-labelledby="academy-body-awareness-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">BODY INTELLIGENCE · MODULE 01 · LESSON 02</span>
+          <h2 id="academy-body-awareness-title">Body Awareness and Interoception</h2>
+          <p>Explore how you notice internal sensations, direct attention toward them and make sense of what you feel.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">In the first lesson, we explored the body as a source of information. Now we take a closer look at how that information becomes part of conscious experience. You might notice your stomach before lunch, recognise that your breathing has changed during a walk, or become aware of tension while concentrating. These experiences involve several related processes: bodily signals, attention, perception, interpretation and the meaning you give to what you notice.</p>
+
+            <h3>1. What is interoception?</h3>
+            <p><strong>Interoception</strong> is a broad term used in physiology and neuroscience for the sensing and processing of information about the body's internal condition. It includes signals associated with the heart, lungs, digestive system, temperature regulation, thirst, hunger and other internal processes. Some information reaches conscious awareness; much of the regulation happens without us deliberately noticing it.</p>
+            <p>Interoception is not a single sense with one simple pathway. It involves signals from the body, the nervous system's processing of those signals, the brain's integration of them with other information, and sometimes a conscious feeling that we can describe. It is also connected with the body's ongoing regulation of its internal environment, often discussed through the concept of <em>homeostasis</em>.</p>
+
+            <div className="academy-interoception-map" role="img" aria-label="Learning diagram showing three related dimensions: attention to bodily signals, perception or detection of signals, and interpretation in context">
+              <span className="academy-interoception-map-label">THREE RELATED QUESTIONS</span>
+              <div className="academy-interoception-dimensions">
+                <div>
+                  <span>01 · ATTENTION</span>
+                  <strong>What am I noticing?</strong>
+                  <p>Where is my attention directed: inward toward a sensation, outward toward the environment, or between both?</p>
+                </div>
+                <div>
+                  <span>02 · PERCEPTION</span>
+                  <strong>What can I detect?</strong>
+                  <p>Can I notice a signal, describe its quality or intensity, and distinguish it from other sensations?</p>
+                </div>
+                <div>
+                  <span>03 · INTERPRETATION</span>
+                  <strong>What might it mean?</strong>
+                  <p>How do context, past experience, expectations and reliable information shape my explanation?</p>
+                </div>
+              </div>
+              <p>These are useful learning distinctions, not a complete or universally agreed scientific taxonomy. Research uses several models and measurement approaches.</p>
+            </div>
+
+            <h3>2. Attention is not the same as accuracy</h3>
+            <p>You can focus closely on your heartbeat, breathing or stomach sensations without necessarily identifying their cause or measuring them accurately. Attention describes where you direct your focus. Accuracy is a different question: how well does a person's perception correspond to an independently measured bodily signal under a defined research task?</p>
+            <p>Research also distinguishes between what people believe about their own body awareness and how they perform on specific tasks. These measures do not always correspond. A person may feel highly attentive to bodily sensations but find a particular laboratory task difficult. Another person may perform well on one task but not report frequent everyday awareness of that bodily system.</p>
+            <p>This is why we avoid ranking people as naturally “good” or “bad” at listening to their bodies. Different signals, situations and tasks involve different abilities. A heartbeat task does not measure every aspect of hunger awareness, breathing perception or recognition of fatigue.</p>
+
+            <h3>3. Internal and external attention both matter</h3>
+            <p>Body awareness does not require staying focused inward all day. Everyday life depends on flexible attention. When crossing a road, you need to notice traffic and your surroundings. When eating, it may be useful to notice taste, hunger and fullness. During exercise, you may alternate between the movement around you and how your body is responding.</p>
+            <p>For some people, prolonged inward attention can feel uncomfortable or increase worry. This can happen for many reasons, including stress, pain, illness, trauma history or individual sensory differences. You are not required to continue an exercise that makes you feel less safe. You can open your eyes, name objects in the room, feel your feet on the floor, move gently or stop altogether.</p>
+
+            <h3>4. Interoception is shaped by context</h3>
+            <p>The same sensation can occur in different circumstances. A faster heartbeat may follow physical activity, excitement, fear, fever, medication effects or other causes. A feeling of stomach discomfort may relate to digestion, stress, illness, food, movement or several factors together. The sensation is real; its cause is not automatically obvious.</p>
+            <p>Attention, expectation, memory, emotion, culture, environment, sleep, medication and health can all influence what a person notices and how they describe it. Body awareness therefore works best as one source of information, considered alongside context and reliable knowledge. It is not a substitute for medical assessment.</p>
+
+            <h3>5. A gentle practice: move attention between inside and outside</h3>
+            <p>This short exercise is an invitation to notice attention, not a test of your sensitivity. Choose a familiar, comfortable place. Keep your eyes open. Skip any step that does not feel right, and return your attention to the room whenever you wish.</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Orient outward.</strong> Look around and name three ordinary things you can see. Notice the support beneath your feet or body.</li>
+              <li><strong>Choose one neutral sensation.</strong> If comfortable, notice something simple such as your hands touching a surface, your feet inside your shoes or the temperature of the air on your skin.</li>
+              <li><strong>Describe without grading.</strong> Is the sensation warm, cool, steady, changing, faint, clear or difficult to identify? There is no score.</li>
+              <li><strong>Return outward.</strong> Notice a sound, a colour or an object in the room. Allow your attention to move freely between the sensation and your surroundings.</li>
+              <li><strong>Reflect on the process.</strong> Was it easy or difficult to direct attention? Did the sensation change, or did your awareness of it change? Either is a valid observation.</li>
+            </ol>
+            <p>If inward focus increases distress, dizziness, panic or discomfort, stop the exercise. Look around, connect with your surroundings and choose an activity that feels grounding. You can also skip body-focused exercises entirely.</p>
+
+            <h3>6. A reflection that builds discernment</h3>
+            <div className="academy-body-observation-grid">
+              <div><span>WHAT I NOTICED</span><strong>“I became aware of warmth in my face.”</strong><p>A simple description of an experience.</p></div>
+              <div><span>WHAT I ASSUMED</span><strong>“I must be embarrassed.”</strong><p>A possible explanation, not yet confirmed.</p></div>
+              <div><span>WHAT ELSE MATTERS</span><strong>“The room is warm, and I have just walked upstairs.”</strong><p>Additional context that may change the interpretation.</p></div>
+            </div>
+            <p>Try writing one example of your own. You are practising discernment: separating a sensation, the attention you give it and the story you build around it.</p>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>Over the next two days, make one brief observation when it feels comfortable. Record:</p>
+              <ol>
+                <li>Which sensation did I notice, and where?</li>
+                <li>Was my attention already there, or did I deliberately direct it?</li>
+                <li>What context might help me understand the experience?</li>
+                <li>Did focusing inward feel useful, neutral or uncomfortable?</li>
+              </ol>
+              <p>Do not try to increase the number or intensity of sensations you notice. The aim is flexible attention and clearer description, not constant self-monitoring.</p>
+            </div>
+
+            <h3>7. Key ideas to carry forward</h3>
+            <ul>
+              <li>Interoception is a broad, multidimensional process involving internal bodily information.</li>
+              <li>Attention, detection, accuracy, self-reported awareness and interpretation are related but distinct concepts.</li>
+              <li>More attention to the body does not automatically mean more accurate understanding.</li>
+              <li>External attention is equally important; healthy awareness includes flexibility.</li>
+              <li>Context and individual differences matter, and body-focused practices should remain optional and adaptable.</li>
+              <li>Body awareness supports reflection but does not diagnose illness or replace healthcare.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7780231/" target="_blank" rel="noreferrer">Chen et al. · The Emerging Science of Interoception (2021), open-access review ↗</a>
+              <a href="https://link.springer.com/article/10.3758/s13423-019-01632-7" target="_blank" rel="noreferrer">Murphy, Catmur &amp; Bird · Classifying Individual Differences in Interoception (2019) ↗</a>
+              <a href="https://www.sciencedirect.com/science/article/pii/S0149763423003573" target="_blank" rel="noreferrer">Desmedt et al. · The New Measures of Interoceptive Accuracy (2023), systematic review ↗</a>
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11591285/" target="_blank" rel="noreferrer">Interoceptive Ability and Emotion Regulation in Mind–Body Interventions (2024), integrative review ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING &amp; SAFETY NOTE</span>
+              <p>This lesson is educational and does not provide diagnosis, treatment or individual medical advice. Body-focused attention is optional. Stop or adapt any exercise that causes distress or discomfort, and seek appropriate professional support for concerning symptoms or health questions.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-body-awareness-interoception" />
+          <AcademyLessonProgress lessonId="academy-article-body-awareness-interoception" lessonTitle="Body awareness and interoception" />
         </details>
       </section>
 
