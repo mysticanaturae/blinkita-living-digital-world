@@ -2840,3 +2840,52 @@
     padding: 18px;
   }
 }
+
+
+/* Haab' day-numbering examples */
+.blinkita-academy .academy-haab-counting {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 27px;
+}
+.blinkita-academy .academy-haab-counting > div {
+  min-width: 0;
+  padding: 18px 19px;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, .97), rgba(237, 244, 235, .9));
+}
+.blinkita-academy .academy-haab-counting > div > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #a1844b;
+  font-size: .66rem;
+  font-weight: 750;
+  letter-spacing: .11em;
+}
+.blinkita-academy .academy-haab-counting strong {
+  display: block;
+  color: #356b54;
+  font-size: .91rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-haab-counting p {
+  margin: 8px 0 0;
+  color: #56665c;
+  font-size: .85rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-haab-counting .academy-haab-counting-wayeb {
+  border-color: rgba(174, 143, 76, .3);
+  background: linear-gradient(120deg, rgba(248, 245, 232, .86), rgba(241, 246, 239, .92));
+}
+@media (max-width: 600px) {
+  .blinkita-academy .academy-haab-counting {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .blinkita-academy .academy-haab-counting > div {
+    padding: 15px 16px;
+  }
+}
