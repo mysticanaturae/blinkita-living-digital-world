@@ -4826,3 +4826,53 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
   outline-offset: 5px;
   border-radius: 8px;
 }
+
+
+/* Oracle — keep the identity visible and reveal the full experience on demand */
+.world-builder-page .oracle-premium-expand {
+  position: relative;
+  z-index: 1;
+  margin-top: 18px;
+}
+.world-builder-page .oracle-premium-expand-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 18px;
+  border: 1px solid rgba(177,145,87,.28);
+  border-radius: 14px;
+  background: rgba(255,255,255,.48);
+  color: #496b5f;
+  cursor: pointer;
+  font-size: .76rem;
+  font-weight: 600;
+  letter-spacing: .13em;
+  list-style: none;
+}
+.world-builder-page .oracle-premium-expand-summary::-webkit-details-marker {
+  display: none;
+}
+.world-builder-page .oracle-premium-expand-summary::marker {
+  content: "";
+}
+.world-builder-page .oracle-premium-expand[open] .creator-journal-archive-toggle {
+  font-size: 0;
+  background: rgba(174,145,91,.1);
+}
+.world-builder-page .oracle-premium-expand[open] .creator-journal-archive-toggle::after {
+  content: "−";
+  font-size: 1.3rem;
+}
+.world-builder-page .oracle-premium-expand-content {
+  padding-top: 18px;
+}
+.world-builder-page .oracle-premium-expand-summary:focus-visible {
+  outline: 2px solid rgba(174,145,91,.7);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .world-builder-page .oracle-premium-expand-summary {
+    padding: 12px 14px;
+  }
+}
