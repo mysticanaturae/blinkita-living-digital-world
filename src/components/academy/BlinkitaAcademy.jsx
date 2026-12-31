@@ -48,6 +48,7 @@ const academyPaths = [
 ];
 
 const academyLessonLinks = {
+  "The body as a source of information": "academy-article-body-as-information",
   "What is a Living Digital World?": "academy-article-living-digital-world",
   "The idea behind BLINKITA": "academy-article-blinkita-idea",
   "Your personal space and your creative journey": "academy-article-personal-space-journey",
@@ -4643,6 +4644,110 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-publish-present-grow" />
           <AcademyLessonProgress lessonId="academy-article-publish-present-grow" lessonTitle="Choose the next step: publish, present or grow" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-body-lesson" id="academy-article-body-as-information" aria-labelledby="academy-body-information-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">BODY INTELLIGENCE · MODULE 01 · LESSON 01</span>
+          <h2 id="academy-body-information-title">The Body as a Source of Information</h2>
+          <p>Learn to notice bodily signals, describe them accurately and respond with curiosity, context and care.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">Your body is constantly responding to its surroundings and to what is happening within it. You may notice hunger, thirst, warmth, cold, a racing heartbeat, muscle tension, tiredness or the need to rest. These sensations are part of the information available to you as you move through everyday life. Learning to notice them is a foundation of body intelligence.</p>
+
+            <h3>1. The body is communicating all the time</h3>
+            <p>Many processes that keep us alive happen without conscious attention. At other times, a change becomes noticeable: your mouth feels dry, your stomach feels full, your breathing changes after climbing a hill, or your shoulders feel tense after hours at a desk. A sensation is not a complete explanation. It is a signal worth noticing and placing in context.</p>
+            <p>In contemporary physiology and neuroscience, <em>interoception</em> describes how the nervous system senses, represents and integrates information about the body's internal state. Research examines signals from many systems, including the cardiovascular, respiratory, digestive and hormonal systems. Interoception is not simply a matter of paying attention; it also includes processes that happen outside conscious awareness.</p>
+
+            <div className="academy-body-signal-model" role="img" aria-label="A contemporary learning diagram: bodily signal, noticing, interpretation in context, and considered response">
+              <span className="academy-body-model-label">A CONTEMPORARY LEARNING MODEL</span>
+              <div className="academy-body-model-steps">
+                <div><span>01</span><strong>SIGNAL</strong><small>A sensation or change occurs.</small></div>
+                <i aria-hidden="true">→</i>
+                <div><span>02</span><strong>NOTICE</strong><small>Bring attention to what you feel.</small></div>
+                <i aria-hidden="true">→</i>
+                <div><span>03</span><strong>INTERPRET</strong><small>Consider context and other information.</small></div>
+                <i aria-hidden="true">→</i>
+                <div><span>04</span><strong>RESPOND</strong><small>Choose a proportionate next step.</small></div>
+              </div>
+              <p>This is a simplified learning model, not a diagnostic tool or a literal map of every biological pathway.</p>
+            </div>
+
+            <h3>2. Notice first. Explain second.</h3>
+            <p>One useful skill is separating what you directly notice from the story you immediately attach to it. Consider the difference:</p>
+            <div className="academy-body-observation-grid">
+              <div><span>DIRECT OBSERVATION</span><strong>“My jaw feels tight and my shoulders are raised.”</strong><p>This describes sensations and posture that you can observe.</p></div>
+              <div><span>EARLY INTERPRETATION</span><strong>“I must be doing something wrong.”</strong><p>This is a conclusion. It may or may not fit the situation.</p></div>
+              <div><span>CURIOUS QUESTION</span><strong>“What has been happening today, and what might help?”</strong><p>This opens space for context, information and a considered response.</p></div>
+            </div>
+            <p>The distinction matters because bodily sensations can have several possible explanations. A fast heartbeat, for example, can occur after movement, with excitement, during stress, with fever or for other reasons. The sensation alone does not identify its cause. Notice it, consider the circumstances and seek appropriate help when the situation calls for it.</p>
+
+            <h3>3. Four useful areas of observation</h3>
+            <p>You do not need to monitor every sensation. Begin with a few everyday areas and notice how they vary across different situations.</p>
+            <ul>
+              <li><strong>Energy and rest:</strong> notice alertness, tiredness, recovery and the effect of your daily rhythm.</li>
+              <li><strong>Hunger, fullness and thirst:</strong> observe sensations before, during and after eating or drinking, without treating any single sensation as a strict rule.</li>
+              <li><strong>Breathing, movement and tension:</strong> notice changes during ordinary activity, periods of concentration and rest.</li>
+              <li><strong>Comfort and environment:</strong> observe temperature, light, noise, posture and the way your surroundings affect your comfort.</li>
+            </ul>
+            <p>People differ. Signals can be subtle, delayed, unfamiliar or difficult to interpret. Medication, illness, stress, disability, sensory differences, past experiences and many other factors can influence what a person notices. There is no single correct way to experience or describe the body.</p>
+
+            <h3>4. Body information is valuable, but it is not infallible</h3>
+            <p>Body awareness is not the same as diagnosing yourself. A sensation may be important without revealing its cause. Some health conditions produce subtle or no obvious symptoms; other sensations are temporary and harmless. A personal interpretation should never replace medical assessment when symptoms are severe, persistent, new, worsening or concerning.</p>
+            <p>Use body awareness as one source of information alongside context, reliable knowledge and appropriate professional advice. Seek urgent medical help for emergency symptoms such as severe difficulty breathing, sudden chest pain, fainting with concerning symptoms or signs of stroke. When in doubt, contact a qualified healthcare professional or local emergency service.</p>
+
+            <h3>5. A short practice: the three-minute body check-in</h3>
+            <p>Choose a comfortable position. Keep your eyes open or closed, whichever feels safer and more comfortable. You do not need to change your breathing or force relaxation. If focusing inward feels uncomfortable, stop and orient your attention to the room around you.</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Arrive.</strong> Notice the support beneath your feet or body. Look around and recognise where you are.</li>
+              <li><strong>Notice.</strong> Choose one neutral or manageable sensation: contact with the chair, temperature in your hands or the movement of breathing.</li>
+              <li><strong>Describe.</strong> Use simple words: warm, cool, tight, loose, steady, changing, clear or uncertain. “I am not sure” is a valid observation.</li>
+              <li><strong>Add context.</strong> Ask what has happened recently: movement, food, rest, workload, surroundings or emotion.</li>
+              <li><strong>Choose gently.</strong> Decide whether a small action is useful: adjust your posture, drink water if thirsty, take a break, move comfortably or simply continue with your day.</li>
+            </ol>
+            <p>The purpose is not to find a hidden message in every sensation. It is to practise careful attention and make room for a response that fits the situation.</p>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>For one ordinary moment today, write three short lines:</p>
+              <ol>
+                <li>What did I notice in my body, using descriptive words rather than judgement?</li>
+                <li>What was happening around me or earlier in the day?</li>
+                <li>What response, if any, seemed appropriate?</li>
+              </ol>
+              <p>Repeat on another day and compare the context, not just the sensation. You are collecting observations, not grading your body.</p>
+            </div>
+
+            <h3>6. Key ideas to carry forward</h3>
+            <ul>
+              <li>The body continuously exchanges information with the nervous system.</li>
+              <li>Interoception includes sensing and integrating internal bodily information, much of which is not consciously noticed.</li>
+              <li>A sensation is an observation, not automatically an explanation or diagnosis.</li>
+              <li>Context, individual differences and reliable health information matter.</li>
+              <li>Body intelligence grows through respectful attention, practical knowledge and appropriate care, not through pressure to interpret every signal.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7780231/" target="_blank" rel="noreferrer">Chen et al. · The Emerging Science of Interoception (2021), open-access review ↗</a>
+              <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-physiol-042222-023455" target="_blank" rel="noreferrer">Wang &amp; Chang · The Coding Logic of Interoception, Annual Review of Physiology (2024) ↗</a>
+              <a href="https://my.clevelandclinic.org/health/body/interoception" target="_blank" rel="noreferrer">Cleveland Clinic · Interoception: definition and examples (medically reviewed) ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING &amp; SAFETY NOTE</span>
+              <p>This lesson is educational and supports general body awareness. It does not provide diagnosis, treatment or individual medical advice. Do not ignore concerning symptoms or delay professional care in order to complete a reflection exercise. Adapt or skip any practice that does not feel comfortable or appropriate for you.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-body-as-information" />
+          <AcademyLessonProgress lessonId="academy-article-body-as-information" lessonTitle="The body as a source of information" />
         </details>
       </section>
 
