@@ -173,6 +173,68 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-tzolkin-lesson-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 01</span>
+          <h2 id="academy-tzolkin-lesson-title">The 260-Day Tzolk'in: Understanding Its Structure</h2>
+          <p>Learn how the cycle of thirteen numbers and twenty named days creates 260 distinct day combinations.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">The Tzolk'in is a 260-day calendrical cycle formed by the continuous interaction of two sequences: thirteen numbers and twenty named days. Each date combines one position from each sequence. Together, they create 260 unique combinations before the same combination returns.</p>
+
+            <h3>Two sequences moving together</h3>
+            <p>The first sequence counts from 1 to 13 and then begins again at 1. The second moves through a fixed order of twenty day names and then returns to its first name. Both sequences advance by one position each day.</p>
+            <p>Because thirteen and twenty have no common divisor other than 1, the two sequences meet again at their original starting combination only after 13 × 20, or 260, days. This is why the cycle contains 260 distinct combinations rather than only thirty-three.</p>
+
+            <div className="academy-calendar-example">
+              <span>THE FIRST DAYS · A SIMPLE EXAMPLE</span>
+              <div><strong>1</strong><span>Imix</span></div>
+              <div><strong>2</strong><span>Ik'</span></div>
+              <div><strong>3</strong><span>Ak'b'al</span></div>
+              <div><strong>4</strong><span>K'an</span></div>
+              <div><strong>5</strong><span>Chikchan</span></div>
+              <p>Both the number and the day name advance together. The sequence continues through all 260 combinations.</p>
+            </div>
+
+            <h3>Why the number 260 matters mathematically</h3>
+            <p>Thirteen counts the number sequence; twenty counts the named-day sequence. Since the two cycles progress at different lengths, their starting positions align again after their least common multiple: 260 days. Every intermediate pairing is unique within that cycle.</p>
+            <p>This structure can be understood without assigning a personal meaning to any date. First learn how the calendar counts. Interpretation comes later and belongs to particular cultural and contemporary traditions.</p>
+
+            <h3>Names, languages and living traditions</h3>
+            <p>The names used for the twenty days are not identical across all Maya languages and communities. For example, the Smithsonian National Museum of the American Indian presents both K'iche' Chol Q'ij and Yucatec Tzolk'in names. These are related calendrical traditions, but their vocabulary and pronunciation should not be treated as interchangeable.</p>
+            <p>In this lesson, the sequence examples use familiar Yucatec-style spellings such as Imix, Ik', Ak'b'al and K'an. Spellings can vary between publications and language conventions. When learning from a particular Maya community or daykeeper, follow the names and pronunciation used in that tradition.</p>
+
+            <h3>How does the 260-day cycle relate to the wider calendar?</h3>
+            <p>The Tzolk'in was not the only calendar used by the ancient Maya. The 365-day Haab' cycle operated alongside it. When a Tzolk'in date and a Haab' date are combined, they form a Calendar Round date. The same pair returns after 18,980 days, equivalent to 52 periods of 365 days.</p>
+            <p>The Long Count is another system, used to record longer spans of time. It counts elapsed days through a different structure. These systems have distinct functions and should not be collapsed into one calendar.</p>
+
+            <h3>What about the meaning of 260?</h3>
+            <p>Researchers have discussed possible relationships between the 260-day cycle and observations of the Sun, agricultural rhythms, and other patterns of life in Mesoamerica. These are areas of scholarly investigation, not a single universally proven explanation for the calendar's origin. The cycle also has religious, ceremonial and divinatory importance in documented Maya traditions.</p>
+            <p>For respectful study, it helps to distinguish the calendar's mathematical structure, the historical evidence, the knowledge maintained by living Maya communities and the interpretations developed by modern practitioners.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>Which two sequences combine to form the 260-day cycle?</li>
+                <li>Why does the original number-and-name combination return after 260 days?</li>
+                <li>What is one difference between the Tzolk'in and the 365-day Haab'?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCES</span>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · National Museum of the American Indian</a></p>
+              <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+              <p><a href="https://www.cambridge.org/core/journals/latin-american-antiquity/article/role-of-solar-observations-in-developing-the-preclassic-maya-calendar/CE9899861546A50ACE1819A6796D8694" target="_blank" rel="noreferrer">The Role of Solar Observations in Developing the Preclassic Maya Calendar · Susan Milbrath</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
