@@ -14,19 +14,19 @@ Version 3.1
 */
 
 import { VisitorProfile }
-from "../profile/VisitorProfile";
+from "../profile/VisitorProfile.js";
 
 
 import { WorldLifecycle }
-from "../world/WorldLifecycle";
+from "../world/WorldLifecycle.js";
 
 
 import { WorldStorage }
-from "../storage/WorldStorage";
+from "../storage/WorldStorage.js";
 
 import {
     WorldRegistry
-} from "../registry/WorldRegistry";
+} from "../registry/WorldRegistry.js";
 
 
 
