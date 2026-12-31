@@ -1005,6 +1005,87 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-cosmovision-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 12</span>
+          <h2 id="academy-cosmovision-title">Maya Cosmovision: The Ceiba Tree, the Three Worlds and the Living Universe</h2>
+          <p>Explore relationships between Earth, sky, the underworld, directions, nature and human responsibility in diverse Maya worldviews.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">Maya cosmovision is not simply a map of the universe. It is a way of understanding relationships between people, land, sky, ancestors, plants, animals, spiritual beings and the cycles that sustain life. Historical sources and contemporary Maya voices show that these relationships have been expressed in different ways across communities and periods.</p>
+
+            <h3>1. A universe of relationships</h3>
+            <p>In many Maya accounts, the world is understood through connected realms and directions. Sky, Earth and the underworld are not merely separate places. They can be understood as parts of a living cosmos connected through cycles, beings, ritual and the movement of celestial bodies.</p>
+            <p>There was no single, unchanging Maya doctrine shared identically by every city, language group and historical period. The details of cosmological models vary. When we discuss a three-part universe, thirteen levels of the sky, nine levels of the underworld or four directions and a centre, we are describing patterns found in particular sources and traditions, not a universal checklist for every Maya community.</p>
+
+            <h3>2. The Ceiba: a tree connecting worlds</h3>
+            <p>The ceiba, often associated with the Maya world tree, is a powerful image of connection. Its roots reach into the ground, its trunk occupies the human world, and its branches extend toward the sky. In many interpretations, the tree represents an axis connecting different cosmic realms. The central world tree is also discussed in scholarship through the concept of an axis mundi, a central axis of the cosmos.</p>
+            <div className="academy-cosmovision-diagram" role="img" aria-label="A contemporary educational diagram showing the ceiba tree as a connection between sky, earth and underworld">
+              <span className="academy-cosmovision-diagram-label">A CONTEMPORARY LEARNING DIAGRAM</span>
+              <div className="academy-cosmos-layer academy-cosmos-sky">
+                <strong>SKY</strong>
+                <span>Branches · celestial cycles · ancestors</span>
+              </div>
+              <div className="academy-cosmos-trunk">
+                <span className="academy-cosmos-canopy" aria-hidden="true">✧</span>
+                <span className="academy-cosmos-tree-name">CEIBA · WORLD TREE</span>
+                <span className="academy-cosmos-roots" aria-hidden="true">⌁</span>
+              </div>
+              <div className="academy-cosmos-layer academy-cosmos-earth">
+                <strong>EARTH</strong>
+                <span>Human life · community · land and nature</span>
+              </div>
+              <div className="academy-cosmos-layer academy-cosmos-underworld">
+                <strong>UNDERWORLD</strong>
+                <span>Roots · origins · ancestors and renewal</span>
+              </div>
+              <p>This is a modern teaching diagram, not a reproduction of an ancient Maya image or a universal map.</p>
+            </div>
+            <p>The world tree appears in ancient Maya art and inscriptions, but its form and meaning are complex. Researchers have examined images that combine plant, animal and supernatural features. The familiar ceiba interpretation is meaningful, but not every stylized tree image should automatically be identified as a ceiba.</p>
+
+            <h3>3. Four directions and the centre</h3>
+            <p>Many Maya traditions give importance to the four directions and a central point. Directions can be associated with the path of the Sun, colours, forms of life and ritual meanings. The centre can be understood as a point of connection and orientation. In some accounts, a central tree connects the horizontal directions with the vertical realms.</p>
+            <p>Associations between directions and colours are not identical in every source or community. For that reason, a chart of directions and colours should always identify the particular tradition or source it follows rather than presenting one arrangement as the only Maya system.</p>
+
+            <h3>4. The Popol Vuh and the creation of the world</h3>
+            <p>The Popol Vuh is a foundational K'iche' Maya text that preserves accounts of creation, the formation of human beings, the Hero Twins and their journey into Xibalba. It is an essential source for understanding K'iche' thought and literature, but it should not be treated as a single scripture that represents every Maya people or every ancient period.</p>
+            <p>Its stories invite readers to consider relationships between life and death, the human and non-human worlds, reciprocity, transformation and the conditions that make life possible. Interpretations should remain attentive to the text's K'iche' context and the history of its recording and translation.</p>
+
+            <h3>5. Maize, land and the human place in the cosmos</h3>
+            <p>Maize is central to many Maya histories, stories and ways of life. In the Popol Vuh, human beings are successfully formed from maize dough. Across Maya communities, the cultivation of corn remains connected with seasonal knowledge, family, ceremony, food and identity.</p>
+            <p>This is one reason Maya understandings of time and the cosmos cannot be separated from the land. Observing rain, soil, plants, the Sun and the seasons is not only abstract knowledge. It can be part of sustaining a community and maintaining relationships with the living world.</p>
+
+            <h3>6. What does cosmovision ask of us?</h3>
+            <p>For contemporary learners, Maya cosmovision can open questions about interdependence, balance, reciprocity, responsibility and the relationship between human life and the natural world. These are useful points for reflection, but we should not turn them into vague universal slogans or claim that all Maya communities teach one identical philosophy.</p>
+            <p>In BLINKITA, this subject gives a wider context to the study of living time. It encourages us to look at cycles as relationships, not just numbers on a calendar. It also reminds us to distinguish historical sources, living Maya knowledge and our own contemporary interpretations.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What does the ceiba represent in many interpretations of Maya cosmology?</li>
+                <li>Why should we avoid describing one cosmological model as universal to all Maya peoples?</li>
+                <li>How can the four directions and a central point organize ideas about space and relationship?</li>
+                <li>What is the Popol Vuh, and why should its K'iche' context be respected?</li>
+                <li>How are maize, seasonal knowledge and community life connected?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · MAYA COSMOVISION</span>
+              <p><a href="https://maya.nmai.si.edu/the-maya/connecting-earth-and-sky" target="_blank" rel="noreferrer">Connecting Earth and Sky · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://lugares.inah.gob.mx/en/pagina-de-elemento/1421" target="_blank" rel="noreferrer">Maya Worldview · Instituto Nacional de Antropología e Historia (INAH)</a></p>
+              <p><a href="https://academic.oup.com/book/59038/chapter/496259904" target="_blank" rel="noreferrer">House and Cosmos · Lisa J. Lucero, Oxford University Press</a></p>
+              <p><a href="https://www.cambridge.org/core/journals/ancient-mesoamerica/article/deciphering-the-symbols-and-symbolic-meaning-of-the-maya-world-tree/530CAF3C29A41A18B3D683A426C29A36" target="_blank" rel="noreferrer">Deciphering the Symbols and Symbolic Meaning of the Maya World Tree · J. Andrew McDonald</a></p>
+              <p><a href="https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf" target="_blank" rel="noreferrer">Popol Vuh · K'iche' Maya creation narrative, translated by Allen J. Christenson</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
