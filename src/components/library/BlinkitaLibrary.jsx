@@ -114,13 +114,9 @@ export default function BlinkitaLibrary() {
                 description="The library is a living field, not a static storehouse."
             >
 
-                <div className="library-principle-label">
-                    THE BLINKITA LIBRARY PRINCIPLE
-                </div>
-
-                <p>
-                    Knowledge is not something we store.
-                    It is something we keep alive.
+                <p className="library-principle-copy">
+                    Knowledge is not something we simply store. We keep it alive
+                    by revisiting it, connecting it and allowing it to evolve.
                 </p>
 
             </ExpandableSection>
