@@ -50,6 +50,7 @@ const academyPaths = [
 const academyLessonLinks = {
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
+  "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Body awareness and interoception": "academy-article-body-awareness-interoception",
   "The body as a source of information": "academy-article-body-as-information",
   "What is a Living Digital World?": "academy-article-living-digital-world",
@@ -4957,6 +4958,92 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-soul-emotions-foundations" />
           <AcademyLessonProgress lessonId="academy-article-soul-emotions-foundations" lessonTitle="What Emotions Are and What They Do" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-soul-lesson" id="academy-article-soul-emotion-thought-body" aria-labelledby="academy-soul-emotion-thought-body-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SOUL · EMOTIONAL INTELLIGENCE · MODULE 01 · LESSON 02</span>
+          <h2 id="academy-soul-emotion-thought-body-title">The Relationship Between Emotion, Thought and Body</h2>
+          <p>Explore how interpretation, bodily signals, memory and emotion influence one another, and why no single sensation or thought tells the whole story.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">You receive a short message: “We need to talk.” Before you know what the conversation is about, your stomach may tighten, your mind may begin constructing explanations and an emotion may appear. Perhaps you feel worried. Perhaps you feel irritated. Perhaps you remember a previous difficult conversation. The body, thoughts and emotions are not three separate departments taking turns. They are interacting parts of a living process, shaped by the situation, your history and what is happening around you.</p>
+
+            <h3>1. A relationship, not a one-way chain</h3>
+            <p>It is tempting to imagine a simple sequence: a thought causes an emotion, which causes a bodily reaction. Sometimes a particular interpretation clearly influences how we feel. Yet emotional experience is more complex. A bodily change can influence what we notice; an emotion can narrow or broaden attention; a thought can intensify or soften a feeling; and the surrounding situation can affect all of these at once.</p>
+            <p>For example, a racing heart might be interpreted as fear, excitement, physical exertion or the effect of caffeine. The sensation alone does not identify its cause. Likewise, the thought “They are angry with me” may increase anxiety, but that thought might be based on incomplete information. Context and further evidence matter.</p>
+
+            <div className="academy-soul-feedback-map" role="img" aria-label="Diagram showing situation and context influencing thoughts and appraisals, emotions, bodily signals and actions, with feedback between all parts">
+              <span className="academy-soul-feedback-map-label">A RECIPROCAL MODEL · INFLUENCE FLOWS IN MORE THAN ONE DIRECTION</span>
+              <div className="academy-soul-feedback-ring">
+                <div><span>THOUGHTS &amp; APPRAISALS</span><strong>What do I think is happening?</strong><small>Meaning, expectation, memory and interpretation</small></div>
+                <div><span>EMOTIONAL EXPERIENCE</span><strong>What am I feeling?</strong><small>Feeling, attention and readiness to respond</small></div>
+                <div><span>BODY SIGNALS</span><strong>What do I notice physically?</strong><small>Breathing, tension, energy and other sensations</small></div>
+                <div><span>ACTIONS &amp; EXPRESSION</span><strong>What do I do or communicate?</strong><small>Behaviour can change the situation and its meaning</small></div>
+              </div>
+              <p><strong>CONTEXT</strong> surrounds the whole process: relationships, culture, environment, health, past learning and the immediate situation can shape every part.</p>
+            </div>
+
+            <h3>2. Thoughts and appraisals shape emotional meaning</h3>
+            <p>An appraisal is an evaluation of what a situation may mean for your goals, needs, safety, identity or relationships. It can happen quickly and outside deliberate awareness. Two people can experience the same event differently because they have different information, expectations, histories and priorities.</p>
+            <p>Imagine that a friend has not replied to your message. One interpretation might be “I have upset them.” Another might be “They may be busy.” A third might be “I do not yet know.” Each interpretation can influence the emotion that follows. The purpose is not to force the most positive explanation. It is to distinguish what you know from what you are assuming, and to leave room for new information.</p>
+
+            <h3>3. The body participates in emotional experience</h3>
+            <p>Emotions can accompany changes in breathing, muscle tension, heart rate, facial expression, energy and other bodily processes. Not everyone notices these signals in the same way, and the same sensation can have several possible explanations. Bodily awareness can offer useful information, but it is not a lie detector, a diagnosis or a guaranteed guide to another person's intentions.</p>
+            <p>When you notice a sensation, begin with a neutral description: “My shoulders feel tense” is more precise than “My body proves this person is unsafe.” Then consider the situation, your recent activity, sleep, stress and other relevant factors. If a physical symptom is severe, persistent or concerning, seek appropriate healthcare advice rather than relying on emotional interpretation.</p>
+
+            <h3>4. Memory and attention influence what happens next</h3>
+            <p>Past experiences can shape what we expect in the present. A familiar tone of voice, facial expression or situation may remind us of an earlier experience, sometimes before we consciously recognise the connection. Attention also matters: when we are worried, we may notice signs of rejection more readily and overlook neutral or reassuring information.</p>
+            <p>This does not mean that every strong reaction is “just the past.” Sometimes the present situation really is difficult or unsafe. A useful question is: “What evidence belongs to this moment, what might be influenced by an earlier experience, and what information do I still need?” Both history and present reality deserve attention.</p>
+
+            <h3>5. A practical pause: separate observation from interpretation</h3>
+            <p>Choose a manageable everyday situation. You do not need to revisit a traumatic or overwhelming memory. Write one short line for each prompt:</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Situation:</strong> What happened that a camera or neutral observer might have recorded?</li>
+              <li><strong>Thought:</strong> What meaning did I give it? What am I assuming, predicting or remembering?</li>
+              <li><strong>Emotion:</strong> What feeling or mixture of feelings can I name?</li>
+              <li><strong>Body:</strong> What physical sensations do I notice, if any? Describe them without assigning a cause too quickly.</li>
+              <li><strong>Need and choice:</strong> What matters to me here, what information is missing, and what is one proportionate next step?</li>
+            </ol>
+            <p>Now consider whether changing one part of the picture changes another. Would asking a clarifying question change your interpretation? Would taking a short pause help you notice your body more accurately? Would additional context change the emotion? This is observation, not an attempt to control every feeling.</p>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>Keep a simple three-column record for three ordinary moments:</p>
+              <ul>
+                <li><strong>What I noticed:</strong> observable event and physical sensations.</li>
+                <li><strong>What I made of it:</strong> thoughts, predictions and emotional labels.</li>
+                <li><strong>What I chose:</strong> the response, any new information and what you learned.</li>
+              </ul>
+              <p>Look for connections without judging yourself. The goal is to become more curious and precise, not to monitor yourself constantly or find one hidden explanation for everything.</p>
+            </div>
+
+            <h3>6. Key ideas to carry forward</h3>
+            <ul>
+              <li>Thoughts, emotions, bodily signals and actions influence one another; the process is reciprocal rather than strictly linear.</li>
+              <li>An appraisal gives a situation meaning, but an initial interpretation can be incomplete.</li>
+              <li>A bodily sensation is real, while its cause may require more context.</li>
+              <li>Memory, attention, relationships and environment shape emotional experience.</li>
+              <li>Awareness creates room to gather information and choose a response; it does not require suppressing emotion.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://doi.org/10.1037/1089-2680.2.3.271" target="_blank" rel="noreferrer">James J. Gross (1998), The Emerging Field of Emotion Regulation, Review of General Psychology ↗</a>
+              <a href="https://doi.org/10.1207/s15327957pspr0901_1" target="_blank" rel="noreferrer">Klaus R. Scherer (2005), What are emotions? And how can they be measured?, Social Science Information ↗</a>
+              <a href="https://doi.org/10.1177/1745691617709585" target="_blank" rel="noreferrer">Lisa Feldman Barrett (2017), The Theory of Constructed Emotion: An Active Inference Account of Interoception and Categorization ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING &amp; SAFETY NOTE</span>
+              <p>This lesson introduces psychological ideas for education and reflection. It is not a diagnostic tool, therapy or medical advice. Body-focused attention is optional; pause or adapt the exercise if it feels uncomfortable. Seek qualified support for persistent distress or concerning physical symptoms.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-soul-emotion-thought-body" />
+          <AcademyLessonProgress lessonId="academy-article-soul-emotion-thought-body" lessonTitle="The relationship between emotion, thought and body" />
         </details>
       </section>
 
