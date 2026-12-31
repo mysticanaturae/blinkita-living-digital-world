@@ -118,3 +118,52 @@
   .portal-navigation-disclosure > summary { padding: 13px 16px; }
   .portal-navigation-links { grid-template-columns: 1fr; padding: 0 14px 15px; }
 }
+
+
+/* Ensure the navigation labels remain legible over the light premium shell. */
+.portal-navigation,
+.portal-navigation .portal-navigation-disclosure,
+.portal-navigation .portal-navigation-disclosure > summary,
+.portal-navigation .portal-navigation-heading,
+.portal-navigation .portal-navigation-heading strong,
+.portal-navigation .portal-navigation-heading small {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+.portal-navigation .portal-navigation-disclosure > summary {
+  color: #304b55 !important;
+  background: linear-gradient(110deg, #fffdf8 0%, #f2f6f4 58%, #f6f0f7 100%) !important;
+}
+.portal-navigation .portal-navigation-heading {
+  display: grid !important;
+  min-width: 0;
+  gap: 5px;
+}
+.portal-navigation .portal-navigation-heading strong {
+  display: block !important;
+  color: #986a32 !important;
+  font-size: .72rem !important;
+  font-weight: 800 !important;
+  letter-spacing: .16em !important;
+  line-height: 1.4 !important;
+}
+.portal-navigation .portal-navigation-heading small {
+  display: block !important;
+  color: #526a73 !important;
+  font-size: .86rem !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+}
+.portal-navigation .portal-navigation-toggle {
+  color: #986a32 !important;
+  opacity: 1 !important;
+}
+.portal-navigation .portal-navigation-links a {
+  color: #304b55 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: linear-gradient(135deg, #fffdf9, #eef5f3) !important;
+}
+.portal-navigation .portal-navigation-links a span {
+  color: #986a32 !important;
+}
