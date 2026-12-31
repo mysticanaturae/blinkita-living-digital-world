@@ -1224,6 +1224,297 @@ export default function WorldBuilderHome() {
                     <h2>Calculate your birth energy.</h2>
                     <p>Your date of birth reveals your personal starting point in the Tzolk’in. You can return here whenever you want to explore it again.</p>
                 </div>
+
+
+                {/* =================================================
+                    MY BIRTH MATRIX
+                ================================================= */}
+
+                <article
+                    className="
+                        world-builder-card
+                        world-builder-birth
+                    "
+                >
+
+                    <div
+                        className="
+                            world-builder-card-label
+                        "
+                    >
+                        YOUR BIRTH ENERGY
+                    </div>
+
+
+                    <div
+                        className="
+                            world-builder-birth-inner
+                        "
+                    >
+
+                        {!birthMatrix ? (
+
+                            <>
+
+                                <div
+                                    className="
+                                        world-builder-birth-intro
+                                    "
+                                >
+
+                                    <div
+                                        className="
+                                            world-builder-birth-symbol
+                                        "
+                                    >
+                                        <TzolkinSignVisual
+                                            sign={
+                                                TZOLKIN_SIGNS[0]
+                                            }
+                                        />
+                                    </div>
+
+                                    <div>
+
+                                        <h2>
+                                            Your Tzolk’in Starting Point
+                                        </h2>
+
+                                        <p>
+                                            Explore the Tzolk’in signature connected with your date of birth.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div
+                                    className="
+                                        world-builder-birth-form
+                                    "
+                                >
+
+                                    <label>
+                                        YOUR DATE OF BIRTH
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        value={birthDate}
+                                        onChange={event =>
+                                            setBirthDate(
+                                                event.target.value
+                                            )
+                                        }
+                                    />
+
+                                    {birthError && (
+
+                                        <small
+                                            className="
+                                                world-builder-birth-error
+                                            "
+                                        >
+                                            {birthError}
+                                        </small>
+
+                                    )}
+
+                                    <button
+                                        type="button"
+                                        className="
+                                            world-builder-button
+                                        "
+                                        onClick={
+                                            handleCalculateBirthMatrix
+                                        }
+                                    >
+                                        CALCULATE MY BIRTH ENERGY
+                                    </button>
+
+                                </div>
+
+                            </>
+
+                        ) : (
+
+                            <>
+
+                                <div
+                                    className="
+                                        world-builder-birth-result
+                                        premium-birth-result
+                                    "
+                                >
+
+                                    <div
+                                        className="
+                                            world-builder-birth-symbol
+                                            calculated-tzolkin-symbol
+                                        "
+                                    >
+
+                                        <TzolkinSignVisual
+                                            sign={
+                                                TZOLKIN_SIGNS[
+                                                    birthMatrix.signIndex != null
+                                                        ? birthMatrix.signIndex
+                                                        : TZOLKIN_SIGNS.findIndex(
+                                                            item =>
+                                                                item.classic ===
+                                                                birthMatrix.sign
+                                                        )
+                                                ]
+                                            }
+                                        />
+
+                                    </div>
+
+
+                                    <div
+                                        className="
+                                            birth-result-identity
+                                        "
+                                    >
+
+                                        <span>
+                                            YOUR BIRTH ENERGY
+                                        </span>
+
+                                        <h2>
+                                            {birthMatrix.tone}{" "}
+                                            {birthMatrix.sign}
+                                        </h2>
+
+                                        <p>
+                                            {birthMatrix.localSign}
+                                            {" · "}
+                                            {birthMatrix.element}
+                                        </p>
+
+                                        <strong>
+                                            Kin {birthMatrix.kin}
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div
+                                    className="
+                                        world-builder-birth-reading
+                                        premium-birth-reading
+                                    "
+                                >
+
+                                    <p
+                                        className="
+                                            birth-reading-main
+                                        "
+                                    >
+                                        Your birth energy is{" "}
+                                        <strong>
+                                            {birthMatrix.tone}{" "}
+                                            {birthMatrix.sign}
+                                        </strong>
+                                        {" — "}
+                                        {birthMatrix.localSign},{" "}
+                                        {birthMatrix.element}.
+                                    </p>
+
+                                    <p
+                                        className="
+                                            birth-reading-description
+                                        "
+                                    >
+                                        It is the living pattern you
+                                        entered this life with and a
+                                        foundational reference for
+                                        the way Blinkita understands
+                                        your creator journey.
+                                    </p>
+
+
+                                    <div
+                                        className="
+                                            birth-energy-daily-message
+                                            world-builder-birth-daily-message
+                                        "
+                                    >
+
+                                        <span>
+                                            TODAY'S MESSAGE FOR YOUR BIRTH ENERGY
+                                        </span>
+
+                                        <p>
+                                            {birthEnergyMessage}
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div
+                                    className="
+                                        world-builder-birth-form
+                                        world-builder-birth-form-result
+                                    "
+                                >
+
+                                    <label>
+                                        CHANGE BIRTH DATE
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        value={birthDate}
+                                        onChange={event =>
+                                            setBirthDate(
+                                                event.target.value
+                                            )
+                                        }
+                                    />
+
+                                    <button
+                                        type="button"
+                                        className="
+                                            world-builder-button
+                                        "
+                                        onClick={
+                                            handleCalculateBirthMatrix
+                                        }
+                                    >
+                                        RECALCULATE
+                                    </button>
+
+                                </div>
+
+                            </>
+
+                        )}
+
+                    </div>
+
+                </article>
+
+                <div className="creator-birth-today">
+                    <div className="world-builder-time-divider" />
+                    <div className="world-builder-time-panel">
+                        <div className="world-builder-day-symbol calculated-tzolkin-symbol">
+                            {livingTimeToday ? <TzolkinSignVisual sign={livingTimeToday.sign} /> : "☼"}
+                        </div>
+                        <div>
+                            <span>MY LIVING TIME TODAY</span>
+                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}` : "Calculate your birth energy first"}</strong>
+                            <small>{livingTimeToday ? <>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</> : "Your personal daily connection will appear here."}</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section className="world-builder-row world-builder-row-profile">
                 <article
                     className="
                         world-builder-card
@@ -1533,323 +1824,7 @@ export default function WorldBuilderHome() {
                     </div>
 
                 </article>
-
-
-                {/* =================================================
-                    MY BIRTH MATRIX
-                ================================================= */}
-
-                <article
-                    className="
-                        world-builder-card
-                        world-builder-birth
-                    "
-                >
-
-                    <div
-                        className="
-                            world-builder-card-label
-                        "
-                    >
-                        MY BIRTH MATRIX™
-                    </div>
-
-
-                    <div
-                        className="
-                            world-builder-birth-inner
-                        "
-                    >
-
-                        {!birthMatrix ? (
-
-                            <>
-
-                                <div
-                                    className="
-                                        world-builder-birth-intro
-                                    "
-                                >
-
-                                    <div
-                                        className="
-                                            world-builder-birth-symbol
-                                        "
-                                    >
-                                        <TzolkinSignVisual
-                                            sign={
-                                                TZOLKIN_SIGNS[0]
-                                            }
-                                        />
-                                    </div>
-
-                                    <div>
-
-                                        <h2>
-                                            Your Tzolk’in Starting Point
-                                        </h2>
-
-                                        <p>
-                                            Explore the Tzolk’in signature connected with your date of birth.
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-                                <div
-                                    className="
-                                        world-builder-birth-form
-                                    "
-                                >
-
-                                    <label>
-                                        YOUR DATE OF BIRTH
-                                    </label>
-
-                                    <input
-                                        type="date"
-                                        value={birthDate}
-                                        onChange={event =>
-                                            setBirthDate(
-                                                event.target.value
-                                            )
-                                        }
-                                    />
-
-                                    {birthError && (
-
-                                        <small
-                                            className="
-                                                world-builder-birth-error
-                                            "
-                                        >
-                                            {birthError}
-                                        </small>
-
-                                    )}
-
-                                    <button
-                                        type="button"
-                                        className="
-                                            world-builder-button
-                                        "
-                                        onClick={
-                                            handleCalculateBirthMatrix
-                                        }
-                                    >
-                                        CALCULATE MY BIRTH MATRIX
-                                    </button>
-
-                                </div>
-
-                            </>
-
-                        ) : (
-
-                            <>
-
-                                <div
-                                    className="
-                                        world-builder-birth-result
-                                        premium-birth-result
-                                    "
-                                >
-
-                                    <div
-                                        className="
-                                            world-builder-birth-symbol
-                                            calculated-tzolkin-symbol
-                                        "
-                                    >
-
-                                        <TzolkinSignVisual
-                                            sign={
-                                                TZOLKIN_SIGNS[
-                                                    birthMatrix.signIndex != null
-                                                        ? birthMatrix.signIndex
-                                                        : TZOLKIN_SIGNS.findIndex(
-                                                            item =>
-                                                                item.classic ===
-                                                                birthMatrix.sign
-                                                        )
-                                                ]
-                                            }
-                                        />
-
-                                    </div>
-
-
-                                    <div
-                                        className="
-                                            birth-result-identity
-                                        "
-                                    >
-
-                                        <span>
-                                            YOUR BIRTH ENERGY
-                                        </span>
-
-                                        <h2>
-                                            {birthMatrix.tone}{" "}
-                                            {birthMatrix.sign}
-                                        </h2>
-
-                                        <p>
-                                            {birthMatrix.localSign}
-                                            {" · "}
-                                            {birthMatrix.element}
-                                        </p>
-
-                                        <strong>
-                                            Kin {birthMatrix.kin}
-                                        </strong>
-
-                                    </div>
-
-                                </div>
-
-
-                                <div
-                                    className="
-                                        world-builder-birth-reading
-                                        premium-birth-reading
-                                    "
-                                >
-
-                                    <p
-                                        className="
-                                            birth-reading-main
-                                        "
-                                    >
-                                        Your birth energy is{" "}
-                                        <strong>
-                                            {birthMatrix.tone}{" "}
-                                            {birthMatrix.sign}
-                                        </strong>
-                                        {" — "}
-                                        {birthMatrix.localSign},{" "}
-                                        {birthMatrix.element}.
-                                    </p>
-
-                                    <p
-                                        className="
-                                            birth-reading-description
-                                        "
-                                    >
-                                        It is the living pattern you
-                                        entered this life with and a
-                                        foundational reference for
-                                        the way Blinkita understands
-                                        your creator journey.
-                                    </p>
-
-
-                                    <div
-                                        className="
-                                            birth-energy-daily-message
-                                            world-builder-birth-daily-message
-                                        "
-                                    >
-
-                                        <span>
-                                            TODAY'S MESSAGE FOR YOUR BIRTH ENERGY
-                                        </span>
-
-                                        <p>
-                                            {birthEnergyMessage}
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-                                <div
-                                    className="
-                                        world-builder-birth-form
-                                        world-builder-birth-form-result
-                                    "
-                                >
-
-                                    <label>
-                                        CHANGE BIRTH DATE
-                                    </label>
-
-                                    <input
-                                        type="date"
-                                        value={birthDate}
-                                        onChange={event =>
-                                            setBirthDate(
-                                                event.target.value
-                                            )
-                                        }
-                                    />
-
-                                    <button
-                                        type="button"
-                                        className="
-                                            world-builder-button
-                                        "
-                                        onClick={
-                                            handleCalculateBirthMatrix
-                                        }
-                                    >
-                                        RECALCULATE
-                                    </button>
-
-                                </div>
-
-                            </>
-
-                        )}
-
-                    </div>
-
-                </article>
-
-                <div className="creator-birth-today">
-                    <div className="world-builder-time-divider" />
-                    <div className="world-builder-time-panel">
-                        <div className="world-builder-day-symbol calculated-tzolkin-symbol">
-                            {livingTimeToday ? <TzolkinSignVisual sign={livingTimeToday.sign} /> : "☼"}
-                        </div>
-                        <div>
-                            <span>MY LIVING TIME TODAY</span>
-                            <strong>{livingTimeToday ? `${livingTimeToday.tone} ${livingTimeToday.sign.classic}` : "Calculate your birth energy first"}</strong>
-                            <small>{livingTimeToday ? <>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</> : "Your personal daily connection will appear here."}</small>
-                        </div>
-                    </div>
-                </div>
             </section>
-            {/* =================================================
-                ROW 1
-                MY PORTRAIT
-                MY BIRTH MATRIX
-                MY LIVING INTELLIGENCE
-            ================================================= */}
-
-            <div
-                className="
-                    world-builder-row
-                    world-builder-row-profile
-                "
-            >
-
-                {/* =================================================
-                    MY PORTRAIT
-                ================================================= */}
-
-
-
-                {/* =================================================
-                    MY LIVING INTELLIGENCE
-                ================================================= */}
-
-            {/* Empty milestone and duplicate essence cards removed.
-                Personal reflection history is shown below when entries exist. */}
-
 
             <section className="creator-reflection-single">
                 <div className="creator-reflection-single-copy">
