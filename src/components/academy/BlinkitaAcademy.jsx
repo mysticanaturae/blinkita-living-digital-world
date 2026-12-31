@@ -48,6 +48,7 @@ const academyPaths = [
 ];
 
 const academyLessonLinks = {
+  "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "Body awareness and interoception": "academy-article-body-awareness-interoception",
   "The body as a source of information": "academy-article-body-as-information",
   "What is a Living Digital World?": "academy-article-living-digital-world",
@@ -4862,6 +4863,99 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-body-awareness-interoception" />
           <AcademyLessonProgress lessonId="academy-article-body-awareness-interoception" lessonTitle="Body awareness and interoception" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-soul-lesson" id="academy-article-soul-emotions-foundations" aria-labelledby="academy-soul-emotions-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SOUL · EMOTIONAL INTELLIGENCE · MODULE 01 · LESSON 01</span>
+          <h2 id="academy-soul-emotions-title">What Emotions Are and What They Do</h2>
+          <p>Learn to recognise emotions as meaningful human experiences without treating every feeling as a fact, an instruction or a problem to eliminate.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">Emotions are part of ordinary human life. They can alert us to something important, prepare us to respond, influence what we notice and shape how we connect with other people. Yet an emotion is not a complete explanation of a situation. Feeling rejected does not prove that someone intended to reject us; feeling afraid does not automatically mean danger is present; feeling excited does not guarantee that a choice is right. Emotional intelligence begins when we can notice an experience, take it seriously and remain curious about what it might mean.</p>
+
+            <h3>1. What is an emotion?</h3>
+            <p>In psychology, an emotion is generally understood as a coordinated response involving several related processes. Depending on the theory, these may include a subjective feeling, an appraisal of a situation, changes in the body, expressive behaviour and a readiness or tendency to act. Researchers do not use one single definition that resolves every debate, and different theories emphasise different parts of the process.</p>
+            <p>This matters in everyday life. You might notice a tight feeling in your stomach, interpret a message as critical, feel hurt and want to withdraw. Those elements are connected, but they are not identical. The bodily sensation, your interpretation, the emotion you name and the action you consider can each be explored separately.</p>
+
+            <div className="academy-soul-emotion-map" role="img" aria-label="Learning diagram showing situation, appraisal, body and feeling, action tendency, and chosen response as connected parts of an emotional experience">
+              <span className="academy-soul-emotion-map-label">A USEFUL MAP OF AN EMOTIONAL EXPERIENCE</span>
+              <div className="academy-soul-emotion-flow">
+                <div><span>01 · CONTEXT</span><strong>What happened?</strong><small>A situation, memory, thought or interaction</small></div>
+                <div><span>02 · APPRAISAL</span><strong>What might it mean?</strong><small>Your interpretation, shaped by context and experience</small></div>
+                <div><span>03 · EXPERIENCE</span><strong>What do I feel?</strong><small>Subjective feeling and possible bodily changes</small></div>
+                <div><span>04 · IMPULSE</span><strong>What do I feel like doing?</strong><small>An action tendency, not an obligation</small></div>
+                <div><span>05 · RESPONSE</span><strong>What will I choose?</strong><small>A considered action that fits the situation and your values</small></div>
+              </div>
+              <p>This is a learning map, not a fixed sequence or a complete scientific model. Emotional processes can be rapid, overlapping and influenced by many factors.</p>
+            </div>
+
+            <h3>2. Emotions have functions, but they are not always accurate guides</h3>
+            <p>Emotions can help us respond to opportunities, threats, loss, connection, unfairness, uncertainty and change. Fear may prepare us to protect ourselves. Anger may draw attention to a boundary or perceived injustice. Sadness may accompany loss and signal a need for care or support. Joy can strengthen connection and encourage us to repeat meaningful experiences.</p>
+            <p>These are possible functions, not universal rules. The same emotion can arise for different reasons, and the same situation can evoke different emotions in different people. An emotional response is real as an experience, while the interpretation attached to it may still be incomplete or mistaken. We can respect the feeling and examine the story at the same time.</p>
+
+            <h3>3. Feelings, moods and interpretations are related but different</h3>
+            <ul>
+              <li><strong>Emotion:</strong> often a more specific response connected with an event, appraisal or perceived change.</li>
+              <li><strong>Mood:</strong> often a more diffuse state that can last longer and may not have one clear trigger.</li>
+              <li><strong>Interpretation:</strong> the meaning you give to what happened. It may be useful, incomplete or open to revision.</li>
+              <li><strong>Action impulse:</strong> what you feel drawn to do. You can notice an impulse without acting on it.</li>
+            </ul>
+            <p>These distinctions are practical rather than absolute. Everyday language and research traditions do not always draw the boundaries in exactly the same way.</p>
+
+            <h3>4. There is no requirement to feel only positive emotions</h3>
+            <p>Emotional maturity is not permanent happiness, constant calm or the absence of anger, grief, fear or disappointment. Difficult emotions are part of human experience. The aim is not to suppress them, judge yourself for having them or force a positive interpretation onto every event. It is to develop enough awareness and choice to respond with care and responsibility.</p>
+            <p>Equally, an emotion does not excuse harmful behaviour. You can acknowledge anger while choosing not to intimidate someone. You can feel hurt while still speaking honestly. You can feel afraid and ask for more information before deciding what to do.</p>
+
+            <h3>5. A short practice: name, locate, contextualise, choose</h3>
+            <p>Try this brief reflection during an ordinary, manageable moment. You do not need to intensify an emotion or revisit a distressing memory. If the exercise feels uncomfortable, pause and return your attention to your surroundings.</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Name.</strong> Choose a word that comes close to your experience: disappointed, relieved, curious, irritated, worried, grateful or unsure. “I do not know yet” is also valid.</li>
+              <li><strong>Locate.</strong> If comfortable, notice whether you sense any bodily response. Describe it neutrally rather than treating it as proof of a particular cause.</li>
+              <li><strong>Contextualise.</strong> Ask what happened, what you expected and what else might be influencing the moment.</li>
+              <li><strong>Notice the impulse.</strong> What do you feel like doing? Is that action likely to help, harm or simply postpone the conversation?</li>
+              <li><strong>Choose.</strong> Identify one response that respects your needs and the dignity and boundaries of others.</li>
+            </ol>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>Over the next few days, record one everyday emotional moment using five short prompts:</p>
+              <ol>
+                <li>What happened, as neutrally as I can describe it?</li>
+                <li>Which emotion or combination of emotions did I notice?</li>
+                <li>What interpretation did I attach to the situation?</li>
+                <li>What impulse or need did I notice?</li>
+                <li>What response did I choose, and what would I like to learn from it?</li>
+              </ol>
+              <p>Keep the notes private if that feels right. The purpose is awareness and discernment, not self-surveillance or grading your emotions.</p>
+            </div>
+
+            <h3>6. Key ideas to carry forward</h3>
+            <ul>
+              <li>Emotions are multidimensional experiences; theories differ in how they explain them.</li>
+              <li>Emotions can provide useful information, but they do not prove that an interpretation is correct.</li>
+              <li>Feelings, moods, interpretations and action impulses are connected but distinguishable.</li>
+              <li>Emotional intelligence includes recognising feelings and choosing how to respond, not eliminating difficult emotions.</li>
+              <li>Respecting your emotions can coexist with accountability, boundaries and care for others.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://doi.org/10.1037/1089-2680.2.3.271" target="_blank" rel="noreferrer">James J. Gross · The Emerging Field of Emotion Regulation: An Integrative Review (1998) ↗</a>
+              <a href="https://doi.org/10.1177/0539018405058216" target="_blank" rel="noreferrer">Klaus R. Scherer · What Are Emotions? And How Can They Be Measured? (2005) ↗</a>
+              <a href="https://dictionary.apa.org/emotion" target="_blank" rel="noreferrer">American Psychological Association · Dictionary of Psychology: Emotion ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING &amp; WELLBEING NOTE</span>
+              <p>This lesson is educational and supports general self-reflection. It is not psychotherapy, diagnosis or treatment. You do not need to complete an exercise that feels uncomfortable. If emotional difficulties are persistent, overwhelming or affecting your safety or daily life, consider support from an appropriately qualified professional.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-soul-emotions-foundations" />
+          <AcademyLessonProgress lessonId="academy-article-soul-emotions-foundations" lessonTitle="What Emotions Are and What They Do" />
         </details>
       </section>
 
