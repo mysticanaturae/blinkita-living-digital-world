@@ -2006,15 +2006,23 @@ export default function WorldBuilderHome() {
 
                     <div className="creator-reflection-history-list" role="region" aria-label="Saved journal entries" tabIndex="0">
                         {visibleCreatorJournalEntries.length > 0 ? visibleCreatorJournalEntries.map((entry, index) => (
-                            <article className="creator-reflection-history-entry" key={entry.id || entry.date || `journal-${index}`}>
-                                <div className="creator-reflection-history-meta">
-                                    <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
-                                    <span>{String(entry.source || "REFLECTION").replaceAll("_", " ")}</span>
-                                    {entry.kin != null && <span>Kin {entry.kin}{entry.sign ? ` · ${entry.sign}` : ""}</span>}
+                            <details className="creator-reflection-history-entry creator-journal-entry" key={entry.id || entry.date || `journal-${index}`}>
+                                <summary className="creator-journal-entry-summary">
+                                    <span className="creator-journal-entry-copy">
+                                        <span className="creator-reflection-history-meta">
+                                            <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
+                                            <span>{String(entry.source || "REFLECTION").replaceAll("_", " ")}</span>
+                                            {entry.kin != null && <span>Kin {entry.kin}{entry.sign ? ` · ${entry.sign}` : ""}</span>}
+                                        </span>
+                                        <span className="creator-journal-entry-title">{entry.title || entry.question || "Personal reflection"}</span>
+                                        <span className="creator-journal-entry-preview">{String(entry.content || entry.answer || "").replace(/\\s+/g, " ").slice(0, 150)}{String(entry.content || entry.answer || "").length > 150 ? "…" : ""}</span>
+                                    </span>
+                                    <span className="creator-journal-entry-toggle" aria-hidden="true">+</span>
+                                </summary>
+                                <div className="creator-journal-entry-content">
+                                    <p>{entry.content || entry.answer}</p>
                                 </div>
-                                <h3>{entry.title || entry.question || "Personal reflection"}</h3>
-                                <p>{entry.content || entry.answer}</p>
-                            </article>
+                            </details>
                         )) : (
                             <div className="creator-journal-empty">
                                 <strong>No entries found.</strong>
