@@ -7,6 +7,7 @@ export default function WorldDashboard() {
   const world = getWorldState() || {};
   const activeWorld = world.livingWorld || {};
   const identity = activeWorld.identity || {};
+  const currentWorldStage = activeWorld.evolution?.stage || activeWorld.lifecycle?.id || world.evolution?.stage || world.status || "seed";
   const insightCount = world.intelligence?.insights?.length || 0;
   const milestoneCount = world.journey?.milestones?.length || 0;
   const memoryCount = world.memory?.events?.length || 0;
@@ -23,7 +24,7 @@ export default function WorldDashboard() {
       </header>
 
       <div className="living-dashboard-stats">
-        <div className="living-card"><span>WORLD STATUS</span><strong>{world.status || "Beginning"}</strong></div>
+        <div className="living-card"><span>WORLD STATUS</span><strong>{String(currentWorldStage).replace(/\b\w/g, letter => letter.toUpperCase())}</strong></div>
         <div className="living-card"><span>CREATOR JOURNEY</span><strong>{world.journey?.stage || "Beginning"}</strong></div>
         <div className="living-card"><span>SAVED MEMORIES</span><strong>{memoryCount}</strong></div>
       </div>
