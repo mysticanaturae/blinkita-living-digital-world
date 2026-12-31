@@ -567,6 +567,52 @@ worldState.relationships ||= [];
 worldState.creations ||= [];
 
 
+worldState.creator ||= VisitorProfile.createProfile();
+
+if (!worldState.creator.id) {
+    const newCreatorProfile = VisitorProfile.createProfile();
+
+    worldState.creator = {
+        ...newCreatorProfile,
+        ...worldState.creator,
+        id: newCreatorProfile.id,
+        createdAt:
+            worldState.creator.createdAt ||
+            newCreatorProfile.createdAt,
+        updatedAt:
+            worldState.creator.updatedAt ||
+            newCreatorProfile.updatedAt
+    };
+}
+
+worldState.creator.identity = {
+    name: "",
+    archetype: "Explorer",
+    description: "",
+    ...(worldState.creator.identity || {})
+};
+
+worldState.creator.journey = {
+    stage: "awakening",
+    discoveredPortals: [],
+    completedPortals: [],
+    ...(worldState.creator.journey || {})
+};
+
+worldState.creator.creations = Array.isArray(worldState.creator.creations)
+    ? worldState.creator.creations
+    : [];
+
+worldState.creator.evolution = {
+    level: 1,
+    experience: 0,
+    stage: "Beginning",
+    ...(worldState.creator.evolution || {})
+};
+
+worldState.creator.status ||= "beginning";
+
+
 
 
 worldState.harmony ||= {

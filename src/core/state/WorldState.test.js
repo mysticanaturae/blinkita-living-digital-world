@@ -71,4 +71,22 @@ test("active world and registry stay synchronized after memory writes", () => {
     assert.equal(registeredWorld.record.currentPortal, "arrival");
     assert.equal(registeredWorld.journey.stage, "arrival");
     assert.equal(registeredWorld.evolution.stage, "awakening");
+
+    const creator = getWorldState().creator;
+    assert.ok(creator.id);
+
+    updateWorldState({
+        creator: {
+            ...creator,
+            identity: {
+                ...creator.identity,
+                name: "BLANKA"
+            }
+        }
+    });
+
+    const registeredAfterCreatorSave = WorldRegistry.getWorld(world.id);
+
+    assert.equal(registeredAfterCreatorSave.creatorId, creator.id);
+    assert.equal(registeredAfterCreatorSave.creatorIdentity.name, "BLANKA");
 });
