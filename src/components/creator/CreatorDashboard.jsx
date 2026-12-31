@@ -494,8 +494,9 @@ export default function WorldBuilderHome() {
     const [dailyAnswer, setDailyAnswer] =
         useState("");
 
-    const [showAllJournal, setShowAllJournal] =
-        useState(false);
+    const [journalSearch, setJournalSearch] = useState("");
+
+    const [journalType, setJournalType] = useState("ALL");
 
 
     /*
@@ -671,9 +672,29 @@ export default function WorldBuilderHome() {
     ]
         .sort((a, b) => new Date(b.date || b.createdAt || 0) - new Date(a.date || a.createdAt || 0));
 
-    const visibleCreatorJournalEntries = showAllJournal
-        ? creatorJournalEntries
-        : creatorJournalEntries.slice(0, 5);
+    const journalTypes = [...new Set(
+        creatorJournalEntries.map(entry => entry.source || "REFLECTION")
+    )].sort();
+
+    const normalizedJournalSearch = journalSearch.trim().toLowerCase();
+
+    const visibleCreatorJournalEntries = creatorJournalEntries.filter(entry => {
+        const source = entry.source || "REFLECTION";
+        const date = entry.date || entry.createdAt || "";
+        const searchableText = [
+            entry.title,
+            entry.question,
+            entry.content,
+            entry.answer,
+            source.replaceAll("_", " "),
+            entry.kin != null ? `Kin ${entry.kin}` : "",
+            entry.sign,
+            date
+        ].filter(Boolean).join(" ").toLowerCase();
+
+        return (journalType === "ALL" || source === journalType)
+            && (!normalizedJournalSearch || searchableText.includes(normalizedJournalSearch));
+    });
 
 
     /*
@@ -1954,8 +1975,37 @@ export default function WorldBuilderHome() {
                         <h2 id="creator-reflection-history-title">Your living journal.</h2>
                         <p>Your saved reflections, insights and personal discoveries, gathered in one place.</p>
                     </div>
-                    <div className="creator-reflection-history-list">
-                        {visibleCreatorJournalEntries.map((entry, index) => (
+
+                    <div className="creator-journal-tools">
+                        <label className="creator-journal-search">
+                            <span className="sr-only">Search your journal</span>
+                            <span aria-hidden="true">⌕</span>
+                            <input
+                                type="search"
+                                value={journalSearch}
+                                onChange={event => setJournalSearch(event.target.value)}
+                                placeholder="Search your memories, ideas, words or Kin..."
+                            />
+                            {journalSearch && (
+                                <button type="button" onClick={() => setJournalSearch("")} aria-label="Clear search">×</button>
+                            )}
+                        </label>
+                        <label className="creator-journal-filter">
+                            <span className="sr-only">Filter journal entries</span>
+                            <select value={journalType} onChange={event => setJournalType(event.target.value)}>
+                                <option value="ALL">All entries</option>
+                                {journalTypes.map(type => (
+                                    <option key={type} value={type}>{type.replaceAll("_", " ")}</option>
+                                ))}
+                            </select>
+                        </label>
+                        <span className="creator-journal-result-count">
+                            {visibleCreatorJournalEntries.length} of {creatorJournalEntries.length} entries
+                        </span>
+                    </div>
+
+                    <div className="creator-reflection-history-list" role="region" aria-label="Saved journal entries" tabIndex="0">
+                        {visibleCreatorJournalEntries.length > 0 ? visibleCreatorJournalEntries.map((entry, index) => (
                             <article className="creator-reflection-history-entry" key={entry.id || entry.date || `journal-${index}`}>
                                 <div className="creator-reflection-history-meta">
                                     <span>{entry.date || entry.createdAt ? new Date(entry.date || entry.createdAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "Saved entry"}</span>
@@ -1965,19 +2015,13 @@ export default function WorldBuilderHome() {
                                 <h3>{entry.title || entry.question || "Personal reflection"}</h3>
                                 <p>{entry.content || entry.answer}</p>
                             </article>
-                        ))}
+                        )) : (
+                            <div className="creator-journal-empty">
+                                <strong>No entries found.</strong>
+                                <span>Try another word or choose a different entry type.</span>
+                            </div>
+                        )}
                     </div>
-                    {creatorJournalEntries.length > 5 && (
-                        <button
-                            type="button"
-                            className="creator-journal-view-toggle"
-                            onClick={() => setShowAllJournal(value => !value)}
-                        >
-                            {showAllJournal
-                                ? "SHOW RECENT ENTRIES"
-                                : `VIEW ALL ${creatorJournalEntries.length} ENTRIES`}
-                        </button>
-                    )}
                 </section>
             )}
 
