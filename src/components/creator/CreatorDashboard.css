@@ -2352,7 +2352,6 @@
   transform:
     translate(-50%,-50%)
     rotate(calc((var(--fan-index) - 3) * 8deg))
-    translateY(calc(abs(var(--fan-index) - 3) * 5px))
     translateX(calc((var(--fan-index) - 3) * 36px));
   transform-origin:50% 88%;
 }
