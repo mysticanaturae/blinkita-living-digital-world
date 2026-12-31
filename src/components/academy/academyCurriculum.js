@@ -46,7 +46,7 @@ export const academyCurriculum = [
         lessons: [
           "What is a calendar and what does it measure?",
           "Linear time, cycles and recurring patterns",
-          "The structure of the 260-day Tzolk'in",
+          "The 260-Day Tzolk'in: Understanding Its Structure",
           "The Haab': understanding the 365-day solar calendar",
           "The Long Count: understanding Maya historical time",
           "The Calendar Round: how Tzolk'in and Haab' work together"
@@ -58,7 +58,7 @@ export const academyCurriculum = [
           "The relationship between numbers and day signs",
           "The 13 numbers: understanding the number cycle",
           "Reading a Tzolk'in date: number, day sign and calendar sequence",
-          "The 20 day signs and their traditional names",
+          "The 20 Day Signs: Names, Languages and Cultural Context",
           "How to approach a day combination with care"
         ]
       },
@@ -66,7 +66,7 @@ export const academyCurriculum = [
         title: "Knowledge, Context and Practice",
         lessons: [
           "Maya calendar traditions: history, diversity and living knowledge",
-          "The Keepers of Time: the Maya Ajq'ij and my initiation as Saq I'x",
+          "The Keepers of Time: the Maya Ajq'ijab' and my initiation as Saq I'x",
           "Historical sources, living traditions and modern systems",
           "Language, community and responsible cultural context",
           "The Maya writing system: understanding hieroglyphs",
