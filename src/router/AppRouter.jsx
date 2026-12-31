@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
 import { PortalRoutes } from "../core/routes/PortalRoutes";
 import DynamicPortalPage from "../pages/DynamicPortalPage";
@@ -60,14 +60,7 @@ export default function AppRouter() {
             </PremiumWorldShell>
         }
     />
-    <Route
-    path="/world/ecosystem"
-    element={
-        <PremiumWorldShell>
-            <BlinkitaLivingEcosystem />
-        </PremiumWorldShell>
-    }
-/>
+    <Route path="/world/ecosystem" element={<Navigate to="/ecosystem" replace />} />
 
 
     <Route
