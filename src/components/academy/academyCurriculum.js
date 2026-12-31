@@ -53,6 +53,7 @@ export const academyCurriculum = [
         title: "Reading the Tzolk'in",
         lessons: [
           "The relationship between numbers and day signs",
+          "The 13 numbers: understanding the number cycle",
           "The 20 day signs and their traditional names",
           "How to approach a day combination with care"
         ]
