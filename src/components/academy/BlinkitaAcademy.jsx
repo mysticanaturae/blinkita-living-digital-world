@@ -75,7 +75,8 @@ const academyLessonLinks = {
   "Yok'hah Maya and consciousness: the body and embodied awareness": "academy-article-yokhah",
   "Using daily reflection with care: calendar knowledge, meaning and personal experience": "academy-article-daily-reflection",
   "Recognise the idea worth developing": "academy-article-recognise-idea",
-  "Define the problem, audience and purpose": "academy-article-define-problem-audience-purpose"
+  "Define the problem, audience and purpose": "academy-article-define-problem-audience-purpose",
+  "Write a clear creative brief": "academy-article-creative-brief"
 };
 
 export default function BlinkitaAcademy() {
@@ -3019,6 +3020,137 @@ export default function BlinkitaAcademy() {
               <p><a href="https://www.ideou.com/blogs/inspiration/what-is-human-centered-design" target="_blank" rel="noreferrer">What Is Human-Centered Design? · IDEO U</a></p>
               <p><a href="https://swchi.org/wp-content/uploads/2020/10/THE-FIELD-GUIDE-TO-HCD-from-IDEO.org_.pdf" target="_blank" rel="noreferrer">The Field Guide to Human-Centered Design · IDEO.org</a></p>
               <p><a href="https://www.ama.org/marketing-news/the-5-phases-of-design-thinking-2/" target="_blank" rel="noreferrer">The 5 Phases of Design Thinking · American Marketing Association</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-creative-brief" aria-labelledby="academy-creative-brief-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 01 · LESSON 03</span>
+          <h2 id="academy-creative-brief-title">Write a Clear Creative Brief</h2>
+          <p>Bring your idea, audience, purpose and project boundaries into one practical document that can guide the work from first concept to finished result.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">You now have an idea worth exploring and a clearer understanding of the people, need and purpose connected to it. The next step is to bring those discoveries together. A creative brief is a concise working document that explains what you are creating, why it matters, who it is for, what the work needs to achieve and which boundaries should guide the process.</p>
+
+            <div className="academy-brief-flow" aria-label="The creative brief turns understanding into shared creative direction">
+              <div><span>01</span><strong>UNDERSTAND</strong><p>Idea, people and need</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>02</span><strong>DEFINE</strong><p>Purpose, outcome and scope</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>03</span><strong>GUIDE</strong><p>Deliverables and creative direction</p></div>
+            </div>
+
+            <h3>1. What a creative brief is for</h3>
+            <p>A creative brief gives the people involved a shared point of reference. It reduces the risk of different people imagining different outcomes, and helps you make decisions when the project becomes more complex. It should provide enough direction to keep the work coherent while leaving room for discovery and creative solutions.</p>
+            <p>A brief is not the finished design, the complete technical specification or a guarantee that the first idea is the right one. It is a living document. Update it when research changes your understanding, when the scope is agreed or when a meaningful new constraint appears.</p>
+
+            <h3>2. Understand the different kinds of brief</h3>
+            <div className="academy-brief-types">
+              <div><span>PROJECT BRIEF</span><strong>Why and what are we undertaking?</strong><p>Establishes the project context, goals, stakeholders, scope and practical conditions.</p></div>
+              <div><span>CREATIVE BRIEF</span><strong>What direction should the creative work follow?</strong><p>Connects purpose, audience, message, experience and creative principles.</p></div>
+              <div><span>DESIGN OR TECHNICAL BRIEF</span><strong>What must the solution include or comply with?</strong><p>Defines specific visual, functional, technical, accessibility or production requirements.</p></div>
+            </div>
+            <p>In smaller projects these documents may be combined. In a larger project they may be separate and developed by different people. What matters is that the distinctions are clear enough for the work at hand.</p>
+
+            <h3>3. Include the essential foundations</h3>
+            <div className="academy-brief-components">
+              <div><span>01 · PROJECT OVERVIEW</span><strong>What are we creating?</strong><p>Working title, project type, background and a short description.</p></div>
+              <div><span>02 · PURPOSE &amp; OBJECTIVE</span><strong>Why does it exist?</strong><p>The central purpose and the specific change or result the project should support.</p></div>
+              <div><span>03 · AUDIENCE</span><strong>Who is it for?</strong><p>The primary audience, relevant context, needs and accessibility considerations.</p></div>
+              <div><span>04 · CORE MESSAGE OR PROMISE</span><strong>What should people understand or experience?</strong><p>The main idea, value or experience the project should communicate.</p></div>
+              <div><span>05 · DELIVERABLES</span><strong>What will actually be produced?</strong><p>For example: a manuscript, prototype, website, visual identity, video, workshop or course.</p></div>
+              <div><span>06 · CREATIVE DIRECTION</span><strong>How should it feel and communicate?</strong><p>Tone, style, references, content principles and things to avoid.</p></div>
+              <div><span>07 · SCOPE &amp; CONSTRAINTS</span><strong>What is included and what is not?</strong><p>Resources, budget, technology, legal or cultural boundaries, dependencies and limitations.</p></div>
+              <div><span>08 · TIMELINE &amp; RESPONSIBILITIES</span><strong>Who does what, and by when?</strong><p>Key milestones, decision-makers, contributors and review points.</p></div>
+              <div><span>09 · SUCCESS &amp; REVIEW</span><strong>How will we know whether it works?</strong><p>Observable outcomes, feedback, quality criteria and how the result will be reviewed.</p></div>
+            </div>
+
+            <h3>4. Choose the right level of detail</h3>
+            <p>A one-person creative experiment does not need the same paperwork as a multi-partner public campaign or a software product handling personal data. Keep the brief proportionate. Write down what is known, mark what is still an assumption and identify decisions that need to be made later.</p>
+            <div className="academy-brief-detail-levels">
+              <div><strong>SMALL PROJECT</strong><p>A concise one-page brief with purpose, audience, deliverable, style and next step.</p></div>
+              <div><strong>COLLABORATIVE PROJECT</strong><p>Add roles, milestones, approvals, budget, content requirements and feedback process.</p></div>
+              <div><strong>COMPLEX OR DIGITAL PROJECT</strong><p>Add user journeys, functional requirements, data and privacy needs, accessibility, integrations, security and maintenance responsibilities.</p></div>
+            </div>
+
+            <h3>5. See how the same brief adapts to different creations</h3>
+            <div className="academy-brief-examples">
+              <div><span>BOOK</span><strong>A practical guide for first-time gardeners</strong><p>Audience: beginners with limited space. Deliverables: structured manuscript, illustrations and a printable checklist. Success: readers can complete a clearly defined first growing task.</p></div>
+              <div><span>BRAND</span><strong>A local wellbeing practice</strong><p>Audience: people seeking a clearly described service. Deliverables: positioning, identity principles, service descriptions and a simple website. Success: visitors understand the offer and how to enquire.</p></div>
+              <div><span>APP</span><strong>A simple personal knowledge organiser</strong><p>Audience: people who collect notes across several projects. Deliverables: a tested prototype of capture, search and retrieval. Success: participants can save and find a note without assistance.</p></div>
+              <div><span>COURSE</span><strong>An introductory learning programme</strong><p>Audience: curious beginners. Deliverables: learning outcomes, lesson sequence, exercises and resources. Success: learners can demonstrate the intended foundational skill.</p></div>
+            </div>
+
+            <h3>6. Write the brief so another person can use it</h3>
+            <p>Use plain language. Avoid vague directions such as “make it beautiful”, “make it viral” or “make it professional” unless you explain what those words mean in this project. Replace them with observable guidance: calm and uncluttered layouts, readable text, clear navigation, a warm conversational voice or a specific audience action.</p>
+            <p>Separate requirements from preferences. “The website must work on mobile” is a requirement. “I like soft green colours” is a preference unless the brand system makes it mandatory. Record who can approve changes and how disagreements or new requests will be handled.</p>
+
+            <h3>7. Your reusable Creative Brief Canvas</h3>
+            <div className="academy-creative-brief-canvas">
+              <span>BLINKITA · CREATIVE BRIEF</span>
+              <div className="academy-brief-canvas-grid">
+                <div><strong>PROJECT NAME &amp; TYPE</strong><p>What are we making?</p></div>
+                <div><strong>BACKGROUND</strong><p>What led to this idea?</p></div>
+                <div><strong>PURPOSE</strong><p>Why should this project exist?</p></div>
+                <div><strong>PRIMARY AUDIENCE</strong><p>Who is it for and what matters to them?</p></div>
+                <div><strong>NEED OR OPPORTUNITY</strong><p>What are we responding to?</p></div>
+                <div><strong>CORE MESSAGE / PROMISE</strong><p>What should people understand or experience?</p></div>
+                <div><strong>DELIVERABLES</strong><p>What will be created in this version?</p></div>
+                <div><strong>CREATIVE DIRECTION</strong><p>What tone, style and principles should guide it?</p></div>
+                <div><strong>SCOPE &amp; EXCLUSIONS</strong><p>What is included, and what is outside the project?</p></div>
+                <div><strong>CONSTRAINTS &amp; RESOURCES</strong><p>What limits, tools, budget or dependencies matter?</p></div>
+                <div><strong>MILESTONES &amp; RESPONSIBILITIES</strong><p>Who contributes, reviews and approves?</p></div>
+                <div><strong>SUCCESS CRITERIA</strong><p>What observable result will show progress?</p></div>
+              </div>
+              <div className="academy-brief-canvas-final"><strong>THE NEXT DECISION</strong><p>What is the next action, who owns it and when will it happen?</p></div>
+            </div>
+
+            <h3>8. Review the brief before moving into creation</h3>
+            <div className="academy-brief-review">
+              <div><strong>CLARITY</strong><p>Can someone explain the purpose and audience after reading it once?</p></div>
+              <div><strong>CONSISTENCY</strong><p>Do the deliverables support the stated purpose?</p></div>
+              <div><strong>REALISM</strong><p>Does the scope match available time, skills and resources?</p></div>
+              <div><strong>RESPONSIBILITY</strong><p>Have privacy, accessibility, safety, permissions and cultural context been considered where relevant?</p></div>
+              <div><strong>FLEXIBILITY</strong><p>Does the brief give direction without prescribing every creative decision?</p></div>
+            </div>
+            <p>Share the brief with the people who will contribute to or be affected by the work. Invite questions before production begins. Agreement at this stage does not mean that nothing can change; it means that changes can be discussed against a shared understanding.</p>
+
+            <section className="academy-brief-resources" aria-labelledby="academy-brief-resources-title">
+              <div className="academy-brief-resources-heading">
+                <span>FURTHER LEARNING · CREATIVE BRIEFING</span>
+                <h3 id="academy-brief-resources-title">Explore established briefing practices</h3>
+                <p>These references offer different perspectives on how to make a brief clear, collaborative and useful.</p>
+              </div>
+              <div className="academy-brief-resource-links">
+                <a href="https://business.adobe.com/blog/basics/creative-brief" target="_blank" rel="noreferrer">Adobe · Creative briefs: components, examples and best practices ↗</a>
+                <a href="https://www.figma.com/resource-library/how-to-write-a-creative-brief/" target="_blank" rel="noreferrer">Figma · How to write a creative brief ↗</a>
+                <a href="https://www.ideou.com/blogs/inspiration/what-is-human-centered-design" target="_blank" rel="noreferrer">IDEO U · What is human-centred design? ↗</a>
+                <a href="https://thecompassforsbc.org/wp-content/uploads/3-20Developing20a20Creative20Brief.pdf" target="_blank" rel="noreferrer">C-CHANGE · Developing a Creative Brief (PDF) ↗</a>
+                <a href="https://www.interaction-design.org/literature/topics/design-briefs" target="_blank" rel="noreferrer">Interaction Design Foundation · Design briefs ↗</a>
+              </div>
+            </section>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <ol>
+                <li>Choose one idea from the previous lesson.</li>
+                <li>Complete the Creative Brief Canvas with what you know today.</li>
+                <li>Mark assumptions and unanswered questions instead of guessing.</li>
+                <li>Ask one trusted person to read the brief and explain what they think the project is meant to achieve.</li>
+                <li>Revise anything that was unclear, unrealistic or missing.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL NOTE</span>
+              <p>This is a BLINKITA learning framework informed by established creative, project and human-centred design briefing practices. The canvas is an educational planning template, not a legal contract or a substitute for specialist technical, legal or safety specifications where those are required.</p>
             </div>
           </article>
         </details>
