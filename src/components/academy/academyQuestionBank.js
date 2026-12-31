@@ -1330,6 +1330,42 @@ const academyQuestionBank = {
       "correctIndex": 0,
       "explanation": "A stable release and learning loop provide a safer foundation for growth."
     }
+  ],
+
+  "academy-article-body-as-information": [
+    {
+      "question": "What does interoception broadly refer to?",
+      "options": [
+        "The ability to sense and integrate information about the body's internal state.",
+        "The ability to control every bodily process consciously.",
+        "A method for diagnosing illness from sensations.",
+        "The ability to ignore physical sensations."
+      ],
+      "correctIndex": 0,
+      "explanation": "Interoception concerns sensing and integrating internal bodily information, much of which happens outside conscious awareness."
+    },
+    {
+      "question": "Why is it useful to separate a bodily observation from an interpretation?",
+      "options": [
+        "Because sensations always have one obvious cause.",
+        "Because an observation describes what is noticed, while an interpretation is a possible explanation that needs context.",
+        "Because bodily sensations should never influence decisions.",
+        "Because every sensation indicates a medical problem."
+      ],
+      "correctIndex": 1,
+      "explanation": "Describing the sensation first helps avoid treating an assumption as a fact. Context and other information matter."
+    },
+    {
+      "question": "Which is the most responsible response to a new, severe or concerning symptom?",
+      "options": [
+        "Assume it is caused by stress.",
+        "Use a body-awareness exercise instead of seeking help.",
+        "Seek appropriate medical assessment or urgent help when needed.",
+        "Wait until the symptom appears in a journal several times."
+      ],
+      "correctIndex": 2,
+      "explanation": "Body awareness is educational, not diagnostic. Concerning symptoms deserve appropriate professional assessment."
+    }
   ]
 };
 
