@@ -1,6 +1,7 @@
 ﻿import { useNavigate } from "react-router-dom";
 
 import "./BlinkitaGenesis.css";
+import ExpandableSection from "../shared/ExpandableSection";
 
 export default function BlinkitaGenesis() {
 
@@ -30,16 +31,23 @@ export default function BlinkitaGenesis() {
                     INFINITE WORLDS.
                 </h1>
 
-                <p className="genesis-lead">
-                    Imagine having everything you need to create,
-                    explore, remember and evolve in one living
-                    digital ecosystem.
-                </p>
+                <ExpandableSection
+                    className="genesis-intro-disclosure"
+                    eyebrow="A LIVING DIGITAL ECOSYSTEM"
+                    title="Discover what lives inside BLINKITA"
+                    description="A connected space for creation, exploration, memory and evolution."
+                >
+                    <p className="genesis-lead">
+                        Imagine having everything you need to create,
+                        explore, remember and evolve in one living
+                        digital ecosystem.
+                    </p>
 
-                <p className="genesis-memory">
-                    Remember what you create.<br />
-                    Discover what wants to become next.
-                </p>
+                    <p className="genesis-memory">
+                        Remember what you create.<br />
+                        Discover what wants to become next.
+                    </p>
+                </ExpandableSection>
 
                 <button
                     type="button"
