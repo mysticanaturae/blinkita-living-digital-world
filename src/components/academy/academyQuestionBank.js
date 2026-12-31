@@ -1366,6 +1366,41 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Body awareness is educational, not diagnostic. Concerning symptoms deserve appropriate professional assessment."
     }
+  ],
+  "academy-article-body-awareness-interoception": [
+    {
+      "question": "What does interoception refer to in contemporary research?",
+      "options": [
+        "The sensing and processing of information about the body's internal condition.",
+        "The conscious control of every internal organ.",
+        "A single test of emotional intelligence.",
+        "The ability to ignore external surroundings."
+      ],
+      "correctIndex": 0,
+      "explanation": "Interoception is a broad process involving internal bodily information, some of which becomes conscious and much of which is processed without deliberate awareness."
+    },
+    {
+      "question": "Which statement best describes the relationship between attention and accuracy?",
+      "options": [
+        "Paying more attention always makes perception accurate.",
+        "Attention and accuracy are different: focusing on a sensation does not guarantee that its cause or measurement is understood correctly.",
+        "Accuracy and attention are identical scientific terms.",
+        "People who notice fewer sensations are always less accurate."
+      ],
+      "correctIndex": 1,
+      "explanation": "Attention describes where focus is directed; accuracy is assessed separately using defined tasks and measures."
+    },
+    {
+      "question": "What is a useful approach when inward body-focused attention becomes uncomfortable?",
+      "options": [
+        "Continue until the discomfort disappears.",
+        "Try to notice more intense sensations.",
+        "Stop or adapt the exercise and orient attention to the external environment.",
+        "Assume discomfort proves that the practice is working."
+      ],
+      "correctIndex": 2,
+      "explanation": "Body-focused attention should remain optional and flexible. Stop, adapt or orient outward if an exercise causes distress or discomfort."
+    }
   ]
 };
 
