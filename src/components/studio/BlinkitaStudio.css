@@ -95,3 +95,87 @@
     min-height: 190px;
   }
 }
+
+
+/* BLINKITA STUDIO — light premium expandable space */
+.blinkita-studio {
+  padding: 52px 24px 76px;
+  color: #19483f;
+  background:
+    radial-gradient(ellipse at 10% 4%, rgba(244,194,89,.15), transparent 30%),
+    radial-gradient(ellipse at 90% 18%, rgba(60,169,157,.12), transparent 32%),
+    linear-gradient(180deg, #f7f3e6 0%, #edf3e9 55%, #e9f1eb 100%);
+}
+
+.studio-header {
+  margin-bottom: 24px;
+}
+
+.studio-kicker {
+  color: #a8752e;
+  font-size: .66rem;
+  font-weight: 800;
+  opacity: 1;
+}
+
+.studio-header h1 {
+  color: #17483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -.04em;
+}
+
+.studio-actions-disclosure {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+}
+
+.studio-actions {
+  width: 100%;
+  margin: 0;
+  gap: 14px;
+}
+
+.studio-action-card {
+  min-height: 190px;
+  padding: 26px;
+  border: 1px solid rgba(53, 111, 91, .14);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255,255,250,.96), rgba(234,243,234,.9));
+  color: #19483f;
+  box-shadow: 0 10px 28px rgba(37,82,66,.06);
+  cursor: default;
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.studio-action-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(48,139,117,.28);
+  background: #fffef8;
+  box-shadow: 0 14px 32px rgba(37,82,66,.09);
+}
+
+.studio-action-icon {
+  margin-bottom: 18px;
+  font-size: 2rem;
+}
+
+.studio-action-title {
+  color: #19483f;
+  font-size: .86rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.studio-action-description {
+  color: #687f74;
+  font-size: .86rem;
+  opacity: 1;
+  line-height: 1.65;
+}
+
+@media (max-width: 720px) {
+  .blinkita-studio { padding: 34px 12px 58px; }
+  .studio-actions { grid-template-columns: 1fr; }
+  .studio-action-card { min-height: 0; padding: 22px; }
+}
