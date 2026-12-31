@@ -19,7 +19,7 @@ globalThis.localStorage = globalThis.localStorage || {
 };
 
 const { addWorldMemory, getWorldState, updateWorldState } =
-    await import("../state/WorldState.js");
+    await import("./WorldState.js");
 
 const { WorldRegistry } =
     await import("../registry/WorldRegistry.js");
