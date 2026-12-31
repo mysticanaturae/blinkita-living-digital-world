@@ -4962,3 +4962,51 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     gap: 10px;
   }
 }
+
+
+/* TODAY'S LIVING TIME — keep the sign aligned beside its details */
+.world-builder-page .creator-living-time-chapter .creator-today-panel {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.world-builder-page .creator-living-time-chapter .creator-today-panel .world-builder-day-symbol {
+  align-self: center;
+  flex-shrink: 0;
+}
+.world-builder-page .creator-living-time-chapter .creator-today-details {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.world-builder-page .creator-living-time-chapter .creator-today-details .creator-sign-keywords {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+.world-builder-page .creator-living-time-chapter .creator-today-details .creator-sign-keywords span {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .world-builder-page .creator-living-time-chapter .creator-today-panel {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-today-panel .world-builder-day-symbol {
+    flex-basis: 68px;
+    width: 68px;
+    height: 68px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-today-details .creator-sign-keywords {
+    gap: 4px;
+  }
+  .world-builder-page .creator-living-time-chapter .creator-today-details .creator-sign-keywords span {
+    padding: 4px 6px;
+    font-size: .56rem;
+    letter-spacing: 0;
+  }
+}
