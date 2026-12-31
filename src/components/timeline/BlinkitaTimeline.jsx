@@ -9,12 +9,9 @@ import {
 } from "../../core/state/WorldState";
 
 import {
-    calculateTzolkin
-} from "../../core/tzolkin/TzolkinCalculator";
-
-import {
+    calculateTzolkin,
     calculateLivingTime
-} from "../../core/time/TimeMatrixEngine";
+} from "../../core/tzolkin/TzolkinCalculator";
 
 import "./BlinkitaTimeline.css";
 
