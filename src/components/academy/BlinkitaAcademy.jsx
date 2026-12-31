@@ -1006,9 +1006,9 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-tzolkin-structure" aria-labelledby="academy-tzolkin-lesson-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 01</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 01 · LESSON 03</span>
           <h2 id="academy-tzolkin-lesson-title">The 260-Day Tzolk'in: Understanding Its Structure</h2>
-          <p>Learn how the cycle of thirteen numbers and twenty named days creates 260 distinct day combinations.</p>
+          <p>Discover how two continuously moving sequences create 260 distinct day combinations.</p>
         </div>
         <details className="academy-article" open>
           <summary>
@@ -1018,57 +1018,103 @@ export default function BlinkitaAcademy() {
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual academy-lesson-visual-pair">
-              <img src="/Slike-Maya/stevilo1.png" alt="Maya number one symbol" loading="lazy" />
-              <img src="/Slike-Maya/maya-imix-rdeca.png" alt="Maya day sign Imix" loading="lazy" />
-              <figcaption>A Tzolk'in date brings together a number and a named day. The examples here use existing Maya calendar artwork from the BLINKITA image collection.</figcaption>
+              <img src="/Slike-Maya/stevilo1.png" alt="Maya number one symbol from the BLINKITA learning image collection" loading="lazy" />
+              <img src="/Slike-Maya/maya-imix-rdeca.png" alt="Imix day sign from the BLINKITA learning image collection" loading="lazy" />
+              <figcaption>A Tzolk'in date combines a number with a named day. These are the two elements that move together through the 260-day sequence.</figcaption>
             </figure>
 
-            <p className="academy-article-lead">The Tzolk'in is a 260-day calendrical cycle formed by the continuous interaction of two sequences: thirteen numbers and twenty named days. Each date combines one position from each sequence. Together, they create 260 unique combinations before the same combination returns.</p>
+            <p className="academy-article-lead">The Tzolk'in is a 260-day calendrical cycle formed by the interaction of two sequences: a count of thirteen numbers and a sequence of twenty named days. Each passing day advances both sequences by one position. The number and day name together identify that day's place in the cycle.</p>
 
-            <h3>Two sequences moving together</h3>
-            <p>The first sequence counts from 1 to 13 and then begins again at 1. The second moves through a fixed order of twenty day names and then returns to its first name. Both sequences advance by one position each day.</p>
-            <p>Because thirteen and twenty have no common divisor other than 1, the two sequences meet again at their original starting combination only after 13 × 20, or 260, days. This is why the cycle contains 260 distinct combinations rather than only thirty-three.</p>
+            <h3>Two sequences, one combined count</h3>
+            <p>The first sequence moves through the numbers 1 to 13. After 13, it returns to 1 and continues. The second sequence moves through twenty day names in a fixed order. After the twentieth name, it returns to the first name.</p>
+            <p>Both sequences advance at the same time, one step per day. The number does not stay attached to one particular day name. Instead, each day name is paired successively with different numbers as the count moves forward.</p>
 
-            <div className="academy-calendar-example">
-              <span>THE FIRST DAYS · A SIMPLE EXAMPLE</span>
-              <div><strong>1</strong><span>Imix</span></div>
-              <div><strong>2</strong><span>Ik'</span></div>
-              <div><strong>3</strong><span>Ak'b'al</span></div>
-              <div><strong>4</strong><span>K'an</span></div>
-              <div><strong>5</strong><span>Chikchan</span></div>
-              <p>Both the number and the day name advance together. The sequence continues through all 260 combinations.</p>
+            <div className="academy-tzolkin-two-sequences">
+              <div>
+                <span>SEQUENCE A</span>
+                <strong>13 numbers</strong>
+                <div className="academy-tzolkin-number-run" aria-label="Numbers one to thirteen">
+                  {Array.from({ length: 13 }, (_, index) => <i key={index}>{index + 1}</i>)}
+                </div>
+                <p>1 → 2 → 3 → … → 13 → 1</p>
+              </div>
+              <div>
+                <span>SEQUENCE B</span>
+                <strong>20 named days</strong>
+                <div className="academy-tzolkin-sign-run" aria-label="Twenty day names in their sequence">
+                  {["Imix","Ik'","Ak'b'al","K'an","Chikchan","Kimi","Manik'","Lamat","Muluk","Ok","Chuwen","Eb'","Ben","Ix","Men","K'ib'","Kab'an","Etz'nab'","Kawak","Ajaw"].map((name, index) => <i key={name}>{String(index + 1).padStart(2, "0")} · {name}</i>)}
+                </div>
+                <p>First name → … → twentieth name → first name</p>
+              </div>
             </div>
 
-            <h3>Why the number 260 matters mathematically</h3>
-            <p>Thirteen counts the number sequence; twenty counts the named-day sequence. Since the two cycles progress at different lengths, their starting positions align again after their least common multiple: 260 days. Every intermediate pairing is unique within that cycle.</p>
-            <p>This structure can be understood without assigning a personal meaning to any date. First learn how the calendar counts. Interpretation comes later and belongs to particular cultural and contemporary traditions.</p>
+            <h3>Follow the sequence one day at a time</h3>
+            <p>For a simple demonstration, we can begin with the commonly used example 1 Imix. The next day is 2 Ik'. The number advances from 1 to 2, and the day name advances from Imix to Ik'. The next date is 3 Ak'b'al, followed by 4 K'an.</p>
+            <div className="academy-tzolkin-sequence-example" aria-label="Example of successive Tzolk'in day combinations">
+              <div><span>DAY 01</span><strong>1 Imix</strong></div>
+              <i aria-hidden="true">→</i>
+              <div><span>DAY 02</span><strong>2 Ik'</strong></div>
+              <i aria-hidden="true">→</i>
+              <div><span>DAY 03</span><strong>3 Ak'b'al</strong></div>
+              <i aria-hidden="true">→</i>
+              <div><span>DAY 04</span><strong>4 K'an</strong></div>
+            </div>
+            <p>The number sequence completes its first round after 13 days, but the twenty day names continue. After 13 Ben comes 1 Ix. The number has returned to 1, while the day-name sequence has moved forward to its fourteenth position.</p>
+            <p>When the twentieth day name, Ajaw, is reached, the next day name returns to Imix. The number sequence continues too. The final combination before the cycle restarts is 13 Ajaw, followed by 1 Imix.</p>
+
+            <h3>Why are there exactly 260 combinations?</h3>
+            <p>The two sequences have different lengths: one contains 13 positions and the other contains 20. We need to find the first point at which both sequences return to their original starting positions at the same time. Mathematically, this is the least common multiple of 13 and 20.</p>
+            <p>Because 13 and 20 share no common factor other than 1, their least common multiple is their product:</p>
+            <div className="academy-tzolkin-math">
+              <span>13 × 20</span>
+              <strong>260</strong>
+              <p>distinct number-and-day-name combinations</p>
+            </div>
+            <p>This means every possible pairing occurs once before the starting combination returns. After 260 days, the same number and day name meet again. The following day begins a new round of the same sequence.</p>
+            <p>It is important to understand that 260 is not simply 13 plus 20. The two sequences are not placed side by side and stopped after their first rounds. They continue advancing together until both have completed a full return to their starting positions.</p>
+
+            <h3>What does a Tzolk'in date tell us?</h3>
+            <p>A date in this count is made from two elements: a number and a day name. Neither element alone gives the complete calendrical designation. The number identifies a position in the thirteen-number sequence; the day name identifies a position in the twenty-name sequence.</p>
+            <p>For example, 7 Men is one combined date within the 260-day cycle. The number 7 also appears with other day names, and Men also appears with other numbers. The exact pairing is what identifies the particular day combination.</p>
+            <p>This lesson focuses on the calendar's structure. It does not assign a personality, prediction or fixed quality to each combination. Historical records, living Maya traditions and contemporary personal interpretations are different kinds of material. They deserve to be studied in their own contexts rather than blended into one universal explanation.</p>
 
             <h3>Names, languages and living traditions</h3>
-            <p>The names used for the twenty days are not identical across all Maya languages and communities. For example, the Smithsonian National Museum of the American Indian presents both K'iche' Chol Q'ij and Yucatec Tzolk'in names. These are related calendrical traditions, but their vocabulary and pronunciation should not be treated as interchangeable.</p>
-            <p>In this lesson, the sequence examples use familiar Yucatec-style spellings such as Imix, Ik', Ak'b'al and K'an. Spellings can vary between publications and language conventions. When learning from a particular Maya community or daykeeper, follow the names and pronunciation used in that tradition.</p>
+            <p>Tzolk'in is a term commonly used for this 260-day count in Yucatec Maya contexts. Chol Q'ij is the K'iche' name used in Guatemala. Related 260-day counts are found across Mesoamerica, but names, pronunciation, spelling and practice vary between languages and communities.</p>
+            <p>The examples in this lesson use a familiar Yucatec-style sequence: Imix, Ik', Ak'b'al, K'an, Chikchan, Kimi, Manik', Lamat, Muluk, Ok, Chuwen, Eb', Ben, Ix, Men, K'ib', Kab'an, Etz'nab', Kawak and Ajaw. Spellings vary between publications and orthographic conventions. Follow the language and spelling used by the particular source or community you are learning from.</p>
 
-            <h3>How does the 260-day cycle relate to the wider calendar?</h3>
-            <p>The Tzolk'in was not the only calendar used by the ancient Maya. The 365-day Haab' cycle operated alongside it. When a Tzolk'in date and a Haab' date are combined, they form a Calendar Round date. The same pair returns after 18,980 days, equivalent to 52 periods of 365 days.</p>
-            <p>The Long Count is another system, used to record longer spans of time. It counts elapsed days through a different structure. These systems have distinct functions and should not be collapsed into one calendar.</p>
+            <h3>How does the Tzolk'in relate to other Maya counts?</h3>
+            <p>The Tzolk'in is one part of a wider calendrical landscape. The 365-day Haab' count advanced alongside it. When a Tzolk'in date and a Haab' date are recorded together, they form a Calendar Round date. The same complete pair returns after 18,980 days, or 52 Haab' years.</p>
+            <p>The Long Count serves a different purpose: it records elapsed days across longer chronological spans. These systems can be used in relation to one another, but they are not interchangeable. The next lessons will examine the Haab', Long Count and Calendar Round in more detail.</p>
 
-            <h3>What about the meaning of 260?</h3>
-            <p>Researchers have discussed possible relationships between the 260-day cycle and observations of the Sun, agricultural rhythms, and other patterns of life in Mesoamerica. These are areas of scholarly investigation, not a single universally proven explanation for the calendar's origin. The cycle also has religious, ceremonial and divinatory importance in documented Maya traditions.</p>
-            <p>For respectful study, it helps to distinguish the calendar's mathematical structure, the historical evidence, the knowledge maintained by living Maya communities and the interpretations developed by modern practitioners.</p>
+            <h3>What do we know about the origin of the 260-day cycle?</h3>
+            <p>Researchers have proposed several possible explanations for the development of the 260-day count. These include relationships with agricultural cycles, solar observations, the seasonal environment and other patterns important to Mesoamerican communities. The evidence is complex, and there is no single explanation that should be presented as conclusively established for every region and period.</p>
+            <p>The cycle's documented historical uses and its continuing importance in living Maya communities are also essential parts of the subject. A mathematical description explains how the count works; it does not, by itself, explain everything the calendar has meant or continues to mean to the people who use it.</p>
+
+            <div className="academy-calendar-keypoint">
+              <strong>The Tzolk'in combines two sequences that advance together: 13 numbers and 20 named days.</strong>
+              <p>Because the two cycle lengths are relatively prime, their original pairing returns after 260 days. This is the mathematical foundation of the 260-day count.</p>
+            </div>
 
             <div className="academy-reflection">
               <span>CHECK YOUR UNDERSTANDING</span>
               <ol>
-                <li>Which two sequences combine to form the 260-day cycle?</li>
-                <li>Why does the original number-and-name combination return after 260 days?</li>
-                <li>What is one difference between the Tzolk'in and the 365-day Haab'?</li>
+                <li>What are the two sequences that combine to form the 260-day count?</li>
+                <li>What happens to the number sequence after 13?</li>
+                <li>What happens to the day-name sequence after its twentieth position?</li>
+                <li>Why do the original number and day name meet again only after 260 days?</li>
+                <li>Why is a complete Tzolk'in date made from both a number and a day name?</li>
+                <li>What is one reason to distinguish the calendar's mathematical structure from its cultural and personal interpretations?</li>
               </ol>
             </div>
+
             <div className="academy-lesson-sources">
               <span>FURTHER READING · SOURCES</span>
-              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · National Museum of the American Indian</a></p>
-              <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Kettunen & Helmke</a></p>
+              <p><a href="https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://www.mesoweb.org/resources/handbook/IMH2020.pdf" target="_blank" rel="noreferrer">Introduction to Maya Hieroglyphs · Harri Kettunen and Christophe Helmke</a></p>
+              <p><a href="https://ethos.lps.library.cmu.edu/article/520/galley/458/view/" target="_blank" rel="noreferrer">Maya Calendar and Mesoamerican Astronomy · Carnegie Mellon University</a></p>
               <p><a href="https://www.cambridge.org/core/journals/latin-american-antiquity/article/role-of-solar-observations-in-developing-the-preclassic-maya-calendar/CE9899861546A50ACE1819A6796D8694" target="_blank" rel="noreferrer">The Role of Solar Observations in Developing the Preclassic Maya Calendar · Susan Milbrath</a></p>
             </div>
+            <p className="academy-article-editorial-note">Terminology note: The word Tzolk'in is associated with Yucatec Maya usage; Chol Q'ij is the K'iche' term. The day-name list shown here follows a Yucatec-style sequence and should not be treated as a universal spelling or interpretation for all Maya communities.</p>
           </article>
         </details>
       </section>
