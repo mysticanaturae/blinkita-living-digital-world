@@ -77,7 +77,8 @@ const academyLessonLinks = {
   "Recognise the idea worth developing": "academy-article-recognise-idea",
   "Define the problem, audience and purpose": "academy-article-define-problem-audience-purpose",
   "Write a clear creative brief": "academy-article-creative-brief",
-  "Choose the right format: book, brand, media or digital product": "academy-article-choose-format"
+  "Choose the right format: book, brand, media or digital product": "academy-article-choose-format",
+  "Break a large project into manageable parts": "academy-article-break-project"
 };
 
 export default function BlinkitaAcademy() {
@@ -3325,6 +3326,218 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>EDITORIAL NOTE</span>
               <p>This lesson presents a practical BLINKITA decision framework informed by human-centred design, product design and prototyping literature. The format categories are educational groupings, not fixed industry definitions. An MVP is a learning approach, not a requirement that every project must launch an unfinished product.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-break-project" aria-labelledby="academy-break-project-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 02 · LESSON 02</span>
+          <h2 id="academy-break-project-title">Break a Large Project into Manageable Parts</h2>
+          <p>Turn the whole project into a clear structure of deliverables, components and manageable work packages, without losing sight of the finished result.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A large project can feel overwhelming because your mind is holding the whole thing at once: the finished book, the complete application, the new brand or the entire learning programme. The answer is not to work faster or create a longer to-do list. It is to give the project a structure that shows what must exist, how the parts relate and what can be developed one step at a time.</p>
+
+            <div className="academy-break-principle">
+              <span>FROM WHOLE TO PARTS</span>
+              <strong>First define what the project must produce. Then divide each major deliverable into smaller, understandable components.</strong>
+              <p>When the structure is clear, tasks, estimates, responsibilities and dates can be planned with more confidence.</p>
+            </div>
+
+            <h3>1. Start with the finished result, not a list of activities</h3>
+            <p>Imagine that the project is complete. What will exist that someone can see, use, read, experience, review or approve? These outputs are your deliverables.</p>
+            <p>For example, “write emails”, “hold meetings” and “research competitors” are activities. “Approved manuscript”, “tested booking flow” and “brand guidelines” are deliverables. Activities are important, but first you need to know what they are meant to produce.</p>
+            <div className="academy-break-distinction">
+              <div><span>DELIVERABLE</span><strong>A verifiable result</strong><p>What will exist when this part is complete?</p></div>
+              <div><span>WORK PACKAGE</span><strong>A manageable unit of work</strong><p>What defined component can be estimated, owned and checked?</p></div>
+              <div><span>TASK</span><strong>An action</strong><p>What needs to be done to produce the result?</p></div>
+              <div><span>MILESTONE</span><strong>A significant checkpoint</strong><p>What event marks an important point in progress?</p></div>
+            </div>
+
+            <h3>2. Build a hierarchy: project, deliverables, components, work packages</h3>
+            <p>A useful structure moves from the largest level to smaller levels. Each level makes the one above it easier to understand and manage. The number of levels depends on the project's size and complexity; a small guide does not need the same detail as a software platform.</p>
+            <div className="academy-break-hierarchy" aria-label="Project decomposition hierarchy">
+              <div className="academy-break-level academy-break-level-project"><span>LEVEL 0</span><strong>THE PROJECT</strong><small>The complete intended result</small></div>
+              <div className="academy-break-branches"><i></i><i></i><i></i></div>
+              <div className="academy-break-level-row">
+                <div className="academy-break-level"><span>LEVEL 1</span><strong>DELIVERABLE A</strong><small>A major output</small></div>
+                <div className="academy-break-level"><span>LEVEL 1</span><strong>DELIVERABLE B</strong><small>A major output</small></div>
+                <div className="academy-break-level"><span>LEVEL 1</span><strong>DELIVERABLE C</strong><small>A major output</small></div>
+              </div>
+              <div className="academy-break-down-label">EACH DELIVERABLE IS DIVIDED INTO COMPONENTS</div>
+              <div className="academy-break-work-row">
+                <div><strong>Components</strong><small>Parts that make up the output</small></div>
+                <div><strong>Work packages</strong><small>Defined pieces that can be owned and checked</small></div>
+                <div><strong>Tasks</strong><small>Actions planned to produce them</small></div>
+              </div>
+            </div>
+            <p>This deliverable-oriented hierarchy is commonly called a Work Breakdown Structure (WBS). The Project Management Institute describes it as a hierarchical decomposition of the total project scope into manageable components. It describes what the project must produce; it is not itself a schedule or a sequence of daily tasks. <a href="https://www.pmi.org/blog/work-breakdown-structure" target="_blank" rel="noreferrer">Project Management Institute · Work Breakdown Structure ↗</a></p>
+
+            <h3>3. Follow a practical five-step method</h3>
+            <div className="academy-break-steps">
+              <div><span>01</span><strong>RESTATE THE OUTCOME</strong><p>Return to your Creative Brief. Write one sentence describing the completed project and the value it should deliver.</p></div>
+              <div><span>02</span><strong>NAME THE MAJOR DELIVERABLES</strong><p>Identify the main outputs required to make the project complete. Use clear names, not vague activity labels.</p></div>
+              <div><span>03</span><strong>DIVIDE EACH DELIVERABLE</strong><p>Break each output into components that are distinct, understandable and necessary.</p></div>
+              <div><span>04</span><strong>DEFINE WORK PACKAGES</strong><p>Continue until each component is small enough to estimate, assign or manage without hiding important decisions.</p></div>
+              <div><span>05</span><strong>CHECK THE WHOLE</strong><p>Review what is missing, what overlaps, what is outside scope and what depends on something else.</p></div>
+            </div>
+
+            <h3>4. See how different projects can be structured</h3>
+            <p>The structure should reflect the thing being created. Do not force every project into the same template.</p>
+            <div className="academy-break-project-examples">
+              <div className="academy-break-project-example">
+                <span>BOOK &amp; PUBLISHING</span>
+                <strong>A practical book for new gardeners</strong>
+                <div className="academy-break-mini-tree">
+                  <div>BOOK PROJECT</div>
+                  <ul>
+                    <li>Manuscript<ul><li>Book outline</li><li>Chapter drafts</li><li>Editorial review</li></ul></li>
+                    <li>Book design<ul><li>Interior layout</li><li>Cover design</li><li>Image permissions</li></ul></li>
+                    <li>Publication files<ul><li>Proofread master</li><li>Print-ready PDF</li><li>Digital edition</li></ul></li>
+                  </ul>
+                </div>
+              </div>
+              <div className="academy-break-project-example">
+                <span>APP &amp; DIGITAL PRODUCT</span>
+                <strong>A personal knowledge organiser</strong>
+                <div className="academy-break-mini-tree">
+                  <div>DIGITAL PRODUCT</div>
+                  <ul>
+                    <li>Product definition<ul><li>User needs</li><li>Core requirements</li><li>Acceptance criteria</li></ul></li>
+                    <li>User experience<ul><li>Capture flow</li><li>Search and retrieval</li><li>Accessible interface</li></ul></li>
+                    <li>Working product<ul><li>Data and permissions</li><li>Core functionality</li><li>Testing and release</li></ul></li>
+                  </ul>
+                </div>
+              </div>
+              <div className="academy-break-project-example">
+                <span>BRAND &amp; IDENTITY</span>
+                <strong>A local wellbeing practice</strong>
+                <div className="academy-break-mini-tree">
+                  <div>BRAND PROJECT</div>
+                  <ul>
+                    <li>Brand strategy<ul><li>Audience and positioning</li><li>Offer architecture</li><li>Brand promise</li></ul></li>
+                    <li>Identity system<ul><li>Logo and marks</li><li>Colour and typography</li><li>Voice and imagery</li></ul></li>
+                    <li>Brand applications<ul><li>Website direction</li><li>Service materials</li><li>Launch assets</li></ul></li>
+                  </ul>
+                </div>
+              </div>
+              <div className="academy-break-project-example">
+                <span>COURSE &amp; LEARNING</span>
+                <strong>An introductory learning programme</strong>
+                <div className="academy-break-mini-tree">
+                  <div>COURSE PROJECT</div>
+                  <ul>
+                    <li>Learning design<ul><li>Audience and outcomes</li><li>Programme structure</li><li>Assessment approach</li></ul></li>
+                    <li>Learning content<ul><li>Lesson manuscripts</li><li>Visual resources</li><li>Practice activities</li></ul></li>
+                    <li>Learner experience<ul><li>Course access</li><li>Feedback and support</li><li>Course review</li></ul></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <h3>5. Use the 100% scope check</h3>
+            <p>At each level, ask whether the components together account for everything that belongs to the parent deliverable, without adding unrelated work. This is often called the 100% rule in WBS practice. It helps reveal missing components and scope that has quietly grown beyond the original brief.</p>
+            <div className="academy-break-scope-check">
+              <div><strong>NOTHING IMPORTANT IS MISSING</strong><p>Have you included the necessary outputs, reviews, handovers and supporting work?</p></div>
+              <div><strong>NOTHING IS COUNTED TWICE</strong><p>Are two components describing the same output or responsibility?</p></div>
+              <div><strong>NOTHING UNRELATED HAS CREPT IN</strong><p>Does each component belong to the agreed scope?</p></div>
+            </div>
+            <p>The structure is allowed to evolve as you learn more. Record changes to scope deliberately rather than letting extra features appear unnoticed. <a href="https://www.pmi.org/learning/library/developing-elaborating-work-breakdown-structures-7241" target="_blank" rel="noreferrer">PMI · Developing and elaborating effective work breakdown structures ↗</a></p>
+
+            <h3>6. Connect components with dependencies</h3>
+            <p>Some parts can be developed independently. Others need a foundation to exist first. A book cover can be explored early, but final cover copy may depend on the manuscript. An application interface may be sketched early, while secure account functionality depends on decisions about identity, permissions and data.</p>
+            <div className="academy-break-dependencies">
+              <div><span>FOUNDATION</span><strong>Audience and requirements</strong><small>Clarifies what the product must support</small></div>
+              <b aria-hidden="true">↓</b>
+              <div><span>STRUCTURE</span><strong>Information and user flows</strong><small>Defines how people move through it</small></div>
+              <b aria-hidden="true">↓</b>
+              <div><span>BUILD</span><strong>Interface and functionality</strong><small>Creates the working experience</small></div>
+              <b aria-hidden="true">↓</b>
+              <div><span>VALIDATE</span><strong>Testing and release readiness</strong><small>Checks that the result meets its purpose</small></div>
+            </div>
+            <p>Dependencies do not mean that every project must follow a rigid waterfall sequence. You can explore, sketch and test several areas in parallel. The important thing is to identify which decisions or outputs genuinely need to come first.</p>
+
+            <h3>7. Know when a component is small enough</h3>
+            <p>A work package should be clear enough that someone can understand what it includes, what a finished result looks like and how to check it. If the label still hides several unrelated outcomes, divide it further. If breaking it down creates dozens of tiny items that add no useful control, stop.</p>
+            <div className="academy-break-package">
+              <span>EXAMPLE · WORK PACKAGE</span>
+              <h4>Prepare the approved manuscript file</h4>
+              <div><strong>OUTPUT</strong><p>One complete manuscript file ready for interior layout.</p></div>
+              <div><strong>INCLUDES</strong><p>Approved chapter text, headings, captions, references and agreed front/back matter.</p></div>
+              <div><strong>OWNER</strong><p>Named editor or project lead.</p></div>
+              <div><strong>DEPENDENCIES</strong><p>Chapter drafts and editorial decisions are complete.</p></div>
+              <div><strong>ACCEPTANCE CHECK</strong><p>All agreed sections are present, comments are resolved and the file has been reviewed against the brief.</p></div>
+            </div>
+
+            <h3>8. Structure is not yet a schedule</h3>
+            <p>Once you know what must be produced, you can plan how and when to produce it. That is a separate step. A project structure answers “What belongs in this project?” A schedule answers “Which activities happen, in what order, by whom and when?”</p>
+            <div className="academy-break-vs-schedule">
+              <div><span>PROJECT STRUCTURE</span><strong>WHAT</strong><p>Deliverables, components, scope and boundaries.</p></div>
+              <div><span>PROJECT PLAN</span><strong>HOW &amp; WHEN</strong><p>Tasks, order, dependencies, owners, duration and milestones.</p></div>
+            </div>
+            <p>Separating these decisions makes planning more reliable. The Project Management Institute notes that the WBS provides a foundation for later activity definition and scheduling; it is not a substitute for the schedule itself. <a href="https://www.pmi.org/learning/library/work-breakdown-structure-basics-5919" target="_blank" rel="noreferrer">PMI · The ABC basics of the WBS ↗</a></p>
+
+            <h3>9. Your Project Breakdown Canvas</h3>
+            <div className="academy-project-break-canvas">
+              <span>BLINKITA · PROJECT BREAKDOWN</span>
+              <div className="academy-project-break-canvas-grid">
+                <div><strong>PROJECT OUTCOME</strong><p>What will exist when the project is complete?</p></div>
+                <div><strong>AGREED SCOPE</strong><p>What is included, and what is outside the project?</p></div>
+                <div><strong>MAJOR DELIVERABLES</strong><p>What are the main outputs?</p></div>
+                <div><strong>COMPONENTS</strong><p>What parts make up each deliverable?</p></div>
+                <div><strong>WORK PACKAGES</strong><p>What manageable units can be owned and checked?</p></div>
+                <div><strong>DEPENDENCIES</strong><p>What needs to exist or be decided first?</p></div>
+                <div><strong>ACCEPTANCE CRITERIA</strong><p>How will you recognise a complete result?</p></div>
+                <div><strong>OPEN QUESTIONS</strong><p>What is still unknown or needs research?</p></div>
+              </div>
+              <div className="academy-project-break-canvas-final"><strong>FIRST WORK PACKAGE</strong><p>Name one small, meaningful component you can begin to define or create.</p></div>
+            </div>
+
+            <h3>10. Review the structure before planning the work</h3>
+            <div className="academy-break-review">
+              <div><strong>COMPLETE</strong><p>Does the structure include all outputs required by the agreed scope?</p></div>
+              <div><strong>NON-OVERLAPPING</strong><p>Are responsibilities and components distinct enough to avoid confusion?</p></div>
+              <div><strong>UNDERSTANDABLE</strong><p>Can another person understand what each part means?</p></div>
+              <div><strong>MANAGEABLE</strong><p>Can the lowest-level packages be estimated, owned and reviewed?</p></div>
+              <div><strong>CONNECTED</strong><p>Are important dependencies and handovers visible?</p></div>
+            </div>
+
+            <section className="academy-break-resources" aria-labelledby="academy-break-resources-title">
+              <div className="academy-break-resources-heading">
+                <span>FURTHER LEARNING · PROJECT DECOMPOSITION</span>
+                <h3 id="academy-break-resources-title">Explore established project planning methods</h3>
+                <p>These references explain deliverable-based decomposition, scope and the relationship between project structure and scheduling.</p>
+              </div>
+              <div className="academy-break-resource-links">
+                <a href="https://www.pmi.org/blog/work-breakdown-structure" target="_blank" rel="noreferrer">Project Management Institute · Work Breakdown Structure (2026) ↗</a>
+                <a href="https://www.atlassian.com/work-management/project-management/work-breakdown-structure/" target="_blank" rel="noreferrer">Atlassian · Work Breakdown Structure: Definition and guide ↗</a>
+                <a href="https://www.pmi.org/learning/library/developing-elaborating-work-breakdown-structures-7241" target="_blank" rel="noreferrer">PMI · Developing and elaborating effective WBS ↗</a>
+                <a href="https://www.pmi.org/learning/library/work-breakdown-structure-basics-5919" target="_blank" rel="noreferrer">PMI · The ABC basics of the WBS ↗</a>
+              </div>
+            </section>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <ol>
+                <li>Use the Creative Brief and Format Selection Canvas from the previous lessons.</li>
+                <li>Write the completed project outcome at the top of a page.</li>
+                <li>List the major deliverables needed to create that result.</li>
+                <li>Break each deliverable into components, then identify a few manageable work packages.</li>
+                <li>Mark dependencies, open questions and what a finished result must include.</li>
+                <li>Review the whole structure for missing, duplicated or out-of-scope work.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL NOTE</span>
+              <p>This lesson adapts established Work Breakdown Structure and project-scope concepts into a practical learning framework for creative projects. A simple personal project may need only a short outline. Larger, collaborative or regulated projects may require formal project controls, specialist review and more detailed documentation.</p>
             </div>
           </article>
         </details>
