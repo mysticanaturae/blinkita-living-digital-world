@@ -2340,6 +2340,18 @@ export default function BlinkitaAcademy() {
             <p>A central tree is an important image in ancient Maya art and in later descriptions of Maya cosmology. It is often discussed as a world tree or axis mundi: an image of connection between the earthly realm and other parts of the cosmos. The K'iche' term <em>yaxche'</em> is commonly associated with the ceiba in several Maya language contexts, and the ceiba remains culturally significant in some contemporary Maya communities.</p>
             <p>However, identifying every ancient central-tree image as a botanical ceiba is too certain. Some images combine plant, animal and supernatural features. Scholars have proposed different identifications, including ceiba, maize and water lily, depending on the image and its context. The symbolic idea of a world tree and the botanical identification of a particular carved or painted motif are two different questions.</p>
             <p>It is therefore more accurate to say that the ceiba is an important living and historical symbol associated with the Maya world-tree concept, while recognizing that not every ancient tree image can be identified with certainty.</p>
+            <figure className="academy-cosmo-photo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Ceiba%2C_the_Maya_Tree_of_Life_Laslovarga01.JPG"
+                alt="A mature ceiba tree photographed from below, its broad canopy spreading across the sky."
+                loading="lazy"
+              />
+              <figcaption>
+                <span>THE CEIBA IN THE LIVING LANDSCAPE</span>
+                <span>Photograph by Laslovarga, 2013 · Petén, Guatemala · <a href="https://commons.wikimedia.org/wiki/File:Ceiba,_the_Maya_Tree_of_Life_Laslovarga01.JPG" target="_blank" rel="noreferrer">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer">CC BY-SA 3.0</a>.</span>
+              </figcaption>
+            </figure>
+
             <div className="academy-cosmovision-diagram" role="img" aria-label="Contemporary educational diagram of a world-tree motif connecting sky, earth and the realm below">
               <span className="academy-cosmovision-diagram-label">A CONTEMPORARY LEARNING DIAGRAM</span>
               <div className="academy-cosmos-layer academy-cosmos-sky">
@@ -2379,6 +2391,30 @@ export default function BlinkitaAcademy() {
             <p>The version known today was recorded in alphabetic writing during the colonial period in a K'iche' language context. Its history of transmission, translation and publication matters. It is not a single scripture that represents every Maya people, nor should its descriptions be automatically projected onto every ancient city or contemporary community.</p>
             <p>The creation narrative includes attempts to form human beings from different materials, culminating in the successful creation of people from maize. The story connects human existence with food, cultivation, the land and relationships among divine and human worlds. Its meanings are literary, cultural and philosophical, not simply a literal scientific account of human origins.</p>
 
+            <section className="academy-cosmo-video-section" aria-labelledby="academy-cosmo-video-title">
+              <div className="academy-cosmo-video-heading">
+                <span>WATCH · SMITHSONIAN NATIONAL MUSEUM OF THE AMERICAN INDIAN</span>
+                <h3 id="academy-cosmo-video-title">The Creation Story of the Maya</h3>
+                <p>A short introduction to the Popol Vuh, the creation narrative of the K'iche' Maya, including the Hero Twins and the formation of human life from maize.</p>
+              </div>
+              <div className="academy-cosmo-video-frame">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/Jb5GKmEcJcw"
+                  title="The Creation Story of the Maya — Smithsonian National Museum of the American Indian"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
+              <div className="academy-cosmo-video-links">
+                <a href="https://maya.nmai.si.edu/the-maya/connecting-earth-and-sky" target="_blank" rel="noreferrer">WATCH · Connecting Earth and Sky — Smithsonian, with Tzeltal Maya cultural astronomer Alonso Méndez ↗</a>
+                <a href="https://www.youtube.com/watch?v=8b28b9YL4hg" target="_blank" rel="noreferrer">WATCH · La ceiba, árbol sagrado de los Mayas — INAH TV (Spanish) ↗</a>
+                <a href="https://smarthistory.org/mesoamerican-art-in-context-origin-story-popol-vuh/" target="_blank" rel="noreferrer">EXPLORE · Popol Vuh origin story, with Spanish and K'iche' Maya versions — Smarthistory / Denver Art Museum ↗</a>
+              </div>
+              <p className="academy-cosmo-video-note">Video note: the Smithsonian film introduces a K'iche' Maya narrative. It is a specific cultural source, not a single creation account shared by every Maya community.</p>
+            </section>
+
             <h3>6. Maize, land and reciprocal relationships</h3>
             <p>Maize is central to many Maya histories, foodways, stories and community practices. Its cultivation depends on close attention to soil, rain, seasonal conditions, seed, labour and shared knowledge. In some Maya narratives, maize is also connected with the formation and identity of human beings.</p>
             <p>Archaeological and ethnographic research has explored how relationships among humans, non-human beings, land and the cosmos could be understood as reciprocal obligations. This does not mean that every Maya community expresses the same philosophy or uses the same language for these relationships. It does show why the study of Maya cosmology cannot be separated from material life, food, place, ceremony and care for the conditions that sustain a community.</p>
@@ -2417,6 +2453,9 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>FURTHER READING · MAYA COSMOVISION AND THE WORLD TREE</span>
               <p><a href="https://lugares.inah.gob.mx/en/pagina-de-elemento/1421" target="_blank" rel="noreferrer">Worldview · Instituto Nacional de Antropología e Historia (INAH)</a></p>
+              <p><a href="https://maya.nmai.si.edu/the-maya/creation-story-maya" target="_blank" rel="noreferrer">Creation Story of the Maya · Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://maya.nmai.si.edu/the-maya/connecting-earth-and-sky" target="_blank" rel="noreferrer">Connecting Earth and Sky · Smithsonian Living Maya Time, including Alonso Méndez's account of the ceiba</a></p>
+              <p><a href="https://www.youtube.com/watch?v=8b28b9YL4hg" target="_blank" rel="noreferrer">La ceiba, árbol sagrado de los Mayas · INAH TV (Spanish-language video)</a></p>
               <p><a href="https://maya.nmai.si.edu/sites/default/files/transcripts/connecting_earth_and_sky.pdf" target="_blank" rel="noreferrer">Connecting Earth and Sky · Living Maya Time, Smithsonian National Museum of the American Indian</a></p>
               <p><a href="https://publish.illinois.edu/valleyofpeace/files/2019/07/Lucero-2018.pdf" target="_blank" rel="noreferrer">A Cosmology of Conservation in the Ancient Maya World · Lisa J. Lucero</a></p>
               <p><a href="https://www.cambridge.org/core/journals/ancient-mesoamerica/article/deciphering-the-symbols-and-symbolic-meaning-of-the-maya-world-tree/530CAF3C29A41A18B3D683A426C29A36" target="_blank" rel="noreferrer">Deciphering the Symbols and Symbolic Meaning of the Maya World Tree · J. Andrew McDonald</a></p>
