@@ -2459,3 +2459,90 @@
     padding: 15px 16px;
   }
 }
+
+
+/* What is a calendar? foundations lesson */
+.blinkita-academy .academy-calendar-functions,
+.blinkita-academy .academy-calendar-cycles,
+.blinkita-academy .academy-calendar-types,
+.blinkita-academy .academy-maya-calendar-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 27px;
+}
+.blinkita-academy .academy-calendar-functions > div,
+.blinkita-academy .academy-calendar-cycles > div,
+.blinkita-academy .academy-calendar-types > div,
+.blinkita-academy .academy-maya-calendar-overview > div {
+  min-width: 0;
+  padding: 18px 19px;
+  border: 1px solid rgba(94, 132, 111, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, 0.97), rgba(237, 244, 235, 0.9));
+}
+.blinkita-academy .academy-calendar-functions > div > span,
+.blinkita-academy .academy-calendar-cycles > div > span,
+.blinkita-academy .academy-calendar-types > div > span,
+.blinkita-academy .academy-maya-calendar-overview > div > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #a1844b;
+  font-size: 0.67rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+.blinkita-academy .academy-calendar-functions strong,
+.blinkita-academy .academy-calendar-cycles strong,
+.blinkita-academy .academy-calendar-types strong,
+.blinkita-academy .academy-maya-calendar-overview strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #356b54;
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+.blinkita-academy .academy-calendar-functions p,
+.blinkita-academy .academy-calendar-cycles p,
+.blinkita-academy .academy-calendar-types p,
+.blinkita-academy .academy-maya-calendar-overview p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+.blinkita-academy .academy-calendar-keypoint {
+  margin: 22px 0 27px;
+  padding: 21px 23px;
+  border-left: 3px solid rgba(161, 132, 75, 0.72);
+  border-radius: 0 14px 14px 0;
+  background: linear-gradient(120deg, rgba(248, 245, 232, 0.86), rgba(241, 246, 239, 0.9));
+}
+.blinkita-academy .academy-calendar-keypoint strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #356b54;
+  font-size: 1rem;
+}
+.blinkita-academy .academy-calendar-keypoint p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+@media (max-width: 600px) {
+  .blinkita-academy .academy-calendar-functions,
+  .blinkita-academy .academy-calendar-cycles,
+  .blinkita-academy .academy-calendar-types,
+  .blinkita-academy .academy-maya-calendar-overview {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .blinkita-academy .academy-calendar-functions > div,
+  .blinkita-academy .academy-calendar-cycles > div,
+  .blinkita-academy .academy-calendar-types > div,
+  .blinkita-academy .academy-maya-calendar-overview > div,
+  .blinkita-academy .academy-calendar-keypoint {
+    padding: 15px 16px;
+  }
+}
