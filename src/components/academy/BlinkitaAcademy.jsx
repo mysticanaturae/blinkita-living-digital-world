@@ -49,6 +49,7 @@ const academyLessonLinks = {
   "How the 13 main spaces work together": "academy-article-thirteen-spaces",
   "Academy, Method and Studio: three different roles": "academy-article-academy-method-studio",
   "Where your projects, knowledge and memories belong": "academy-article-projects-knowledge-memories",
+  "Choose a meaningful direction": "academy-article-choose-direction",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -561,6 +562,72 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>VISIT THE RELATED SPACES</span>
               <p><a href="/world/studio">Studio</a> · <a href="/world/living-worlds">Living Worlds</a> · <a href="/world/library">Library</a> · <a href="/world/living-memory">Living Memory</a> · <a href="/world/timeline">Timeline</a> · <a href="/world/creator">Creator Space</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-choose-direction" aria-labelledby="academy-choose-direction-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · FOUNDATION PROGRAM · BEGIN WITH INTENTION · LESSON 01</span>
+          <h2 id="academy-choose-direction-title">Choose a Meaningful Direction</h2>
+          <p>You do not need to know your whole destination. Begin by recognising what matters enough to take one honest step.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+
+            <p className="academy-article-lead">When you enter a new learning environment, it is easy to feel that you should explore everything at once. But a useful beginning rarely comes from doing more. It comes from knowing what deserves your attention now.</p>
+
+            <h3>Direction is not the same as a fixed plan</h3>
+            <p>A direction gives your attention somewhere meaningful to go. It does not require you to predict every stage, choose a permanent identity or commit to a finished outcome before you have learned enough.</p>
+            <p>Your direction may change as you gain experience. That is not a failure of intention. It is part of learning. The purpose of this first step is to give your curiosity a centre, so that the next choice becomes easier to recognise.</p>
+
+            <h3>Begin with what is present</h3>
+            <p>Look at your life and work as they are today. Perhaps there is a question you keep returning to, a skill you want to develop, a project waiting for attention or an area of your life that needs more understanding. You do not have to choose the most impressive possibility. Choose the one that feels relevant and workable.</p>
+            <div className="academy-direction-cards">
+              <div><span>01 · UNDERSTAND</span><strong>I want to learn</strong><p>A subject, a system, a new skill or a clearer way to understand something that matters to me.</p></div>
+              <div><span>02 · DEVELOP</span><strong>I want to grow</strong><p>A personal practice, a capability, a way of working or a more considered relationship with my time and attention.</p></div>
+              <div><span>03 · CREATE</span><strong>I want to make something</strong><p>A book, brand, course, visual identity, digital product, community project or another meaningful creation.</p></div>
+              <div><span>04 · ORGANISE</span><strong>I want to bring clarity</strong><p>Scattered ideas, resources, decisions or ongoing work that need a clearer structure.</p></div>
+            </div>
+
+            <h3>Use three questions to find your starting point</h3>
+            <div className="academy-direction-questions">
+              <div><span>QUESTION ONE</span><strong>What keeps asking for my attention?</strong><p>Notice what you return to repeatedly, not only what feels exciting for a moment.</p></div>
+              <div><span>QUESTION TWO</span><strong>Why does this matter now?</strong><p>Connect the interest to a real need, value, challenge or possibility in your present life.</p></div>
+              <div><span>QUESTION THREE</span><strong>What would meaningful progress look like?</strong><p>Describe a small, observable change rather than an idealised final result.</p></div>
+            </div>
+
+            <h3>Choose one direction for this season</h3>
+            <p>For now, choose one focus. You can keep other interests in view without turning all of them into active projects. Giving one direction enough space to develop is often more useful than opening ten paths and feeling responsible for all of them.</p>
+            <p>A helpful direction statement is simple:</p>
+            <blockquote className="academy-direction-statement">For this season, I want to <strong>[learn, understand, develop or create]</strong> <strong>[the subject or project]</strong> because <strong>[the reason it matters]</strong>. My first practical step is <strong>[one action I can take]</strong>.</blockquote>
+
+            <h3>Make the first step small enough to begin</h3>
+            <p>Your first step might be to read one lesson, write a page of notes, gather three useful references, describe an idea in a few sentences or open a project in Studio. Choose an action that can be completed without waiting for perfect conditions.</p>
+            <p>Do not confuse preparation with progress. Research and planning are useful when they help you move. If you keep preparing but never take a first step, simplify the task until you can begin.</p>
+
+            <h3>Let the ecosystem support the direction</h3>
+            <p>Use the Academy when you need to learn. Explore the Method when you need to understand the framework. Use Creator Space for personal reflection and Studio when you are ready to develop a project. Other spaces can support your work as their features and connections become available.</p>
+            <p>You are not expected to use every part of BLINKITA at once. Start with the space that serves your present intention, and explore further when there is a real reason to do so.</p>
+
+            <div className="academy-reflection">
+              <span>SET YOUR FIRST LEARNING INTENTION</span>
+              <ol>
+                <li>What is the one subject, question or project I want to give attention to now?</li>
+                <li>Why is it meaningful at this point in my life?</li>
+                <li>What would I like to understand, develop or create?</li>
+                <li>What is one practical step I can take in the next seven days?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>CONTINUE YOUR JOURNEY</span>
+              <p>Explore <a href="/world/academy">Academy</a> for learning, <a href="/world/method">Method</a> for the framework, <a href="/world/creator">Creator Space</a> for reflection or <a href="/world/studio">Studio</a> to begin shaping a project.</p>
             </div>
           </article>
         </details>
