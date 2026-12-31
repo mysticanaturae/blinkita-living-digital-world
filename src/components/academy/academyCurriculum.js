@@ -73,7 +73,7 @@ export const academyCurriculum = [
           "Maya astronomy: Venus, the Sun and celestial cycles",
           "Maya cosmovision: the Ceiba tree, the three worlds and the living universe",
           "Yok'hah Maya and consciousness: the body and embodied awareness",
-          "Using daily reflection without treating interpretation as certainty"
+          "Using daily reflection with care: calendar knowledge, meaning and personal experience"
         ]
       }
     ]
