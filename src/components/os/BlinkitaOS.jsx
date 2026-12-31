@@ -325,11 +325,10 @@ export default function BlinkitaOS() {
             <LivingIntelligencePanel worldId="os" />
 
 <section className="os-portals">
-        <div className="os-section-label">THE 14 LIVING WORLDS™</div>
+        <div className="os-section-label">THE CONNECTED BLINKITA PORTALS™</div>
 
         <p className="os-portals-intro">
-          The OS is not a destination separated from the rest of BLINKITA.
-          Its architecture becomes alive through the Worlds themselves.
+          Explore the connected spaces that bring the BLINKITA ecosystem to life. Each portal opens a different part of the same living system.
         </p>
 
         <div className="os-portal-grid">
