@@ -268,18 +268,24 @@ export const LivingIntelligenceConversation = {
 
 
 
-        if (!response.ok) {
+        const contentType =
+            response.headers.get("content-type") || "";
 
+        if (!contentType.includes("application/json")) {
             throw new Error(
-                "Living Intelligence could not respond."
+                "The Living Intelligence API endpoint is not available in this environment."
             );
-
         }
-
-
 
         const data =
             await response.json();
+
+        if (!response.ok) {
+            throw new Error(
+                data.error ||
+                "Living Intelligence could not respond."
+            );
+        }
 
 
 
