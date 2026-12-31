@@ -1370,11 +1370,16 @@ export default function WorldBuilderHome() {
             </section>
 
             <section className="creator-birth-journey">
-                <div className="creator-birth-journey-heading">
-                    <span className="world-builder-card-label">YOUR BIRTH ENERGY</span>
-                    <h2>Calculate your birth energy.</h2>
-                    <p>Your date of birth reveals your personal starting point in the Tzolk’in. You can return here whenever you want to explore it again.</p>
-                </div>
+                <details className="creator-birth-journey-expand">
+                    <summary className="creator-birth-journey-summary">
+                        <div className="creator-birth-journey-heading">
+                            <span className="world-builder-card-label">YOUR BIRTH ENERGY</span>
+                            <h2>Calculate your birth energy.</h2>
+                            <p>Your date of birth reveals your personal starting point in the Tzolk’in. You can return here whenever you want to explore it again.</p>
+                        </div>
+                        <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="creator-birth-journey-content">
 
 
                 {/* =================================================
@@ -1629,6 +1634,8 @@ export default function WorldBuilderHome() {
                         </div>
                     </div>
                 </div>
+                    </div>
+                </details>
             </section>
             </section>
 
