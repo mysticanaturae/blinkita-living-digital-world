@@ -92,8 +92,8 @@
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
-  min-height: 340px;
-  padding: 22px 22px 20px;
+  min-height: 285px;
+  padding: 24px 24px 22px;
   overflow: hidden;
   border: 1px solid rgba(41, 88, 75, .13);
   border-radius: 23px;
@@ -183,7 +183,7 @@
   place-items: center;
   width: 112px;
   height: 112px;
-  margin: 20px auto 17px;
+  margin: 0;
   align-self: center;
   border-radius: 50%;
   background: color-mix(in srgb, var(--portal-accent) 12%, white);
@@ -206,7 +206,7 @@
   position: relative;
   z-index: 1;
   display: block;
-  min-height: 2.5em;
+  min-height: 2.6em;
   color: #1d4a41;
   font-size: clamp(.82rem, 1.1vw, .98rem);
   font-weight: 800;
@@ -218,7 +218,7 @@
   position: relative;
   z-index: 1;
   display: block;
-  margin-top: 8px;
+  margin-top: 12px;
   color: #62736b;
   font-size: .83rem;
   line-height: 1.55;
@@ -232,7 +232,7 @@
   justify-content: space-between;
   width: 100%;
   margin-top: auto;
-  padding-top: 19px;
+  padding-top: 24px;
   color: color-mix(in srgb, var(--portal-accent) 72%, #17463f);
   font-size: .63rem;
   font-weight: 900;
@@ -275,7 +275,7 @@
 
 @media (max-width: 1100px) {
   .ecosystem-world-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .ecosystem-world-card { min-height: 330px; }
+  .ecosystem-world-card { min-height: 280px; }
 }
 
 @media (max-width: 720px) {
@@ -284,10 +284,8 @@
   .ecosystem-heading h1 { font-size: clamp(2.1rem, 9vw, 3.4rem); }
   .ecosystem-heading p { margin-top: 14px; font-size: .94rem; }
   .ecosystem-world-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .ecosystem-world-card { min-height: 300px; padding: 17px 15px 16px; border-radius: 19px; }
+  .ecosystem-world-card { min-height: 260px; padding: 19px 16px 18px; border-radius: 19px; }
   .ecosystem-card-category { font-size: .52rem; letter-spacing: .1em; }
-  .ecosystem-card-symbol { width: 88px; height: 88px; margin: 17px auto 14px; }
-  .ecosystem-card-symbol img { width: 70px; height: 70px; }
   .ecosystem-card-name { font-size: .76rem; }
   .ecosystem-card-description { font-size: .76rem; }
   .ecosystem-card-enter { font-size: .56rem; letter-spacing: .11em; }
@@ -296,8 +294,6 @@
 @media (max-width: 370px) {
   .ecosystem-world-grid { grid-template-columns: 1fr; }
   .ecosystem-world-card { min-height: 270px; }
-  .ecosystem-card-symbol { width: 96px; height: 96px; }
-  .ecosystem-card-symbol img { width: 76px; height: 76px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
