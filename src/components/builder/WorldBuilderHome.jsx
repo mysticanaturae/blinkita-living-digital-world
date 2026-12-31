@@ -681,6 +681,17 @@ export default function WorldBuilderHome() {
 
 
     function goToLivingWorlds() {
+        const hasSeedInput = Object.values(answers).some(
+            value => String(value || "").trim()
+        );
+
+        if (!hasSeedInput) {
+            setCreationError(
+                "Add at least one answer before creating your Living World."
+            );
+            return;
+        }
+
         const latestStored = getStoredWorldBuilder();
         const finalAnalysis =
             analysis ||
