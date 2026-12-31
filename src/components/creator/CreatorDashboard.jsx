@@ -1343,31 +1343,14 @@ export default function WorldBuilderHome() {
                                     </div>
 
 
-                                    <div
-                                        className="
-                                            birth-result-identity
-                                        "
-                                    >
-
-                                        <span>
-                                            YOUR BIRTH ENERGY
-                                        </span>
-
-                                        <h2>
-                                            {birthMatrix.tone}{" "}
-                                            {birthMatrix.signIndex === 2 ? getReadableTzolkinSign(TZOLKIN_SIGNS[2]) : birthMatrix.sign}
-                                        </h2>
-
-                                        <p>
-                                            {birthMatrix.signIndex === 2 ? "Zora" : birthMatrix.localSign}
-                                            {" · "}
-                                            {birthMatrix.element}
-                                        </p>
-
-                                        <strong>
-                                            Kin {birthMatrix.kin}
-                                        </strong>
-
+                                    <div className="birth-result-identity creator-birth-identity">
+                                        <span>YOUR BIRTH ENERGY</span>
+                                        <h2>{birthMatrix.tone} {TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]?.classic || birthMatrix.sign}</h2>
+                                        <p>{TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]?.local || birthMatrix.localSign} · {TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]?.meaning || birthMatrix.element}</p>
+                                        <strong>Kin {birthMatrix.kin}</strong>
+                                        <div className="creator-sign-keywords">
+                                            {getTzolkinKeywords(TZOLKIN_SIGNS[birthMatrix.signIndex ?? TZOLKIN_SIGNS.findIndex(item => item.classic === birthMatrix.sign)]).map(word => <span key={word}>{word}</span>)}
+                                        </div>
                                     </div>
 
                                 </div>
@@ -1380,20 +1363,7 @@ export default function WorldBuilderHome() {
                                     "
                                 >
 
-                                    <p
-                                        className="
-                                            birth-reading-main
-                                        "
-                                    >
-                                        Your birth energy is{" "}
-                                        <strong>
-                                            {birthMatrix.tone}{" "}
-                                            {birthMatrix.signIndex === 2 ? getReadableTzolkinSign(TZOLKIN_SIGNS[2]) : birthMatrix.sign}
-                                        </strong>
-                                        {" — "}
-                                        {birthMatrix.signIndex === 2 ? "Zora" : birthMatrix.localSign},{" "}
-                                        {birthMatrix.element}.
-                                    </p>
+                                    <p className="birth-reading-main">Your birth sign is <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.classic : birthMatrix.sign}</strong>, known as <strong>{birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.local : birthMatrix.localSign}</strong> · {birthMatrix.signIndex != null ? TZOLKIN_SIGNS[birthMatrix.signIndex]?.meaning : birthMatrix.element}.</p>
 
                                     <p
                                         className="
