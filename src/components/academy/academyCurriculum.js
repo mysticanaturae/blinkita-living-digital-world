@@ -138,6 +138,100 @@ export const academyCurriculum = [
   }
 ];
 
+
+export const academyDomains = [
+  {
+    id: "body",
+    number: "01",
+    name: "BLINKITA BODY",
+    essence: "The intelligence of the body, vitality and embodied wellbeing.",
+    knowledge: [
+      { title: "Body Intelligence", description: "Understand body awareness, everyday signals, movement and sustainable habits.", status: "coming-soon" },
+      { title: "Nutrition & Conscious Eating", description: "Explore nourishment, food awareness and practical foundations for everyday eating.", status: "coming-soon" },
+      { title: "Maya Abdominal Wisdom", description: "Explore the history, context and contemporary practice of Maya abdominal massage with cultural care.", status: "coming-soon" },
+      { title: "Movement & Everyday Vitality", description: "Learn how movement, recovery and consistency support everyday vitality.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Čarovnija Vitkosti · Magickal Vitality", description: "A guided learning journey bringing together body awareness, nutrition, movement, habits and self-relationship.", status: "coming-soon" },
+      { title: "Body Awareness Practices", description: "Guided practices for noticing, listening to and caring for the body.", status: "coming-soon" },
+      { title: "Maya Abdominal Massage Practice", description: "Experiential learning and demonstrations, with clear scope, consent and cultural context.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "mind",
+    number: "02",
+    name: "BLINKITA MIND",
+    essence: "Consciousness, inner patterns, imagination and personal transformation.",
+    knowledge: [
+      { title: "Hypnosis & the Mind", description: "Understand foundational concepts, attention, suggestion and the responsible use of hypnosis.", status: "coming-soon" },
+      { title: "Inner Patterns & Beliefs", description: "Explore how beliefs, habits and personal narratives can shape experience.", status: "coming-soon" },
+      { title: "Self-Hypnosis Foundations", description: "Learn the principles and boundaries of self-hypnosis and guided relaxation.", status: "coming-soon" },
+      { title: "Consciousness & Symbolic Exploration", description: "Explore imagination, symbolism and personal meaning while distinguishing reflection from established evidence.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "The Purpose of My Soul", description: "A guided audio experience for personal reflection and purpose exploration.", status: "coming-soon" },
+      { title: "Reverse Healing", description: "Explore the user's own developed method as a personal reflective practice, with its framework and limits clearly explained.", status: "coming-soon" },
+      { title: "12-Strand DNA Activation", description: "A spiritual and symbolic audio experience, clearly presented as a contemporary personal-development practice rather than a biological DNA intervention.", status: "coming-soon" },
+      { title: "Self-Hypnosis & Guided Audio Library", description: "Guided audio practices for relaxation, focus and self-reflection.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "time",
+    number: "03",
+    name: "BLINKITA TIME",
+    essence: "Living time, celestial cycles, calendars and the relationship between Earth and sky.",
+    knowledge: [
+      { title: "Living Time Foundations", description: "The Tzolk'in, Haab', Long Count, Calendar Round, Maya daykeeping, astronomy and cultural context.", status: "available", programId: "living-time" },
+      { title: "BLINKITA 13 Zodiac & 13 Houses", description: "Explore the actual sky, the thirteen constellations and the BLINKITA interpretive framework.", status: "coming-soon" },
+      { title: "Astronomy & Planetarium", description: "Study celestial positions, planetary motion, observation and the difference between astronomy and astrological interpretation.", status: "coming-soon" },
+      { title: "My Star Origin & Earth Stars", description: "Explore personal birth-sky context and the relationship between celestial and terrestrial perspectives.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Daily Living Time Practice", description: "A guided practice for observing calendar cycles and recording personal reflections with cultural and historical care.", status: "coming-soon" },
+      { title: "My Star Origin Reading", description: "A personal exploration of birth-sky data within the BLINKITA framework.", status: "coming-soon" },
+      { title: "Planetarium Observation Practice", description: "Learn to observe and document the changing sky through guided activities.", status: "coming-soon" },
+      { title: "BLINKITA Horoscope Practice", description: "Explore how astronomical data is interpreted within the contemporary BLINKITA system.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "life",
+    number: "04",
+    name: "BLINKITA LIFE",
+    essence: "Creation, purpose, meaningful work, relationships and bringing ideas into the world.",
+    knowledge: [
+      { title: "From Idea to Creation", description: "Define an idea, audience and purpose; choose a format; structure, prototype and review a project.", status: "available", programId: "idea-to-creation" },
+      { title: "Creative Intelligence & Storytelling", description: "Explore writing, books, visual communication, media and creative process.", status: "coming-soon" },
+      { title: "Conscious Entrepreneurship", description: "Learn foundations of offers, positioning, ethical marketing and sustainable business development.", status: "coming-soon" },
+      { title: "Life Direction & Personal Mastery", description: "Explore purpose, values, decisions and the design of a meaningful everyday life.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Creation Portfolio", description: "Build and review a practical project through the Academy's existing portfolio framework.", status: "available", programId: "idea-to-creation" },
+      { title: "Book & Publishing Studio Practice", description: "Develop a manuscript, refine it and prepare it for publication.", status: "coming-soon" },
+      { title: "Business & Brand Development", description: "Apply learning to a real offer, brand or business project.", status: "coming-soon" },
+      { title: "Life Design & Mentoring", description: "Turn reflection into practical decisions and supported action.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "circle",
+    number: "05",
+    name: "BLINKITA CIRCLE",
+    essence: "Integration of BODY, MIND, TIME and LIFE through connection, wisdom and shared experience.",
+    knowledge: [
+      { title: "START HERE · BLINKITA Foundations", description: "Understand the BLINKITA ecosystem, its five pillars and how the learning spaces work together.", status: "available", programId: "start-here" },
+      { title: "Maya Cosmovision & Living Traditions", description: "Explore worldviews, community knowledge, historical sources and contemporary Maya voices.", status: "coming-soon" },
+      { title: "Energy Practices & Healing Traditions", description: "Study the contexts, histories and contemporary forms of selected energy and healing practices.", status: "coming-soon" },
+      { title: "Yok'hah Maya & Embodied Awareness", description: "Explore contemporary teachings and embodied awareness while distinguishing them from independently documented historical evidence.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Aqua Lemu Reiki", description: "A guided introduction to the user's developed Reiki practice and its experiential framework.", status: "coming-soon" },
+      { title: "Jin Shin Jyutsu & Energy Awareness", description: "Explore guided self-help practices and reflective exercises, with clear scope and appropriate safety guidance.", status: "coming-soon" },
+      { title: "Tz'ite Divination & Reflection", description: "An introduction to the user's personal learning and practice with tz'ite' seeds, clearly distinguished from community-specific traditions.", status: "coming-soon" },
+      { title: "Light Language & Symbolic Expression", description: "Explore personal symbolic and creative expression as a contemporary experiential practice.", status: "coming-soon" },
+      { title: "Integrated BLINKITA Retreat Experiences", description: "Bring the five pillars together through guided reflection, learning and lived practice.", status: "coming-soon" }
+    ]
+  }
+];
+
 export const academyMembershipLevels = [
   {
     id: "free-basic",
