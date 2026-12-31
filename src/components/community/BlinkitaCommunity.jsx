@@ -60,6 +60,9 @@ export default function BlinkitaCommunity() {
                 <h1>
                     A LIVING COMMUNITY
                 </h1>
+                <p>
+                    Explore how people, relationships and shared creations can form a connected living ecosystem.
+                </p>
 
 
 
@@ -68,7 +71,7 @@ export default function BlinkitaCommunity() {
             <ExpandableSection
                 className="community-paths-disclosure"
                 eyebrow="YOUR LIVING CONNECTIONS"
-                title="Explore the community"
+                title="Explore the ways we connect"
                 description="Discover people, relationships, creators and shared worlds that are becoming together."
             >
             <section
