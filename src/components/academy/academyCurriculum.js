@@ -9,6 +9,8 @@ export const academyCurriculum = [
     modules: [
       {
         title: "Welcome to BLINKITA",
+        outcome: "Explain the idea of a Living Digital World and describe how a connected environment can give projects, knowledge and personal context a coherent place.",
+        evidence: "A short explanation of the Living Digital World concept and one example of a project or area of life that could benefit from a connected space.",
         lessons: [
           "What is a Living Digital World?",
           "The idea behind BLINKITA",
@@ -17,6 +19,8 @@ export const academyCurriculum = [
       },
       {
         title: "Explore the Ecosystem",
+        outcome: "Distinguish the roles of the main BLINKITA spaces and identify where learning, planning, creation, resources and saved context belong.",
+        evidence: "A simple ecosystem map showing the spaces relevant to one personal learning or creation journey and how they relate.",
         lessons: [
           "How the 13 main spaces work together",
           "Academy, Method and Studio: three different roles",
@@ -25,6 +29,8 @@ export const academyCurriculum = [
       },
       {
         title: "Begin with Intention",
+        outcome: "Choose a meaningful learning direction, formulate a useful intention and turn curiosity into a manageable next action.",
+        evidence: "A written learning intention with a clear focus, a practical action and a way to notice or review progress.",
         lessons: [
           "Choose a meaningful direction",
           "Create your first learning intention",
@@ -43,6 +49,8 @@ export const academyCurriculum = [
     modules: [
       {
         title: "Understanding Calendar Time",
+        outcome: "Explain what calendars measure and distinguish the structures and purposes of the Tzolk'in, Haab', Long Count and Calendar Round.",
+        evidence: "A calendar comparison that identifies each system's structure, cycle or counting purpose without treating them as interchangeable.",
         lessons: [
           "What is a calendar and what does it measure?",
           "Linear time, cycles and recurring patterns",
@@ -54,6 +62,8 @@ export const academyCurriculum = [
       },
       {
         title: "Reading the Tzolk'in",
+        outcome: "Identify the 13-number and 20-day-name cycles, read a Tzolk'in date and explain how language and community context affect names and interpretation.",
+        evidence: "A correctly explained example date, including its number, day sign, sequence context and a note distinguishing structural information from interpretation.",
         lessons: [
           "The relationship between numbers and day signs",
           "The 13 numbers: understanding the number cycle",
@@ -64,6 +74,8 @@ export const academyCurriculum = [
       },
       {
         title: "Knowledge, Context and Practice",
+        outcome: "Evaluate sources and distinguish archaeological and historical evidence, contemporary Maya knowledge, personal testimony and modern interpretation.",
+        evidence: "A short source review with attribution, context and a reflection that identifies what is documented, what varies by community and what remains interpretive.",
         lessons: [
           "Maya calendar traditions: history, diversity and living knowledge",
           "The Keepers of Time: the Maya Ajq'ijab' and my initiation as Saq I'x",
