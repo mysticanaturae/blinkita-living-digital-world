@@ -226,9 +226,7 @@ export function calculateTzolkin(date){
 
 
 
-    const kin =
-
-        ((days % 260) + 260) % 260 + 1;
+    const kin = ((days + 159) % 260 + 260) % 260 + 1;
 
 
 
