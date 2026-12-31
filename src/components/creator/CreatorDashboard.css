@@ -2559,7 +2559,7 @@
 /* ============================================================
    BLINKITA ORACLE · PREMIUM DECK EXPERIENCE
    ============================================================ */
-.creator-dashboard-page .oracle-deck-premium {
+.world-builder-page .oracle-deck-premium {
     --oracle-ink: #193b3b;
     --oracle-muted: #667d78;
     --oracle-gold: #b99a60;
@@ -2578,101 +2578,106 @@
       linear-gradient(135deg, #fbfaf4 0%, #f1f0e8 48%, #e8f0eb 100%);
     box-shadow: 0 32px 90px rgba(29, 59, 55, .10), inset 0 1px 0 rgba(255,255,255,.9);
 }
-.creator-dashboard-page .oracle-deck-atmosphere { position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.65; }
-.creator-dashboard-page .oracle-atmosphere-ring { position:absolute; width:520px; height:520px; border:1px solid rgba(181,151,94,.18); border-radius:50%; right:-120px; top:120px; }
-.creator-dashboard-page .oracle-atmosphere-ring-two { width:390px; height:390px; right:-55px; top:185px; }
-.creator-dashboard-page .oracle-atmosphere-ring-three { width:260px; height:260px; right:10px; top:250px; }
-.creator-dashboard-page .oracle-atmosphere-sun { position:absolute; right:15%; top:13%; color:rgba(187,151,83,.22); font-size:88px; }
-.creator-dashboard-page .oracle-atmosphere-star { position:absolute; color:rgba(187,151,83,.55); font-size:24px; }
-.creator-dashboard-page .oracle-atmosphere-star-one { right:11%; top:22%; }
-.creator-dashboard-page .oracle-atmosphere-star-two { right:37%; bottom:15%; }
-.creator-dashboard-page .oracle-premium-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:36px; position:relative; }
-.creator-dashboard-page .oracle-premium-eyebrow,
-.creator-dashboard-page .oracle-premium-overline { display:block; color:#9c8050; font-size:.68rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase; }
-.creator-dashboard-page .oracle-premium-heading h2 { margin:22px 0 16px; color:#173b3a; font-family:Georgia,serif; font-size:clamp(2.7rem,5vw,5rem); line-height:.98; font-weight:400; letter-spacing:-.055em; }
-.creator-dashboard-page .oracle-premium-heading h2 em { color:#6e9d91; font-weight:400; }
-.creator-dashboard-page .oracle-premium-heading p { max-width:540px; margin:0; color:#607873; font-size:1rem; line-height:1.8; }
-.creator-dashboard-page .oracle-premium-today { display:flex; flex-direction:column; align-items:center; min-width:150px; padding:20px 22px; border-left:1px solid rgba(176,151,103,.35); text-align:center; }
-.creator-dashboard-page .oracle-premium-today-symbol { color:#b3955d; font-family:Georgia,serif; font-size:2.7rem; line-height:1; }
-.creator-dashboard-page .oracle-premium-today-label { margin:12px 0 7px; color:#8a806d; font-size:.57rem; letter-spacing:.16em; }
-.creator-dashboard-page .oracle-premium-today strong { color:#264b47; font-family:Georgia,serif; font-size:1rem; font-weight:400; }
-.creator-dashboard-page .oracle-premium-experience { display:grid; grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr); gap:clamp(30px,6vw,90px); align-items:center; margin-top:52px; }
-.creator-dashboard-page .oracle-premium-invitation { max-width:410px; }
-.creator-dashboard-page .oracle-premium-invitation h3 { margin:16px 0 14px; color:#214643; font-family:Georgia,serif; font-size:clamp(1.8rem,3vw,2.7rem); line-height:1.12; font-weight:400; letter-spacing:-.035em; }
-.creator-dashboard-page .oracle-premium-invitation p { color:#617873; font-size:.94rem; line-height:1.85; }
-.creator-dashboard-page .oracle-premium-count { display:flex; align-items:center; gap:22px; margin:28px 0; }
-.creator-dashboard-page .oracle-premium-count div { display:flex; flex-direction:column; gap:5px; }
-.creator-dashboard-page .oracle-premium-count strong { color:#315b53; font-family:Georgia,serif; font-size:2rem; font-weight:400; }
-.creator-dashboard-page .oracle-premium-count span { color:#8a8c7f; font-size:.56rem; letter-spacing:.13em; }
-.creator-dashboard-page .oracle-premium-count i { width:1px; height:40px; background:rgba(176,151,103,.4); }
-.creator-dashboard-page .oracle-premium-draw { display:inline-flex; align-items:center; justify-content:center; gap:12px; padding:15px 23px; border:1px solid rgba(160,133,83,.45); border-radius:99px; color:#fdfbf4; background:linear-gradient(125deg,#3c7168,#244d49); box-shadow:0 12px 28px rgba(38,79,72,.16); font-size:.68rem; letter-spacing:.12em; transition:transform .25s, box-shadow .25s; }
-.creator-dashboard-page .oracle-premium-draw:hover { transform:translateY(-3px); box-shadow:0 18px 34px rgba(38,79,72,.22); }
-.creator-dashboard-page .oracle-premium-hint { display:block; max-width:280px; margin-top:13px; color:#8a958c; font-size:.72rem; line-height:1.6; }
-.creator-dashboard-page .oracle-premium-deck-scene { position:relative; min-height:440px; display:flex; flex-direction:column; justify-content:center; align-items:center; overflow:hidden; }
-.creator-dashboard-page .oracle-premium-deck-glow { position:absolute; width:380px; height:300px; border-radius:50%; background:radial-gradient(ellipse,rgba(107,173,160,.24),rgba(204,186,144,.13) 48%,transparent 72%); filter:blur(12px); }
-.creator-dashboard-page .oracle-premium-deck-caption { position:absolute; top:12px; left:0; right:0; display:flex; justify-content:space-between; color:#8c8d7e; font-size:.57rem; letter-spacing:.17em; }
-.creator-dashboard-page .oracle-premium-stack { position:relative; width:min(100%,520px); height:340px; display:flex; align-items:center; justify-content:center; perspective:1100px; }
-.creator-dashboard-page .oracle-stack-card { position:absolute; left:50%; top:50%; width:clamp(132px,16vw,184px); height:278px; padding:0; border:0; border-radius:13px; overflow:visible; background:transparent; box-shadow:0 16px 30px rgba(37,62,56,.18); transform:translate(-50%,-50%) rotate(calc((var(--stack-index) - 4.5) * 5deg)) translateX(calc((var(--stack-index) - 4.5) * 24px)) translateY(calc(abs(var(--stack-index) - 4.5) * 3px)); transform-origin:50% 90%; transition:transform .35s cubic-bezier(.2,.75,.25,1), filter .35s; cursor:pointer; }
-.creator-dashboard-page .oracle-stack-card:hover { z-index:20; transform:translate(-50%,-58%) rotate(calc((var(--stack-index) - 4.5) * 4deg)) translateX(calc((var(--stack-index) - 4.5) * 25px)) scale(1.045); filter:drop-shadow(0 22px 24px rgba(34,74,65,.2)); }
-.creator-dashboard-page .oracle-stack-card-inner { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; height:100%; overflow:hidden; border:1px solid rgba(230,207,151,.8); border-radius:13px; color:#e9d9ae; background:radial-gradient(circle at 50% 35%,rgba(94,153,139,.35),transparent 44%),linear-gradient(145deg,#24504a,#102f31 70%,#1a3e3b); box-shadow:inset 0 0 0 5px rgba(226,207,161,.10),inset 0 0 0 7px rgba(226,207,161,.24); }
-.creator-dashboard-page .oracle-stack-card-inner:before { content:""; position:absolute; inset:13px; border:1px solid rgba(222,199,148,.34); border-radius:8px; }
-.creator-dashboard-page .oracle-stack-orbit { position:absolute; width:138px; height:138px; border:1px solid rgba(221,197,146,.23); border-radius:50%; }
-.creator-dashboard-page .oracle-stack-orbit-two { width:104px; height:104px; }
-.creator-dashboard-page .oracle-stack-sun { position:relative; z-index:1; color:#e8d4a1; font-family:Georgia,serif; font-size:3rem; text-shadow:0 0 28px rgba(224,197,136,.35); }
-.creator-dashboard-page .oracle-stack-wordmark { position:relative; z-index:1; margin-top:22px; font-family:Georgia,serif; font-size:1rem; letter-spacing:.2em; }
-.creator-dashboard-page .oracle-stack-submark { position:relative; z-index:1; margin-top:7px; font-size:.44rem; letter-spacing:.18em; }
-.creator-dashboard-page .oracle-stack-number { position:absolute; bottom:22px; z-index:1; font-size:.58rem; letter-spacing:.16em; }
-.creator-dashboard-page .oracle-premium-deck-footnote { margin-top:3px; color:#8b9285; font-family:Georgia,serif; font-size:.94rem; font-style:italic; }
-.creator-dashboard-page .oracle-premium-footer { display:flex; align-items:center; justify-content:center; gap:18px; margin-top:44px; color:#8b8d80; font-size:.58rem; letter-spacing:.22em; }
-.creator-dashboard-page .oracle-premium-footer i { width:4px; height:4px; border-radius:50%; background:#b69a64; }
-.creator-dashboard-page .oracle-reveal-section { width:min(1180px,calc(100% - 64px)); margin:30px auto 90px; padding:clamp(28px,5vw,64px); border:1px solid rgba(179,157,111,.28); border-radius:30px; color:#244641; background:linear-gradient(135deg,#fbfaf4,#eef3ed); box-shadow:0 25px 75px rgba(29,59,55,.10); scroll-margin-top:30px; }
-.creator-dashboard-page .oracle-reveal-topline { display:flex; align-items:center; justify-content:space-between; color:#9b8052; font-size:.64rem; letter-spacing:.2em; }
-.creator-dashboard-page .oracle-reveal-topline button { padding:8px 0; color:#6f8179; background:transparent; box-shadow:none; font-size:.6rem; }
-.creator-dashboard-page .oracle-reveal-content { display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1fr); gap:clamp(30px,6vw,76px); align-items:center; margin-top:25px; }
-.creator-dashboard-page .oracle-reveal-art { position:relative; max-width:350px; margin:auto; }
-.creator-dashboard-page .oracle-reveal-art-halo { position:absolute; inset:12%; border-radius:50%; background:rgba(104,172,157,.24); filter:blur(32px); }
-.creator-dashboard-page .oracle-reveal-art img { position:relative; display:block; width:100%; height:auto; max-height:480px; object-fit:contain; border-radius:5px; box-shadow:0 24px 55px rgba(30,59,54,.16); }
-.creator-dashboard-page .oracle-reveal-number { display:block; margin-top:24px; color:#9b927e; font-size:.61rem; letter-spacing:.18em; }
-.creator-dashboard-page .oracle-reveal-copy h2 { margin:12px 0 18px; color:#204541; font-family:Georgia,serif; font-size:clamp(2.5rem,5vw,4.2rem); font-weight:400; letter-spacing:-.045em; }
-.creator-dashboard-page .oracle-reveal-message { max-width:590px; color:#607771; font-size:1rem; line-height:1.9; }
-.creator-dashboard-page .oracle-reveal-today { margin:25px 0; color:#9b8052; font-size:.65rem; letter-spacing:.14em; }
-.creator-dashboard-page .oracle-reveal-today span { padding:0 8px; }
+.world-builder-page .oracle-deck-atmosphere { position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.65; }
+.world-builder-page .oracle-atmosphere-ring { position:absolute; width:520px; height:520px; border:1px solid rgba(181,151,94,.18); border-radius:50%; right:-120px; top:120px; }
+.world-builder-page .oracle-atmosphere-ring-two { width:390px; height:390px; right:-55px; top:185px; }
+.world-builder-page .oracle-atmosphere-ring-three { width:260px; height:260px; right:10px; top:250px; }
+.world-builder-page .oracle-atmosphere-sun { position:absolute; right:15%; top:13%; color:rgba(187,151,83,.22); font-size:88px; }
+.world-builder-page .oracle-atmosphere-star { position:absolute; color:rgba(187,151,83,.55); font-size:24px; }
+.world-builder-page .oracle-atmosphere-star-one { right:11%; top:22%; }
+.world-builder-page .oracle-atmosphere-star-two { right:37%; bottom:15%; }
+.world-builder-page .oracle-premium-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:36px; position:relative; }
+.world-builder-page .oracle-premium-eyebrow,
+.world-builder-page .oracle-premium-overline { display:block; color:#9c8050; font-size:.68rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase; }
+.world-builder-page .oracle-premium-heading h2 { margin:22px 0 16px; color:#173b3a; font-family:Georgia,serif; font-size:clamp(2.7rem,5vw,5rem); line-height:.98; font-weight:400; letter-spacing:-.055em; }
+.world-builder-page .oracle-premium-heading h2 em { color:#6e9d91; font-weight:400; }
+.world-builder-page .oracle-premium-heading p { max-width:540px; margin:0; color:#607873; font-size:1rem; line-height:1.8; }
+.world-builder-page .oracle-premium-today { display:flex; flex-direction:column; align-items:center; min-width:150px; padding:20px 22px; border-left:1px solid rgba(176,151,103,.35); text-align:center; }
+.world-builder-page .oracle-premium-today-symbol { color:#b3955d; font-family:Georgia,serif; font-size:2.7rem; line-height:1; }
+.world-builder-page .oracle-premium-today-label { margin:12px 0 7px; color:#8a806d; font-size:.57rem; letter-spacing:.16em; }
+.world-builder-page .oracle-premium-today strong { color:#264b47; font-family:Georgia,serif; font-size:1rem; font-weight:400; }
+.world-builder-page .oracle-premium-experience { display:grid; grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr); gap:clamp(30px,6vw,90px); align-items:center; margin-top:52px; }
+.world-builder-page .oracle-premium-invitation { max-width:410px; }
+.world-builder-page .oracle-premium-invitation h3 { margin:16px 0 14px; color:#214643; font-family:Georgia,serif; font-size:clamp(1.8rem,3vw,2.7rem); line-height:1.12; font-weight:400; letter-spacing:-.035em; }
+.world-builder-page .oracle-premium-invitation p { color:#617873; font-size:.94rem; line-height:1.85; }
+.world-builder-page .oracle-premium-count { display:flex; align-items:center; gap:22px; margin:28px 0; }
+.world-builder-page .oracle-premium-count div { display:flex; flex-direction:column; gap:5px; }
+.world-builder-page .oracle-premium-count strong { color:#315b53; font-family:Georgia,serif; font-size:2rem; font-weight:400; }
+.world-builder-page .oracle-premium-count span { color:#8a8c7f; font-size:.56rem; letter-spacing:.13em; }
+.world-builder-page .oracle-premium-count i { width:1px; height:40px; background:rgba(176,151,103,.4); }
+.world-builder-page .oracle-premium-draw { display:inline-flex; align-items:center; justify-content:center; gap:12px; padding:15px 23px; border:1px solid rgba(160,133,83,.45); border-radius:99px; color:#fdfbf4; background:linear-gradient(125deg,#3c7168,#244d49); box-shadow:0 12px 28px rgba(38,79,72,.16); font-size:.68rem; letter-spacing:.12em; transition:transform .25s, box-shadow .25s; }
+.world-builder-page .oracle-premium-draw:hover { transform:translateY(-3px); box-shadow:0 18px 34px rgba(38,79,72,.22); }
+.world-builder-page .oracle-premium-hint { display:block; max-width:280px; margin-top:13px; color:#8a958c; font-size:.72rem; line-height:1.6; }
+.world-builder-page .oracle-premium-deck-scene { position:relative; min-height:440px; display:flex; flex-direction:column; justify-content:center; align-items:center; overflow:hidden; }
+.world-builder-page .oracle-premium-deck-glow { position:absolute; width:380px; height:300px; border-radius:50%; background:radial-gradient(ellipse,rgba(107,173,160,.24),rgba(204,186,144,.13) 48%,transparent 72%); filter:blur(12px); }
+.world-builder-page .oracle-premium-deck-caption { position:absolute; top:12px; left:0; right:0; display:flex; justify-content:space-between; color:#8c8d7e; font-size:.57rem; letter-spacing:.17em; }
+.world-builder-page .oracle-premium-stack { position:relative; width:min(100%,520px); height:340px; display:flex; align-items:center; justify-content:center; perspective:1100px; }
+.world-builder-page .oracle-stack-card { position:absolute; left:50%; top:50%; z-index:calc(var(--stack-index) + 1); width:clamp(132px,16vw,184px); height:278px; padding:0; border:0; border-radius:13px; overflow:visible; background:transparent; box-shadow:0 12px 26px rgba(37,62,56,.15); transform:translate(-50%,-50%) translate(calc((var(--stack-index) - 4.5) * 3px),calc((var(--stack-index) - 4.5) * -1.2px)) rotate(calc((var(--stack-index) - 4.5) * .28deg)); transform-origin:50% 50%; transition:transform .32s cubic-bezier(.2,.75,.25,1),filter .32s; cursor:pointer; }
+.world-builder-page .oracle-stack-card:hover,.world-builder-page .oracle-stack-card:focus-visible { z-index:30; transform:translate(-50%,-59%) translate(calc((var(--stack-index) - 4.5) * 3px),calc((var(--stack-index) - 4.5) * -1.2px - 12px)) rotate(0deg) scale(1.035); filter:drop-shadow(0 22px 24px rgba(34,74,65,.2)); }
+.world-builder-page .oracle-stack-card-inner { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; height:100%; overflow:hidden; border:1px solid rgba(230,207,151,.8); border-radius:13px; color:#e9d9ae; background:radial-gradient(circle at 50% 35%,rgba(94,153,139,.35),transparent 44%),linear-gradient(145deg,#24504a,#102f31 70%,#1a3e3b); box-shadow:inset 0 0 0 5px rgba(226,207,161,.10),inset 0 0 0 7px rgba(226,207,161,.24); }
+.world-builder-page .oracle-stack-card-inner:before { content:""; position:absolute; inset:13px; border:1px solid rgba(222,199,148,.34); border-radius:8px; }
+.world-builder-page .oracle-stack-orbit { position:absolute; width:138px; height:138px; border:1px solid rgba(221,197,146,.23); border-radius:50%; }
+.world-builder-page .oracle-stack-orbit-two { width:104px; height:104px; }
+.world-builder-page .oracle-stack-sun { position:relative; z-index:1; color:#e8d4a1; font-family:Georgia,serif; font-size:3rem; text-shadow:0 0 28px rgba(224,197,136,.35); }
+.world-builder-page .oracle-stack-wordmark { position:relative; z-index:1; margin-top:22px; font-family:Georgia,serif; font-size:1rem; letter-spacing:.2em; }
+.world-builder-page .oracle-stack-submark { position:relative; z-index:1; margin-top:7px; font-size:.44rem; letter-spacing:.18em; }
+.world-builder-page .oracle-stack-number { position:absolute; bottom:22px; z-index:1; font-size:.58rem; letter-spacing:.16em; }
+.world-builder-page .oracle-premium-deck-footnote { margin-top:3px; color:#8b9285; font-family:Georgia,serif; font-size:.94rem; font-style:italic; }
+.world-builder-page .oracle-premium-footer { display:flex; align-items:center; justify-content:center; gap:18px; margin-top:44px; color:#8b8d80; font-size:.58rem; letter-spacing:.22em; }
+.world-builder-page .oracle-premium-footer i { width:4px; height:4px; border-radius:50%; background:#b69a64; }
+.world-builder-page .oracle-reveal-section { width:min(1180px,calc(100% - 64px)); margin:30px auto 90px; padding:clamp(28px,5vw,64px); border:1px solid rgba(179,157,111,.28); border-radius:30px; color:#244641; background:linear-gradient(135deg,#fbfaf4,#eef3ed); box-shadow:0 25px 75px rgba(29,59,55,.10); scroll-margin-top:30px; }
+.world-builder-page .oracle-reveal-topline { display:flex; align-items:center; justify-content:space-between; color:#9b8052; font-size:.64rem; letter-spacing:.2em; }
+.world-builder-page .oracle-reveal-topline button { padding:8px 0; color:#6f8179; background:transparent; box-shadow:none; font-size:.6rem; }
+.world-builder-page .oracle-reveal-content { display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1fr); gap:clamp(30px,6vw,76px); align-items:center; margin-top:25px; }
+.world-builder-page .oracle-reveal-art { position:relative; max-width:350px; margin:auto; }
+.world-builder-page .oracle-reveal-art-halo { position:absolute; inset:12%; border-radius:50%; background:rgba(104,172,157,.24); filter:blur(32px); }
+.world-builder-page .oracle-reveal-art img { position:relative; display:block; width:100%; height:auto; max-height:480px; object-fit:contain; border-radius:5px; box-shadow:0 24px 55px rgba(30,59,54,.16); }
+.world-builder-page .oracle-reveal-number { display:block; margin-top:24px; color:#9b927e; font-size:.61rem; letter-spacing:.18em; }
+.world-builder-page .oracle-reveal-copy h2 { margin:12px 0 18px; color:#204541; font-family:Georgia,serif; font-size:clamp(2.5rem,5vw,4.2rem); font-weight:400; letter-spacing:-.045em; }
+.world-builder-page .oracle-reveal-message { max-width:590px; color:#607771; font-size:1rem; line-height:1.9; }
+.world-builder-page .oracle-reveal-today { margin:25px 0; color:#9b8052; font-size:.65rem; letter-spacing:.14em; }
+.world-builder-page .oracle-reveal-today span { padding:0 8px; }
 @media(max-width:850px) {
- .creator-dashboard-page .oracle-deck-premium { width:calc(100% - 32px); padding:34px 26px; }
- .creator-dashboard-page .oracle-premium-experience { grid-template-columns:1fr; gap:20px; }
- .creator-dashboard-page .oracle-premium-invitation { max-width:620px; }
- .creator-dashboard-page .oracle-premium-deck-scene { min-height:400px; }
- .creator-dashboard-page .oracle-stack-card { width:clamp(112px,22vw,160px); height:245px; transform:translate(-50%,-50%) rotate(calc((var(--stack-index) - 4.5) * 4deg)) translateX(calc((var(--stack-index) - 4.5) * 15px)); }
- .creator-dashboard-page .oracle-stack-card:hover { transform:translate(-50%,-58%) rotate(calc((var(--stack-index) - 4.5) * 3deg)) translateX(calc((var(--stack-index) - 4.5) * 16px)) scale(1.04); }
+ .world-builder-page .oracle-deck-premium { width:calc(100% - 32px); padding:34px 26px; }
+ .world-builder-page .oracle-premium-experience { grid-template-columns:1fr; gap:20px; }
+ .world-builder-page .oracle-premium-invitation { max-width:620px; }
+ .world-builder-page .oracle-premium-deck-scene { min-height:400px; }
+ .world-builder-page .oracle-stack-card { width:clamp(112px,22vw,160px); height:245px; transform:translate(-50%,-50%) translate(calc((var(--stack-index) - 4.5) * 2.4px),calc((var(--stack-index) - 4.5) * -.9px)) rotate(calc((var(--stack-index) - 4.5) * .24deg)); }
+ .world-builder-page .oracle-stack-card:hover,.world-builder-page .oracle-stack-card:focus-visible { transform:translate(-50%,-59%) translate(calc((var(--stack-index) - 4.5) * 2.4px),calc((var(--stack-index) - 4.5) * -.9px - 10px)) rotate(0deg) scale(1.035); }
 }
 @media(max-width:560px) {
- .creator-dashboard-page .oracle-premium-heading { flex-direction:column; gap:18px; }
- .creator-dashboard-page .oracle-premium-today { flex-direction:row; justify-content:flex-start; align-items:center; gap:12px; min-width:0; padding:0; border:0; text-align:left; }
- .creator-dashboard-page .oracle-premium-today-symbol { font-size:2rem; }
- .creator-dashboard-page .oracle-premium-today-label { margin:0; }
- .creator-dashboard-page .oracle-premium-experience { margin-top:30px; }
- .creator-dashboard-page .oracle-premium-deck-scene { min-height:330px; }
- .creator-dashboard-page .oracle-premium-stack { height:260px; }
- .creator-dashboard-page .oracle-stack-card { width:clamp(82px,22vw,118px); height:190px; border-radius:9px; transform:translate(-50%,-50%) rotate(calc((var(--stack-index) - 4.5) * 4deg)) translateX(calc((var(--stack-index) - 4.5) * 10px)); }
- .creator-dashboard-page .oracle-stack-card-inner { border-radius:9px; }
- .creator-dashboard-page .oracle-stack-card-inner:before { inset:8px; }
- .creator-dashboard-page .oracle-stack-orbit { width:86px; height:86px; }
- .creator-dashboard-page .oracle-stack-orbit-two { width:64px; height:64px; }
- .creator-dashboard-page .oracle-stack-sun { font-size:2rem; }
- .creator-dashboard-page .oracle-stack-wordmark { margin-top:14px; font-size:.67rem; }
- .creator-dashboard-page .oracle-stack-submark { font-size:.32rem; }
- .creator-dashboard-page .oracle-stack-number { bottom:14px; font-size:.45rem; }
- .creator-dashboard-page .oracle-premium-deck-caption { font-size:.46rem; }
- .creator-dashboard-page .oracle-premium-footer { flex-wrap:wrap; gap:10px; font-size:.5rem; }
- .creator-dashboard-page .oracle-reveal-section { width:calc(100% - 32px); padding:26px 20px; }
- .creator-dashboard-page .oracle-reveal-content { grid-template-columns:1fr; gap:18px; }
- .creator-dashboard-page .oracle-reveal-art { max-width:250px; }
- .creator-dashboard-page .oracle-reveal-number { margin-top:8px; }
+ .world-builder-page .oracle-premium-heading { flex-direction:column; gap:18px; }
+ .world-builder-page .oracle-premium-today { flex-direction:row; justify-content:flex-start; align-items:center; gap:12px; min-width:0; padding:0; border:0; text-align:left; }
+ .world-builder-page .oracle-premium-today-symbol { font-size:2rem; }
+ .world-builder-page .oracle-premium-today-label { margin:0; }
+ .world-builder-page .oracle-premium-experience { margin-top:30px; }
+ .world-builder-page .oracle-premium-deck-scene { min-height:330px; }
+ .world-builder-page .oracle-premium-stack { height:260px; }
+ .world-builder-page .oracle-stack-card { width:clamp(82px,22vw,118px); height:190px; border-radius:9px; transform:translate(-50%,-50%) translate(calc((var(--stack-index) - 4.5) * 1.7px),calc((var(--stack-index) - 4.5) * -.7px)) rotate(calc((var(--stack-index) - 4.5) * .2deg)); }
+ .world-builder-page .oracle-stack-card-inner { border-radius:9px; }
+ .world-builder-page .oracle-stack-card-inner:before { inset:8px; }
+ .world-builder-page .oracle-stack-orbit { width:86px; height:86px; }
+ .world-builder-page .oracle-stack-orbit-two { width:64px; height:64px; }
+ .world-builder-page .oracle-stack-sun { font-size:2rem; }
+ .world-builder-page .oracle-stack-wordmark { margin-top:14px; font-size:.67rem; }
+ .world-builder-page .oracle-stack-submark { font-size:.32rem; }
+ .world-builder-page .oracle-stack-number { bottom:14px; font-size:.45rem; }
+ .world-builder-page .oracle-premium-deck-caption { font-size:.46rem; }
+ .world-builder-page .oracle-premium-footer { flex-wrap:wrap; gap:10px; font-size:.5rem; }
+ .world-builder-page .oracle-reveal-section { width:calc(100% - 32px); padding:26px 20px; }
+ .world-builder-page .oracle-reveal-content { grid-template-columns:1fr; gap:18px; }
+ .world-builder-page .oracle-reveal-art { max-width:250px; }
+ .world-builder-page .oracle-reveal-number { margin-top:8px; }
 }
 
 
 /* ============================================================
-   BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
+   
+.world-builder-page .oracle-premium-stack { isolation:isolate; }
+.world-builder-page .oracle-premium-stack:after { content:""; position:absolute; z-index:0; left:50%; top:54%; width:240px; height:36px; border-radius:50%; background:rgba(34,69,61,.16); filter:blur(22px); transform:translate(-50%,0); pointer-events:none; }
+.world-builder-page .oracle-stack-card-inner { position:relative; }
+.world-builder-page .oracle-stack-card:focus-visible { outline:2px solid #b99a60; outline-offset:5px; }
+BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
    A complete visual system for the whole Creator Space.
    ============================================================ */
 
