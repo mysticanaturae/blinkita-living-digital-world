@@ -56,6 +56,7 @@ const academyLessonLinks = {
   "Linear time, cycles and recurring patterns": "academy-article-linear-cyclic-time",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
+  "How to approach a day combination with care": "academy-article-approaching-combinations",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
   "The 13 Numbers: Understanding the Number Cycle": "academy-article-number-cycle",
   "Reading a Tzolk'in date: number, day sign and calendar sequence": "academy-article-reading-date",
@@ -2228,6 +2229,78 @@ export default function BlinkitaAcademy() {
               <p><a href="https://maya.nmai.si.edu/" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
               <p><a href="https://www.mesoweb.com/resources/handbook/" target="_blank" rel="noreferrer">Maya Hieroglyphic Writing: An Introduction · Harri Kettunen and Christophe Helmke</a></p>
               <p><a href="https://www.maya-archaeology.org/" target="_blank" rel="noreferrer">Maya archaeology and epigraphy resources · Mesoweb</a></p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-approaching-combinations" aria-labelledby="academy-approaching-combinations-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 02 · LESSON 05</span>
+          <h2 id="academy-approaching-combinations-title">How to Approach a Day Combination with Care</h2>
+          <p>Learn to distinguish calendar structure, cultural knowledge, documented practice and personal reflection.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+
+            <p className="academy-article-lead">A Tzolk'in combination can be read as a calendrical fact. Understanding what it means within a particular tradition requires more context. The number and day name are the beginning of the inquiry, not permission to assign a universal personality, prediction or instruction to everyone who encounters that date.</p>
+
+            <h3>Begin with what can be established</h3>
+            <p>First identify the calendar tradition and the form of the date. Is the source using the Yucatec names commonly presented as the Tzolk'in, or the K'iche' Chol Q'ij? Which spelling convention does it follow? Is the number-day combination being discussed as a position in the 260-day sequence, as part of a historical inscription, or within a living ceremonial practice?</p>
+            <p>These questions may seem simple, but they prevent different kinds of knowledge from being blended together. A calendar calculation can be checked against the sequence. A linguistic claim needs a language source. A ceremonial interpretation needs evidence from the community and practice in which it belongs.</p>
+
+            <h3>Five layers to keep distinct</h3>
+            <div className="academy-interpretation-layers">
+              <div><span>01 · CALENDAR STRUCTURE</span><strong>What is the date?</strong><p>Identify the number, day name, sequence and calendar system. Check the spelling and counting convention.</p></div>
+              <div><span>02 · LANGUAGE</span><strong>What does the name mean?</strong><p>Look for a linguistic source in the relevant Maya language. Do not treat a short English gloss as the complete meaning of a day.</p></div>
+              <div><span>03 · HISTORY AND GLYPHS</span><strong>What does the evidence show?</strong><p>Distinguish the written sign, its historical use and a modern explanation. A glyph is not automatically a literal picture or dictionary definition.</p></div>
+              <div><span>04 · LIVING COMMUNITY PRACTICE</span><strong>Who is interpreting it?</strong><p>Ask which community, daykeeper or tradition is speaking, and in what ceremonial or social context the interpretation is used.</p></div>
+              <div><span>05 · PERSONAL REFLECTION</span><strong>What does it invite you to notice?</strong><p>You may use a calendar date as a prompt for observation. Label your own reflections as personal, rather than presenting them as a traditional teaching.</p></div>
+            </div>
+
+            <h3>Why context matters</h3>
+            <p>In documented K'iche' daykeeping practices in the highlands of Guatemala, the combination of a day sign and its number can be important to the work of an Ajq'ij. Ethnographic research describes daykeepers interpreting the quality of a day within a wider body of knowledge, ritual practice and community life. This is not the same as reading a short list of keywords and applying it to everyone.</p>
+            <p>Maya communities are diverse. Practices and explanations can differ by language, place, family, teacher and historical period. No single modern chart, website or personal reading should be presented as the definitive interpretation for all Maya peoples.</p>
+
+            <h3>A careful example</h3>
+            <p>Take the date 7 Manik'. At the level of calendar structure, we can identify the number 7 and the seventh day name in the Yucatec sequence. We can check how that name is written in the source we are using. That is a clear, limited statement.</p>
+            <p>If a source then associates the combination with a particular quality, ceremony or recommendation, the next question is not simply whether the statement sounds meaningful. Ask who made the interpretation, which tradition it belongs to, what source supports it and whether the explanation is being represented accurately. Without that context, it is better to leave the interpretation open.</p>
+
+            <h3>Use sources responsibly</h3>
+            <div className="academy-interpretation-checklist">
+              <span>BEFORE ACCEPTING OR SHARING AN INTERPRETATION, ASK:</span>
+              <ol>
+                <li>Who created this explanation, and what is their source?</li>
+                <li>Which Maya language, community or historical period does it refer to?</li>
+                <li>Is this a linguistic gloss, an academic interpretation, a community teaching or a contemporary personal system?</li>
+                <li>Does the source acknowledge differences and uncertainty, or claim one meaning for everyone?</li>
+                <li>Am I describing the teaching accurately, without claiming authority or experience I do not have?</li>
+              </ol>
+            </div>
+
+            <h3>Make room for reflection without turning it into prediction</h3>
+            <p>Personal reflection can be valuable when it remains honest about what it is. You might notice how a day feels, write down a question, observe your choices or return to an idea after several days. That is different from claiming that a calendar combination determines someone's character, guarantees an event or replaces their own judgement.</p>
+            <p>In BLINKITA learning materials, historical information, living Maya knowledge and contemporary interpretation should be identified clearly. Where an idea is our own framework or reflection, it should be named as such. Respect begins with accuracy, transparency and a willingness to keep learning.</p>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>What can you establish by reading the number and day name alone?</li>
+                <li>Why should a linguistic meaning and a community's ceremonial interpretation be treated as different kinds of knowledge?</li>
+                <li>What information would you want before sharing an interpretation of a day combination?</li>
+                <li>How can you use a calendar date for personal reflection without presenting your reflection as a universal teaching?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · LIVING DAYKEEPING AND CALENDAR KNOWLEDGE</span>
+              <p><a href="https://upcolorado.com/media/acfupload/9780870819969.pdf" target="_blank" rel="noreferrer">Maya Daykeeping: Three Calendars from Highland Guatemala · John M. Weeks</a></p>
+              <p><a href="https://www.nightfirefilms.org/breakingthemayacode/interviews/TedlocksTRANSCRIPT.pdf" target="_blank" rel="noreferrer">Barbara and Dennis Tedlock interview · The role of the daykeeper in a Highland Maya community</a></p>
+              <p><a href="https://maya.nmai.si.edu/calendar/calendar-system" target="_blank" rel="noreferrer">The Maya Calendar System · Smithsonian National Museum of the American Indian</a></p>
             </div>
           </article>
         </details>
