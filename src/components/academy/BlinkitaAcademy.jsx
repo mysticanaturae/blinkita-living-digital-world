@@ -68,6 +68,7 @@ const academyLessonLinks = {
   "Maya calendar traditions: history, diversity and living knowledge": "academy-article-living-traditions",
   "The Keepers of Time: the Maya Ajq'ijab' and my initiation as Saq I'x": "academy-article-daykeepers",
   "Historical sources, living traditions and modern systems": "academy-article-source-literacy",
+  "Language, community and responsible cultural context": "academy-article-language-community",
   "The Maya writing system: understanding hieroglyphs": "academy-article-writing-system",
   "Maya astronomy: Venus, the Sun and celestial cycles": "academy-article-astronomy",
   "Maya cosmovision: the Ceiba tree, the three worlds and the living universe": "academy-article-cosmovision",
@@ -1972,7 +1973,101 @@ export default function BlinkitaAcademy() {
           </article>
         </details>
       </section>
-<section className="academy-featured-lesson academy-article-destination" id="academy-article-writing-system" aria-labelledby="academy-writing-system-title">
+<section className="academy-featured-lesson academy-article-destination" id="academy-article-language-community" aria-labelledby="academy-language-community-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 04</span>
+          <h2 id="academy-language-community-title">Language, Community and Responsible Cultural Context</h2>
+          <p>Understand the diversity of Maya languages, the living communities who speak them and the responsibility that comes with learning from cultural knowledge.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">There is no single Maya language, no single contemporary Maya experience and no one person who can speak for every Maya community. Language carries knowledge, memory, humour, relationships and ways of describing the world. To study Maya traditions responsibly, we need to pay attention to the people, places and languages connected with the knowledge we encounter.</p>
+
+            <h3>1. Maya is a language family, not one language</h3>
+            <p>The term <em>Mayan</em> describes a family of related languages spoken across parts of Mexico, Guatemala, Belize and neighbouring regions. These languages share historical relationships, but they are not interchangeable. Many are not mutually intelligible. K'iche', Kaqchikel, Q'eqchi', Mam, Yucatec Maya, Mopan and Itza' are examples of distinct languages, each with its own history, communities and patterns of use.</p>
+            <p>Even within a named language, pronunciation, vocabulary and everyday usage can vary by region and community. A spelling used in one publication may differ from another because authors follow different orthographic conventions or represent different varieties. Before treating two words as equivalent, identify the language, variety and source.</p>
+
+            <div className="academy-language-family-visual" role="group" aria-label="Examples of distinct languages in the Mayan language family">
+              <div><span>YUCATECAN</span><strong>Yucatec Maya</strong><small>Yucatán Peninsula and surrounding areas</small></div>
+              <div><span>Q'ANJOB'ALAN–CHUJEAN</span><strong>Q'eqchi'</strong><small>A distinct language with its own community and history</small></div>
+              <div><span>K'ICHE'AN</span><strong>K'iche' · Kaqchikel · Tz'utujil</strong><small>Related languages, not interchangeable labels</small></div>
+              <div><span>OTHER MAYAN BRANCHES</span><strong>Mam · Mopan · Itza'</strong><small>Examples from a much wider linguistic landscape</small></div>
+            </div>
+            <p className="academy-article-editorial-note">The groupings above are illustrative, not a complete language-family tree. Exact classification and spelling should be checked against specialist linguistic sources.</p>
+
+            <h3>2. A word is more than its shortest translation</h3>
+            <p>Translation is useful, but it is never a simple transfer of one fixed meaning from one language into another. A word may carry associations shaped by grammar, relationships, place, history and the situation in which it is spoken. Some expressions have no concise equivalent in English or Spanish.</p>
+            <p>For example, a dictionary gloss can help a learner begin, but it cannot by itself explain how a term is used in conversation, ceremony, teaching or a particular community's understanding of the world. A translation should therefore be presented as a guide to meaning, not as the final definition of a culture.</p>
+            <p>When you encounter a Maya word, record the language and source, note the spelling used, and look for examples of how speakers use it. If a source offers a sweeping spiritual meaning without linguistic or community context, treat the claim cautiously.</p>
+
+            <h3>3. Language belongs to living people</h3>
+            <p>Maya languages are spoken, taught, adapted, written, sung and renewed today. Contemporary Maya people are not only subjects of archaeology or history. They are parents, children, teachers, researchers, writers, artists, farmers, organisers, language activists, ceremonial practitioners and creators working in the present.</p>
+            <p>Communities have also faced long histories of discrimination, forced assimilation and the devaluation of Indigenous languages. In some places, these pressures have affected whether children learn a language at home, whether it is used in schools and public institutions, and whether speakers feel safe using it in public. Language revitalisation is therefore not simply the preservation of old vocabulary. It can involve education, family transmission, publishing, digital tools, cultural work and the right to use a language in everyday life.</p>
+
+            <h3>4. There is no single voice for all Maya communities</h3>
+            <p>Different communities may hold different histories, ceremonial responsibilities, teachings and preferences about how knowledge is shared. A practice documented in one K'iche' community cannot automatically be described as the practice of Yucatec, Q'eqchi', Mopan or all Maya peoples. A teaching shared by one Ajq'ij or community authority should be attributed to that source and context.</p>
+            <p>When sources disagree, do not rush to combine them into one universal explanation. Ask whether they refer to different languages, places, generations, ceremonial settings or scholarly interpretations. Differences are not necessarily errors; they may reflect the diversity of living traditions.</p>
+
+            <h3>5. Learn with relationship, attribution and permission</h3>
+            <div className="academy-language-responsibility">
+              <div><span>01</span><strong>Name the source</strong><p>Identify the author, speaker, community, language and location whenever that information is available.</p></div>
+              <div><span>02</span><strong>Keep the context</strong><p>Do not detach a teaching from the people, purpose or setting in which it was shared.</p></div>
+              <div><span>03</span><strong>Ask before using</strong><p>Respect permissions, community protocols and restrictions around private, ceremonial or sacred material.</p></div>
+              <div><span>04</span><strong>Credit the knowledge</strong><p>Attribute words, stories, images, teachings and research. Do not present another person's work as your own discovery.</p></div>
+              <div><span>05</span><strong>Be honest about your position</strong><p>Distinguish what you have learned, what you have personally experienced and what you are interpreting.</p></div>
+              <div><span>06</span><strong>Remain open to correction</strong><p>Listen when speakers or knowledge holders explain that a term, image or description is inaccurate or inappropriate.</p></div>
+            </div>
+
+            <h3>6. Applying this approach within BLINKITA</h3>
+            <p>BLINKITA explores Maya calendar knowledge, daykeeping, cosmovision and contemporary interpretations. These subjects must be presented with clear distinctions. Historical evidence, the knowledge of a living community, the teaching of a named author and a personal reflection are different sources of understanding.</p>
+            <p>When we describe a calendar term, we should identify the language and spelling convention. When we discuss a ceremonial practice, we should name the community or practitioner whose account informs the lesson, where that information is available. When we offer a modern reflection or a BLINKITA interpretation, we should label it as a contemporary framework rather than attribute it to all ancient or present-day Maya people.</p>
+            <p>The founder's own learning, relationships and experiences are part of the BLINKITA story. They can be shared as personal testimony, with gratitude and accurate attribution. Personal experience does not make one person the representative of an entire people, and it does not remove the responsibility to keep learning.</p>
+
+            <h3>7. A practical source-checking exercise</h3>
+            <p>Choose one Maya word, day name, story or teaching that you have encountered online. Before repeating it, write down the answers to these questions:</p>
+            <div className="academy-language-practice">
+              <ol>
+                <li>Which language is named? Is it actually identified, or simply called “Maya”?</li>
+                <li>Who provided the explanation: a speaker, community organisation, practitioner, researcher, author or anonymous website?</li>
+                <li>Where and when does the information come from?</li>
+                <li>Is the translation supported by a linguistic source or examples of use?</li>
+                <li>Does the source distinguish its own interpretation from a community teaching or historical evidence?</li>
+                <li>Do you have permission to reproduce the words, story, image or teaching in the way you intend?</li>
+                <li>How would you correct your description if a speaker or knowledge holder offered a different explanation?</li>
+              </ol>
+            </div>
+
+            <div className="academy-reflection">
+              <span>CHECK YOUR UNDERSTANDING</span>
+              <ol>
+                <li>Why is it inaccurate to speak of “the Maya language” as if it were one language?</li>
+                <li>Why can a short dictionary translation fail to communicate the full context of a word?</li>
+                <li>What is the difference between describing one community's practice and making a claim about all Maya peoples?</li>
+                <li>What responsibilities arise when sharing knowledge learned from another person or community?</li>
+                <li>How should BLINKITA distinguish personal experience, historical evidence, community knowledge and contemporary interpretation?</li>
+              </ol>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · MAYA LANGUAGES AND LIVING COMMUNITIES</span>
+              <p><a href="https://www.inalco.fr/en/languages/maya-mayan-languages" target="_blank" rel="noreferrer">Maya (Mayan languages) · INALCO: language family, diversity and contemporary communities</a></p>
+              <p><a href="https://www.cambridge.org/core/books/cambridge-handbook-of-language-standardization/when-ethnic-boundaries-and-language-boundaries-mismatch/C054F2A460C9140DC0C9719E3A34B1C0" target="_blank" rel="noreferrer">When Ethnic Boundaries and Language Boundaries Mismatch · Cambridge University Press</a></p>
+              <p><a href="https://pulitzercenter.org/stories/communities-guatemala-work-keep-mayan-languages-alive" target="_blank" rel="noreferrer">Communities in Guatemala Work To Keep Mayan Languages Alive · Pulitzer Center</a></p>
+              <p><a href="https://www.ifad.org/documents/d/new-ifad.org/belize-country-technical-note-pdf" target="_blank" rel="noreferrer">Belize Country Technical Note · IFAD: Maya and other Indigenous language communities</a></p>
+              <p><a href="https://www.unesco.org/en/decades/indigenous-languages" target="_blank" rel="noreferrer">UNESCO · International Decade of Indigenous Languages</a></p>
+              <p><a href="https://www.mayanlanguagespreservation.org/" target="_blank" rel="noreferrer">Mayan Languages Preservation Project · community-centred language digitisation</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Editorial note: Language names, spellings and classifications can vary by source and community. This lesson offers an introduction to responsible learning; it is not a substitute for learning directly from speakers, language educators and knowledge holders.</p>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-writing-system" aria-labelledby="academy-writing-system-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 10</span>
           <h2 id="academy-writing-system-title">The Maya Writing System: Understanding Hieroglyphs</h2>
