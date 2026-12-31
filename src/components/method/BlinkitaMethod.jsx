@@ -170,9 +170,6 @@ export default function BlinkitaMethod() {
                             {domain.description}
                         </span>
 
-                        <span className="method-domain-arrow">
-                            →
-                        </span>
 
                     </article>
 
