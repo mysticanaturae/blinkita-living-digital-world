@@ -314,7 +314,7 @@ export default function BlinkitaLivingWorlds() {
         className="living-worlds-gallery-disclosure"
         eyebrow="YOUR LIVING WORLDS"
         title="World Gallery"
-        description="Return to your worlds, explore their current stage and continue where you left off."
+        description={`${worlds.length} ${worlds.length === 1 ? "world" : "worlds"} in your collection. Explore their current stage and continue where you left off.`}
       >
       <section className="living-worlds-library">
 
