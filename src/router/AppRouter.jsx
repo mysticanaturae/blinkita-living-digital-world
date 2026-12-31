@@ -24,7 +24,6 @@ import WorldDashboard from "../components/world/WorldDashboard";
 import WorldBuilderHome from "../components/builder/WorldBuilderHome";
 import WorldUnderConstruction from "../components/world/WorldUnderConstruction";
 import BlinkitaEcosystemMandala from "../components/ecosystem/BlinkitaEcosystemMandala";
-import BlinkitaLivingEcosystem from "../components/ecosystem/BlinkitaLivingEcosystem";
 import BlinkitaStudio from "../components/studio/BlinkitaStudio";
 import BlinkitaAcademy from "../components/academy/BlinkitaAcademy";
 import BlinkitaLivingWorlds from "../components/living-worlds/BlinkitaLivingWorlds";
