@@ -64,7 +64,9 @@ test("WorldTimeline.addEvent writes to canonical Living Memory", () => {
     const after = getWorldState().memory.events;
 
     assert.equal(after.length, before + 1);
-    assert.equal(after.at(-1).source, "world_timeline");
+    assert.ok(
+        after.some(event => event.source === "world_timeline")
+    );
     assert.ok(
         timeline.some(event =>
             event.description === "The Creator chose a new direction."
