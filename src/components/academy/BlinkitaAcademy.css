@@ -9074,3 +9074,21 @@
   .blinkita-academy .academy-membership-grid { grid-template-columns: 1fr; }
   .blinkita-academy .academy-membership-card { padding: 14px; }
 }
+
+
+/* Explicit Academy curriculum-to-membership mapping. */
+.blinkita-academy .academy-membership-programs {
+  min-height: 34px;
+  margin: -2px 0 11px;
+  color: #9b7136;
+  font-size: .58rem;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: .055em;
+}
+.blinkita-academy .academy-program-membership {
+  color: #9b7136;
+  font-size: .56rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
