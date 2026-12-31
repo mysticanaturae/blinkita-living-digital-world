@@ -740,7 +740,7 @@ function persistWorldState() {
         WorldRegistry.registerWorld(syncedWorld);
     }
 
-    persistWorldState();
+    WorldStorage.save(worldState);
 
     return worldState;
 }
@@ -1387,11 +1387,7 @@ export function enterWorldPortal(
 
 
 
-    WorldStorage.save(
-
-        worldState
-
-    );
+    persistWorldState();
 
 
 
