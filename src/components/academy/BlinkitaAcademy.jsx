@@ -42,6 +42,26 @@ const academyPaths = [
   }
 ];
 
+const academyLessonLinks = {
+  "What is a Living Digital World?": "academy-article-living-digital-world",
+  "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
+  "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
+  "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
+  "The 13 Numbers: Understanding the Number Cycle": "academy-article-number-cycle",
+  "Reading a Tzolk'in date: number, day sign and calendar sequence": "academy-article-reading-date",
+  "Reading a Tzolk'in Date: Number, Day Sign and Calendar Sequence": "academy-article-reading-date",
+  "The Haab': understanding the 365-day solar calendar": "academy-article-haab",
+  "The Long Count: understanding Maya historical time": "academy-article-long-count",
+  "The Calendar Round: how Tzolk'in and Haab' work together": "academy-article-calendar-round",
+  "Maya calendar traditions: history, diversity and living knowledge": "academy-article-living-traditions",
+  "The Keepers of Time: the Maya Ajq'ij and my initiation as Saq I'x": "academy-article-daykeepers",
+  "The Maya writing system: understanding hieroglyphs": "academy-article-writing-system",
+  "Maya astronomy: Venus, the Sun and celestial cycles": "academy-article-astronomy",
+  "Maya cosmovision: the Ceiba tree, the three worlds and the living universe": "academy-article-cosmovision",
+  "Yok'hah Maya and consciousness: the body and embodied awareness": "academy-article-yokhah",
+  "Using daily reflection with care: calendar knowledge, meaning and personal experience": "academy-article-daily-reflection"
+};
+
 export default function BlinkitaAcademy() {
   return (
     <main className="blinkita-academy">
@@ -117,7 +137,15 @@ export default function BlinkitaAcademy() {
                         <span className="academy-module-toggle" aria-hidden="true">+</span>
                       </summary>
                       <ol>
-                        {module.lessons.map((lesson) => <li key={lesson}>{lesson}</li>)}
+                        {module.lessons.map((lesson) => (
+                          <li key={lesson}>
+                            {academyLessonLinks[lesson] ? (
+                              <a className="academy-lesson-link" href={`#${academyLessonLinks[lesson]}`}>{lesson}<span aria-hidden="true">↗</span></a>
+                            ) : (
+                              <span className="academy-lesson-upcoming">{lesson}</span>
+                            )}
+                          </li>
+                        ))}
                       </ol>
                     </details>
                   ))}
@@ -128,18 +156,19 @@ export default function BlinkitaAcademy() {
         </div>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-first-lesson-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-living-digital-world" aria-labelledby="academy-first-lesson-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">YOUR FIRST LESSON · START HERE</span>
           <h2 id="academy-first-lesson-title">What is a Living Digital World?</h2>
           <p>A starting point for understanding the idea behind the BLINKITA ecosystem.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual">
               <img src="/portal/images/Blinkita_OS_Intro.png" alt="The BLINKITA digital world visual identity" loading="lazy" />
               <figcaption>A visual introduction to the idea of a connected digital world: different spaces, one evolving environment.</figcaption>
@@ -178,18 +207,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-tzolkin-lesson-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-tzolkin-structure" aria-labelledby="academy-tzolkin-lesson-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 01</span>
           <h2 id="academy-tzolkin-lesson-title">The 260-Day Tzolk'in: Understanding Its Structure</h2>
           <p>Learn how the cycle of thirteen numbers and twenty named days creates 260 distinct day combinations.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual academy-lesson-visual-pair">
               <img src="/Slike-Maya/stevilo1.png" alt="Maya number one symbol" loading="lazy" />
               <img src="/Slike-Maya/maya-imix-rdeca.png" alt="Maya day sign Imix" loading="lazy" />
@@ -246,18 +276,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-day-signs-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-day-signs" aria-labelledby="academy-day-signs-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 02</span>
           <h2 id="academy-day-signs-title">The 20 Day Signs: Names, Languages and Cultural Context</h2>
           <p>Explore the Yucatec day-name sequence and its corresponding names in the K'iche' Chol Q'ij tradition.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual academy-lesson-visual-gallery">
               <img src="/Slike-Maya/maya-imix-rdeca.png" alt="Imix day sign" loading="lazy" />
               <img src="/Slike-Maya/maya-ik-bela.png" alt="Ik' day sign" loading="lazy" />
@@ -336,18 +367,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-number-cycle-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-number-cycle" aria-labelledby="academy-number-cycle-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 03</span>
           <h2 id="academy-number-cycle-title">The 13 Numbers: Understanding the Number Cycle</h2>
           <p>Explore the counting sequence from 1 to 13 and how it moves together with the twenty day names.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual academy-lesson-visual-gallery academy-lesson-number-gallery">
               <img src="/Slike-Maya/stevilo1.png" alt="Maya number one" loading="lazy" />
               <img src="/Slike-Maya/stevilo7.png" alt="Maya number seven" loading="lazy" />
@@ -415,18 +447,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-reading-date-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-reading-date" aria-labelledby="academy-reading-date-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 04</span>
           <h2 id="academy-reading-date-title">Reading a Tzolk'in Date: Number, Day Sign and Calendar Sequence</h2>
           <p>Learn to read a day combination, follow the sequence and understand what a calendar date does — and does not — tell you.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual academy-lesson-visual-pair">
               <img src="/Slike-Maya/stevilo7.png" alt="Maya number seven" loading="lazy" />
               <img src="/Slike-Maya/maya-manik-modra.png" alt="Manik' day sign" loading="lazy" />
@@ -494,18 +527,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-haab-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-haab" aria-labelledby="academy-haab-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 05</span>
           <h2 id="academy-haab-title">The Haab': Understanding the 365-Day Solar Calendar</h2>
           <p>Explore the nineteen-part Haab' cycle, its twenty-day periods and the five-day Wayeb' at the close of the count.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-calendar-round-figure">
               <img src="/Slike-Maya/maya-calendar.png" alt="Contemporary visual representation of the Maya calendar system" loading="lazy" />
               <figcaption>A contemporary calendar illustration used as a visual introduction. It is not presented as a photograph of an ancient artefact or as a universal Maya calendar design.</figcaption>
@@ -568,18 +602,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-long-count-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-long-count" aria-labelledby="academy-long-count-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 07</span>
           <h2 id="academy-long-count-title">The Long Count: Understanding Maya Historical Time</h2>
           <p>Discover how Maya scribes recorded long stretches of time through a sequence of five units, from individual days to vast historical periods.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual academy-long-count-visual">
               <img src="/Slike-Maya/maya-calendar.png" alt="Maya calendar artwork from the BLINKITA learning collection" loading="lazy" />
               <figcaption>The Long Count belongs to a wider Maya calendrical world in which linear historical reckoning and recurring calendar cycles were used together.</figcaption>
@@ -656,18 +691,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-calendar-round-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-calendar-round" aria-labelledby="academy-calendar-round-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 08</span>
           <h2 id="academy-calendar-round-title">The Calendar Round: How Tzolk'in and Haab' Work Together</h2>
           <p>Two different cycles move together. Their meeting creates a larger pattern of 18,980 days.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-calendar-round-figure">
               <img src="/Slike-Maya/maya-calendar.png" alt="Contemporary visual representation of a Maya calendar" loading="lazy" />
               <figcaption>A contemporary calendar image from the BLINKITA Maya image collection. For historical interpretation, compare calendar representations with the Smithsonian and specialist epigraphic sources linked below.</figcaption>
@@ -735,18 +771,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-living-traditions-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-living-traditions" aria-labelledby="academy-living-traditions-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 09</span>
           <h2 id="academy-living-traditions-title">Maya Calendar Traditions: History, Diversity and Living Knowledge</h2>
           <p>Learn to distinguish ancient evidence, regional traditions and the knowledge carried by Maya communities today.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <figure className="academy-lesson-visual academy-living-traditions-visual">
               <img src="/Slike-Maya/maya-calendar.png" alt="Maya calendar artwork used as a learning illustration" loading="lazy" />
               <figcaption>A calendar image can introduce a subject, but no single diagram represents every Maya community, language or tradition.</figcaption>
@@ -800,18 +837,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-daykeeper-story-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-daykeepers" aria-labelledby="academy-daykeeper-story-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · PERSONAL TESTIMONY</span>
           <h2 id="academy-daykeeper-story-title">The Keepers of Time: The Maya Ajq'ijab' and My Initiation as Saq I'x</h2>
           <p>A personal story of learning, initiation and the living relationship between the Maya calendar and BLINKITA.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE STORY</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">For me, the Maya calendar has never been only a way to name a day or calculate a cycle. It became a path of study, relationship and responsibility. One of the defining moments of that path took place in Guatemala in 2011.</p>
 
             <h3>Who are the Maya Ajq'ijab'?</h3>
@@ -854,18 +892,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-writing-system-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-writing-system" aria-labelledby="academy-writing-system-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 10</span>
           <h2 id="academy-writing-system-title">The Maya Writing System: Understanding Hieroglyphs</h2>
           <p>Discover how Maya scribes recorded language, dates, dynasties, ceremonies and knowledge through a sophisticated hieroglyphic script.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">Maya hieroglyphs are not simply decorative symbols. They form a writing system capable of recording spoken language. Through inscriptions on monuments, buildings, ceramics and manuscripts, Maya scribes preserved names, dates, political histories, rituals and astronomical knowledge.</p>
 
             <h3>1. A logosyllabic writing system</h3>
@@ -935,18 +974,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-astronomy-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-astronomy" aria-labelledby="academy-astronomy-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 11</span>
           <h2 id="academy-astronomy-title">Maya Astronomy: Venus, the Sun and Celestial Cycles</h2>
           <p>Explore how careful observation of the sky became connected with calendars, agriculture, ritual and historical records.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">For Maya communities, observing the sky was not separate from life on Earth. The movements and appearances of celestial bodies could be recorded, compared with calendar cycles and understood in relation to seasonal change, agriculture, ceremony and political history. The surviving evidence shows sophisticated observational and mathematical traditions, developed in different places and periods.</p>
 
             <h3>1. Astronomy through observation</h3>
@@ -1005,18 +1045,19 @@ export default function BlinkitaAcademy() {
         </details>
       </section>
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-cosmovision-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-cosmovision" aria-labelledby="academy-cosmovision-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 12</span>
           <h2 id="academy-cosmovision-title">Maya Cosmovision: The Ceiba Tree, the Three Worlds and the Living Universe</h2>
           <p>Explore relationships between Earth, sky, the underworld, directions, nature and human responsibility in diverse Maya worldviews.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">Maya cosmovision is not simply a map of the universe. It is a way of understanding relationships between people, land, sky, ancestors, plants, animals, spiritual beings and the cycles that sustain life. Historical sources and contemporary Maya voices show that these relationships have been expressed in different ways across communities and periods.</p>
 
             <h3>1. A universe of relationships</h3>
@@ -1087,18 +1128,19 @@ export default function BlinkitaAcademy() {
       </section>
 
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-yokhah-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-yokhah" aria-labelledby="academy-yokhah-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · EXPLORATION</span>
           <h2 id="academy-yokhah-title">Yok'hah Maya &amp; Consciousness: The Body, the Living Universe and the Awakening of Awareness</h2>
           <p>An introduction to embodied awareness and the particular teaching framework presented by Maya author Hunbatz Men.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE ARTICLE</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">What does it mean to be conscious? We often associate consciousness with thinking, remembering and analysing. Yet our experience of being alive also includes the body, breath, movement, perception and our relationship with the world around us. Exploring these dimensions invites us to consider awareness as something we practise, not simply something we think about.</p>
 
             <h3>1. Beyond the activity of the mind</h3>
@@ -1163,18 +1205,19 @@ export default function BlinkitaAcademy() {
       </section>
 
 
-      <section className="academy-featured-lesson" aria-labelledby="academy-reflection-title">
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-daily-reflection" aria-labelledby="academy-reflection-title">
         <div className="academy-featured-lesson-heading">
           <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 14</span>
           <h2 id="academy-reflection-title">Using Daily Reflection with Care: Calendar Knowledge, Meaning and Personal Experience</h2>
           <p>Learn to distinguish historical calendar knowledge, living practice and the meanings we create through personal reflection.</p>
         </div>
-        <details className="academy-article">
+        <details className="academy-article" open>
           <summary>
             <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
             <p className="academy-article-lead">A calendar can tell us how a day is counted. A tradition can give that day cultural and ceremonial meaning. A person can also use a calendar as a prompt for reflection. These are related ways of engaging with time, but they are not the same kind of knowledge. Keeping the distinction clear helps us learn with curiosity and respect.</p>
 
             <h3>1. Begin with what can be established</h3>
