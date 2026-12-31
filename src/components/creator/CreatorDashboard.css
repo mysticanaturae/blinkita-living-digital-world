@@ -3548,3 +3548,13 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     align-items: flex-start;
   }
 }
+
+@media (max-width: 760px) {
+  .world-builder-page .creator-space-intro {
+    min-height: 0;
+    padding: 30px 25px;
+  }
+  .world-builder-page .creator-space-intro-copy {
+    max-width: 100%;
+  }
+}
