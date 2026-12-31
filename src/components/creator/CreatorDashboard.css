@@ -3829,3 +3829,88 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     align-items: center !important;
   }
 }
+
+
+/* ORACLE — a distinct sanctuary after the Personal Journey */
+.world-builder-page .oracle-deck-premium {
+  position: relative;
+  isolation: isolate;
+  width: min(1320px, calc(100% - 72px));
+  margin: 104px auto 76px;
+  padding: clamp(38px, 5.2vw, 76px);
+  overflow: hidden;
+  border: 1px solid rgba(174, 151, 103, .38);
+  border-radius: 34px;
+  background:
+    radial-gradient(ellipse at 82% 8%, rgba(194, 215, 201, .34), transparent 34%),
+    radial-gradient(ellipse at 8% 92%, rgba(221, 211, 180, .24), transparent 38%),
+    linear-gradient(135deg, #fffefa 0%, #f7f7ef 48%, #eef4ef 100%);
+  box-shadow:
+    0 28px 78px rgba(35, 68, 59, .09),
+    0 5px 18px rgba(35, 68, 59, .035),
+    inset 0 1px 0 rgba(255, 255, 255, .95);
+}
+
+.world-builder-page .oracle-deck-premium::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(184, 151, 89, .8) 22%, rgba(111, 161, 146, .72) 50%, rgba(184, 151, 89, .8) 78%, transparent);
+}
+
+.world-builder-page .oracle-deck-premium::after {
+  content: "✧";
+  position: absolute;
+  top: 24px;
+  right: 34px;
+  color: rgba(173, 145, 91, .52);
+  font: 1.2rem Georgia, serif;
+  pointer-events: none;
+}
+
+.world-builder-page .oracle-deck-premium .oracle-deck-atmosphere {
+  opacity: .78;
+  pointer-events: none;
+}
+
+.world-builder-page .oracle-deck-premium .oracle-premium-heading,
+.world-builder-page .oracle-deck-premium .oracle-premium-experience {
+  position: relative;
+  z-index: 1;
+}
+
+.world-builder-page .oracle-deck-premium .oracle-premium-heading {
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(173, 155, 117, .22);
+}
+
+.world-builder-page .oracle-deck-premium .oracle-premium-heading h2 {
+  margin-top: 17px;
+}
+
+.world-builder-page .oracle-deck-premium .oracle-premium-experience {
+  margin-top: 42px;
+}
+
+@media (max-width: 760px) {
+  .world-builder-page .oracle-deck-premium {
+    width: calc(100% - 28px);
+    margin: 72px auto 48px;
+    padding: 34px 20px 30px;
+    border-radius: 25px;
+  }
+  .world-builder-page .oracle-deck-premium::after {
+    top: 16px;
+    right: 18px;
+  }
+  .world-builder-page .oracle-deck-premium .oracle-premium-heading {
+    padding-bottom: 22px;
+  }
+  .world-builder-page .oracle-deck-premium .oracle-premium-experience {
+    margin-top: 28px;
+  }
+}
