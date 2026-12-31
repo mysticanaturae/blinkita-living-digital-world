@@ -188,18 +188,46 @@ export const academyDomains = [
     id: "mind",
     number: "02",
     name: "BLINKITA MIND",
-    essence: "Consciousness, inner patterns, imagination and personal transformation.",
+    essence: "Consciousness, identity, inner patterns, imagination and the ways we shape our lived experience.",
+    programOutlines: [
+      {
+        id: "mind-foundations",
+        name: "MIND & HYPNOSIS FOUNDATIONS · KNOWLEDGE PROGRAM",
+        description: "A grounded study of attention, imagination, hypnosis, self-hypnosis, beliefs and identity. The program distinguishes established concepts and research from personal-development interpretations and individual experience.",
+        modules: [
+          { title: "Understanding the Mind & Attention", lessons: ["Attention, awareness and the observing self", "Conscious and unconscious: useful models and their limits", "Imagination, memory and individual experience", "How expectations can influence perception"] },
+          { title: "Hypnosis: Concepts, History & Evidence", lessons: ["What hypnosis is and what it is not", "Suggestion, focused attention and responsiveness", "Common myths and differences between individuals", "What research can and cannot tell us about hypnosis"] },
+          { title: "Self-Hypnosis Foundations", lessons: ["Preparing a suitable space and intention", "Focused attention, relaxation and imagery", "Constructing clear and supportive suggestions", "Ending a practice and returning attention to the present"] },
+          { title: "Inner Patterns, Beliefs & Identity", lessons: ["How personal narratives shape self-perception", "Beliefs, habits, triggers and repeated responses", "The relationship between identity and everyday choices", "Practising change without rejecting who you are today"] },
+          { title: "Responsible Practice & Integration", lessons: ["Consent, autonomy and personal boundaries", "Distinguishing imagination, interpretation and verified memory", "Recognising when a practice is not appropriate and when to seek qualified support", "Reflecting on outcomes without making medical or therapeutic claims"] }
+        ]
+      },
+      {
+        id: "mind-experiences",
+        name: "MIND TRANSFORMATION & GUIDED EXPERIENCES · EXPERIENCE PROGRAM",
+        description: "A guided collection of reflective and symbolic experiences developed within the BLINKITA approach. Practices are presented with clear scope: personal exploration and meaning-making, not medical treatment or biological intervention.",
+        modules: [
+          { title: "The Purpose of My Soul", lessons: ["Arriving with an open and grounded intention", "Exploring values, meaning and a sense of direction", "Working with guided imagery and reflective questions", "Integrating insights into everyday choices"] },
+          { title: "Identity & the Future Self", lessons: ["Recognising the identity you live from today", "Imagining a future self without denying the present", "Translating a chosen identity into daily actions", "Building continuity between vision, choices and lived experience"] },
+          { title: "Self-Hypnosis & Personal Practice", lessons: ["Preparing your personal practice", "Guided relaxation and focused attention", "Working with supportive personal suggestions", "Recording experiences and reviewing your practice"] },
+          { title: "Hypnoregression & Inner Imagery", lessons: ["Understanding the purpose and limits of regression-style exercises", "Working with images, stories and symbolic material", "Separating subjective experience from historical fact", "Grounding, integration and choosing appropriate support"] },
+          { title: "Reverse Healing · A BLINKITA Method", lessons: ["The principles and personal framework of Reverse Healing", "Exploring present patterns through reflective questions", "Reframing meaning while respecting personal boundaries", "Integrating a new perspective into practical action"] },
+          { title: "Symbolic Activations & Guided Audio", lessons: ["The Purpose of My Soul: a guided audio journey", "12-Strand DNA Activation as a symbolic spiritual experience", "Choosing audio practices for focus, rest and reflection", "Creating a personal integration and listening journal"] }
+        ]
+      }
+    ],
     knowledge: [
       { title: "Hypnosis & the Mind", description: "Understand foundational concepts, attention, suggestion and the responsible use of hypnosis.", status: "coming-soon" },
-      { title: "Inner Patterns & Beliefs", description: "Explore how beliefs, habits and personal narratives can shape experience.", status: "coming-soon" },
-      { title: "Self-Hypnosis Foundations", description: "Learn the principles and boundaries of self-hypnosis and guided relaxation.", status: "coming-soon" },
+      { title: "Inner Patterns & Beliefs", description: "Explore how beliefs, habits and personal narratives can shape experience and identity.", status: "coming-soon" },
+      { title: "Self-Hypnosis Foundations", description: "Learn the principles, practical foundations and boundaries of self-hypnosis and guided relaxation.", status: "coming-soon" },
       { title: "Consciousness & Symbolic Exploration", description: "Explore imagination, symbolism and personal meaning while distinguishing reflection from established evidence.", status: "coming-soon" }
     ],
     experience: [
-      { title: "The Purpose of My Soul", description: "A guided audio experience for personal reflection and purpose exploration.", status: "coming-soon" },
-      { title: "Reverse Healing", description: "Explore the user's own developed method as a personal reflective practice, with its framework and limits clearly explained.", status: "coming-soon" },
+      { title: "The Purpose of My Soul", description: "A guided audio experience for personal reflection, identity exploration and purpose.", status: "coming-soon" },
+      { title: "Identity & Future-Self Practice", description: "Explore how a chosen future identity can be translated into grounded, repeatable everyday choices.", status: "coming-soon" },
+      { title: "Reverse Healing", description: "Explore the user's own developed method as a contemporary personal reflective practice, with its framework and limits clearly explained.", status: "coming-soon" },
       { title: "12-Strand DNA Activation", description: "A spiritual and symbolic audio experience, clearly presented as a contemporary personal-development practice rather than a biological DNA intervention.", status: "coming-soon" },
-      { title: "Self-Hypnosis & Guided Audio Library", description: "Guided audio practices for relaxation, focus and self-reflection.", status: "coming-soon" }
+      { title: "Self-Hypnosis & Guided Audio Library", description: "Guided audio practices for relaxation, focus and self-reflection, with preparation and integration guidance.", status: "coming-soon" }
     ]
   },
   {
