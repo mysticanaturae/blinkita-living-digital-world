@@ -8266,3 +8266,36 @@
   .academy-final-rubric-row select { min-height: 42px; }
   .academy-final-assessment-meta span { font-size: 0.55rem; }
 }
+
+
+.academy-final-deliverable {
+  display: grid;
+  align-content: start;
+  gap: 9px;
+}
+.academy-final-deliverable > label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+  cursor: pointer;
+}
+.academy-final-deliverable > label input {
+  flex: 0 0 auto;
+  margin: 3px 0 0;
+  accent-color: #39745b;
+}
+.academy-final-deliverable > label span { display: grid; gap: 4px; }
+.academy-final-evidence-note {
+  width: 100%;
+  min-width: 0;
+  min-height: 34px;
+  padding: 7px 9px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 7px;
+  background: #fbfcf8;
+  color: #536b5b;
+  font: inherit;
+  font-size: 0.66rem;
+}
+.academy-final-evidence-note::placeholder { color: #9aa395; }
