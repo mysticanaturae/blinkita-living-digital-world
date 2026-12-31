@@ -1463,7 +1463,7 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-long-count" aria-labelledby="academy-long-count-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · LESSON 07</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 01 · LESSON 05</span>
           <h2 id="academy-long-count-title">The Long Count: Understanding Maya Historical Time</h2>
           <p>Discover how Maya scribes recorded long stretches of time through a sequence of five units, from individual days to vast historical periods.</p>
         </div>
@@ -1489,7 +1489,7 @@ export default function BlinkitaAcademy() {
               <div><small>4</small><strong>KATUN</strong><span>7,200 days</span></div>
               <div><small>5</small><strong>BAKTUN</strong><span>144,000 days</span></div>
             </div>
-            <p>The tun is the exception to a completely regular base-20 progression: it contains 18 uinal rather than 20. Its 360 days form a convenient approximation to a year, but a tun is not the same thing as the 365-day Haab'.</p>
+            <p>The tun is the exception to a completely regular base-20 progression: it contains 18 uinal rather than 20. Its 360 days form a calendrical unit that approximates the 365-day Haab' year, but a tun is not the same thing as a Haab' year. This distinction matters: the Long Count's units are fixed counts of days, not interchangeable calendar years.</p>
 
             <h3>2. How to read the five-part notation</h3>
             <p>A Long Count date is commonly written as five numbers separated by dots. Read the positions from left to right: baktun, katun, tun, uinal and k'in.</p>
@@ -1501,7 +1501,14 @@ export default function BlinkitaAcademy() {
               </div>
               <p>Each position tells you how many units of that size are included in the date.</p>
             </div>
-            <p>The coefficients usually range from 0 to 19. The uinal position ranges from 0 to 17, because 18 uinal complete one tun and the count then carries into the next position.</p>
+            <p>The coefficients usually range from 0 to 19. The uinal position ranges from 0 to 17, because 18 uinal complete one tun and the count then carries into the next position. This is why the Long Count is best understood as a modified base-20 place-value system, rather than as a perfectly regular sequence of powers of twenty.</p>
+            <div className="academy-long-count-carry">
+              <span>HOW THE COUNT CARRIES FORWARD</span>
+              <div><strong>… 0.0.0.17.19</strong><small>the final position in a tun</small></div>
+              <b>↓</b>
+              <div><strong>… 0.0.1.0.0</strong><small>the next tun begins</small></div>
+              <p>The uinal position returns to zero after 17, and one is added to the tun position. The same place-value principle continues at the higher units.</p>
+            </div>
 
             <h3>3. A worked example</h3>
             <p>The Smithsonian National Museum of the American Indian gives January 1, 2000 as an example: <strong>12.19.6.15.2</strong>. Its five positions can be expanded into days:</p>
