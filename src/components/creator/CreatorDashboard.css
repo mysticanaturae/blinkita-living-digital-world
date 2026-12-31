@@ -3755,3 +3755,77 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 20px;
   }
 }
+
+
+/* CREATOR PORTRAIT — clear name hierarchy and perfectly centered avatar image */
+.world-builder-page .world-builder-portrait-main {
+  display: flex !important;
+  align-items: center !important;
+  gap: 24px !important;
+}
+
+.world-builder-page .world-builder-avatar {
+  position: relative !important;
+  display: flex !important;
+  flex: 0 0 104px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 104px !important;
+  height: 104px !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.world-builder-page .world-builder-avatar .world-builder-selfie {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  border-radius: 50% !important;
+}
+
+.world-builder-page .world-builder-portrait-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  min-width: 0 !important;
+  gap: 8px !important;
+}
+
+.world-builder-page .world-builder-portrait-info strong {
+  display: block !important;
+  margin: 0 !important;
+  color: #244b44 !important;
+  font: 1.75rem/1.12 Georgia, serif !important;
+  letter-spacing: -.025em !important;
+  overflow-wrap: anywhere;
+}
+
+.world-builder-page .world-builder-portrait-info span {
+  display: block !important;
+  margin: 0 !important;
+  color: #9b8155 !important;
+  font-size: .66rem !important;
+  line-height: 1.4 !important;
+  font-weight: 700 !important;
+  letter-spacing: .15em !important;
+  text-transform: uppercase !important;
+}
+
+@media (max-width: 760px) {
+  .world-builder-page .world-builder-portrait-main {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 16px !important;
+  }
+  .world-builder-page .world-builder-portrait-info {
+    align-items: center !important;
+  }
+}
