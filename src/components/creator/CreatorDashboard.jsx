@@ -1767,9 +1767,12 @@ export default function WorldBuilderHome() {
                         LIVES INSIDE PORTRAIT */}
 
                     <details className="world-builder-identity-inline creator-identity-expand">
-                        <summary className="creator-identity-expand-summary">
-                            <span>MY IDENTITY · EVOLUTION</span>
-                            <span className="creator-journal-archive-toggle" aria-hidden="true">+</span>
+                        <summary className="creator-expandable-summary creator-identity-expand-summary">
+                            <span>
+                                <strong>MY IDENTITY · EVOLUTION</strong>
+                                <small>Your name, personal description and current stage of creative evolution.</small>
+                            </span>
+                            <span className="creator-expandable-toggle" aria-hidden="true">+</span>
                         </summary>
                         <div className="creator-identity-expand-content">
 
