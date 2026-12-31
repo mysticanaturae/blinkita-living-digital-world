@@ -2471,11 +2471,6 @@ export default function WorldBuilderHome() {
                         <h2>A moment to listen.</h2>
                         <p>Ten original reflections to help you notice what is asking for your attention.</p>
                     </div>
-                    <div className="oracle-premium-today">
-                        <span className="oracle-premium-today-symbol">{todayTzolkin.sign.symbol}</span>
-                        <span className="oracle-premium-today-label">TODAY'S LIVING TIME</span>
-                        <strong>{todayTzolkin.tone} {todayTzolkin.sign.classic}</strong>
-                    </div>
                 </header>
 
                 <div className="oracle-premium-experience">
@@ -2498,7 +2493,6 @@ export default function WorldBuilderHome() {
                         <div className="oracle-premium-deck-glow" />
                         <div className="oracle-premium-deck-caption">
                             <span>THE FIRST EDITION · 10 CARDS</span>
-                            <span>CHOOSE A CARD TO TURN</span>
                         </div>
                         <div className="oracle-premium-stack" aria-label="Ten clickable BLINKITA Oracle cards">
                             {livingCards.map((card, index) => (
@@ -2526,9 +2520,6 @@ export default function WorldBuilderHome() {
                     </div>
                 </div>
 
-                <div className="oracle-premium-footer">
-                    <span>PAUSE</span><i /><span>CHOOSE</span><i /><span>REFLECT</span><i /><span>RETURN</span>
-                </div>
             </section>
 
 
@@ -2549,8 +2540,7 @@ export default function WorldBuilderHome() {
                             <img src={selectedCard.image} alt={selectedCard.title} />
                         </div>
                         <div className="oracle-reveal-copy">
-                            <span className="oracle-premium-eyebrow">BLINKITA · LIVING TIME ORACLE</span>
-                            <span className="oracle-reveal-number">A CARD FOR THIS MOMENT</span>
+                            <span className="oracle-premium-eyebrow">YOUR LIVING TIME ORACLE CARD</span>
                             <h2>{selectedCard.title}</h2>
                             <p className="oracle-reveal-message">{selectedCard.reading || `Stay with the image for a moment. Notice the detail, word or feeling that stands out first. Begin your reflection there.`}</p>
                             
