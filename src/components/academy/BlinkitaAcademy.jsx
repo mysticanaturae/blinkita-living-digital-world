@@ -78,7 +78,8 @@ const academyLessonLinks = {
   "Define the problem, audience and purpose": "academy-article-define-problem-audience-purpose",
   "Write a clear creative brief": "academy-article-creative-brief",
   "Choose the right format: book, brand, media or digital product": "academy-article-choose-format",
-  "Break a large project into manageable parts": "academy-article-break-project"
+  "Break a large project into manageable parts": "academy-article-break-project",
+  "Plan a realistic first version": "academy-article-realistic-first-version"
 };
 
 export default function BlinkitaAcademy() {
@@ -3538,6 +3539,218 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>EDITORIAL NOTE</span>
               <p>This lesson adapts established Work Breakdown Structure and project-scope concepts into a practical learning framework for creative projects. A simple personal project may need only a short outline. Larger, collaborative or regulated projects may require formal project controls, specialist review and more detailed documentation.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-realistic-first-version" aria-labelledby="academy-realistic-version-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">FROM IDEA TO CREATION · MODULE 02 · LESSON 03</span>
+          <h2 id="academy-realistic-version-title">Plan a Realistic First Version</h2>
+          <p>Choose what belongs in the first useful release, what can wait and how to match your ambition to the time, resources and capacity you actually have.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">You have a meaningful idea, a clear brief, a chosen format and a structure for the work. Then comes the difficult question: how much should you create first? Many projects become exhausting before they become useful because the first version is expected to contain everything the creator can imagine. A realistic first version is more deliberate. It delivers one meaningful outcome, at a quality level people can trust, while leaving room to learn and improve.</p>
+
+            <div className="academy-first-version-principle">
+              <span>THE FIRST-VERSION PRINCIPLE</span>
+              <strong>Build the smallest complete experience that can deliver the core value and teach you something important.</strong>
+              <p>Small does not mean careless, incomplete or unreliable. It means focused. The first version should do a limited number of things well enough for its intended purpose.</p>
+            </div>
+
+            <h3>1. Separate the vision from the first release</h3>
+            <p>Your long-term vision describes what the project could become. Your first version describes what you are prepared to create, test or offer now. Both matter, but they are not the same plan.</p>
+            <div className="academy-first-version-two-horizons">
+              <div><span>THE LONG-TERM VISION</span><strong>The world you want to build</strong><p>Future audiences, extended features, new formats, additional services, partnerships and possibilities.</p></div>
+              <div><span>THE FIRST VERSION</span><strong>The first complete promise</strong><p>One clearly defined audience, one central need, a useful result and a way to learn from the experience.</p></div>
+            </div>
+            <p>Keep the wider vision visible in your project notes or roadmap. Do not force every future possibility into the first release.</p>
+
+            <h3>2. Understand what “minimum viable” really means</h3>
+            <p>A Minimum Viable Product (MVP) is a focused version of a product or service that lets real users experience its core value and helps the creator test important assumptions. The word <em>viable</em> matters: the experience must be useful enough for the intended test. An unfinished fragment that cannot deliver value is not a good MVP.</p>
+            <div className="academy-first-version-definitions">
+              <div><span>PROTOTYPE</span><strong>Explore an idea</strong><p>A model, sketch, sample or simulation used to examine a concept or interaction. It may not be ready for real-world use.</p></div>
+              <div><span>MVP</span><strong>Test core value</strong><p>A usable, deliberately limited solution that lets intended users experience the central promise and provide evidence.</p></div>
+              <div><span>PILOT</span><strong>Test in a limited setting</strong><p>A controlled trial with selected participants, a defined setting, support and clear learning goals.</p></div>
+              <div><span>MARKET-READY RELEASE</span><strong>Offer a reliable product</strong><p>A release prepared for its intended audience, with the necessary quality, support, operations and compliance.</p></div>
+            </div>
+            <p>These terms can overlap in practice, but they describe different purposes. A prototype helps you explore; an MVP helps you learn from use; a pilot tests delivery in a bounded real context. A public release may require additional reliability, support and safeguards. The US Government Accountability Office emphasises that an MVP must be sufficiently developed for user interaction and meaningful feedback, not merely the smallest amount of functionality. <a href="https://www.gao.gov/assets/720/710147.pdf" target="_blank" rel="noreferrer">GAO · Agile Assessment Guide ↗</a></p>
+
+            <h3>3. Start with one core promise</h3>
+            <p>Before choosing features or content, finish this sentence:</p>
+            <div className="academy-first-version-promise">
+              <span>OUR FIRST VERSION WILL HELP</span>
+              <strong>[A clearly defined person]</strong>
+              <span>TO</span>
+              <strong>[Complete one important task or experience]</strong>
+              <span>SO THAT</span>
+              <strong>[They receive a meaningful result].</strong>
+            </div>
+            <p>If the promise contains several unrelated audiences, problems or outcomes, narrow it. A first version becomes easier to plan when it has one central job.</p>
+
+            <h3>4. Prioritise with Must, Should, Could and Not Yet</h3>
+            <p>List everything you would like to include, then place each item into one of four groups. Be honest about what is essential for the core promise.</p>
+            <div className="academy-first-version-priority">
+              <div className="academy-priority-must"><span>MUST HAVE</span><strong>Required for the promise</strong><p>Without this, the first version cannot deliver its central value, meet a critical requirement or operate responsibly.</p></div>
+              <div className="academy-priority-should"><span>SHOULD HAVE</span><strong>Important, but not essential on day one</strong><p>Meaningfully improves the experience, but a safe and useful first release can still work without it.</p></div>
+              <div className="academy-priority-could"><span>COULD HAVE</span><strong>Useful enhancement</strong><p>Add if time and capacity allow after the essential work is complete.</p></div>
+              <div className="academy-priority-later"><span>NOT IN THIS VERSION</span><strong>Keep it for a future stage</strong><p>Record the idea so it is not lost. Do not let it silently expand the current scope.</p></div>
+            </div>
+            <p>This is commonly known as MoSCoW prioritisation. It is a decision aid, not a substitute for judgement: define what “Must” means for this particular project, and avoid making everything essential.</p>
+
+            <h3>5. Compare value, effort and risk</h3>
+            <p>When two items compete for limited time, compare the value they deliver with the effort and uncertainty they introduce. Give special attention to assumptions that could invalidate the whole idea.</p>
+            <div className="academy-first-version-matrix">
+              <div className="academy-matrix-axis"><span>HIGH VALUE</span><span>LOW VALUE</span></div>
+              <div className="academy-matrix-grid">
+                <div><span>HIGH VALUE · LOWER EFFORT</span><strong>Prioritise</strong><p>Strong candidates for the first version.</p></div>
+                <div><span>HIGH VALUE · HIGHER EFFORT</span><strong>Investigate</strong><p>Break down, test assumptions or plan carefully.</p></div>
+                <div><span>LOW VALUE · LOWER EFFORT</span><strong>Optional</strong><p>Only include if it does not distract from the core.</p></div>
+                <div><span>LOW VALUE · HIGHER EFFORT</span><strong>Defer</strong><p>Usually belongs in a later stage or outside scope.</p></div>
+              </div>
+            </div>
+            <p>Do not prioritise by effort alone. A cheap feature can still distract from the main problem, while a difficult requirement may be essential for safety, accessibility, privacy or the basic promise.</p>
+
+            <h3>6. Match the plan to real capacity</h3>
+            <p>A realistic first version reflects the resources available, not the resources you wish you had. Consider the full work involved, including research, decisions, creation, review, testing, corrections, delivery and support.</p>
+            <div className="academy-first-version-capacity">
+              <div><span>TIME</span><strong>What time can genuinely be protected?</strong><p>Include review, administration, interruptions and time needed to learn unfamiliar skills.</p></div>
+              <div><span>PEOPLE &amp; SKILLS</span><strong>Who can do the work?</strong><p>Identify the skills available now and where specialist help or training is required.</p></div>
+              <div><span>BUDGET &amp; TOOLS</span><strong>What can the project afford?</strong><p>Include software, materials, production, hosting, fees, maintenance and contingency.</p></div>
+              <div><span>DEPENDENCIES</span><strong>What must be available first?</strong><p>Check approvals, permissions, content, data, suppliers, equipment and external decisions.</p></div>
+              <div><span>QUALITY &amp; RESPONSIBILITY</span><strong>What cannot be compromised?</strong><p>Define essential standards for accuracy, accessibility, privacy, safety, rights and user support.</p></div>
+              <div><span>ONGOING CAPACITY</span><strong>Can you support what you release?</strong><p>Consider updates, questions, repairs, fulfilment, moderation and maintenance after launch.</p></div>
+            </div>
+
+            <h3>7. See how a realistic first version changes by format</h3>
+            <div className="academy-first-version-examples">
+              <div>
+                <span>BOOK &amp; PUBLISHING</span>
+                <strong>A short practical guide</strong>
+                <p><b>First version:</b> one clearly defined reader, a focused promise, a concise outline, a complete first manuscript, an editorial review and a clean digital edition.</p>
+                <p><b>Later:</b> expanded chapters, audiobook, translations, companion workbook, printed edition and a full launch campaign.</p>
+              </div>
+              <div>
+                <span>APP &amp; DIGITAL PRODUCT</span>
+                <strong>A personal idea organiser</strong>
+                <p><b>First version:</b> create an entry, save it reliably, find it again and edit or delete it. Include clear privacy and account behaviour appropriate to the test.</p>
+                <p><b>Later:</b> collaboration, advanced analytics, AI suggestions, integrations, complex automation and multiple workspaces.</p>
+              </div>
+              <div>
+                <span>BRAND &amp; IDENTITY</span>
+                <strong>A coherent launch identity</strong>
+                <p><b>First version:</b> audience and positioning, a clear offer, a usable visual direction, a voice guide and a small set of essential applications.</p>
+                <p><b>Later:</b> extensive campaign variations, merchandise, a full brand film, additional sub-brands and international adaptations.</p>
+              </div>
+              <div>
+                <span>COURSE &amp; LEARNING</span>
+                <strong>A focused introductory programme</strong>
+                <p><b>First version:</b> one audience, measurable learning outcomes, a coherent sequence, essential lessons, practice and a way to collect learner feedback.</p>
+                <p><b>Later:</b> advanced tracks, certificates, community features, live events, translations and specialist pathways.</p>
+              </div>
+              <div>
+                <span>SERVICE &amp; EXPERIENCE</span>
+                <strong>A small guided pilot</strong>
+                <p><b>First version:</b> a defined audience, a clear service promise, a limited number of participants, a safe delivery process and a feedback conversation.</p>
+                <p><b>Later:</b> more dates, additional facilitators, new locations, extended packages and a wider programme.</p>
+              </div>
+            </div>
+
+            <h3>8. Define what “finished” means</h3>
+            <p>A first version needs a finish line. Without one, the project can remain in endless refinement or be released before it is ready. Write observable acceptance criteria that describe the result, not just the effort.</p>
+            <div className="academy-first-version-acceptance">
+              <div><strong>BOOK</strong><p>The agreed sections are complete, reviewed, proofread and readable in the intended format.</p></div>
+              <div><strong>APP</strong><p>A representative user can complete the core task, the data behaves as described and essential security checks are complete.</p></div>
+              <div><strong>BRAND</strong><p>The core identity and offer are documented and applied consistently across the agreed launch materials.</p></div>
+              <div><strong>COURSE</strong><p>Learners can access the lessons, complete the core practice and demonstrate the stated learning outcomes.</p></div>
+              <div><strong>SERVICE</strong><p>The agreed experience can be delivered safely, consistently and with a clear route for questions or problems.</p></div>
+            </div>
+            <p>Acceptance criteria should be specific to the project's promise and risk. For example, a health-related service, financial product or system handling sensitive personal information needs specialist safeguards and applicable legal review before release. “We will fix it later” is not an acceptable substitute for essential protections.</p>
+
+            <h3>9. Decide what you need to learn</h3>
+            <p>A useful first version should answer a real question. Identify the assumption that matters most and decide what evidence would change your next decision.</p>
+            <div className="academy-first-version-learning-loop">
+              <div><span>01</span><strong>ASSUMPTION</strong><p>What do we believe is true?</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>02</span><strong>EXPERIMENT</strong><p>What is the smallest fair test?</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>03</span><strong>EVIDENCE</strong><p>What did people actually do or experience?</p></div>
+              <b aria-hidden="true">→</b>
+              <div><span>04</span><strong>DECISION</strong><p>What should change next?</p></div>
+            </div>
+            <p>Choose evidence that fits the question. Interviews can reveal why; observation can reveal where people struggle; usage data can show patterns; a pilot can test delivery. Compliments alone do not prove that a product solves the problem.</p>
+
+            <h3>10. Your Realistic First Version Canvas</h3>
+            <div className="academy-realistic-version-canvas">
+              <span>BLINKITA · FIRST VERSION PLAN</span>
+              <div className="academy-realistic-version-canvas-grid">
+                <div><strong>CORE AUDIENCE</strong><p>Who is this first version for?</p></div>
+                <div><strong>ONE CORE NEED</strong><p>What important need will it address?</p></div>
+                <div><strong>FIRST-VERSION PROMISE</strong><p>What meaningful result will it deliver?</p></div>
+                <div><strong>MUST-HAVE ELEMENTS</strong><p>What is essential to deliver that promise?</p></div>
+                <div><strong>WHAT CAN WAIT</strong><p>Which useful ideas belong in a later version?</p></div>
+                <div><strong>AVAILABLE CAPACITY</strong><p>What time, skills, budget and tools are real?</p></div>
+                <div><strong>QUALITY &amp; SAFEGUARDS</strong><p>What must be true before people use it?</p></div>
+                <div><strong>SUCCESS EVIDENCE</strong><p>What will show that the first version is useful?</p></div>
+              </div>
+              <div className="academy-realistic-version-canvas-final"><strong>THE FIRST RELEASE DECISION</strong><p>What exactly will be delivered, to whom, by when or under what conditions, and what will deliberately remain outside this version?</p></div>
+            </div>
+
+            <h3>11. Create a simple release sequence</h3>
+            <p>Once the scope is agreed, organise the work into a few meaningful stages. The stages will vary by project, but a useful starting sequence is:</p>
+            <div className="academy-first-version-roadmap">
+              <div><span>STAGE 01</span><strong>PREPARE</strong><p>Confirm the brief, scope, resources and open questions.</p></div>
+              <div><span>STAGE 02</span><strong>CREATE</strong><p>Produce the essential content, design, service or functionality.</p></div>
+              <div><span>STAGE 03</span><strong>REVIEW</strong><p>Check quality, usability, accuracy and required safeguards.</p></div>
+              <div><span>STAGE 04</span><strong>TEST</strong><p>Invite the intended users or reviewers into a suitable test.</p></div>
+              <div><span>STAGE 05</span><strong>RELEASE &amp; LEARN</strong><p>Deliver within the agreed scope, collect evidence and decide what comes next.</p></div>
+            </div>
+
+            <h3>12. Your first-version review</h3>
+            <div className="academy-first-version-review">
+              <div><strong>FOCUSED</strong><p>Does the first version solve one important problem or deliver one clear promise?</p></div>
+              <div><strong>USEFUL</strong><p>Can the intended person actually experience the value?</p></div>
+              <div><strong>REALISTIC</strong><p>Does the scope fit the time, skills, budget and tools available?</p></div>
+              <div><strong>RESPONSIBLE</strong><p>Are quality, safety, privacy, accessibility and rights addressed where relevant?</p></div>
+              <div><strong>TESTABLE</strong><p>Can you observe meaningful evidence and learn from the result?</p></div>
+              <div><strong>BOUNDED</strong><p>Have you clearly stated what is not included in this version?</p></div>
+            </div>
+
+            <section className="academy-first-version-resources" aria-labelledby="academy-first-version-resources-title">
+              <div className="academy-first-version-resources-heading">
+                <span>FURTHER LEARNING · MVP &amp; PRIORITISATION</span>
+                <h3 id="academy-first-version-resources-title">Explore established approaches</h3>
+                <p>These references explain MVP scope, prioritisation, early user feedback and responsible iterative development.</p>
+              </div>
+              <div className="academy-first-version-resource-links">
+                <a href="https://www.gao.gov/assets/720/710147.pdf" target="_blank" rel="noreferrer">US Government Accountability Office · Agile Assessment Guide ↗</a>
+                <a href="https://www.atlassian.com/agile/product-management/minimum-viable-product" target="_blank" rel="noreferrer">Atlassian · What Is a Minimum Viable Product? ↗</a>
+                <a href="https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf" target="_blank" rel="noreferrer">Project Management Institute · Project Management Lexicon ↗</a>
+                <a href="https://www.atlassian.com/agile/product-management/prioritization-framework" target="_blank" rel="noreferrer">Atlassian · Prioritisation frameworks ↗</a>
+              </div>
+            </section>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <ol>
+                <li>Return to your Creative Brief, Format Selection Canvas and Project Breakdown Canvas.</li>
+                <li>Write one sentence describing the promise of your first version.</li>
+                <li>Choose the essential elements and classify the rest as Should Have, Could Have or Not in This Version.</li>
+                <li>Check the plan against your actual time, skills, budget, tools and dependencies.</li>
+                <li>Write the acceptance criteria: how will you know this version is complete and useful?</li>
+                <li>Name one important assumption to test and the evidence that would help you decide what to do next.</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL NOTE</span>
+              <p>MVP is a product-development concept and is not the right label for every creative project. A book, course, service or artistic work may be better described as a first edition, pilot, sample, introductory programme or initial release. The underlying discipline remains the same: define the first meaningful result, protect essential quality and learn before expanding the scope.</p>
             </div>
           </article>
         </details>
