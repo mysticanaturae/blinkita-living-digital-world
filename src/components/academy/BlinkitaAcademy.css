@@ -3554,3 +3554,126 @@
     padding: 15px;
   }
 }
+
+
+/* Module 03 · Lesson 05: Maya hieroglyphic writing */
+.blinkita-academy .academy-writing-types {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.blinkita-academy .academy-glyph-structure-visual {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1.2fr) 24px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+}
+.blinkita-academy .academy-glyph-structure-visual > div:not(.academy-glyph-structure-arrow) {
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  padding: 16px;
+  border: 1px solid rgba(111, 151, 128, .22);
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(249, 247, 237, .95), rgba(237, 245, 237, .88));
+  text-align: center;
+}
+.blinkita-academy .academy-glyph-structure-visual span {
+  color: #a1844e;
+  font-size: .62rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+.blinkita-academy .academy-glyph-structure-visual strong {
+  color: #315d50;
+  font-size: .88rem;
+}
+.blinkita-academy .academy-glyph-structure-visual small {
+  color: #66796e;
+  font-size: .75rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-glyph-structure-arrow {
+  color: #a1844e;
+  text-align: center;
+  font-size: 1.1rem;
+}
+.blinkita-academy .academy-codex-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0 24px;
+}
+.blinkita-academy .academy-codex-overview > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 16px 18px;
+  border: 1px solid rgba(111, 151, 128, .2);
+  border-radius: 14px;
+  background: rgba(242, 247, 240, .78);
+}
+.blinkita-academy .academy-codex-overview strong {
+  color: #315d50;
+  font-size: .77rem;
+  letter-spacing: .07em;
+}
+.blinkita-academy .academy-codex-overview span {
+  color: #66796e;
+  font-size: .81rem;
+  line-height: 1.65;
+}
+.blinkita-academy .academy-glyph-practice {
+  margin: 18px 0 24px;
+  padding: 18px 21px;
+  border: 1px solid rgba(111, 151, 128, .24);
+  border-radius: 15px;
+  background: linear-gradient(120deg, rgba(248, 245, 232, .72), rgba(241, 246, 239, .9));
+}
+.blinkita-academy .academy-glyph-practice ol {
+  margin: 0;
+  padding-left: 22px;
+  color: #587268;
+  font-size: .86rem;
+  line-height: 1.8;
+}
+.blinkita-academy .academy-glyph-practice li {
+  padding-left: 4px;
+  margin: 0 0 7px;
+}
+.blinkita-academy .academy-glyph-practice li:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 760px) {
+  .blinkita-academy .academy-writing-types {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .blinkita-academy .academy-writing-types > :last-child {
+    grid-column: 1 / -1;
+  }
+  .blinkita-academy .academy-glyph-structure-visual {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .blinkita-academy .academy-glyph-structure-visual > div:not(.academy-glyph-structure-arrow) {
+    min-height: 0;
+    padding: 13px 15px;
+  }
+  .blinkita-academy .academy-glyph-structure-arrow {
+    transform: rotate(90deg);
+  }
+}
+@media (max-width: 620px) {
+  .blinkita-academy .academy-writing-types,
+  .blinkita-academy .academy-codex-overview {
+    grid-template-columns: 1fr;
+  }
+  .blinkita-academy .academy-writing-types > :last-child {
+    grid-column: auto;
+  }
+  .blinkita-academy .academy-codex-overview > div,
+  .blinkita-academy .academy-glyph-practice {
+    padding: 14px 15px;
+  }
+}
