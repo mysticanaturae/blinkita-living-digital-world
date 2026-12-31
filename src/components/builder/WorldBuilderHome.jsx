@@ -1434,95 +1434,27 @@ export default function WorldBuilderHome() {
 
                     {BUILDING_LAYERS.map(
                         layer => (
-
-                            <article
-                                key={
-                                    layer.id
-                                }
-                                className="
-                                    world-builder-section-card
-                                    world-builder-premium-card
-                                "
+                            <details
+                                key={layer.id}
+                                className="world-builder-layer-disclosure"
                             >
-
-                                <div
-                                    className="
-                                        world-builder-section-card-top
-                                    "
-                                >
-
-                                    <span
-                                        className="
-                                            world-builder-section-number
-                                        "
-                                    >
-                                        {
-                                            layer.number
-                                        }
+                                <summary className="world-builder-layer-summary">
+                                    <span className="world-builder-layer-number">{layer.number}</span>
+                                    <span className="world-builder-layer-icon">{layer.icon}</span>
+                                    <span className="world-builder-layer-heading">
+                                        <small>{layer.number === "01" ? "BEGIN HERE" : "WORLD LAYER"}</small>
+                                        <strong>{layer.title}</strong>
                                     </span>
-
-                                    <span
-                                        className="
-                                            world-builder-section-icon
-                                        "
-                                    >
-                                        {
-                                            layer.icon
-                                        }
-                                    </span>
-
+                                    <span className="world-builder-layer-toggle" aria-hidden="true">+</span>
+                                </summary>
+                                <div className="world-builder-layer-content">
+                                    <p>{layer.question}</p>
                                 </div>
-
-
-                                <span
-                                    className="
-                                        world-builder-card-eyebrow
-                                    "
-                                >
-                                    {
-                                        layer.number === "01"
-                                            ? "BEGIN HERE"
-                                            : "WORLD LAYER"
-                                    }
-                                </span>
-
-
-                                <h3>
-                                    {
-                                        layer.title
-                                    }
-                                </h3>
-
-
-                                <strong>
-                                    {
-                                        layer.question
-                                    }
-                                </strong>
-
-
-                                <div
-                                    className="
-                                        world-builder-section-card-footer
-                                    "
-                                >
-
-                                    <span>
-                                        Explore
-                                    </span>
-
-                                    <span>
-                                        →
-                                    </span>
-
-                                </div>
-
-                            </article>
-
+                            </details>
                         )
                     )}
 
-                </div>
+                </div>div>
 
             </section>
             </ExpandableSection>
@@ -1530,8 +1462,8 @@ export default function WorldBuilderHome() {
             <ExpandableSection
                 className="world-builder-worlds-disclosure"
                 eyebrow="MY LIVING WORLDS"
-                title="Your worlds, gathered in one place"
-                description="Search your Living Worlds and explore their current stage."
+                title="Your Living Worlds"
+                description="Your Living Worlds — from first seed to living creation."
             >
 <section
                 className="
