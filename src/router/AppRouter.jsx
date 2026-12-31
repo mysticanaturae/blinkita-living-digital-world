@@ -219,7 +219,7 @@ export default function AppRouter() {
 />
 <Route
     path="/world/world-builder"
-    element={<WorldBuilderHome />}
+    element={<PremiumWorldShell showNavigation={false}><WorldBuilderHome /></PremiumWorldShell>}
 />
 
 <Route
