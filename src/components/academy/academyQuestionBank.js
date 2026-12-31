@@ -1,0 +1,1336 @@
+// Curated question pools for BLINKITA Academy lesson checks.
+// Each lesson has three questions; each attempt draws two in a shuffled order.
+const academyQuestionBank = {
+  "academy-article-living-digital-world": [
+    {
+      "question": "What makes a Living Digital World more than a collection of separate apps?",
+      "options": [
+        "It connects projects, knowledge, memory and ongoing activity in a coherent environment.",
+        "It uses the largest number of social networks.",
+        "It replaces every human decision with automation.",
+        "It stores only published content."
+      ],
+      "correctIndex": 0,
+      "explanation": "A connected environment gives projects, knowledge, memory and activity a shared context."
+    },
+    {
+      "question": "What is the most useful starting point when designing a personal digital world?",
+      "options": [
+        "Choosing a colour palette.",
+        "Understanding the person's needs, goals and work.",
+        "Buying several software subscriptions.",
+        "Building every feature at once."
+      ],
+      "correctIndex": 1,
+      "explanation": "The environment should be shaped around real needs and goals."
+    },
+    {
+      "question": "Which statement best describes the relationship between tools and a digital world?",
+      "options": [
+        "The tools are the purpose.",
+        "A digital world is only a visual dashboard.",
+        "Tools support the work; they do not define its purpose.",
+        "Every tool must be used daily."
+      ],
+      "correctIndex": 2,
+      "explanation": "The purpose and the person's journey come first; tools serve them."
+    }
+  ],
+  "academy-article-blinkita-idea": [
+    {
+      "question": "Which principle best describes the BLINKITA concept?",
+      "options": [
+        "A single-purpose publishing platform.",
+        "A connected environment for learning, creating and developing a living world.",
+        "A replacement for all professional services.",
+        "A fixed set of templates."
+      ],
+      "correctIndex": 1,
+      "explanation": "BLINKITA is framed as a connected living digital environment."
+    },
+    {
+      "question": "What should guide the use of a BLINKITA space?",
+      "options": [
+        "Its name alone.",
+        "The newest technology.",
+        "The user's intention and the work they need to do.",
+        "The number of available buttons."
+      ],
+      "correctIndex": 2,
+      "explanation": "The space should serve the user's intention and actual activity."
+    },
+    {
+      "question": "What is a responsible way to describe a new digital system?",
+      "options": [
+        "Distinguish existing functions from planned or future capabilities.",
+        "Describe planned features as already available.",
+        "Avoid explaining limitations.",
+        "Promise automatic results."
+      ],
+      "correctIndex": 0,
+      "explanation": "Clear boundaries build trust and prevent misleading expectations."
+    }
+  ],
+  "academy-article-personal-space-journey": [
+    {
+      "question": "What is the value of a personal space in a connected ecosystem?",
+      "options": [
+        "It gives a person a context for their projects, learning and evolving work.",
+        "It makes every project public.",
+        "It removes the need to make decisions.",
+        "It guarantees success."
+      ],
+      "correctIndex": 0,
+      "explanation": "A personal space connects work and context while leaving decisions with the person."
+    },
+    {
+      "question": "Which information is most useful to preserve across a long creative journey?",
+      "options": [
+        "Only the final file.",
+        "Only the date of login.",
+        "Projects, decisions, drafts, reflections and important context.",
+        "Every notification without distinction."
+      ],
+      "correctIndex": 2,
+      "explanation": "A useful history preserves both outputs and the context behind them."
+    },
+    {
+      "question": "How should a person's journey be understood?",
+      "options": [
+        "As a fixed profile that never changes.",
+        "As an evolving process that can be revisited and refined.",
+        "As a competition with other users.",
+        "As a list of daily tasks only."
+      ],
+      "correctIndex": 1,
+      "explanation": "A living journey evolves as goals, knowledge and projects develop."
+    }
+  ],
+  "academy-article-thirteen-spaces": [
+    {
+      "question": "Why are the main spaces separated into different areas?",
+      "options": [
+        "To create more navigation steps.",
+        "To give distinct activities clear roles while allowing them to work together.",
+        "Because information must never move between spaces.",
+        "To make every area independent."
+      ],
+      "correctIndex": 1,
+      "explanation": "Distinct spaces reduce confusion while serving one connected ecosystem."
+    },
+    {
+      "question": "Where should a learner go to study a structured topic?",
+      "options": [
+        "Academy.",
+        "Market.",
+        "Studio only.",
+        "Community only."
+      ],
+      "correctIndex": 0,
+      "explanation": "Academy is the learning environment."
+    },
+    {
+      "question": "What is the best way to understand the ecosystem map?",
+      "options": [
+        "Memorise every icon without context.",
+        "Treat every space as interchangeable.",
+        "Understand each space's role and how a journey moves between them.",
+        "Use only the home page."
+      ],
+      "correctIndex": 2,
+      "explanation": "Understanding roles and relationships is more useful than memorising labels."
+    }
+  ],
+  "academy-article-academy-method-studio": [
+    {
+      "question": "What is the primary role of Academy?",
+      "options": [
+        "To teach concepts and skills through structured learning.",
+        "To publish every project automatically.",
+        "To replace personal reflection.",
+        "To sell products only."
+      ],
+      "correctIndex": 0,
+      "explanation": "Academy is the structured learning environment."
+    },
+    {
+      "question": "What is the primary role of Studio?",
+      "options": [
+        "To act as a public discussion forum.",
+        "To support the development and organisation of creative projects.",
+        "To provide calendar calculations only.",
+        "To certify professional qualifications."
+      ],
+      "correctIndex": 1,
+      "explanation": "Studio is intended as the creative workspace for projects."
+    },
+    {
+      "question": "How should Method relate to Academy and Studio?",
+      "options": [
+        "It is another name for the Market.",
+        "It is a replacement for both.",
+        "It provides a guiding framework that can inform learning and creation.",
+        "It is only a file archive."
+      ],
+      "correctIndex": 2,
+      "explanation": "Method provides an approach or framework, while Academy teaches and Studio supports making."
+    }
+  ],
+  "academy-article-projects-knowledge-memories": [
+    {
+      "question": "What belongs in project records?",
+      "options": [
+        "Only the published result.",
+        "Project purpose, deliverables, drafts, decisions and progress.",
+        "Only unrelated inspiration.",
+        "Only payment receipts."
+      ],
+      "correctIndex": 1,
+      "explanation": "Project records preserve the work and its development."
+    },
+    {
+      "question": "What is the role of knowledge records?",
+      "options": [
+        "To preserve useful research, sources and learning.",
+        "To replace the original sources.",
+        "To store only personal opinions.",
+        "To publish private information."
+      ],
+      "correctIndex": 0,
+      "explanation": "Knowledge records help retain material that informs the work."
+    },
+    {
+      "question": "Why preserve the reason behind a decision?",
+      "options": [
+        "It makes the archive longer.",
+        "It helps understand later why a direction was chosen or changed.",
+        "It guarantees the decision was correct.",
+        "It removes the need to review."
+      ],
+      "correctIndex": 1,
+      "explanation": "Decision context helps future review and continuity."
+    }
+  ],
+  "academy-article-choose-direction": [
+    {
+      "question": "What is a useful way to choose a direction when several ideas compete?",
+      "options": [
+        "Start all of them at once.",
+        "Notice what matters, explore options, choose one focus and begin.",
+        "Choose only the most complicated idea.",
+        "Wait until every uncertainty disappears."
+      ],
+      "correctIndex": 1,
+      "explanation": "A manageable process moves from noticing to exploration, choice and action."
+    },
+    {
+      "question": "What should a first step be?",
+      "options": [
+        "Small enough to complete and useful enough to teach you something.",
+        "A full finished product.",
+        "A public launch regardless of readiness.",
+        "A purchase of every tool."
+      ],
+      "correctIndex": 0,
+      "explanation": "A small meaningful step reduces risk and creates learning."
+    },
+    {
+      "question": "Why is choosing one focus useful?",
+      "options": [
+        "It proves other ideas are bad.",
+        "It prevents future change.",
+        "It gives attention and resources a workable direction for now.",
+        "It guarantees immediate results."
+      ],
+      "correctIndex": 2,
+      "explanation": "A current focus helps action without requiring permanent commitment."
+    }
+  ],
+  "academy-article-learning-intention": [
+    {
+      "question": "Which is the strongest learning intention?",
+      "options": [
+        "I want to know everything about time.",
+        "I will become an expert immediately.",
+        "I want to understand how the Tzolk'in's two cycles combine and explain one example date.",
+        "I will read when I have time."
+      ],
+      "correctIndex": 2,
+      "explanation": "A useful intention identifies a focus and an observable outcome."
+    },
+    {
+      "question": "What makes evidence of learning useful?",
+      "options": [
+        "It shows something the learner can explain, demonstrate or create.",
+        "It records only time spent.",
+        "It measures enthusiasm alone.",
+        "It avoids practical application."
+      ],
+      "correctIndex": 0,
+      "explanation": "Evidence should make learning visible."
+    },
+    {
+      "question": "What should happen after reviewing progress?",
+      "options": [
+        "Keep the same plan regardless of results.",
+        "Choose what to continue or adjust based on what was learned.",
+        "Discard all earlier work.",
+        "Add more goals automatically."
+      ],
+      "correctIndex": 1,
+      "explanation": "Review helps refine the next learning step."
+    }
+  ],
+  "academy-article-practical-next-step": [
+    {
+      "question": "Which sequence turns curiosity into purposeful learning?",
+      "options": [
+        "Question, action, observation and review.",
+        "Purchase, launch, advertise and scale.",
+        "Guess, assume and repeat.",
+        "Wait, worry and abandon."
+      ],
+      "correctIndex": 0,
+      "explanation": "A question becomes useful when followed by action, observation and review."
+    },
+    {
+      "question": "Why distinguish an action from an outcome?",
+      "options": [
+        "They are always identical.",
+        "An action is what you do; an outcome is the change or evidence it produces.",
+        "Outcomes cannot be observed.",
+        "Actions should never be planned."
+      ],
+      "correctIndex": 1,
+      "explanation": "This distinction helps assess whether activity is creating meaningful progress."
+    },
+    {
+      "question": "What makes a practical next step effective?",
+      "options": [
+        "It is specific, manageable and connected to the learning question.",
+        "It requires the whole project to be completed.",
+        "It avoids observation.",
+        "It depends on perfect conditions."
+      ],
+      "correctIndex": 0,
+      "explanation": "A small, connected action makes progress testable."
+    }
+  ],
+  "academy-article-calendar-basics": [
+    {
+      "question": "What does a calendar primarily do?",
+      "options": [
+        "It organises and names time intervals according to a system.",
+        "It creates the physical movement of the Sun.",
+        "It makes all cultures count time identically.",
+        "It predicts every event."
+      ],
+      "correctIndex": 0,
+      "explanation": "Calendars organise time using defined cycles and conventions."
+    },
+    {
+      "question": "Which description correctly distinguishes the Maya calendar systems discussed in the lesson?",
+      "options": [
+        "Tzolk'in is a 260-day count; Haab' is a 365-day count; Long Count records elapsed days; Calendar Round combines Tzolk'in and Haab'.",
+        "All four are names for the same 260-day cycle.",
+        "Haab' is a planetary calendar and Long Count is a zodiac.",
+        "Calendar Round is a modern name for the Gregorian year."
+      ],
+      "correctIndex": 0,
+      "explanation": "Each system has a distinct structure and function."
+    },
+    {
+      "question": "Why should calendars be studied in cultural context?",
+      "options": [
+        "Because calendars are only mathematical objects.",
+        "Because calendars also reflect social, historical and cultural ways of organising time.",
+        "Because every calendar has the same meaning.",
+        "Because dates cannot be compared."
+      ],
+      "correctIndex": 1,
+      "explanation": "A calendar is both a counting system and a cultural framework."
+    }
+  ],
+  "academy-article-linear-cyclic-time": [
+    {
+      "question": "What is the difference between linear and cyclical perspectives on time?",
+      "options": [
+        "Linear perspective emphasises sequence and progression; cyclical perspective emphasises recurrence.",
+        "Linear time is real and cyclical time is imaginary.",
+        "Cyclical time has no sequence.",
+        "They are identical terms."
+      ],
+      "correctIndex": 0,
+      "explanation": "They are different ways of describing time and can coexist."
+    },
+    {
+      "question": "Does a recurring calendar date mean that every occurrence is identical?",
+      "options": [
+        "Yes, all circumstances repeat exactly.",
+        "No, a recurring position does not make historical circumstances identical.",
+        "Only in solar calendars.",
+        "Only when a cycle is 260 days."
+      ],
+      "correctIndex": 1,
+      "explanation": "Recurrence is not the same as identical repetition."
+    },
+    {
+      "question": "Which statement about Maya time is most careful?",
+      "options": [
+        "All Maya communities have always understood time in exactly one way.",
+        "Maya calendars are only cyclical and have no historical chronology.",
+        "Different calendar systems express cycles and historical counts, and traditions vary across communities and periods.",
+        "Maya people did not record historical events."
+      ],
+      "correctIndex": 2,
+      "explanation": "Avoid simplistic contrasts; Maya timekeeping includes several structures and historical contexts."
+    }
+  ],
+  "academy-article-tzolkin-structure": [
+    {
+      "question": "How is the 260-day Tzolk'in cycle formed?",
+      "options": [
+        "13 numbers combined with 20 day names.",
+        "20 numbers combined with 13 months.",
+        "260 unique numbers.",
+        "13 solar months of 20 days each."
+      ],
+      "correctIndex": 0,
+      "explanation": "The two sequences advance together, producing 260 combinations."
+    },
+    {
+      "question": "Why are there 260 combinations before a pair repeats?",
+      "options": [
+        "Because 13 + 20 = 260.",
+        "Because the least common multiple of 13 and 20 is 260.",
+        "Because each day name lasts 13 days.",
+        "Because the number cycle pauses."
+      ],
+      "correctIndex": 1,
+      "explanation": "The least common multiple of 13 and 20 is 260."
+    },
+    {
+      "question": "What happens after 13 Ajaw in the repeating sequence?",
+      "options": [
+        "14 Imix.",
+        "1 Imix.",
+        "13 Imix.",
+        "1 Ajaw."
+      ],
+      "correctIndex": 1,
+      "explanation": "The number sequence returns to 1 while the day-name sequence advances to Imix."
+    }
+  ],
+  "academy-article-number-day-relationship": [
+    {
+      "question": "How do the number and day-name sequences move?",
+      "options": [
+        "Both advance by one position each day.",
+        "The number advances weekly and the name monthly.",
+        "Only the day name changes.",
+        "They move independently at random."
+      ],
+      "correctIndex": 0,
+      "explanation": "Both sequences advance one step each day."
+    },
+    {
+      "question": "What is the main purpose of learning the two sequences separately?",
+      "options": [
+        "To treat them as unrelated calendars.",
+        "To understand how their combination produces the 260-day cycle.",
+        "To replace day names with numbers.",
+        "To avoid reading dates."
+      ],
+      "correctIndex": 1,
+      "explanation": "Understanding each cycle makes their combined sequence clear."
+    },
+    {
+      "question": "Which example shows consecutive combinations?",
+      "options": [
+        "1 Imix', 2 Ik', 3 Ak'b'al.",
+        "1 Imix', 1 Ik', 1 Ak'b'al.",
+        "13 Imix', 12 Ik', 11 Ak'b'al.",
+        "1 Imix', 3 Ik', 5 Ak'b'al."
+      ],
+      "correctIndex": 0,
+      "explanation": "The number and day name each advance in sequence."
+    }
+  ],
+  "academy-article-day-signs": [
+    {
+      "question": "Why is it inaccurate to say there is one universal Maya language?",
+      "options": [
+        "Maya refers to a family of distinct languages.",
+        "All Maya communities use one identical dialect.",
+        "The languages are only written, not spoken.",
+        "The names are modern inventions."
+      ],
+      "correctIndex": 0,
+      "explanation": "Maya languages form a diverse language family."
+    },
+    {
+      "question": "How should translations or meanings of day-sign names be handled?",
+      "options": [
+        "As fixed universal definitions.",
+        "With attention to language, spelling, source and community context.",
+        "By choosing the shortest English word.",
+        "Without citing sources."
+      ],
+      "correctIndex": 1,
+      "explanation": "Names and glosses require linguistic and cultural context."
+    },
+    {
+      "question": "What should not be assumed about the 20 day signs?",
+      "options": [
+        "They belong to a calendar sequence.",
+        "Their names have language-specific forms.",
+        "Every community assigns exactly the same meanings and interpretations.",
+        "They can be studied through historical and contemporary sources."
+      ],
+      "correctIndex": 2,
+      "explanation": "Meanings and practices are not universally identical."
+    }
+  ],
+  "academy-article-number-cycle": [
+    {
+      "question": "How are Maya bar-and-dot numerals commonly read?",
+      "options": [
+        "A dot is one and a bar is five.",
+        "A dot is five and a bar is one.",
+        "A bar is ten and a dot is zero.",
+        "Every symbol represents a letter."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dots represent units and bars represent groups of five."
+    },
+    {
+      "question": "How is 13 represented with bars and dots?",
+      "options": [
+        "One bar and three dots.",
+        "Two bars and three dots.",
+        "Three bars and one dot.",
+        "Thirteen bars."
+      ],
+      "correctIndex": 1,
+      "explanation": "Two bars make ten and three dots bring the total to thirteen."
+    },
+    {
+      "question": "Does the shell-shaped zero form part of the ordinary 1–13 Tzolk'in number sequence?",
+      "options": [
+        "Yes, every Tzolk'in number sequence includes zero.",
+        "No, the day coefficient cycle runs from 1 to 13.",
+        "Only after 13.",
+        "Only in the Haab'."
+      ],
+      "correctIndex": 1,
+      "explanation": "The broader Maya numerical system includes zero, but the ordinary Tzolk'in coefficient sequence uses 1–13."
+    }
+  ],
+  "academy-article-reading-date": [
+    {
+      "question": "What information is contained in a Tzolk'in date such as 7 Manik'?",
+      "options": [
+        "A number coefficient and a day sign.",
+        "A month and a solar year.",
+        "A planet and a constellation.",
+        "A Long Count only."
+      ],
+      "correctIndex": 0,
+      "explanation": "A Tzolk'in date combines a number from 1–13 with one of the 20 day signs."
+    },
+    {
+      "question": "What is needed to convert a calendar date to a Gregorian date?",
+      "options": [
+        "A chosen correlation constant and a clearly stated counting convention.",
+        "Only the English translation of the day name.",
+        "A person's birth time only.",
+        "No assumptions or reference system."
+      ],
+      "correctIndex": 0,
+      "explanation": "Conversion depends on a correlation between calendars and explicit conventions."
+    },
+    {
+      "question": "Which is a responsible way to read a date?",
+      "options": [
+        "Identify the number and sign, then state the calendar context and avoid unsupported interpretation.",
+        "Treat the date as a universal personality diagnosis.",
+        "Ignore spelling and language differences.",
+        "Assume every modern source uses the same correlation."
+      ],
+      "correctIndex": 0,
+      "explanation": "Start with the calendar structure and explain context and limits."
+    }
+  ],
+  "academy-article-haab": [
+    {
+      "question": "How is the 365-day Haab' count structured?",
+      "options": [
+        "18 periods of 20 days plus 5 Wayeb' days.",
+        "13 periods of 20 days.",
+        "20 periods of 18 days plus 13 days.",
+        "12 months of 30 days plus 5."
+      ],
+      "correctIndex": 0,
+      "explanation": "Eighteen twenty-day periods total 360 days, followed by five Wayeb' days."
+    },
+    {
+      "question": "How many days are in Wayeb' in the standard Haab' count?",
+      "options": [
+        "4",
+        "5",
+        "13",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wayeb' comprises five days."
+    },
+    {
+      "question": "Why is the Haab' not identical to the modern tropical year?",
+      "options": [
+        "Its standard 365-day count is about 0.2422 days shorter than the tropical year.",
+        "It is a 260-day count.",
+        "It includes a leap day every four years.",
+        "It measures lunar phases only."
+      ],
+      "correctIndex": 0,
+      "explanation": "The 365-day count differs from the approximately 365.2422-day tropical year."
+    }
+  ],
+  "academy-article-long-count": [
+    {
+      "question": "What is the Long Count designed to record?",
+      "options": [
+        "Elapsed days across a longer historical count.",
+        "Only the 20 day signs.",
+        "The 365-day Haab' months alone.",
+        "The phases of Venus."
+      ],
+      "correctIndex": 0,
+      "explanation": "The Long Count provides a way to record extended spans of elapsed time."
+    },
+    {
+      "question": "How many k'in make one uinal in the standard Long Count?",
+      "options": [
+        "10",
+        "18",
+        "20",
+        "360"
+      ],
+      "correctIndex": 2,
+      "explanation": "One uinal contains 20 k'in."
+    },
+    {
+      "question": "Why is a tun 360 days rather than 365?",
+      "options": [
+        "It is defined as 18 uinals of 20 days each.",
+        "It is the same as the Haab'.",
+        "It excludes all day names.",
+        "It is a lunar month."
+      ],
+      "correctIndex": 0,
+      "explanation": "18 × 20 gives 360 days; the tun is distinct from the 365-day Haab'."
+    }
+  ],
+  "academy-article-calendar-round": [
+    {
+      "question": "After how many days do the Tzolk'in and Haab' cycles return to the same combination?",
+      "options": [
+        "260 days",
+        "365 days",
+        "18,980 days",
+        "52 days"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Calendar Round repeats after 18,980 days."
+    },
+    {
+      "question": "How many Tzolk'in cycles fit into one Calendar Round?",
+      "options": [
+        "52",
+        "73",
+        "18",
+        "260"
+      ],
+      "correctIndex": 1,
+      "explanation": "18,980 divided by 260 equals 73."
+    },
+    {
+      "question": "What is the difference between Calendar Round and Long Count?",
+      "options": [
+        "Calendar Round combines Tzolk'in and Haab' cycles; Long Count records elapsed days.",
+        "They are two names for the same system.",
+        "Long Count combines 20 day signs and 13 numbers only.",
+        "Calendar Round records only historical kings."
+      ],
+      "correctIndex": 0,
+      "explanation": "The two systems serve different calendar functions."
+    }
+  ],
+  "academy-article-living-traditions": [
+    {
+      "question": "How should contemporary Maya communities be represented in learning materials?",
+      "options": [
+        "As living communities with diverse knowledge, languages and present-day contributions.",
+        "Only as people of the ancient past.",
+        "As one uniform group with identical beliefs.",
+        "Only through colonial descriptions."
+      ],
+      "correctIndex": 0,
+      "explanation": "Maya peoples are contemporary communities and knowledge-makers."
+    },
+    {
+      "question": "Which approach best reflects living cultural knowledge?",
+      "options": [
+        "Rely only on old museum labels.",
+        "Include contemporary Maya voices, scholarship and community context.",
+        "Assume ancient practice never changes.",
+        "Avoid identifying sources."
+      ],
+      "correctIndex": 1,
+      "explanation": "Contemporary voices are essential to understanding living traditions."
+    },
+    {
+      "question": "What should a learner avoid?",
+      "options": [
+        "Recognising diversity.",
+        "Attributing a specific teaching to its source.",
+        "Presenting one community's practice as universal for all Maya peoples.",
+        "Learning from community scholars."
+      ],
+      "correctIndex": 2,
+      "explanation": "Practices and interpretations differ across communities."
+    }
+  ],
+  "academy-article-daykeepers": [
+    {
+      "question": "What is a common translation of the K'iche' term Ajq'ij?",
+      "options": [
+        "Daykeeper.",
+        "Astronomer-king.",
+        "Scribe only.",
+        "Farmer only."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ajq'ij is commonly translated as daykeeper, although the role is broader and context-dependent."
+    },
+    {
+      "question": "Which statement about Ajq'ijab' is most accurate?",
+      "options": [
+        "They form one identical universal priesthood.",
+        "Their roles and responsibilities can vary by community and practitioner.",
+        "Only men can be Ajq'ijab'.",
+        "Anyone who reads a calendar lesson becomes an Ajq'ij."
+      ],
+      "correctIndex": 1,
+      "explanation": "Roles vary and involve community-specific knowledge and responsibilities."
+    },
+    {
+      "question": "How should a personal initiation story be presented?",
+      "options": [
+        "As proof of one universal Maya definition.",
+        "As personal testimony, distinguished from claims about all communities.",
+        "As a substitute for historical research.",
+        "As a universal credential others can claim."
+      ],
+      "correctIndex": 1,
+      "explanation": "Personal testimony deserves respect while remaining distinct from universal cultural claims."
+    }
+  ],
+  "academy-article-source-literacy": [
+    {
+      "question": "Why should a source's date, creator and purpose be examined?",
+      "options": [
+        "To understand its context and what kind of evidence it can provide.",
+        "To decide whether it has an attractive design.",
+        "To avoid comparing sources.",
+        "To make every source equally authoritative."
+      ],
+      "correctIndex": 0,
+      "explanation": "Provenance and purpose help assess what a source can and cannot support."
+    },
+    {
+      "question": "What is a responsible way to use a modern interpretation?",
+      "options": [
+        "Present it as an ancient fact.",
+        "Identify it as a modern interpretation and attribute its source.",
+        "Remove the author's name.",
+        "Treat it as more authoritative than all community knowledge."
+      ],
+      "correctIndex": 1,
+      "explanation": "Modern interpretations should be identified and attributed."
+    },
+    {
+      "question": "Why are surviving historical records incomplete?",
+      "options": [
+        "Only elite activities were sometimes recorded and many materials did not survive.",
+        "Every historical record was preserved perfectly.",
+        "Archaeology provides no evidence.",
+        "Written records contain every aspect of daily life."
+      ],
+      "correctIndex": 0,
+      "explanation": "The surviving record is partial and shaped by preservation and historical context."
+    }
+  ],
+  "academy-article-language-community": [
+    {
+      "question": "What does the term Maya refer to in linguistic context?",
+      "options": [
+        "A family of languages and communities, not one single language.",
+        "One language spoken identically everywhere.",
+        "A writing system only.",
+        "A language no longer spoken."
+      ],
+      "correctIndex": 0,
+      "explanation": "Maya languages are diverse and remain living languages."
+    },
+    {
+      "question": "What should a learner do when using a Maya word or translation?",
+      "options": [
+        "Check the language, spelling, source and context.",
+        "Assume all spellings are interchangeable.",
+        "Translate it using an unrelated language.",
+        "Avoid attribution."
+      ],
+      "correctIndex": 0,
+      "explanation": "Language-specific context and attribution matter."
+    },
+    {
+      "question": "What is a responsible learning relationship with living communities?",
+      "options": [
+        "Assume one person speaks for everyone.",
+        "Seek attributed sources, listen to community voices and remain open to correction.",
+        "Treat community knowledge as less important than outsider interpretation.",
+        "Copy ceremonial material without permission."
+      ],
+      "correctIndex": 1,
+      "explanation": "Respectful learning requires attribution, context and openness."
+    }
+  ],
+  "academy-article-writing-system": [
+    {
+      "question": "How is the ancient Maya hieroglyphic script generally classified?",
+      "options": [
+        "A logosyllabic writing system.",
+        "An alphabet identical to English.",
+        "A system of numbers only.",
+        "A modern phonetic alphabet."
+      ],
+      "correctIndex": 0,
+      "explanation": "Maya writing combines logograms and syllabic signs."
+    },
+    {
+      "question": "What is the difference between a glyph and a glyph block?",
+      "options": [
+        "A glyph is an individual sign; a glyph block is a grouped unit that can contain multiple signs.",
+        "They are always identical.",
+        "A glyph block is a whole codex.",
+        "A glyph is a spoken language."
+      ],
+      "correctIndex": 0,
+      "explanation": "The terms describe different levels of written structure."
+    },
+    {
+      "question": "Why should script and language be distinguished?",
+      "options": [
+        "A writing system can represent language in historically specific ways; script and spoken language are not identical.",
+        "Every script represents only one language forever.",
+        "The Maya script has no relationship to language.",
+        "Modern Maya languages are all written with the ancient script."
+      ],
+      "correctIndex": 0,
+      "explanation": "Writing systems and languages are related but distinct."
+    }
+  ],
+  "academy-article-astronomy": [
+    {
+      "question": "What is the safest way to study Maya astronomical knowledge?",
+      "options": [
+        "Combine inscriptions, archaeological context, careful scholarship and community sources while noting limits.",
+        "Assume every modern constellation story is ancient.",
+        "Treat every astronomical alignment as proof of one meaning.",
+        "Ignore the historical period."
+      ],
+      "correctIndex": 0,
+      "explanation": "Claims should be grounded in evidence and context."
+    },
+    {
+      "question": "Why is Venus significant in many studies of Maya astronomy?",
+      "options": [
+        "It was observed and represented in historical records and calendar-related contexts.",
+        "It is the only celestial body the Maya observed.",
+        "It determines every Tzolk'in date.",
+        "It is the same as the Sun."
+      ],
+      "correctIndex": 0,
+      "explanation": "Venus is an important subject in documented Maya astronomical study."
+    },
+    {
+      "question": "What should be avoided when discussing an astronomical alignment?",
+      "options": [
+        "Explaining the evidence and uncertainty.",
+        "Distinguishing observation from interpretation.",
+        "Claiming a single certain meaning without sufficient evidence.",
+        "Naming the period and site."
+      ],
+      "correctIndex": 2,
+      "explanation": "Alignments need careful contextual interpretation."
+    }
+  ],
+  "academy-article-cosmovision": [
+    {
+      "question": "What is the Ceiba tree's role in some documented Maya cosmological representations?",
+      "options": [
+        "It can symbolise a connection among levels or regions of the cosmos.",
+        "It is a universal symbol used identically by every Maya community.",
+        "It is only a modern decorative plant.",
+        "It represents the Long Count number zero."
+      ],
+      "correctIndex": 0,
+      "explanation": "The Ceiba has important meanings in some Maya cosmological contexts, which should not be universalised."
+    },
+    {
+      "question": "How should the Popol Vuh be described in a learning resource?",
+      "options": [
+        "As a K'iche' Maya narrative tradition, not a single universal account for all Maya peoples.",
+        "As a universal text shared identically by every Maya community.",
+        "As a modern astrology manual.",
+        "As an astronomical table only."
+      ],
+      "correctIndex": 0,
+      "explanation": "The Popol Vuh is specifically associated with K'iche' Maya tradition."
+    },
+    {
+      "question": "What is the distinction between a modern teaching diagram and a historical Maya image?",
+      "options": [
+        "A modern diagram explains an idea but should not be presented as an ancient artefact.",
+        "There is no distinction.",
+        "Any tree diagram is automatically ancient.",
+        "Historical images do not need attribution."
+      ],
+      "correctIndex": 0,
+      "explanation": "Visual materials should be clearly identified by origin and purpose."
+    }
+  ],
+  "academy-article-yokhah": [
+    {
+      "question": "How should Hunbatz Men's teachings be approached in this lesson?",
+      "options": [
+        "As a contemporary author's teachings, distinguished from independently documented ancient evidence.",
+        "As a universal statement of every Maya community.",
+        "As proof that all yoga systems are ancient Maya practices.",
+        "As an archaeological inscription."
+      ],
+      "correctIndex": 0,
+      "explanation": "Contemporary teachings deserve attribution and should not be conflated with historical evidence."
+    },
+    {
+      "question": "What is a responsible claim about yoga, mudra or chakra practices in this context?",
+      "options": [
+        "They are universally documented ancient Maya practices.",
+        "Their presence in modern teachings does not establish that they were universal ancient Maya practices.",
+        "They have no modern relevance.",
+        "They are identical to every Maya ceremony."
+      ],
+      "correctIndex": 1,
+      "explanation": "The lesson distinguishes contemporary synthesis from historical documentation."
+    },
+    {
+      "question": "What is the purpose of the NOTICE, FEEL, MOVE, REFLECT diagram?",
+      "options": [
+        "A modern learning sequence for embodied awareness.",
+        "An authentic ancient Maya glyph.",
+        "A historical calendar count.",
+        "A universal ceremonial instruction."
+      ],
+      "correctIndex": 0,
+      "explanation": "It is a modern educational aid, not a historic Maya symbol."
+    }
+  ],
+  "academy-article-daily-reflection": [
+    {
+      "question": "Which three levels should be kept distinct in daily reflection?",
+      "options": [
+        "Calendar knowledge, living cultural context and personal meaning.",
+        "Past, present and future predictions.",
+        "Body, mind and money.",
+        "Fact, rumour and advertising."
+      ],
+      "correctIndex": 0,
+      "explanation": "The lesson separates calendar structure, cultural context and personal interpretation."
+    },
+    {
+      "question": "What should a personal reflection not be presented as?",
+      "options": [
+        "A record of one's own experience.",
+        "A universal historical fact or prediction for everyone.",
+        "A question for further learning.",
+        "A dated journal entry."
+      ],
+      "correctIndex": 1,
+      "explanation": "Personal meaning is valid as personal experience but should not be universalised."
+    },
+    {
+      "question": "Why is recording the date and source useful?",
+      "options": [
+        "It preserves context for later review and helps distinguish knowledge from interpretation.",
+        "It makes the reflection scientifically proven.",
+        "It removes the need for attribution.",
+        "It guarantees a prediction."
+      ],
+      "correctIndex": 0,
+      "explanation": "Context makes reflections easier to revisit and evaluate."
+    }
+  ],
+  "academy-article-approaching-combinations": [
+    {
+      "question": "Which five layers help approach a day combination carefully?",
+      "options": [
+        "Structure, language, history, living practice and personal reflection.",
+        "Colour, personality, prediction, luck and ranking.",
+        "Numbers, planets, houses, signs and price.",
+        "Only number and sign."
+      ],
+      "correctIndex": 0,
+      "explanation": "The five layers help separate different kinds of claims."
+    },
+    {
+      "question": "What should be checked before assigning meaning to a day-sign name?",
+      "options": [
+        "Language, spelling, translation source and context.",
+        "Only a social media post.",
+        "A person's preferred colour.",
+        "Nothing; all names have one fixed translation."
+      ],
+      "correctIndex": 0,
+      "explanation": "Language and source context are essential."
+    },
+    {
+      "question": "How should a personal interpretation be labelled?",
+      "options": [
+        "As personal reflection, not as universal historical evidence.",
+        "As a fact about all Maya communities.",
+        "As an archaeological discovery.",
+        "As a translation."
+      ],
+      "correctIndex": 0,
+      "explanation": "Personal meaning should remain distinct from documented claims."
+    }
+  ],
+  "academy-article-recognise-idea": [
+    {
+      "question": "Which signals can help identify an idea worth exploring?",
+      "options": [
+        "Energy, meaning, need and possibility.",
+        "Popularity, speed, price and complexity only.",
+        "Certainty, perfection and immediate profit.",
+        "Likes, followers and competition only."
+      ],
+      "correctIndex": 0,
+      "explanation": "The lesson uses energy, meaning, need and possibility as prompts for exploration."
+    },
+    {
+      "question": "Why should the first solution be questioned?",
+      "options": [
+        "The first solution may not address the underlying need.",
+        "The first idea is always wrong.",
+        "A project should never have a solution.",
+        "It delays all progress."
+      ],
+      "correctIndex": 0,
+      "explanation": "Exploring the underlying intention can reveal a more fitting direction."
+    },
+    {
+      "question": "What is a useful first test of an idea?",
+      "options": [
+        "A small action that helps learn whether the idea matters to people or solves a real need.",
+        "A full-scale launch.",
+        "A large purchase before research.",
+        "A promise of guaranteed results."
+      ],
+      "correctIndex": 0,
+      "explanation": "A low-risk test creates evidence before larger commitments."
+    }
+  ],
+  "academy-article-define-problem-audience-purpose": [
+    {
+      "question": "Why distinguish a visible symptom from an underlying need?",
+      "options": [
+        "Because the first visible problem may not explain what people actually need.",
+        "Because symptoms are always irrelevant.",
+        "Because solutions should be chosen before questions.",
+        "Because audience research is unnecessary."
+      ],
+      "correctIndex": 0,
+      "explanation": "Understanding the underlying need helps avoid solving the wrong problem."
+    },
+    {
+      "question": "What makes a useful problem statement?",
+      "options": [
+        "It identifies who experiences the issue, the context and the need or opportunity.",
+        "It describes only the creator's preferred solution.",
+        "It promises a result without evidence.",
+        "It avoids naming people."
+      ],
+      "correctIndex": 0,
+      "explanation": "A clear statement frames the problem before choosing a solution."
+    },
+    {
+      "question": "What does 'How Might We?' help a team do?",
+      "options": [
+        "Frame a challenge as an open question that invites possible solutions.",
+        "Prove one solution is correct.",
+        "Replace all research.",
+        "Set a final price."
+      ],
+      "correctIndex": 0,
+      "explanation": "It creates a constructive question without prematurely fixing the answer."
+    }
+  ],
+  "academy-article-creative-brief": [
+    {
+      "question": "What is the purpose of a creative brief?",
+      "options": [
+        "To align the project's purpose, audience, promise, scope and direction.",
+        "To replace the finished work.",
+        "To list every possible feature.",
+        "To guarantee commercial success."
+      ],
+      "correctIndex": 0,
+      "explanation": "A brief creates a shared foundation for decisions."
+    },
+    {
+      "question": "Which item belongs in a useful brief?",
+      "options": [
+        "The intended audience and the change or value the project aims to offer.",
+        "A promise that every user will be satisfied.",
+        "Unverified claims about competitors.",
+        "A list of unrelated ideas."
+      ],
+      "correctIndex": 0,
+      "explanation": "Audience and intended value are core parts of a brief."
+    },
+    {
+      "question": "When should a creative brief be revisited?",
+      "options": [
+        "When new evidence or important project changes affect the original assumptions.",
+        "Never after writing it.",
+        "Only after publication.",
+        "Every hour regardless of change."
+      ],
+      "correctIndex": 0,
+      "explanation": "A brief guides work but can be refined when evidence changes."
+    }
+  ],
+  "academy-article-choose-format": [
+    {
+      "question": "What should guide the choice between a book, brand, media or digital product?",
+      "options": [
+        "The audience, purpose, value, interaction needs and practical constraints.",
+        "Which format is most fashionable.",
+        "Which format requires the most tools.",
+        "The creator's assumptions alone."
+      ],
+      "correctIndex": 0,
+      "explanation": "Format should fit the need and the intended experience."
+    },
+    {
+      "question": "What is an important difference between a website and an app?",
+      "options": [
+        "An app often supports more task-specific or interactive functions; a website can provide accessible information and services through a browser.",
+        "They are always identical.",
+        "A website cannot contain interaction.",
+        "An app never needs maintenance."
+      ],
+      "correctIndex": 0,
+      "explanation": "The format should be chosen according to functionality and user needs."
+    },
+    {
+      "question": "Why is a smaller first version often useful?",
+      "options": [
+        "It tests the central value before investing in a larger build.",
+        "It guarantees a perfect launch.",
+        "It removes the need for user feedback.",
+        "It prevents future development."
+      ],
+      "correctIndex": 0,
+      "explanation": "A focused first version reduces risk and helps learning."
+    }
+  ],
+  "academy-article-break-project": [
+    {
+      "question": "What is the purpose of breaking a project into work packages?",
+      "options": [
+        "To make deliverables and tasks manageable, understandable and trackable.",
+        "To make the project more complicated.",
+        "To avoid defining outcomes.",
+        "To remove dependencies."
+      ],
+      "correctIndex": 0,
+      "explanation": "A breakdown turns a large goal into manageable components."
+    },
+    {
+      "question": "What does a useful acceptance criterion describe?",
+      "options": [
+        "What must be true for a deliverable or task to be considered complete.",
+        "Who is most popular.",
+        "How long a meeting lasts.",
+        "The project's colour palette."
+      ],
+      "correctIndex": 0,
+      "explanation": "Acceptance criteria make completion observable."
+    },
+    {
+      "question": "What should a project breakdown cover?",
+      "options": [
+        "All agreed project work without overlapping or unrelated tasks.",
+        "Only the easiest tasks.",
+        "Only the launch event.",
+        "Every possible future idea."
+      ],
+      "correctIndex": 0,
+      "explanation": "A good breakdown accounts for the agreed scope and keeps parts clear."
+    }
+  ],
+  "academy-article-realistic-first-version": [
+    {
+      "question": "What defines a realistic first version?",
+      "options": [
+        "A limited version that tests the project's central promise with available resources.",
+        "A fully finished product with every possible feature.",
+        "A public launch before testing.",
+        "A version that ignores the audience."
+      ],
+      "correctIndex": 0,
+      "explanation": "The first version should test the essential value within realistic limits."
+    },
+    {
+      "question": "How should features be prioritised?",
+      "options": [
+        "By their contribution to the core purpose, user need and feasibility.",
+        "By how impressive they sound.",
+        "By adding all requests equally.",
+        "By choosing the most expensive."
+      ],
+      "correctIndex": 0,
+      "explanation": "Prioritisation protects focus and feasibility."
+    },
+    {
+      "question": "What should be explicit in a first-version plan?",
+      "options": [
+        "What is included, what is excluded and what evidence will show it works.",
+        "Only the launch date.",
+        "Only the design style.",
+        "Every possible future feature."
+      ],
+      "correctIndex": 0,
+      "explanation": "Clear boundaries prevent scope from expanding without control."
+    }
+  ],
+  "academy-article-first-draft-prototype": [
+    {
+      "question": "What is the main purpose of a prototype?",
+      "options": [
+        "To make an idea tangible enough to explore, communicate or test.",
+        "To prove the final product is complete.",
+        "To replace all user research.",
+        "To guarantee investment."
+      ],
+      "correctIndex": 0,
+      "explanation": "A prototype helps people learn about an idea before full development."
+    },
+    {
+      "question": "Which statement about prototype fidelity is correct?",
+      "options": [
+        "A prototype can be low, medium or high fidelity depending on what needs to be tested.",
+        "Every prototype must be fully functional.",
+        "A sketch is never a prototype.",
+        "High fidelity is always better."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fidelity should match the question being tested."
+    },
+    {
+      "question": "What is a useful response to feedback on a first draft?",
+      "options": [
+        "Identify what the feedback reveals, decide what to change and test again where useful.",
+        "Accept every suggestion without thought.",
+        "Ignore all feedback.",
+        "Start over automatically."
+      ],
+      "correctIndex": 0,
+      "explanation": "Feedback informs decisions; the creator evaluates and applies it thoughtfully."
+    }
+  ],
+  "academy-article-review-improve-prepare": [
+    {
+      "question": "What should a review begin by checking?",
+      "options": [
+        "Whether the work still fulfils its original purpose and promise.",
+        "Whether the creator likes every colour.",
+        "Whether it has the most features.",
+        "Whether it can be launched immediately."
+      ],
+      "correctIndex": 0,
+      "explanation": "Review returns to the original purpose before polishing details."
+    },
+    {
+      "question": "Why include accessibility and rights checks before release?",
+      "options": [
+        "Because people need to access the work appropriately and creators must respect legal and ethical responsibilities.",
+        "Because they are optional decorations.",
+        "Because they replace quality review.",
+        "Because every project has identical legal requirements."
+      ],
+      "correctIndex": 0,
+      "explanation": "Accessibility, rights and other safeguards are part of responsible quality assurance."
+    },
+    {
+      "question": "What is the purpose of a second reviewer or user test?",
+      "options": [
+        "To reveal issues or perspectives the creator may have missed.",
+        "To transfer all responsibility to someone else.",
+        "To guarantee unanimous approval.",
+        "To avoid making changes."
+      ],
+      "correctIndex": 0,
+      "explanation": "A fresh perspective can identify usability, clarity and quality problems."
+    }
+  ],
+  "academy-article-publish-present-grow": [
+    {
+      "question": "What is the difference between publishing and presenting?",
+      "options": [
+        "Publishing makes work available through a distribution channel; presenting can be a controlled demonstration or showcase.",
+        "They always mean exactly the same thing.",
+        "Presenting requires a public store.",
+        "Publishing never involves an audience."
+      ],
+      "correctIndex": 0,
+      "explanation": "Different release paths serve different levels of access and readiness."
+    },
+    {
+      "question": "What should a first launch plan identify?",
+      "options": [
+        "Audience, message, channel, action and a way to learn from the response.",
+        "Only a slogan.",
+        "Only the number of social posts.",
+        "A promise of immediate growth."
+      ],
+      "correctIndex": 0,
+      "explanation": "A useful campaign connects a specific audience and message to an action and measurement."
+    },
+    {
+      "question": "Why should growth follow a stable first release?",
+      "options": [
+        "Because support, feedback and operational issues should be understood before expanding reach.",
+        "Because growth is never useful.",
+        "Because feedback should be avoided.",
+        "Because a launch ends all development."
+      ],
+      "correctIndex": 0,
+      "explanation": "A stable release and learning loop provide a safer foundation for growth."
+    }
+  ]
+};
+
+export default academyQuestionBank;
