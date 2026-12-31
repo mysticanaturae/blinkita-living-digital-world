@@ -3241,3 +3241,78 @@
     min-height: 116px;
   }
 }
+
+
+/* Careful interpretation: distinguish the layers of calendar knowledge */
+.blinkita-academy .academy-interpretation-layers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0 27px;
+}
+.blinkita-academy .academy-interpretation-layers > div {
+  min-width: 0;
+  padding: 17px 18px;
+  border: 1px solid rgba(94, 132, 111, .2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(249, 250, 245, .97), rgba(237, 244, 235, .9));
+}
+.blinkita-academy .academy-interpretation-layers > div:last-child {
+  grid-column: 1 / -1;
+  border-color: rgba(174, 143, 76, .3);
+  background: linear-gradient(120deg, rgba(248, 245, 232, .86), rgba(241, 246, 239, .92));
+}
+.blinkita-academy .academy-interpretation-layers span,
+.blinkita-academy .academy-interpretation-checklist > span {
+  display: block;
+  margin-bottom: 8px;
+  color: #a1844b;
+  font-size: .64rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-interpretation-layers strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #356b54;
+  font-size: .98rem;
+}
+.blinkita-academy .academy-interpretation-layers p {
+  margin: 0;
+  color: #56665c;
+  font-size: .84rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-interpretation-checklist {
+  margin: 22px 0 27px;
+  padding: 19px 21px;
+  border: 1px solid rgba(174, 143, 76, .3);
+  border-radius: 15px;
+  background: linear-gradient(120deg, rgba(248, 245, 232, .86), rgba(241, 246, 239, .92));
+}
+.blinkita-academy .academy-interpretation-checklist ol {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-left: 1.3rem;
+}
+.blinkita-academy .academy-interpretation-checklist li {
+  padding-left: 4px;
+  color: #56665c;
+  font-size: .87rem;
+  line-height: 1.65;
+}
+@media (max-width: 650px) {
+  .blinkita-academy .academy-interpretation-layers {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .blinkita-academy .academy-interpretation-layers > div:last-child {
+    grid-column: auto;
+  }
+  .blinkita-academy .academy-interpretation-layers > div,
+  .blinkita-academy .academy-interpretation-checklist {
+    padding: 15px 16px;
+  }
+}
