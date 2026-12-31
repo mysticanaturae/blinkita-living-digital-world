@@ -128,6 +128,51 @@ export default function BlinkitaAcademy() {
         </div>
       </section>
 
+      <section className="academy-featured-lesson" aria-labelledby="academy-first-lesson-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">YOUR FIRST LESSON · START HERE</span>
+          <h2 id="academy-first-lesson-title">What is a Living Digital World?</h2>
+          <p>A starting point for understanding the idea behind the BLINKITA ecosystem.</p>
+        </div>
+        <details className="academy-article">
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <p className="academy-article-lead">A digital world can be more than a collection of pages, tools and files. It can become a structured place where your ideas, knowledge, projects and creative work have room to develop over time.</p>
+
+            <h3>From scattered tools to a connected space</h3>
+            <p>Many people create across many different places. Notes sit in one application, images in another, plans in a document, conversations in a message thread and finished work somewhere else. Each tool may be useful on its own, but the larger picture can become difficult to follow.</p>
+            <p>The idea of a Living Digital World begins with a different question: what if the parts of your creative life could be organised around the world you are building, rather than around the tools you happen to use?</p>
+
+            <h3>A world has context</h3>
+            <p>A meaningful project has a reason for existing. It has an intention, a direction, decisions, materials and a history. When these pieces remain connected, it becomes easier to return to an idea, understand why a choice was made and continue without starting from zero each time.</p>
+            <p>Context is what turns a folder of disconnected materials into a coherent body of work. It helps you see not only what you have created, but how the creation has changed.</p>
+
+            <h3>A world evolves through use</h3>
+            <p>A Living World is not expected to be complete from the beginning. It may start with a question, a rough idea or a simple intention. As you explore, you add knowledge, make decisions, create drafts, revise your direction and discover new possibilities.</p>
+            <p>Its structure should support that evolution. Some parts need to be visible every day. Other details can stay organised until you need them. The aim is not to fill every space, but to give important work a clear place to grow.</p>
+
+            <h3>How BLINKITA approaches this idea</h3>
+            <p>BLINKITA brings several complementary spaces into one ecosystem. The Academy is designed for learning. The Method explains the underlying frameworks. The Studio is the place to shape and develop creations. The Library is intended to organise knowledge and resources, while Living Memory and Timeline provide ways to revisit saved material and the path it has taken.</p>
+            <p>These spaces have different roles. Their value comes from the relationships between them, not from making every space do the same job. As the ecosystem develops, the goal is to make those relationships increasingly useful and seamless.</p>
+
+            <h3>Start with one meaningful thing</h3>
+            <p>You do not need to organise your entire life or plan a huge project before you begin. Choose one idea you care about. Give it a name. Write down why it matters and what a useful first step could look like. A world becomes clearer through thoughtful use, one decision at a time.</p>
+
+            <div className="academy-reflection">
+              <span>TAKE A MOMENT TO REFLECT</span>
+              <ol>
+                <li>What idea, interest or project would benefit from having its own organised space?</li>
+                <li>Where are its notes, resources and decisions currently scattered?</li>
+                <li>What is one small step that would help you move forward?</li>
+              </ol>
+            </div>
+          </article>
+        </details>
+      </section>
+
       <ExpandableSection
         className="academy-principle-disclosure"
         eyebrow="THE BLINKITA PRINCIPLE"
