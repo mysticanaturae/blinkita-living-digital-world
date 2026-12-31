@@ -5073,3 +5073,14 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding-top: 16px;
   }
 }
+
+
+/* Give the Inner World eyebrow and heading more breathing room */
+.world-builder-page .creator-living-time-chapter .creator-space-intro {
+  padding: 14px 20px 28px;
+}
+@media (max-width: 700px) {
+  .world-builder-page .creator-living-time-chapter .creator-space-intro {
+    padding: 8px 6px 21px;
+  }
+}
