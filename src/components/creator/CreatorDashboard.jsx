@@ -32,9 +32,6 @@ import {
     getWorldBuilderDeck
 } from "../../core/living-cards/WorldBuilderLivingCards";
 
-import {
-    LIVING_CARD_REGISTRY
-} from "../../core/living-cards/LivingCardRegistry";
 import "./CreatorDashboard.css";
 
 /*
@@ -309,7 +306,18 @@ LIVING CARD ORACLE
 ====================================================
 */
 
-const livingCards = LIVING_CARD_REGISTRY;
+const livingCards = [
+    { id: "rhythm", title: "RHYTHM", image: "/oracle/free/blinkita-rhythm.png", symbol: "◌" },
+    { id: "listening", title: "LISTENING", image: "/oracle/free/blinkita-listening.png", symbol: "⌁" },
+    { id: "rest", title: "REST", image: "/oracle/free/blinkita-rest.png", symbol: "☾" },
+    { id: "boundaries", title: "BOUNDARIES", image: "/oracle/free/blinkita-boundaries.png", symbol: "◇" },
+    { id: "feeling", title: "FEELING", image: "/oracle/free/blinkita-feeling.png", symbol: "♡" },
+    { id: "inner-clock", title: "INNER CLOCK", image: "/oracle/free/blinkita-inner-clock.png", symbol: "◷" },
+    { id: "presence", title: "PRESENCE", image: "/oracle/free/blinkita-presence.png", symbol: "✧" },
+    { id: "embodiment", title: "EMBODIMENT", image: "/oracle/free/blinkita-embodiment.png", symbol: "◎" },
+    { id: "body-memory", title: "BODY MEMORY", image: "/oracle/free/blinkita-body-memory.png", symbol: "❋" },
+    { id: "transformation", title: "TRANSFORMATION", image: "/oracle/free/blinkita-transformation.png", symbol: "⟲" }
+];
 
 /*
 ====================================================
@@ -2508,57 +2516,61 @@ export default function WorldBuilderHome() {
                         <span className="oracle-stage-kicker">THE LIVING DECK</span>
                         <h3>Every card is a doorway.<br />Every encounter is your own.</h3>
                         <p>
-                            The deck is being prepared as a complete visual collection.
-                            The first 30 illustrated cards will be placed here as soon as
-                            they are ready, followed by the remaining cards in their sequence.
+                            Begin with the first ten cards, created as an open invitation
+                            into the language of Living Time. Choose a card that draws your
+                            attention, or let the Oracle choose one for you.
                         </p>
 
                         <div className="oracle-deck-status">
                             <div className="oracle-deck-status-number">
-                                <strong>200</strong>
-                                <span>CARDS IN THE COLLECTION</span>
+                                <strong>10</strong>
+                                <span>FREE INTRODUCTORY CARDS</span>
                             </div>
                             <div className="oracle-deck-status-divider" />
                             <div className="oracle-deck-status-number">
-                                <strong>01–30</strong>
-                                <span>FIRST ILLUSTRATED SET</span>
+                                <strong>190</strong>
+                                <span>MORE CARDS TO COME</span>
                             </div>
                         </div>
 
-                        <div className="oracle-deck-coming">
-                            <span className="oracle-coming-mark">✧</span>
-                            <span>
-                                <strong>The first cards are taking shape.</strong>
-                                <small>Your deck will open here when the artwork and messages are in place.</small>
-                            </span>
-                        </div>
+                        <button type="button" className="oracle-draw-button" onClick={drawCard}>
+                            <span>✧</span> DRAW A FREE CARD
+                        </button>
                     </div>
 
-                    <div className="oracle-deck-visual" aria-label="Decorative preview of the oracle deck">
+                    <div className="oracle-deck-visual oracle-deck-visual-live" aria-label="The first ten Living Time Oracle cards">
                         <div className="oracle-deck-halo oracle-deck-halo-one" />
                         <div className="oracle-deck-halo oracle-deck-halo-two" />
-                        <div className="oracle-card-fan">
-                            {[0, 1, 2, 3, 4, 5, 6].map((index) => (
-                                <div
-                                    key={index}
-                                    className="oracle-card-back"
-                                    style={{ "--fan-index": index }}
-                                >
-                                    <div className="oracle-card-back-inner">
-                                        <span className="oracle-card-back-number">✧</span>
-                                        <span className="oracle-card-back-sun">✺</span>
-                                        <span className="oracle-card-back-name">BLINKITA</span>
-                                        <span className="oracle-card-back-caption">LIVING TIME ORACLE</span>
-                                        <span className="oracle-card-back-seal">✧</span>
-                                    </div>
-                                </div>
-                            ))}
+                        <div className="oracle-card-feature">
+                            <img src="/oracle/free/blinkita-rhythm.png" alt="Rhythm — BLINKITA Living Time Oracle" />
+                            <span>YOUR FIRST TEN CARDS</span>
                         </div>
-                        <div className="oracle-deck-visual-caption">
-                            <span>THE ART OF LIVING TIME</span>
-                            <i />
-                            <span>200 UNIQUE PERSPECTIVES</span>
-                        </div>
+                    </div>
+                </div>
+
+                <div className="oracle-free-gallery">
+                    <div className="oracle-free-gallery-heading">
+                        <span>THE OPENING COLLECTION · 01–10</span>
+                        <p>Select a card to reveal your message.</p>
+                    </div>
+                    <div className="oracle-free-grid">
+                        {livingCards.map((card, index) => (
+                            <button
+                                type="button"
+                                key={card.id}
+                                className={`oracle-free-card ${selectedCard?.id === card.id ? "is-selected" : ""}`}
+                                onClick={() => setSelectedCard(card)}
+                                aria-label={`Reveal ${card.title}`}
+                            >
+                                <span className="oracle-free-card-image">
+                                    <img src={card.image} alt={card.title} loading="lazy" />
+                                </span>
+                                <span className="oracle-free-card-meta">
+                                    <small>{String(index + 1).padStart(2, "0")}</small>
+                                    <strong>{card.title}</strong>
+                                </span>
+                            </button>
+                        ))}
                     </div>
                 </div>
 
@@ -2669,15 +2681,10 @@ export default function WorldBuilderHome() {
 
                             <button
                                 type="button"
-                                className="
-                                    world-builder-oracle-button
-                                "
-                                onClick={() =>
-                                    window.location.href =
-                                        selectedCard.destination
-                                }
+                                className="world-builder-oracle-button"
+                                onClick={drawCard}
                             >
-                                ENTER THIS WORLD
+                                DRAW ANOTHER CARD
                             </button>
 
                         </div>
