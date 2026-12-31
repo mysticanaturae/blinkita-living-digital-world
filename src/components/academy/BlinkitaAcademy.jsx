@@ -1811,54 +1811,85 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-daykeepers" aria-labelledby="academy-daykeeper-story-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · PERSONAL TESTIMONY</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 02</span>
           <h2 id="academy-daykeeper-story-title">The Keepers of Time: The Maya Ajq'ijab' and My Initiation as Saq I'x</h2>
-          <p>A personal story of learning, initiation and the living relationship between the Maya calendar and BLINKITA.</p>
+          <p>Understand the work of Maya daykeepers, the responsibilities carried through living traditions and the personal experience that became one of BLINKITA's roots.</p>
         </div>
         <details className="academy-article" open>
           <summary>
-            <span>READ THE STORY</span>
+            <span>READ THE LESSON</span>
             <span className="academy-article-toggle" aria-hidden="true">+</span>
           </summary>
           <article className="academy-article-body">
             <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
-            <p className="academy-article-lead">For me, the Maya calendar has never been only a way to name a day or calculate a cycle. It became a path of study, relationship and responsibility. One of the defining moments of that path took place in Guatemala in 2011.</p>
+
+            <p className="academy-article-lead">A calendar can be studied as a system of numbers and names. It can also be carried as a living body of knowledge, responsibility and relationship. In several Maya communities of Guatemala, the people known as Ajq'ijab' help keep that knowledge alive. My own relationship with this tradition changed profoundly in 2011, when I travelled in Guatemala with the Maya Ajq'ij Tata Pedro Cruz and received the name Saq I'x.</p>
 
             <h3>Who are the Maya Ajq'ijab'?</h3>
-            <p>In several Maya communities of the Guatemalan highlands, an Ajq'ij is known as a daykeeper: a person trained in knowledge of the sacred 260-day calendar, its day signs and numbers, and the responsibilities that come with this knowledge. Ajq'ijab' may guide people through calendar readings, ceremonies and counsel. Their work is rooted in particular communities and traditions; the role and its practice should not be reduced to one universal description.</p>
-            <p>The word is often translated as “daykeeper”, but the role can reach beyond keeping track of days. In community contexts, it may involve service, spiritual guidance, ceremony, divination and the transmission of calendar knowledge.</p>
+            <p>Ajq'ij is a K'iche' term commonly translated as “daykeeper” or “keeper of the days”. Ajq'ijab' is its plural form. The word is useful, but the English translation does not describe the full scope of the role. In highland Maya communities, an Ajq'ij is a trained calendar practitioner whose knowledge may include the Cholq'ij, the 260-day sacred calendar, ceremonial practice, divination, prayer, guidance and forms of healing or community service.</p>
+            <p>The work is not identical everywhere. Responsibilities, teachings and ways of practising can differ between Maya peoples, languages, towns, families and individual practitioners. Some Ajq'ijab' are women and some are men. It is more accurate to speak about particular communities and practitioners than to suggest that there is one universal Maya priesthood or a single standard method.</p>
+            <p>Contemporary research based on conversations with Ajq'ijab' in the Guatemalan highlands describes a wide range of responsibilities: helping people interpret difficult situations, conducting divinations, communicating with ancestors and carrying out ceremonies understood as contributing to the balance of the world. The work is often described by practitioners as a responsibility of service, not simply a title or a collection of techniques.</p>
 
-            <h3>Tz'ite' seeds and the practice of divination</h3>
-            <p>In some highland Maya traditions, the red tz'ite' seeds are used in divination together with knowledge of the 260-day calendar. Their arrangement and interpretation form part of a practice through which an Ajq'ij considers a person's question or situation. The precise method can differ between practitioners and communities.</p>
-            <p>In 2011, during my journey in Guatemala, Tata Pedro Cruz entrusted me with sacred tz'ite seeds. I received them as part of my own initiation and as a meaningful responsibility in my relationship with this calendar tradition. They are not simply an object or a decorative symbol in my story. They mark a personal connection to a living practice that I continue to approach with respect.</p>
+            <div className="academy-daykeeper-principles" role="list" aria-label="Dimensions of daykeeping">
+              <div role="listitem"><span>01 · CALENDAR KNOWLEDGE</span><strong>Keeping the count</strong><p>Knowing the 260-day sequence, its numbers and day names, and the ways a particular community understands them.</p></div>
+              <div role="listitem"><span>02 · CEREMONIAL PRACTICE</span><strong>Maintaining relationship</strong><p>Participating in ceremonies, prayers and offerings within the teachings and responsibilities of a living tradition.</p></div>
+              <div role="listitem"><span>03 · GUIDANCE AND SERVICE</span><strong>Accompanying people</strong><p>Offering counsel or divination in response to questions and needs, according to the practitioner's knowledge and community context.</p></div>
+              <div role="listitem"><span>04 · TRANSMISSION</span><strong>Passing knowledge on</strong><p>Learning through relationships, instruction and practice, and helping knowledge remain meaningful for future generations.</p></div>
+            </div>
+
+            <h3>Daykeeping is more than predicting the future</h3>
+            <p>It is easy to encounter the Tzolk'in online as a list of personality descriptions or daily predictions. That is a very narrow way to approach a tradition in which calendar knowledge can be connected with ceremony, ethics, community relationships and decisions in everyday life.</p>
+            <p>In documented highland practices, an Ajq'ij may consider the combination of a number and a day name as part of a wider reading. The question being brought forward, the person asking it, the practitioner's knowledge and the ceremonial context can all matter. A short list of keywords cannot stand in for that relationship or for the training of a practitioner.</p>
+            <p>This distinction matters in BLINKITA Academy. We can study the structure of the calendar and learn from published research, but we should not pretend that reading an article or memorising a chart makes someone an Ajq'ij. Knowledge, responsibility and authority are formed within living relationships and traditions.</p>
+
+            <h3>Tz'ite' seeds and divination</h3>
+            <p>In some highland Maya communities, red tz'ite' seeds are used in divination. They may be kept in a special bundle and used together with the sacred calendar when a practitioner considers a question or situation. Ethnographic descriptions record different bundle sizes and different ways of working with the seeds. Other practitioners may use different materials or methods.</p>
+            <p>The seeds are therefore not a universal tool used in exactly the same way by every Maya daykeeper. Their meaning and use belong to the particular practice in which they are held. Published accounts can help us understand some documented forms of this work, but they cannot replace the knowledge of the practitioners themselves.</p>
+            <p>For me, the tz'ite' seeds are also part of a personal story. In 2011, during my journey in Guatemala with Tata Pedro Cruz, he entrusted me with sacred tz'ite' seeds at El Remate. I received them as part of my initiation and as something to approach with respect. They are not a decorative object or a symbol I chose for a brand. They are connected to a real encounter, a teacher and a moment in my life.</p>
+
+            <h3>I'x and the name Saq I'x</h3>
+            <p>I'x is one of the twenty day names in the K'iche' Cholq'ij. In a number of contemporary Guatemalan sources, I'x is associated with the jaguar, the earth, mountains, altars and the natural world. The details of interpretation vary, and the name should be understood within the language and community tradition being discussed. A single English description cannot contain every meaning carried by the day.</p>
+            <p>The name I received was Saq I'x, which I carry and understand as White Jaguar. I share this wording as the meaning given to me through my own initiation and as part of my personal spiritual history. It should not be treated as a universal title, a standard rank or a translation that defines how every Maya community understands I'x.</p>
+            <p>In 2011, I spent twenty days travelling in Guatemala with Tata Pedro Cruz. Through that journey and my initiation, I received the name Saq I'x and the tz'ite' seeds. This is the account of what happened to me. I do not add details to make the story sound more ceremonial, and I do not claim that my experience describes the initiation of every daykeeper or apprentice.</p>
 
             <h3>My initiation as Saq I'x · White Jaguar</h3>
-            <p>In 2011, I travelled in Guatemala and was initiated by the Maya Ajq'ij Tata Pedro Cruz. Through this experience, I received the name and identity Saq I'x, which I understand and carry as White Jaguar and White Jaguar Day Keeper. Tata Pedro Cruz also entrusted me with the tz'ite seeds.</p>
-            <p>I share this as my personal account of what I received and how I understand its meaning. I do not present my experience as a definition of every Maya initiation, nor as a claim to represent all Maya communities or Ajq'ijab'. The traditions are diverse, and the authority and responsibilities of a daykeeper belong within their own cultural and community contexts.</p>
+            <p>For me, the initiation was not simply the moment I received a name. It became a point of responsibility in a much longer path of study. The Tzolk'in had already drawn my attention for years, but the journey in Guatemala connected my research with a living teacher, a personal experience and a deeper awareness that calendar knowledge belongs to people and communities who continue to practise it.</p>
+            <p>I can speak honestly about what I experienced, what Tata Pedro Cruz entrusted to me and how I have carried that experience through the years. I cannot speak on behalf of all Maya Ajq'ijab', nor can I claim that my role is identical to the role of a community daykeeper. Respect means keeping those distinctions clear.</p>
+            <p>My responsibility is to continue learning, to name my sources, to distinguish what I have personally received from what I have researched, and to be careful when I interpret or share knowledge. An initiation should deepen humility and responsibility, not become a reason to claim authority over a tradition.</p>
 
-            <h3>Why this matters to BLINKITA</h3>
-            <p>This experience is one of the roots of BLINKITA's relationship with living time. It is part of why the Tzolk'in is not treated here as a decorative zodiac or a simple personality label. It is approached as a complex calendar tradition with history, mathematics, cultural meaning and living practitioners.</p>
-            <p>BLINKITA brings this long personal journey of study into conversation with contemporary tools for reflection, learning and creation. Where I share my own interpretations, I want them to be recognizable as my interpretations. Where I teach historical or cultural information, I want to identify sources and distinguish documented knowledge from personal experience.</p>
-            <p>For me, being a Keeper of Time is a reminder to listen, learn, observe patterns and act with responsibility. It is also a reminder that the calendar belongs to living Maya peoples and traditions far older and broader than my own story.</p>
-
-            <blockquote className="academy-reflection">
-              <p>Time is not only something we count. It is also something we learn to understand, honour and live with awareness.</p>
-            </blockquote>
+            <h3>Why this experience matters to BLINKITA</h3>
+            <p>This experience is one of the roots of BLINKITA's relationship with living time. It is part of why I do not approach the Tzolk'in as a decorative zodiac or a quick personality label. I approach it as a sophisticated calendar tradition with mathematical structure, historical depth, cultural meaning and living practitioners.</p>
+            <p>BLINKITA brings my long personal study into conversation with education, reflection and contemporary creative tools. These are different layers of work. When I explain the historical structure of a calendar, I want to identify the evidence. When I describe Maya community practice, I want to name the community or source. When I share my own interpretation, I want to make clear that it is my interpretation.</p>
+            <p>The name Saq I'x remains part of my personal path and the story behind BLINKITA. It reminds me that learning about time is not only about counting days. It is also about listening carefully, recognising the people who carry knowledge, and acting with respect for what has been entrusted to us.</p>
 
             <div className="academy-reflection">
-              <span>REFLECTION</span>
+              <span>CHECK YOUR UNDERSTANDING</span>
               <ol>
-                <li>What changes when you approach a calendar as a living cultural tradition rather than a prediction tool?</li>
-                <li>Why is it important to distinguish personal spiritual experience from documented cultural knowledge?</li>
-                <li>How can learning from a tradition also include respect for the communities who continue to carry it?</li>
+                <li>What is the singular form Ajq'ij, and what is the plural form Ajq'ijab'?</li>
+                <li>Why is “daykeeper” a useful but incomplete translation of Ajq'ij?</li>
+                <li>What are tz'ite' seeds used for in some documented highland Maya practices, and why should we avoid assuming every practitioner uses them in the same way?</li>
+                <li>Why should the meaning of I'x be discussed with attention to language and community context?</li>
+                <li>What is the difference between sharing a personal initiation story and claiming to represent all Maya traditions?</li>
               </ol>
             </div>
+
+            <div className="academy-reflection">
+              <span>PERSONAL REFLECTION</span>
+              <ol>
+                <li>What does responsibility mean when someone entrusts you with knowledge?</li>
+                <li>How can you remain a student even when an experience has deeply shaped your identity?</li>
+                <li>When you share knowledge from another culture, how do you show where your experience ends and your interpretation begins?</li>
+              </ol>
+            </div>
+
             <div className="academy-lesson-sources">
-              <span>FURTHER READING · CULTURAL AND ACADEMIC CONTEXT</span>
-              <p><a href="https://maya.nmai.si.edu/maya" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
-              <p><a href="https://escholarship.org/uc/item/2v42d4sh" target="_blank" rel="noreferrer">Divination & Decision-Making in the Guatemalan Highlands · John Joseph McGraw</a></p>
-              <p><a href="https://mayaspirituality.lasaweb.org/en/gallery/adivinacion/" target="_blank" rel="noreferrer">Maya Spirituality: Indigenous Paintings · Latin American Studies Association</a></p>
-              <p><a href="https://sacredroad.org/ix/" target="_blank" rel="noreferrer">I'X · Saq' B'e cultural resource</a></p>
+              <span>FURTHER READING · DAYKEEPING, DIVINATION AND LIVING MAYA KNOWLEDGE</span>
+              <p><a href="https://maya.nmai.si.edu/glossary" target="_blank" rel="noreferrer">Ajq'ij / Ajq'ijab' · Living Maya Time, Smithsonian National Museum of the American Indian</a></p>
+              <p><a href="https://upcolorado.com/media/acfupload/9780870819969.pdf" target="_blank" rel="noreferrer">Maya Daykeeping: Three Calendars from Highland Guatemala · John M. Weeks</a></p>
+              <p><a href="https://www.peterlang.com/document/1048732" target="_blank" rel="noreferrer">Balancing the World: Contemporary Maya Ajq'ijab' in Quetzaltenango, Guatemala · Daniel Croles Fitjar</a></p>
+              <p><a href="https://www.researchgate.net/publication/358448509_Straightaway_Their_Vision_Came_to_Them_Maya_Ancestral_Vision_and_Blood_Memory" target="_blank" rel="noreferrer">“Straightaway Their Vision Came to Them”: Maya Ancestral Vision and Blood Memory · Allen J. Christenson</a></p>
+              <p><a href="https://noticias.mcd.gob.gt/2026/03/26/encuentros-de-guias-espirituales-mayas-fortalecen-la-conocimiento-del-calendario-cholqij/" target="_blank" rel="noreferrer">Interregional gatherings of Maya spiritual guides and Ajq'ijab' · Guatemala Ministry of Culture and Sports, 2026</a></p>
+              <p><a href="https://sacredroad.org/ix/" target="_blank" rel="noreferrer">I'x · Saq' B'e cultural resource</a></p>
             </div>
           </article>
         </details>
