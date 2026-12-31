@@ -3,6 +3,7 @@ import { addAcademyLearningRecord } from "./academyLearningRecords";
 
 export const ACADEMY_LESSON_PROGRESS_KEY = "blinkita_academy_completed_lessons_v1";
 export const ACADEMY_PROGRESS_EVENT = "blinkita-academy-progress-change";
+const ACADEMY_NOTES_KEY = "blinkita_academy_lesson_notes_v1";
 
 function readCompletedLessons() {
   try {
@@ -15,12 +16,28 @@ function readCompletedLessons() {
 
 export default function AcademyLessonProgress({ lessonId, lessonTitle }) {
   const [completed, setCompleted] = React.useState(() => readCompletedLessons().includes(lessonId));
+  const [note, setNote] = React.useState(() => {
+    try { return JSON.parse(window.localStorage.getItem(ACADEMY_NOTES_KEY) || "{}")[lessonId] || ""; } catch { return ""; }
+  });
+  const [noteSaved, setNoteSaved] = React.useState(false);
 
   React.useEffect(() => {
     const refresh = () => setCompleted(readCompletedLessons().includes(lessonId));
     window.addEventListener(ACADEMY_PROGRESS_EVENT, refresh);
     return () => window.removeEventListener(ACADEMY_PROGRESS_EVENT, refresh);
   }, [lessonId]);
+
+  const saveNote = () => {
+    try {
+      const allNotes = JSON.parse(window.localStorage.getItem(ACADEMY_NOTES_KEY) || "{}");
+      allNotes[lessonId] = note;
+      window.localStorage.setItem(ACADEMY_NOTES_KEY, JSON.stringify(allNotes));
+      setNoteSaved(true);
+      addAcademyLearningRecord({ type: "lesson_reflection", title: lessonTitle, detail: note.trim() ? note.trim().slice(0, 180) : "Personal learning note cleared." });
+    } catch {
+      setNoteSaved(false);
+    }
+  };
 
   const toggle = () => {
     const current = readCompletedLessons();
