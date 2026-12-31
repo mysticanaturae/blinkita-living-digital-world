@@ -180,6 +180,27 @@ export default function BlinkitaAcademy() {
                 <ul>
                   {level.includes.map((item) => <li key={item}>{item}</li>)}
                 </ul>
+                <details className="academy-membership-requirements">
+                  <summary><span>LEARNING OUTCOME &amp; COMPLETION</span><span aria-hidden="true">+</span></summary>
+                  <div className="academy-membership-requirements-content">
+                    <div>
+                      <strong>WHAT YOU WILL BE ABLE TO DO</strong>
+                      <p>{level.learningOutcome}</p>
+                    </div>
+                    <div>
+                      <strong>WHAT YOU NEED TO COMPLETE</strong>
+                      <ol>{level.completionRequirements.map((requirement) => <li key={requirement}>{requirement}</li>)}</ol>
+                    </div>
+                    <div>
+                      <strong>YOUR EVIDENCE OF LEARNING</strong>
+                      <p>{level.evidence}</p>
+                    </div>
+                    <div>
+                      <strong>WHAT THIS LEADS TO</strong>
+                      <p>{level.progression}</p>
+                    </div>
+                  </div>
+                </details>
               </article>
             ))}
           </div>
