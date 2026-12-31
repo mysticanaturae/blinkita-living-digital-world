@@ -28,9 +28,6 @@ import {
     getSignImage
 } from "../../core/tzolkin/TzolkinImages";
 
-import {
-    getWorldBuilderDeck
-} from "../../core/living-cards/WorldBuilderLivingCards";
 
 import "./CreatorDashboard.css";
 
@@ -318,15 +315,6 @@ const livingCards = [
     { id: "body-memory", title: "BODY MEMORY", image: "/oracle/free/blinkita-body-memory.png", symbol: "❋" },
     { id: "transformation", title: "TRANSFORMATION", image: "/oracle/free/blinkita-transformation.png", symbol: "⟲" }
 ];
-
-/*
-====================================================
-FIVE WORLD BUILDER LIVING CARDS
-====================================================
-*/
-
-const worldBuilderLivingCards =
-    getWorldBuilderDeck();
 
 /*
 ====================================================
@@ -1110,19 +1098,6 @@ export default function WorldBuilderHome() {
 
         setSelectedCard(null);
 
-    }
-
-
-    /*
-    ====================================================
-    ENTER LIVING CARD WORLD
-    ====================================================
-    */
-
-    function enterLivingCard(card) {
-
-        window.location.href =
-            card.destination;
     }
 
 
@@ -2212,100 +2187,6 @@ export default function WorldBuilderHome() {
                 </article>
 
             </div>
-
-
-            {/* =================================================
-                FIVE LIVING CARDS
-            ================================================= */}
-
-            <section
-                className="
-                    world-builder-living-cards-section
-                "
-            >
-
-                <div className="world-builder-section-heading">
-
-                    <div
-                        className="
-                            world-builder-section-heading-inner
-                        "
-                    >
-
-                        <span>
-                            LIVING PORTALS
-                        </span>
-
-                        <small>
-                            Choose a doorway into your living ecosystem.
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div
-                    className="
-                        world-builder-living-cards
-                    "
-                >
-
-                    {worldBuilderLivingCards.map(
-                        card => (
-
-                            <button
-                                key={card.id}
-                                type="button"
-                                className="
-                                    world-builder-living-card
-                                "
-                                onClick={() =>
-                                    enterLivingCard(
-                                        card
-                                    )
-                                }
-                            >
-
-                                <div
-                                    className="
-                                        world-builder-living-card-art
-                                    "
-                                >
-
-                                    {card.image ? (
-
-                                        <img
-                                            src={card.image}
-                                            alt={card.title}
-                                        />
-
-                                    ) : (
-
-                                        <span>
-                                            {card.symbol}
-                                        </span>
-
-                                    )}
-
-                                </div>
-
-                                <strong>
-                                    {card.title}
-                                </strong>
-
-                                <small>
-                                    ENTER WORLD
-                                </small>
-
-                            </button>
-
-                        )
-                    )}
-
-                </div>
-
-            </section>
 
 
             {/* =================================================
