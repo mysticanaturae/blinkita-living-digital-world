@@ -703,3 +703,84 @@ main[class*="world-builder"] {
     width: 100%;
   }
 }
+
+
+.premium-portal-layout .portal-identity-details {
+  margin-top: 18px;
+  border-top: 1px solid var(--blinkita-line);
+}
+
+.premium-portal-layout .portal-identity-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0 2px;
+  color: var(--blinkita-green);
+  font-size: .78rem;
+  font-weight: 750;
+  letter-spacing: .04em;
+  list-style: none;
+  cursor: pointer;
+}
+
+.premium-portal-layout .portal-identity-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.premium-portal-layout .portal-identity-details[open] summary {
+  padding-bottom: 8px;
+}
+
+.premium-portal-layout .portal-identity-details[open] .portal-inline-toggle {
+  transform: rotate(180deg);
+  font-size: 0;
+}
+
+.premium-portal-layout .portal-identity-details[open] .portal-inline-toggle::after {
+  content: "−";
+  font-size: 1.15rem;
+}
+
+.premium-portal-layout .portal-inline-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border: 1px solid rgba(198,151,67,.28);
+  border-radius: 50%;
+  color: #a87932;
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+
+.premium-portal-layout .portal-choice-window .reveal-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  text-align: left;
+}
+
+.premium-portal-layout .portal-choice-window .reveal-button .portal-inline-toggle {
+  width: 28px;
+  height: 28px;
+  flex-basis: 28px;
+  border-color: rgba(255,255,255,.4);
+  color: #fff;
+}
+
+.premium-portal-layout .portal-choice-window .reveal-button .portal-inline-toggle::after {
+  content: none;
+}
+
+.premium-portal-layout .portal-choice-window .reveal-button[aria-expanded="true"] .portal-inline-toggle {
+  transform: rotate(180deg);
+}
+
+.premium-portal-layout .portal-identity-details p {
+  margin-top: 8px;
+}
