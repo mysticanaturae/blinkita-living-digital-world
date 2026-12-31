@@ -1873,3 +1873,79 @@
     padding: 15px 16px;
   }
 }
+
+
+/* Personal space and creative journey lesson */
+.blinkita-academy .academy-personal-space-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0 26px;
+}
+.blinkita-academy .academy-personal-space-grid > div {
+  padding: 18px 20px;
+  border: 1px solid rgba(94, 132, 111, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(248, 250, 244, 0.96), rgba(235, 243, 234, 0.88));
+}
+.blinkita-academy .academy-personal-space-grid strong,
+.blinkita-academy .academy-journey-sequence strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #356b54;
+  font-size: 0.76rem;
+  letter-spacing: 0.13em;
+}
+.blinkita-academy .academy-personal-space-grid p,
+.blinkita-academy .academy-journey-sequence p {
+  margin: 0;
+  color: #56665c;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+.blinkita-academy .academy-journey-sequence {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 26px;
+}
+.blinkita-academy .academy-journey-sequence > div {
+  min-width: 0;
+  padding: 16px 14px;
+  border: 1px solid rgba(94, 132, 111, 0.18);
+  border-radius: 13px;
+  background: rgba(244, 248, 240, 0.88);
+}
+.blinkita-academy .academy-journey-sequence > div > span {
+  display: inline-flex;
+  margin-bottom: 12px;
+  color: #a1844b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.blinkita-academy .academy-journey-sequence strong {
+  font-size: 0.7rem;
+}
+@media (max-width: 760px) {
+  .blinkita-academy .academy-journey-sequence {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .blinkita-academy .academy-journey-sequence > div:last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 560px) {
+  .blinkita-academy .academy-personal-space-grid {
+    grid-template-columns: 1fr;
+  }
+  .blinkita-academy .academy-personal-space-grid > div {
+    padding: 15px 16px;
+  }
+  .blinkita-academy .academy-journey-sequence {
+    gap: 8px;
+  }
+  .blinkita-academy .academy-journey-sequence > div {
+    padding: 14px 12px;
+  }
+}
