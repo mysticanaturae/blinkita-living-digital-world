@@ -142,7 +142,7 @@ export default function BlinkitaAcademy() {
                             {academyLessonLinks[lesson] ? (
                               <a className="academy-lesson-link" href={`#${academyLessonLinks[lesson]}`}>{lesson}<span aria-hidden="true">↗</span></a>
                             ) : (
-                              <span className="academy-lesson-upcoming">{lesson}</span>
+                              <span className="academy-lesson-upcoming"><span>{lesson}</span><small>COMING SOON</small></span>
                             )}
                           </li>
                         ))}
