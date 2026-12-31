@@ -4724,3 +4724,69 @@ BLINKITA CREATOR SPACE · MINERAL LIGHT EDITION
     padding: 0 50px 18px 12px;
   }
 }
+
+
+/* One expandable container for the complete Personal Journey archive */
+.world-builder-page .creator-journal-archive {
+  margin-top: 22px;
+  border: 1px solid rgba(177,145,87,.24);
+  border-radius: 16px;
+  background: rgba(255,255,255,.42);
+  overflow: hidden;
+}
+.world-builder-page .creator-journal-archive-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 20px;
+  color: #496b5f;
+  cursor: pointer;
+  font-size: .76rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  list-style: none;
+}
+.world-builder-page .creator-journal-archive-summary::-webkit-details-marker {
+  display: none;
+}
+.world-builder-page .creator-journal-archive-summary::marker {
+  content: "";
+}
+.world-builder-page .creator-journal-archive-toggle {
+  display: grid;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid rgba(174,145,91,.4);
+  border-radius: 50%;
+  color: #9b845b;
+  font-size: 1.3rem;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.world-builder-page .creator-journal-archive[open] .creator-journal-archive-toggle {
+  font-size: 0;
+  background: rgba(174,145,91,.1);
+}
+.world-builder-page .creator-journal-archive[open] .creator-journal-archive-toggle::after {
+  content: "−";
+  font-size: 1.3rem;
+}
+.world-builder-page .creator-journal-archive-content {
+  padding: 0 18px 18px;
+  border-top: 1px solid rgba(177,145,87,.16);
+}
+.world-builder-page .creator-journal-archive-summary:focus-visible {
+  outline: 2px solid rgba(174,145,91,.7);
+  outline-offset: -3px;
+}
+@media (max-width: 760px) {
+  .world-builder-page .creator-journal-archive-summary {
+    padding: 15px 14px;
+  }
+  .world-builder-page .creator-journal-archive-content {
+    padding: 0 10px 12px;
+  }
+}
