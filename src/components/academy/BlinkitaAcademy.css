@@ -3799,3 +3799,116 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Maya cosmovision lesson: realms, directionality and source literacy */
+.academy-cosmo-realms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+.academy-cosmo-realms > div {
+  min-width: 0;
+  padding: 18px 15px;
+  border: 1px solid rgba(91, 123, 100, 0.16);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+}
+.academy-cosmo-realms span,
+.academy-cosmo-source-layers span {
+  display: block;
+  margin-bottom: 8px;
+  color: #9a8050;
+  font-size: 0.66rem;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+}
+.academy-cosmo-realms strong,
+.academy-cosmo-source-layers strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #315d4c;
+}
+.academy-cosmo-realms p,
+.academy-cosmo-source-layers p {
+  margin: 0;
+  color: #66766b;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.academy-cosmo-directions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas:
+    ". north ."
+    "west centre east"
+    ". south .";
+  gap: 9px;
+  max-width: 620px;
+  margin: 24px auto;
+}
+.academy-cosmo-directions > div {
+  display: flex;
+  min-height: 82px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 12px 9px;
+  border: 1px solid rgba(91, 123, 100, 0.17);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #fbfaf4, #edf3e9);
+  text-align: center;
+}
+.academy-cosmo-directions strong {
+  color: #315d4c;
+  font-size: 0.7rem;
+  letter-spacing: 0.07em;
+}
+.academy-cosmo-directions span {
+  color: #66766b;
+  font-size: 0.76rem;
+  line-height: 1.35;
+}
+.academy-cosmo-direction-north { grid-area: north; }
+.academy-cosmo-direction-west { grid-area: west; }
+.academy-cosmo-direction-centre {
+  grid-area: centre;
+  background: linear-gradient(145deg, #f5edda, #fbfaf4) !important;
+  border-color: rgba(177, 145, 81, 0.35) !important;
+}
+.academy-cosmo-direction-east { grid-area: east; }
+.academy-cosmo-direction-south { grid-area: south; }
+.academy-cosmo-source-layers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 22px 0;
+}
+.academy-cosmo-source-layers > div {
+  padding: 17px;
+  border: 1px solid rgba(91, 123, 100, 0.15);
+  border-radius: 13px;
+  background: linear-gradient(145deg, #fbfaf4, #f0f4ed);
+}
+@media (max-width: 680px) {
+  .academy-cosmo-realms {
+    grid-template-columns: 1fr;
+  }
+  .academy-cosmo-source-layers {
+    grid-template-columns: 1fr;
+  }
+  .academy-cosmo-directions {
+    gap: 6px;
+  }
+  .academy-cosmo-directions > div {
+    min-height: 76px;
+    padding: 9px 5px;
+  }
+  .academy-cosmo-directions strong {
+    font-size: 0.62rem;
+  }
+  .academy-cosmo-directions span {
+    font-size: 0.7rem;
+  }
+}
