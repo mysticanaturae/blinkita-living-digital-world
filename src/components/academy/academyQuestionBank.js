@@ -1437,6 +1437,41 @@ const academyQuestionBank = {
       "explanation": "Emotional intelligence includes recognising an emotion and choosing how to respond. A feeling does not excuse harmful behaviour."
     }
   ],
+  "academy-article-soul-emotion-types": [
+    {
+      "question": "What is the most accurate way to understand basic-emotion categories?",
+      "options": [
+        "They are one universally agreed list that explains every emotional experience.",
+        "They are one theoretical way to organise common emotions, while other models use different approaches.",
+        "They prove that every person experiences emotions in exactly the same way.",
+        "They are medical diagnoses."
+      ],
+      "correctIndex": 1,
+      "explanation": "Basic-emotion models are useful theoretical approaches, but researchers also use dimensional, appraisal and constructionist accounts. No single list captures every person's experience."
+    },
+    {
+      "question": "What does it mean to experience mixed emotions?",
+      "options": [
+        "One of the feelings must be false.",
+        "You are unable to make a decision.",
+        "More than one feeling can be present in response to the same situation.",
+        "You should choose the most positive emotion and ignore the rest."
+      ],
+      "correctIndex": 2,
+      "explanation": "People can experience combinations such as excitement and fear or relief and sadness. These feelings can coexist without cancelling one another."
+    },
+    {
+      "question": "Why can a more precise emotional vocabulary be useful?",
+      "options": [
+        "It helps describe experience and communicate nuance, while recognising that labels are imperfect.",
+        "It guarantees that you will identify the one objectively correct emotion.",
+        "It allows you to diagnose another person's emotional state.",
+        "It replaces the need to consider context."
+      ],
+      "correctIndex": 0,
+      "explanation": "Emotion words can support reflection and communication, but they are shaped by language, culture and individual meaning. They are tools, not perfect measurements."
+    }
+  ],
   "academy-article-soul-emotion-thought-body": [
     {
       "question": "Which description best reflects the relationship between thoughts, emotions and bodily signals?",
