@@ -50,6 +50,7 @@ const academyLessonLinks = {
   "Academy, Method and Studio: three different roles": "academy-article-academy-method-studio",
   "Where your projects, knowledge and memories belong": "academy-article-projects-knowledge-memories",
   "Choose a meaningful direction": "academy-article-choose-direction",
+  "Create your first learning intention": "academy-article-learning-intention",
   "The 260-Day Tzolk'in: Understanding Its Structure": "academy-article-tzolkin-structure",
   "The 20 Day Signs: Names, Languages and Cultural Context": "academy-article-day-signs",
   "The 13 numbers: understanding the number cycle": "academy-article-number-cycle",
@@ -628,6 +629,77 @@ export default function BlinkitaAcademy() {
             <div className="academy-lesson-sources">
               <span>CONTINUE YOUR JOURNEY</span>
               <p>Explore <a href="/world/academy">Academy</a> for learning, <a href="/world/method">Method</a> for the framework, <a href="/world/creator">Creator Space</a> for reflection or <a href="/world/studio">Studio</a> to begin shaping a project.</p>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination" id="academy-article-learning-intention" aria-labelledby="academy-learning-intention-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">START HERE · FOUNDATION PROGRAM · BEGIN WITH INTENTION · LESSON 02</span>
+          <h2 id="academy-learning-intention-title">Create Your First Learning Intention</h2>
+          <p>Turn a meaningful direction into a simple statement that can guide what you learn, practise and return to.</p>
+        </div>
+        <details className="academy-article" open>
+          <summary>
+            <span>READ THE LESSON</span>
+            <span className="academy-article-toggle" aria-hidden="true">+</span>
+          </summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+
+            <p className="academy-article-lead">A direction tells you where you want to move. A learning intention helps you decide what you want to understand or become more capable of along the way. It gives your attention a practical focus without turning learning into a rigid promise.</p>
+
+            <h3>An intention is a guide, not a performance target</h3>
+            <p>A useful learning intention is personal, clear and flexible. It describes what you want to explore and why it matters. It does not need to sound impressive, and it is not a test of your discipline or worth.</p>
+            <p>Learning often changes the questions we ask. Your intention should be steady enough to help you begin and flexible enough to change when new understanding makes a better direction visible.</p>
+
+            <h3>Build it from five simple parts</h3>
+            <div className="academy-intention-framework">
+              <div><span>01 · FOCUS</span><strong>What do I want to learn?</strong><p>Name one subject, question or capability. Make it specific enough that you know where to begin.</p></div>
+              <div><span>02 · REASON</span><strong>Why does it matter to me?</strong><p>Connect the learning to a real interest, need, value or project in your life.</p></div>
+              <div><span>03 · PRACTICE</span><strong>How will I explore it?</strong><p>Choose a realistic way to learn: reading, observing, practising, asking questions or making something.</p></div>
+              <div><span>04 · EVIDENCE</span><strong>How will I notice progress?</strong><p>Decide what you may be able to explain, demonstrate, organise or create after some practice.</p></div>
+              <div><span>05 · RHYTHM</span><strong>When will I return to it?</strong><p>Choose a manageable rhythm that fits your real circumstances. A short regular session can be enough.</p></div>
+            </div>
+
+            <h3>Write an intention you can actually use</h3>
+            <p>Use this structure as a starting point. Write in your own words and leave out any part that does not help you.</p>
+            <blockquote className="academy-learning-intention-template">
+              I want to learn <strong>[subject or capability]</strong> because <strong>[why it matters]</strong>. I will explore it through <strong>[practice or learning activity]</strong>. I will recognise progress when I can <strong>[something I can explain, do or create]</strong>. I will return to this learning <strong>[realistic rhythm or time frame]</strong>.
+            </blockquote>
+
+            <h3>Example: learning the structure of the Tzolk'in</h3>
+            <div className="academy-intention-example">
+              <span>EXAMPLE LEARNING INTENTION</span>
+              <p>I want to understand how the 13-number cycle and the 20 named-day sequence combine to form the 260-day Tzolk'in, because I want to read calendar dates accurately and distinguish calendar structure from later interpretation.</p>
+              <ul>
+                <li><strong>Practice:</strong> study the sequence, make a simple reference sheet and work through several date examples.</li>
+                <li><strong>Progress:</strong> explain how the two cycles interact and identify where a date sits in the sequence.</li>
+                <li><strong>Rhythm:</strong> set aside two focused learning sessions each week and review the notes at the end of the fortnight.</li>
+              </ul>
+            </div>
+
+            <h3>Keep the scope kind and realistic</h3>
+            <p>One intention is enough to begin. You do not need to turn every interest into a course, create a complicated schedule or measure every hour. If the intention feels too large, narrow the subject or shorten the first period of practice.</p>
+            <p>If you miss a session, return when you can. The purpose is to build a relationship with learning that can continue, not to create another reason to judge yourself.</p>
+
+            <h3>Give your intention a place</h3>
+            <p>Write the statement somewhere you can find it again. You might keep it with your personal reflections in Creator Space or place it in a project workspace in Studio when it supports a specific creation. The wider ecosystem is being developed to connect these records more seamlessly; until those connections are implemented and verified, save an independent copy of anything important.</p>
+
+            <div className="academy-reflection">
+              <span>WRITE YOUR FIRST LEARNING INTENTION</span>
+              <ol>
+                <li>What exactly do I want to understand or become more capable of?</li>
+                <li>Why is this worth my attention now?</li>
+                <li>What is one way I can practise or explore it?</li>
+                <li>What small sign would show me that I am making progress?</li>
+                <li>What learning rhythm is realistic for my life at this moment?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>CONTINUE YOUR JOURNEY</span>
+              <p>Return to <a href="/world/academy">Academy</a> for your next lesson, use <a href="/world/creator">Creator Space</a> for personal reflection or open <a href="/world/studio">Studio</a> when your learning is connected to a project you want to develop.</p>
             </div>
           </article>
         </details>
