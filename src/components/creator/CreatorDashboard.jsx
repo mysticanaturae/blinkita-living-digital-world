@@ -1163,34 +1163,40 @@ export default function WorldBuilderHome() {
                 HEADER
             ================================================= */}
 
-            <header
-                className="
-                    living-header
-                    world-builder-header
-                "
-            >
-
-                <div
-                    className="
-                        world-builder-title-mark
-                    "
-                >
-                    🌱
+            <header className="living-header world-builder-header creator-space-heading">
+                <div className="creator-brand-mark" aria-hidden="true">
+                    <span className="creator-brand-mark-core">✺</span>
                 </div>
-
-                <div>
-
-                    <h1>
-                        CREATOR
-                    </h1>
-
-                    <p>
-                        Who You Are as Creator
-                    </p>
-
+                <div className="creator-heading-copy">
+                    <span className="creator-eyebrow">BLINKITA · THE CREATOR DIMENSION</span>
+                    <h1>CREATOR SPACE</h1>
+                    <p>Your identity. Your intelligence. Your living world.</p>
                 </div>
-
+                <div className="creator-heading-index">
+                    <span>01</span>
+                    <small>THE CREATOR</small>
+                </div>
             </header>
+
+            <section className="creator-space-intro">
+                <div className="creator-space-intro-copy">
+                    <span className="creator-eyebrow">A SPACE THAT BEGINS WITH YOU</span>
+                    <h2>Everything you create begins with the one who creates.</h2>
+                    <p>
+                        This is your place to shape your creator identity, explore the patterns
+                        you carry, gather what matters and give your ideas room to become real.
+                        Your space grows as you do.
+                    </p>
+                </div>
+                <div className="creator-space-intro-art" aria-hidden="true">
+                    <span className="creator-orbit creator-orbit-one" />
+                    <span className="creator-orbit creator-orbit-two" />
+                    <span className="creator-orbit creator-orbit-three" />
+                    <span className="creator-orbit-sun">✺</span>
+                    <span className="creator-orbit-dot creator-orbit-dot-one" />
+                    <span className="creator-orbit-dot creator-orbit-dot-two" />
+                </div>
+            </section>
 
 
             {/* =================================================
@@ -2468,280 +2474,103 @@ export default function WorldBuilderHome() {
 
 
             {/* =================================================
-                LIVING CARD ORACLE
+                BLINKITA LIVING TIME ORACLE
             ================================================= */}
 
-            <section
-                className="
-                    living-card-oracle
-                "
-            >
-
-                <header
-                    className="
-                        living-card-oracle-header
-                    "
-                >
-
-                    <div>
-
-                        <span>
-                            BLINKITA LIVING CARD ORACLE™
-                        </span>
-
-                        <h2>
-                            Listen. Choose. Receive.
-                        </h2>
-
-                    </div>
-
-
-                    <div
-                        className="
-                            living-card-oracle-energy
-                        "
-                    >
-
-                        {todayTzolkin.sign.symbol}
-
-                        <small>
-                            {todayTzolkin.tone}{" "}
-                            {todayTzolkin.sign.classic}
-                        </small>
-
-                    </div>
-
-                </header>
-
-
-                <div
-                    className="
-                        living-card-oracle-grid
-                    "
-                >
-
-                    {/* =================================================
-                        DECK
-                    ================================================= */}
-
-                    <div
-                        className="
-                            living-card-deck
-                        "
-                    >
-
-                        <div
-                            className="
-                                oracle-section-label
-                            "
-                        >
-                            YOUR DECK
-                        </div>
-
-
-                        <div
-                            className="
-                                living-card-stack
-                            "
-                        >
-
-                            {livingCards
-                                .slice(0, 7)
-                                .map(
-                                    (
-                                        card,
-                                        index
-                                    ) => (
-
-                                        <div
-                                            key={card.id}
-                                            className="
-                                                living-card-stack-card
-                                            "
-                                            style={{
-                                                "--card-index":
-                                                    index
-                                            }}
-                                        >
-
-                                            <div
-                                                className="
-                                                    living-card-back
-                                                "
-                                            >
-
-                                                <div
-                                                    className="
-                                                        living-card-back-symbol
-                                                    "
-                                                >
-                                                    ✦
-                                                </div>
-
-                                                <span>
-                                                    BLINKITA
-                                                </span>
-
-                                                <small>
-                                                    LIVING CARD ORACLE™
-                                                </small>
-
-                                            </div>
-
-                                        </div>
-
-                                    )
-                                )}
-
-                        </div>
-
-
-                        <p
-                            className="
-                                oracle-deck-note
-                            "
-                        >
-                            50+ Living Cards will live here.
-                        </p>
-
-
-                        <button
-                            type="button"
-                            className="
-                                world-builder-oracle-button
-                            "
-                            onClick={drawCard}
-                        >
-                            DRAW A CARD
-                        </button>
-
-                    </div>
-
-
-                    {/* =================================================
-                        READING
-                    ================================================= */}
-
-                    <div
-                        className="
-                            living-card-reading
-                        "
-                    >
-
-                        <div
-                            className="
-                                oracle-section-label
-                            "
-                        >
-                            YOUR READING
-                        </div>
-
-
-                        <h3>
-                            What would you like guidance for?
-                        </h3>
-
-
-                        <div
-                            className="
-                                oracle-options
-                            "
-                        >
-
-                            <label>
-
-                                <input
-                                    type="radio"
-                                    name="oracle-purpose"
-                                    value="today"
-                                    checked={
-                                        readingPurpose ===
-                                        "today"
-                                    }
-                                    onChange={event =>
-                                        setReadingPurpose(
-                                            event.target.value
-                                        )
-                                    }
-                                />
-
-                                Today
-
-                            </label>
-
-
-                            <label>
-
-                                <input
-                                    type="radio"
-                                    name="oracle-purpose"
-                                    value="creation"
-                                    checked={
-                                        readingPurpose ===
-                                        "creation"
-                                    }
-                                    onChange={event =>
-                                        setReadingPurpose(
-                                            event.target.value
-                                        )
-                                    }
-                                />
-
-                                My Creation
-
-                            </label>
-
-
-                            <label>
-
-                                <input
-                                    type="radio"
-                                    name="oracle-purpose"
-                                    value="question"
-                                    checked={
-                                        readingPurpose ===
-                                        "question"
-                                    }
-                                    onChange={event =>
-                                        setReadingPurpose(
-                                            event.target.value
-                                        )
-                                    }
-                                />
-
-                                My Question
-
-                            </label>
-
-                        </div>
-
-
-                        <textarea
-                            value={question}
-                            onChange={event =>
-                                setQuestion(
-                                    event.target.value
-                                )
-                            }
-                            placeholder="Ask your question..."
-                            rows="5"
-                        />
-
-
-                        <button
-                            type="button"
-                            className="
-                                world-builder-oracle-button
-                            "
-                            onClick={drawCard}
-                        >
-                            REVEAL MY CARD
-                        </button>
-
-                    </div>
-
+            <section className="living-card-oracle oracle-deck-premium">
+                <div className="oracle-deck-atmosphere" aria-hidden="true">
+                    <span className="oracle-atmosphere-ring oracle-atmosphere-ring-one" />
+                    <span className="oracle-atmosphere-ring oracle-atmosphere-ring-two" />
+                    <span className="oracle-atmosphere-ring oracle-atmosphere-ring-three" />
+                    <span className="oracle-atmosphere-sun">✺</span>
+                    <span className="oracle-atmosphere-star oracle-atmosphere-star-one">✧</span>
+                    <span className="oracle-atmosphere-star oracle-atmosphere-star-two">✧</span>
                 </div>
 
+                <header className="living-card-oracle-header oracle-deck-heading">
+                    <div>
+                        <span>BLINKITA · LIVING TIME ORACLE</span>
+                        <h2>A different way to meet the moment.</h2>
+                        <p>
+                            A 200-card journey through living time, inner awareness,
+                            creation and the intelligence of experience.
+                        </p>
+                    </div>
+                    <div className="living-card-oracle-energy oracle-today-seal">
+                        <span>{todayTzolkin.sign.symbol}</span>
+                        <small>{todayTzolkin.tone} {todayTzolkin.sign.classic}</small>
+                        <em>TODAY'S RHYTHM</em>
+                    </div>
+                </header>
+
+                <div className="oracle-deck-stage">
+                    <div className="oracle-deck-story">
+                        <span className="oracle-stage-kicker">THE LIVING DECK</span>
+                        <h3>Every card is a doorway.<br />Every encounter is your own.</h3>
+                        <p>
+                            The deck is being prepared as a complete visual collection.
+                            The first 30 illustrated cards will be placed here as soon as
+                            they are ready, followed by the remaining cards in their sequence.
+                        </p>
+
+                        <div className="oracle-deck-status">
+                            <div className="oracle-deck-status-number">
+                                <strong>200</strong>
+                                <span>CARDS IN THE COLLECTION</span>
+                            </div>
+                            <div className="oracle-deck-status-divider" />
+                            <div className="oracle-deck-status-number">
+                                <strong>01–30</strong>
+                                <span>FIRST ILLUSTRATED SET</span>
+                            </div>
+                        </div>
+
+                        <div className="oracle-deck-coming">
+                            <span className="oracle-coming-mark">✧</span>
+                            <span>
+                                <strong>The first cards are taking shape.</strong>
+                                <small>Your deck will open here when the artwork and messages are in place.</small>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div className="oracle-deck-visual" aria-label="Decorative preview of the oracle deck">
+                        <div className="oracle-deck-halo oracle-deck-halo-one" />
+                        <div className="oracle-deck-halo oracle-deck-halo-two" />
+                        <div className="oracle-card-fan">
+                            {[0, 1, 2, 3, 4, 5, 6].map((index) => (
+                                <div
+                                    key={index}
+                                    className="oracle-card-back"
+                                    style={{ "--fan-index": index }}
+                                >
+                                    <div className="oracle-card-back-inner">
+                                        <span className="oracle-card-back-number">✧</span>
+                                        <span className="oracle-card-back-sun">✺</span>
+                                        <span className="oracle-card-back-name">BLINKITA</span>
+                                        <span className="oracle-card-back-caption">LIVING TIME ORACLE</span>
+                                        <span className="oracle-card-back-seal">✧</span>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                        <div className="oracle-deck-visual-caption">
+                            <span>THE ART OF LIVING TIME</span>
+                            <i />
+                            <span>200 UNIQUE PERSPECTIVES</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="oracle-deck-footer">
+                    <span>LISTEN</span>
+                    <i />
+                    <span>CHOOSE</span>
+                    <i />
+                    <span>RECEIVE</span>
+                    <i />
+                    <span>CREATE</span>
+                </div>
             </section>
 
 
