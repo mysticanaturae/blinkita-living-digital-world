@@ -65,22 +65,23 @@ export default function BlinkitaAcademy() {
           aria-label="Blinkita Academy learning paths"
         >
           {academyPaths.map((path) => (
-            <article
+            <details
               key={path.id}
               className="academy-path-card"
             >
-              <span className="academy-path-icon" aria-hidden="true">
-                {path.icon}
-              </span>
-
-              <span className="academy-path-title">
-                {path.title}
-              </span>
-
-              <span className="academy-path-description">
+              <summary className="academy-path-summary">
+                <span className="academy-path-icon" aria-hidden="true">
+                  {path.icon}
+                </span>
+                <span className="academy-path-title">
+                  {path.title}
+                </span>
+                <span className="academy-path-toggle" aria-hidden="true">+</span>
+              </summary>
+              <div className="academy-path-description">
                 {path.description}
-              </span>
-            </article>
+              </div>
+            </details>
           ))}
         </section>
       </ExpandableSection>
