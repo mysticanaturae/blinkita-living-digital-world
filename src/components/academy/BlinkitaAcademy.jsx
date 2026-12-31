@@ -2470,7 +2470,7 @@ export default function BlinkitaAcademy() {
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-yokhah" aria-labelledby="academy-yokhah-title">
         <div className="academy-featured-lesson-heading">
-          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · EXPLORATION</span>
+          <span className="academy-curriculum-eyebrow">LIVING TIME FOUNDATIONS · MODULE 03 · LESSON 08</span>
           <h2 id="academy-yokhah-title">Yok'hah Maya &amp; Consciousness: The Body, the Living Universe and the Awakening of Awareness</h2>
           <p>An introduction to embodied awareness and the particular teaching framework presented by Maya author Hunbatz Men.</p>
         </div>
@@ -2495,30 +2495,65 @@ export default function BlinkitaAcademy() {
               </div>
               <p>A reflection model for learning, not an ancient Maya symbol or historical diagram.</p>
             </div>
+            <div className="academy-yokhah-practice-map" aria-label="Four dimensions of embodied awareness">
+              <div><span>01</span><strong>NOTICE</strong><p>Bring attention to one present sensation without immediately judging it.</p></div>
+              <div><span>02</span><strong>FEEL</strong><p>Observe posture, balance, breath and the body's contact with its surroundings.</p></div>
+              <div><span>03</span><strong>MOVE</strong><p>Explore a small, comfortable movement with curiosity and without forcing range.</p></div>
+              <div><span>04</span><strong>REFLECT</strong><p>Describe what you actually noticed, then distinguish observation from interpretation.</p></div>
+            </div>
 
             <h3>2. Yok'hah Maya in the work of Hunbatz Men</h3>
             <p>Maya author and teacher Hunbatz Men presents Yok'hah in <em>Maya Yok'Hah Workbook: Awakening the Spirit of the Americas</em> as a structured field of practice and learning. The workbook brings together themes and exercises involving bodily movement, mudras, Hatha practices, meditation and consciousness.</p>
             <p>This article offers an introductory perspective rather than a chapter-by-chapter account of the workbook. The specific exercises and explanations belong to Hunbatz Men's published teaching and should be studied in their original context.</p>
             <p>It is also important to distinguish a particular author's teaching framework from the many diverse Maya traditions. A practice described by one modern teacher should not automatically be presented as a universal practice of all Maya peoples or as a complete reconstruction of ancient Maya life.</p>
 
-            <h3>3. The body as a place of experience</h3>
+            <h3>3. Reading Hunbatz Men with context</h3>
+            <p>Hunbatz Men (1941–2016) was a contemporary Maya author and teacher whose published work includes <em>Secrets of Mayan Science/Religion</em> and <em>The 8 Calendars of the Maya</em>. His Yok'hah teaching is one particular modern framework associated with his work. The publisher's biography and book catalogue are useful starting points for identifying his publications and the way they were presented to readers.</p>
+            <p>When studying this framework, it is useful to keep three questions separate: what Hunbatz Men himself taught; what can be independently documented in historical Maya sources; and what later teachers or students have added through their own practice. A published teaching can be meaningful and worth studying without every historical or linguistic claim within it being established by academic consensus.</p>
+            <p>Some interpretations associated with modern esoteric presentations of Maya knowledge have been critically discussed by scholars of contemporary Maya representation. This is not a reason to dismiss a person's lived practice. It is a reason to identify the source, describe its claims accurately and avoid turning one modern teaching into a statement about all Maya communities.</p>
+
+            <h3>4. The body as a place of experience</h3>
             <p>Conscious movement can bring attention to sensations that are easy to overlook when we move automatically. A deliberate gesture asks us to notice direction, balance and intention. A posture changes how we organise the body. Quiet observation can make breathing and tension more apparent.</p>
             <p>These experiences can be explored directly: What do I notice? What changes when I slow down? How does my attention shift when I move with intention? Such questions keep practice grounded in observation rather than requiring us to accept an explanation before we have explored the experience.</p>
 
-            <h3>4. Mudras, Hatha and chakras: understanding the wider context</h3>
+            <h3>5. Mudras, Hatha and chakras: understanding the wider context</h3>
             <p>Hunbatz Men's workbook uses terms and practices such as mudra and Hatha, and discusses chakras and consciousness. These terms are also known from South Asian religious and philosophical traditions, where they have their own histories, meanings and systems of practice.</p>
             <p>Their appearance in a modern work presented as Maya Yok'hah does not by itself establish that they were historically part of every ancient Maya tradition. We can study how Hunbatz Men brings these ideas together while keeping their cultural and historical contexts distinct.</p>
             <p>This careful approach does not close down inquiry. It makes comparison more meaningful by asking where an idea comes from, how it is used and what evidence supports a historical connection.</p>
 
-            <h3>5. Time, cycles and attention</h3>
+            <h3>6. Time, cycles and attention</h3>
             <p>Maya calendar traditions demonstrate sustained attention to recurring patterns in days, seasons and celestial movements. The Tzolk'in, for example, combines a cycle of thirteen numbers with a sequence of twenty day signs. Its historical structure can be studied through inscriptions, manuscripts and living calendar traditions.</p>
             <p>Contemporary readers may also use calendar cycles as prompts for reflection. That personal use should be distinguished from the documented mechanics and historical meanings of the calendar. Both can be explored, provided we are clear about which kind of knowledge we are discussing.</p>
 
-            <h3>6. Awareness and our relationship with the living world</h3>
+            <h3>7. Awareness and our relationship with the living world</h3>
             <p>Awareness is not only an inward experience. It can influence how we relate to other people, the land, plants, animals and the wider community. The question shifts from what we can take from the world to how we participate in it and what responsibilities follow from that relationship.</p>
             <p>Maya communities are diverse, and their cosmologies and contemporary practices cannot be reduced to one universal philosophy. Still, studying particular Maya sources can invite us to reflect more carefully on interdependence, place, time and the conditions that sustain life.</p>
 
-            <h3>7. A practice of noticing</h3>
+            <section className="academy-yokhah-video-section" aria-labelledby="academy-yokhah-video-title">
+              <div className="academy-yokhah-video-heading">
+                <span>WATCH &amp; LISTEN · ARCHIVE AND CONTEMPORARY DOCUMENTARY</span>
+                <h3 id="academy-yokhah-video-title">Hear Hunbatz Men in his own words</h3>
+                <p>These recordings offer a window into the public teaching and legacy of Hunbatz Men. They are historical and contemporary media sources, not step-by-step instruction in Yok'hah practice.</p>
+              </div>
+              <div className="academy-yokhah-video-frame">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/d5Uwg6wJhE8"
+                  title="The Mayan Secret to Praying — Hunbatz Men"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
+              <div className="academy-yokhah-video-links">
+                <a href="https://lolbe.org/" target="_blank" rel="noreferrer">EXPLORE · LOL BE Foundation — preserving Hunbatz Men’s teachings, publications and video archive ↗</a>
+                <a href="https://tv.apple.com/tt/movie/mystic-maya-journey-of-initiation/umc.cmc.3v7dz3t8fu8k6bug2njj258jw" target="_blank" rel="noreferrer">WATCH · Mystic Maya: Journey of Initiation — documentary featuring Hunbatz Men (availability varies by region) ↗</a>
+                <a href="https://www.simonandschuster.com/authors/Hunbatz-Men/410049802" target="_blank" rel="noreferrer">READ · Hunbatz Men — official publisher biography and books ↗</a>
+              </div>
+              <p className="academy-yokhah-video-note">Viewing guidance: listen for the ideas and practices Hunbatz Men personally presents. Check historical claims against independent research and do not assume that a contemporary teacher speaks for every Maya community.</p>
+            </section>
+
+            <h3>8. A practice of noticing</h3>
             <p>Consciousness need not be treated as a final destination. It can be approached as an ongoing practice of observation, study, movement and reflection. We learn by paying attention, asking better questions and remaining willing to revise what we think we know.</p>
             <p>Yok'hah Maya, as presented in Hunbatz Men's work, offers one particular pathway for exploring the relationship between the body and awareness. Its study also opens a wider conversation about the many ways human beings seek to understand themselves and their place in the living universe.</p>
 
@@ -2534,12 +2569,15 @@ export default function BlinkitaAcademy() {
             </div>
             <div className="academy-lesson-sources">
               <span>FURTHER READING · YOK'HAH MAYA &amp; CONSCIOUSNESS</span>
-              <p>Hunbatz Men, <em>Maya Yok'Hah Workbook: Awakening the Spirit of the Americas</em>.</p>
-              <p>Hunbatz Men, <em>Secrets of Mayan Science/Religion</em> (1989).</p>
-              <p>Hunbatz Men, <em>The 8 Calendars of the Maya</em> (2009).</p>
+              <p>Hunbatz Men, <em>Maya Yok'Hah Workbook: Awakening the Spirit of the Americas</em> — study the workbook as the author's own teaching framework.</p>
+              <p><a href="https://www.simonandschuster.com/authors/Hunbatz-Men/410049802" target="_blank" rel="noreferrer">Hunbatz Men · official publisher biography and bibliography, Simon &amp; Schuster</a></p>
+              <p><a href="https://www.simonandschuster.com/books/Secrets-of-Mayan-Science-Religion/Hunbatz-Men/9780939680634" target="_blank" rel="noreferrer">Secrets of Mayan Science/Religion · publisher's book description and publication details</a></p>
+              <p><a href="https://www.si.edu/object/mayan-vision-quest-mystical-initiation-mesoamerica-photographs-cynthia-macadams-text-hunbatz-men-and%3Asiris_sil_417068" target="_blank" rel="noreferrer">Mayan Vision Quest: Mystical Initiation in Mesoamerica · Smithsonian Libraries catalogue record, including Hunbatz Men as co-author</a></p>
+              <p><a href="https://lolbe.org/" target="_blank" rel="noreferrer">LOL BE Foundation · preservation of Hunbatz Men’s writings, teachings and video archive</a></p>
+              <p><a href="https://www.osea-cite.org/program/Quetzil_Misuse_of_%20Mayan_Examples.pdf" target="_blank" rel="noreferrer">Quetzil E. Castañeda · scholarly discussion of contemporary spiritual representations of Maya culture</a></p>
               <p><a href="https://maya.nmai.si.edu/" target="_blank" rel="noreferrer">Living Maya Time · Smithsonian National Museum of the American Indian</a></p>
             </div>
-            <p className="academy-article-editorial-note">Editorial note: This article introduces themes associated with Hunbatz Men's published teaching and places them in a wider discussion of embodied awareness. It does not claim that every concept discussed represents a universal or historically documented Maya tradition.</p>
+            <p className="academy-article-editorial-note">Editorial note: Yok'hah is presented here as the particular contemporary teaching framework associated with Hunbatz Men. Historical claims, linguistic explanations, comparative practices and personal experiences should be evaluated separately. This lesson does not present Hatha, mudra or chakra systems as universally documented ancient Maya practices, and it does not claim to represent all Maya communities.</p>
           </article>
         </details>
       </section>
