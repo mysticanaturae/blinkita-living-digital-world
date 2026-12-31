@@ -15,7 +15,8 @@ import {
 } from "../../core/tzolkin/TzolkinCalculator";
 
 import {
-    tzolkinSigns as TZOLKIN_SIGNS
+    tzolkinSigns as TZOLKIN_SIGNS,
+    tzolkinTones as TZOLKIN_TONES
 } from "../../core/tzolkin/TzolkinData";
 
 import "./LivingTimeHeader.css";
@@ -31,6 +32,8 @@ function calculateTzolkin(year, month, day) {
 
     return {
         tone: result.tone.number,
+        toneMeaning: result.tone.meaning,
+        tonePurpose: result.tone.purpose,
         signIndex: result.sign.index,
         sign: TZOLKIN_SIGNS[result.sign.index],
         kin: result.kin
@@ -160,6 +163,9 @@ export default function LivingTimeHeader() {
                     <span className="living-time-summary-copy">
                         <span className="living-time-summary-label">TODAY'S LIVING TIME</span>
                         <strong>{todayTzolkin.tone} {todayTzolkin.sign?.classic || ""}</strong>
+                        <small className="living-time-summary-keywords">
+                            {todayTzolkin.toneMeaning} · {todayTzolkin.sign?.element || todayTzolkin.sign?.meaning || ""}
+                        </small>
                     </span>
                     <span className="living-time-summary-toggle" aria-hidden="true">+</span>
                 </summary>
@@ -171,6 +177,7 @@ export default function LivingTimeHeader() {
                             year: "numeric"
                         })}
                     </small>
+                    <small>{todayTzolkin.tonePurpose}</small>
                     <small>Kin {todayTzolkin.kin} · {todayTzolkin.sign?.element || ""}</small>
                 </div>
             </details>
@@ -197,12 +204,20 @@ export default function LivingTimeHeader() {
                                 <span className="living-time-summary-cta">Birth Matrix not calculated</span>
                             )}
                         </strong>
+                        {livingTimeToday && (
+                            <small className="living-time-summary-keywords">
+                                {TZOLKIN_TONES.find(tone => tone.number === livingTimeToday.tone)?.meaning} · {livingTimeToday.sign.element || livingTimeToday.sign.meaning}
+                            </small>
+                        )}
                     </span>
                     <span className="living-time-summary-toggle" aria-hidden="true">+</span>
                 </summary>
                 <div className="living-time-detail-content">
                     {livingTimeToday ? (
-                        <small>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</small>
+                        <>
+                            <small>{TZOLKIN_TONES.find(tone => tone.number === livingTimeToday.tone)?.purpose}</small>
+                            <small>Kin {livingTimeToday.kin} · {livingTimeToday.sign.element}</small>
+                        </>
                     ) : (
                         <button
                             type="button"
