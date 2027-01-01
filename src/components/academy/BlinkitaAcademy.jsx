@@ -58,6 +58,7 @@ const academyLessonLinks = {
   "Building the next referenced catalogue: laws 61–75": "academy-article-spirit-105-laws-catalogue-61-75",
   "Building the next referenced catalogue: laws 76–90": "academy-article-spirit-105-laws-catalogue-76-90",
   "Building the final referenced catalogue: laws 91–105": "academy-article-spirit-105-laws-catalogue-91-105",
+  "turning a philosophical principle into a reflective question": "academy-article-spirit-principle-reflective-question",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -6898,6 +6899,115 @@ export default function BlinkitaAcademy() {
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-91-105" lessonTitle="The research catalogue: laws 91–105" />
         </details>
       </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-principle-reflective-question" aria-labelledby="academy-spirit-reflective-question-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 11</span>
+          <h2 id="academy-spirit-reflective-question-title">Turning a Philosophical Principle into a Reflective Question</h2>
+          <p>Move from repeating a principle to understanding what it asks, what it assumes and how it can guide a real decision.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>OPEN THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A philosophical or spiritual principle can sound profound and still remain unclear. The moment we turn it into a question, we begin to examine its meaning, assumptions, limits and consequences. The aim is not to weaken a teaching. It is to understand it well enough to decide whether, when and how it is useful.</p>
+
+            <h3>1. A principle is a starting point, not the end of thinking</h3>
+            <p>A principle is a general statement that can guide interpretation or action. It may be ethical, philosophical, religious, metaphysical or empirical. Those categories matter. “Treat people with dignity” is an ethical principle. “Every event is arranged by a higher intelligence” is a metaphysical belief. “Sound travels through a medium as a mechanical wave” is a scientific statement. They should not be tested by exactly the same method.</p>
+            <p>Before applying a principle, ask what kind of statement it is. Is it describing something observable? Offering a value? Expressing a religious commitment? Making a claim about hidden forces? Or giving an instruction? A clear category prevents a belief from quietly presenting itself as scientific evidence.</p>
+
+            <div className="academy-law-catalogue-note">
+              <span>THE BLINKITA REFLECTION PATH</span>
+              <strong>PRINCIPLE → MEANING → QUESTION → CONTEXT → CHOICE</strong>
+              <p>Pause between the words and the action. Clarify the meaning, examine the assumptions, consider who is affected and then choose a responsible response.</p>
+            </div>
+
+            <h3>2. The five movements of reflective questioning</h3>
+            <div className="academy-law-entry-list">
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>01 · NAME THE PRINCIPLE</span><span className="academy-law-status">CLARITY</span></div>
+                <h4>What exactly is being said?</h4>
+                <p>Rewrite the principle in plain language. Remove decorative or absolute wording until you can explain it to someone who has never encountered the teaching.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>02 · FIND THE ASSUMPTION</span><span className="academy-law-status">DISCERNMENT</span></div>
+                <h4>What must be true for this statement to hold?</h4>
+                <p>Look for hidden ideas about people, nature, destiny, authority, cause and effect. Ask whether the principle assumes something that has not been established.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>03 · TURN IT INTO A QUESTION</span><span className="academy-law-status">INQUIRY</span></div>
+                <h4>What can I genuinely investigate?</h4>
+                <p>Replace a command or absolute conclusion with an open question. A useful question allows evidence, context and more than one reasonable answer to matter.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>04 · TEST THE CONTEXT</span><span className="academy-law-status">PERSPECTIVE</span></div>
+                <h4>Who is affected, and what could change the answer?</h4>
+                <p>Consider circumstances, power, culture, consent, available information and possible harm. A principle that sounds helpful in one setting may be harmful when applied without context.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>05 · CHOOSE A RESPONSIBLE RESPONSE</span><span className="academy-law-status">APPLICATION</span></div>
+                <h4>What action follows, and what would make me revise it?</h4>
+                <p>Choose a proportionate action, observe its effects and remain willing to update your interpretation. Reflection is not complete until it can meet lived consequences.</p>
+              </article>
+            </div>
+
+            <h3>3. Example: from an absolute statement to a useful question</h3>
+            <div className="academy-law-catalogue-note">
+              <span>STARTING STATEMENT</span>
+              <strong>“Everything happens for a reason.”</strong>
+              <p>This sentence can express faith or a personal way of making meaning. It can also imply that every painful event was intended, deserved or necessary. That implication can harm people who have experienced violence, illness or loss.</p>
+            </div>
+            <div className="academy-law-entry">
+              <div className="academy-law-entry-top"><span>REFLECTIVE REWRITE</span><span className="academy-law-status">OPEN QUESTION</span></div>
+              <h4>“What meaning, if any, can I choose to make from this experience without assuming that it was deserved, necessary or planned?”</h4>
+              <p>The revised question preserves a person's freedom to find meaning while refusing to turn suffering into a spiritual verdict. It does not demand gratitude, forgiveness or a lesson before someone is ready.</p>
+            </div>
+
+            <h3>4. A second example: “Love is unconditional”</h3>
+            <p>As an ethical or spiritual ideal, unconditional love may point toward recognising human dignity. Applied as an absolute rule, however, it can be used to pressure someone to remain in an unsafe relationship or tolerate harmful behaviour.</p>
+            <p>A more responsible question is: <strong>“How can I honour another person's dignity while keeping boundaries that protect safety, consent and self-respect?”</strong></p>
+            <p>The question does not decide the answer in advance. It invites attention to behaviour, context and consequences.</p>
+
+            <h3>5. A short practice: question before conclusion</h3>
+            <ol>
+              <li>Choose one principle from the 105-law catalogue or a teaching from a tradition you know.</li>
+              <li>Write it exactly as you encountered it, and name its source if known.</li>
+              <li>Classify it: ethical, philosophical, religious, metaphysical, empirical or practical instruction. More than one category may apply.</li>
+              <li>Write the assumption it appears to make.</li>
+              <li>Turn it into one open question that could lead to more than one answer.</li>
+              <li>Ask who might benefit, who might be harmed and what context matters.</li>
+              <li>Write one small action or one piece of evidence that would help you think more clearly.</li>
+            </ol>
+
+            <div className="academy-reflection">
+              <span>YOUR REFLECTION JOURNAL</span>
+              <p>Complete these sentences in your own words:</p>
+              <ul>
+                <li>The principle I chose is…</li>
+                <li>The source presents it as…</li>
+                <li>One assumption inside it may be…</li>
+                <li>The question I want to investigate is…</li>
+                <li>I would revise my view if I discovered…</li>
+              </ul>
+            </div>
+
+            <h3>6. A thinking routine from Harvard Project Zero</h3>
+            <p>Harvard Graduate School of Education's Project Zero shares thinking routines that help learners make their reasoning visible. One example, <em>What Makes You Say That?</em>, asks learners to describe what they think is happening and identify what they see or know that supports their interpretation. It is a useful companion to this lesson: a claim becomes stronger when the reasoning and evidence behind it can be examined.</p>
+            <p>This BLINKITA five-movement reflection path is an original learning scaffold for this Academy lesson. It is not a Harvard method and should not be confused with Project Zero's named routines.</p>
+
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · RESEARCH &amp; LEARNING METHODS</span>
+              <p><a href="https://pz.harvard.edu/resources/what-makes-you-say" target="_blank" rel="noreferrer">Harvard Project Zero · What Makes You Say That? · interpretation and evidence-based reasoning</a></p>
+              <p><a href="https://pz.harvard.edu/thinking-routines" target="_blank" rel="noreferrer">Harvard Project Zero · Thinking Routines · making thinking visible</a></p>
+              <p><a href="https://plato.stanford.edu/entries/practical-reason/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Practical Reason · reflection and action</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Remember: a reflective question is not a way to avoid decisions. It is a way to make decisions with clearer meaning, better reasons and greater awareness of their effects.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-principle-reflective-question" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-principle-reflective-question" lessonTitle="Turning a philosophical principle into a reflective question" />
+        </details>
+      </section>
+
 
 
 
