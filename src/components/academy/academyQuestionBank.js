@@ -1,6 +1,41 @@
 // Curated question pools for BLINKITA Academy lesson checks.
 // Each lesson has three questions; each attempt draws two in a shuffled order.
 const academyQuestionBank = {
+  "academy-article-5d-plus-orientation": [
+    {
+      "question": "How does BLINKITA Academy use the term 5D+?",
+      "options": [
+        "As a scientifically verified physical dimension that people can enter.",
+        "As a contemporary spiritual and educational model for exploring expanded awareness and responsible integration.",
+        "As a ranking that makes some people more valuable than others.",
+        "As a replacement for scientific research and practical knowledge."
+      ],
+      "correctIndex": 1,
+      "explanation": "Within the Academy, 5D+ is a learning and spiritual-development framework, not a measured physical dimension or a hierarchy of human worth."
+    },
+    {
+      "question": "Why should spiritual uses of dimensional language be distinguished from physics?",
+      "options": [
+        "Because the same words can be used in different ways and scientific dimensions have precise mathematical or physical meanings.",
+        "Because spiritual language is always meaningless.",
+        "Because physics has already answered every question about consciousness.",
+        "Because every spiritual experience must be measurable."
+      ],
+      "correctIndex": 0,
+      "explanation": "The context and meaning of a claim matter. A spiritual metaphor should not be presented as a scientific measurement."
+    },
+    {
+      "question": "What is the purpose of connecting 5D+ awareness with thirteen learning domains?",
+      "options": [
+        "To leave practical life and ordinary responsibilities behind.",
+        "To focus only on spiritual experiences.",
+        "To connect wider awareness with the body, relationships, nature, knowledge, creativity and responsible action.",
+        "To follow one fixed path that is identical for every learner."
+      ],
+      "correctIndex": 2,
+      "explanation": "The Academy treats expanded awareness as something to integrate into the whole of life, while respecting individual context and choice."
+    }
+  ],
   "academy-article-living-digital-world": [
     {
       "question": "What makes a Living Digital World more than a collection of separate apps?",
