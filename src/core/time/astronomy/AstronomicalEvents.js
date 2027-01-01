@@ -96,7 +96,7 @@ export function validateAstronomicalDataset(dataset) {
         const boundary = generation?.boundaryDataset;
         if (
             typeof generation?.generatedAtUtc !== "string"
-            || !/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$/.test(generation.generatedAtUtc)
+            || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(generation.generatedAtUtc)
             || Number.isNaN(Date.parse(generation.generatedAtUtc))
         ) errors.push("Generation timestamp is invalid.");
         if (
