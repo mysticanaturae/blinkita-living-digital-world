@@ -10996,18 +10996,3 @@
 .academy-spirit-meaning-path-note { margin:.8rem 0 0; color:var(--academy-muted,#64736d); font-size:.76rem; line-height:1.55; }
 @media (max-width:760px) { .academy-spirit-meaning-path-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .academy-spirit-meaning-path-grid > div:last-child { grid-column:1/-1; } }
 @media (max-width:420px) { .academy-spirit-meaning-path-grid { grid-template-columns:1fr; } .academy-spirit-meaning-path-grid > div:last-child { grid-column:auto; } }
-
-
-/* Source-critical note for the 105-law catalogue numbering gap */
-.academy-law-numbering-note {
-  margin:1rem 0 1.25rem;
-  padding:1rem 1.1rem;
-  border:1px solid rgba(166,132,73,.3);
-  border-left:3px solid #a58b50;
-  border-radius:12px;
-  background:rgba(250,247,238,.9);
-}
-.academy-law-numbering-note > span { display:block; margin-bottom:.35rem; color:#8c7444; font-size:.62rem; font-weight:800; letter-spacing:.09em; }
-.academy-law-numbering-note > strong { display:block; color:var(--academy-heading,#263b34); font-size:.9rem; line-height:1.4; }
-.academy-law-numbering-note p { margin:.5rem 0; color:var(--academy-muted,#64736d); font-size:.78rem; line-height:1.6; }
-.academy-law-numbering-note a { color:var(--academy-link,#3d7462); font-size:.76rem; font-weight:650; text-decoration:underline; text-underline-offset:2px; }
