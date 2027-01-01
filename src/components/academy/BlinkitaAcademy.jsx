@@ -7044,6 +7044,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed terminology. Scientific cohesion in materials is not evidence for the planes or Monad described in the passage.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Find one scientific use of “cohesion” and compare its definition with the source’s metaphysical use.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-6">The Law of Attraction</a> · <a href="#blinkita-law-9">The Law of Chemical Affinity</a> · <a href="#blinkita-law-26">The Law of Expectation</a> · <a href="#blinkita-law-51">The Law of Magnetic Control</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-11">
@@ -7055,6 +7057,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Specific light-based treatments can be studied scientifically; this passage does not establish aura composition or broad healing effects from colour rays.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When evaluating a colour or light-health claim, ask what wavelength, dose, outcome and controlled evidence are specified.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-48">The Law of the Lotus</a> · <a href="#blinkita-law-69">The Law of Planetary Affinity</a> · <a href="#blinkita-law-70">The Law of Polarity</a> · <a href="#blinkita-law-76">The Law of Radiation</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-12">
@@ -7077,6 +7081,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical/spiritual proposition. The passage does not define consciousness or provide a testable measure for the proposed expansion of dimensions.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Notice how a change in attention or information changes the options you can see, without assuming literal extra dimensions.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a> · <a href="#blinkita-law-39">The Law of Higher Will</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-14">
@@ -7088,6 +7094,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical synthesis. The text does not establish universal consciousness or omniscience as scientific facts; using a scientific-sounding term does not prove the metaphysical claim.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Mark which phrases are spiritual beliefs, which are philosophical concepts and which borrow terminology from scientific discourse.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a> · <a href="#blinkita-law-39">The Law of Higher Will</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-15">
@@ -7099,6 +7107,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Partly grounded in observation, then extended philosophically. Natural cycles are real; the universal claim that everything that falls must rise again is not a scientific law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify a real cycle, its period and limits. Then distinguish it from a hopeful metaphor about personal change.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-16">The Law of Cyclic Return</a> · <a href="#blinkita-law-68">The Law of Periodicity</a> · <a href="#blinkita-law-77">The Law of Rebirth</a> · <a href="#blinkita-law-81">The Law of Rhythm</a></p></div>
               </article>
             </div>
             <h3>What becomes visible in the first fifteen?</h3>
@@ -7159,6 +7169,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious/metaphysical belief. The entry does not provide independently testable evidence that personal identity or karma continues through successive lives.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How does the idea of long-term moral development influence the way a person treats others in this lifetime?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-15">The Law of Cycles</a> · <a href="#blinkita-law-68">The Law of Periodicity</a> · <a href="#blinkita-law-77">The Law of Rebirth</a> · <a href="#blinkita-law-81">The Law of Rhythm</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-17">
@@ -7170,6 +7182,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/ritual belief. The claimed intervention of ascended beings and karmic exemption is not established by the document as an independently verified effect.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When using prayer or spoken intention, how can you respect the freedom and consent of others and remain responsible for your own actions?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-8">The Law of Challenge</a> · <a href="#blinkita-law-55">The Law of Mantras</a> · <a href="#blinkita-law-56">The Law of Meditation</a> · <a href="#blinkita-law-71">The Law of Prayer and Meditation</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-18">
@@ -7181,6 +7195,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Self-regulation and deliberate practice are studied in psychology and education, but this does not make the source's wider spiritual framing a universal natural law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one skill or commitment and identify a sustainable practice rhythm that includes rest and feedback.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-2">The Law of Action</a> · <a href="#blinkita-law-23">The Law of Economy of Force</a> · <a href="#blinkita-law-28">The Law of Fixation</a> · <a href="#blinkita-law-42">The Law of Intention</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-19">
@@ -7203,6 +7219,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical teaching. Present-moment awareness and prosocial behaviour can be studied separately, but the source's claim of a literal divine flow is not established as a scientific law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would present-moment attention and service look like in one ordinary decision, without assuming that every outcome is divinely directed?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a> · <a href="#blinkita-law-49">The Law of Love</a></p></div>
               </article>
 
 
@@ -7215,6 +7233,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical belief. The passage does not provide an independently testable account of a divine source or post-mortem union.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a sense of connection deepen care for others while respecting difference and individuality?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a> · <a href="#blinkita-law-49">The Law of Love</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-22">
@@ -7237,6 +7257,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Useful as guidance, not a universal physical law in this form.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where are you spending effort without a meaningful result, and what could be simplified?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-2">The Law of Action</a> · <a href="#blinkita-law-18">The Law of Discipline</a> · <a href="#blinkita-law-28">The Law of Fixation</a> · <a href="#blinkita-law-42">The Law of Intention</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-24">
@@ -7259,6 +7281,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical and philosophical belief. The text does not define a measurable universal direction of spiritual evolution.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What has genuinely expanded in your understanding, and what evidence shows that change?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-39">The Law of Higher Will</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-26">
@@ -7270,6 +7294,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Expectancy effects are studied in psychology, but the source’s broader energy-based claims are not established by this entry.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Separate an outcome you can influence through preparation from an outcome that depends on other people or circumstances.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-6">The Law of Attraction</a> · <a href="#blinkita-law-9">The Law of Chemical Affinity</a> · <a href="#blinkita-law-10">The Law of Cohesion</a> · <a href="#blinkita-law-51">The Law of Magnetic Control</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-27">
@@ -7292,6 +7318,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Attention and behaviour can be studied; a universal mental force that shapes external reality is not established here.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What has your attention been reinforcing through repeated choices?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-2">The Law of Action</a> · <a href="#blinkita-law-18">The Law of Discipline</a> · <a href="#blinkita-law-23">The Law of Economy of Force</a> · <a href="#blinkita-law-42">The Law of Intention</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-29">
@@ -7314,6 +7342,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/spiritual principle. Psychological responses to forgiveness vary; the source does not establish a universal obligation or guaranteed outcome.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would releasing retaliation mean here, and what boundary or accountability still needs to remain?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-31">The Law of Free Will, or Choice</a> · <a href="#blinkita-law-40">The Law of Honesty</a> · <a href="#blinkita-law-45">The Law of Justice</a> · <a href="#blinkita-law-62">The Law of Non-Intervention</a></p></div>
               </article>
             </div>
             <h3>Patterns across this group</h3>
@@ -7375,6 +7405,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical and spiritual claim. The entry does not settle debates about determinism, nor does it mean every person has equal freedom or control.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which part of this situation is genuinely within your influence, and which part is not?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-30">The Law of Forgiveness</a> · <a href="#blinkita-law-40">The Law of Honesty</a> · <a href="#blinkita-law-45">The Law of Justice</a> · <a href="#blinkita-law-62">The Law of Non-Intervention</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-32">
@@ -7397,6 +7429,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle combined with metaphysical language. Kind actions have social consequences; a universal subtle energy mechanism is not demonstrated by this text.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What small action would turn goodwill from an intention into something another person can actually experience?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-36">The Law of Group Life</a> · <a href="#blinkita-law-49">The Law of Love</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-34">
@@ -7430,6 +7464,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/philosophical principle. The metaphysical idea of one shared spiritual life belongs to particular worldviews.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How could you widen your circle of concern while remaining attentive to the real needs of your local community?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-49">The Law of Love</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-37">
@@ -7463,6 +7499,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical belief. Inner certainty alone cannot verify the origin or authority of a perceived message.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When you feel guided, how do you test whether the direction is ethical, safe and consistent with your values?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-40">
@@ -7474,6 +7512,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/practical principle. Its application involves balancing truthfulness with safety, confidentiality and compassion.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What truth do you need to acknowledge privately before you can communicate clearly and respectfully?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-30">The Law of Forgiveness</a> · <a href="#blinkita-law-31">The Law of Free Will, or Choice</a> · <a href="#blinkita-law-45">The Law of Justice</a> · <a href="#blinkita-law-62">The Law of Non-Intervention</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-41">
@@ -7496,6 +7536,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/ethical principle. A useful standard is to compare declared aims with observable conduct and outcomes.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one intention you often name. What behaviour would make it visible this week?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-2">The Law of Action</a> · <a href="#blinkita-law-18">The Law of Discipline</a> · <a href="#blinkita-law-23">The Law of Economy of Force</a> · <a href="#blinkita-law-28">The Law of Fixation</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-43">
@@ -7507,6 +7549,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed psychological and spiritual claim. Intuitive judgment is a real experience, but the source does not establish that it provides infallible access to hidden truth.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What is your first impression, what might be influencing it, and what independent information could help you assess it?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a></p></div>
               </article>
 
               <article className="academy-law-entry" id="blinkita-law-44">
@@ -7529,6 +7573,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed ethical and metaphysical claim. Human justice systems are imperfect; the list does not prove that every harm is automatically balanced by the universe.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would fairness require in this situation in practical terms, including accountability and repair?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-30">The Law of Forgiveness</a> · <a href="#blinkita-law-31">The Law of Free Will, or Choice</a> · <a href="#blinkita-law-40">The Law of Honesty</a> · <a href="#blinkita-law-62">The Law of Non-Intervention</a></p></div>
               </article>
             </div>
             <h3>Five distinctions worth keeping</h3>
@@ -7614,6 +7660,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Symbolic and tradition-dependent interpretation, not a natural law. Historical and religious context matters when interpreting the lotus in a particular text or image.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What does the image of gradual unfolding mean to you, and how might that meaning differ from the meaning it carries in another tradition?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-11">The Law of Color</a> · <a href="#blinkita-law-69">The Law of Planetary Affinity</a> · <a href="#blinkita-law-70">The Law of Polarity</a> · <a href="#blinkita-law-76">The Law of Radiation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-49">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 49 / 105</span><span className="academy-law-status">Theosophical and spiritual philosophy</span></div>
@@ -7624,6 +7672,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical principle. The specific planes and stages in the source belong to its esoteric cosmology rather than a universally accepted psychological model.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where could love become more visible through respect, honest communication and a boundary that protects dignity?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-50">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 50 / 105</span><span className="academy-law-status">Theosophical/esoteric terminology</span></div>
@@ -7644,6 +7694,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric metaphor. Do not infer a physical mechanism from shared words such as magnetic, force or attraction.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What helps you regain direction when attention is pulled in several competing directions?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-6">The Law of Attraction</a> · <a href="#blinkita-law-9">The Law of Chemical Affinity</a> · <a href="#blinkita-law-10">The Law of Cohesion</a> · <a href="#blinkita-law-26">The Law of Expectation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-52">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 52 / 105</span><span className="academy-law-status">Esoteric and relational metaphor</span></div>
@@ -7654,6 +7706,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric metaphor, not a demonstrated law of human relationships or a direct application of atomic physics.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What makes two different perspectives work together without requiring either person to disappear?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-6">The Law of Attraction</a> · <a href="#blinkita-law-9">The Law of Chemical Affinity</a> · <a href="#blinkita-law-10">The Law of Cohesion</a> · <a href="#blinkita-law-26">The Law of Expectation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-53">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 53 / 105</span><span className="academy-law-status">Esoteric model</span></div>
@@ -7664,6 +7718,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric model using the language of physical science metaphorically. The psychological interpretation is a reflective analogy, not a verified magnetic mechanism.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which parts of your daily life feel aligned, and where do your stated values and actions pull in different directions?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-6">The Law of Attraction</a> · <a href="#blinkita-law-9">The Law of Chemical Affinity</a> · <a href="#blinkita-law-10">The Law of Cohesion</a> · <a href="#blinkita-law-26">The Law of Expectation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-54">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 54 / 105</span><span className="academy-law-status">Spiritual belief with practical components</span></div>
@@ -7674,6 +7730,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Goal-setting and action can be studied, while claims that thoughts alone attract external events remain metaphysical beliefs and should not be presented as proven causal laws.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Translate one intention into an action you can take, a condition you cannot control and a support you may need.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-6">The Law of Attraction</a> · <a href="#blinkita-law-9">The Law of Chemical Affinity</a> · <a href="#blinkita-law-10">The Law of Cohesion</a> · <a href="#blinkita-law-26">The Law of Expectation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-55">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 55 / 105</span><span className="academy-law-status">Religious and contemplative practice</span></div>
@@ -7684,6 +7742,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Tradition-specific religious and contemplative practice. Experiences and interpretations vary; claims of supernatural effects need to be identified as beliefs rather than assumed facts.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>If you encounter a mantra, can you identify its language, tradition, meaning and the guidance of the community that maintains the practice?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-8">The Law of Challenge</a> · <a href="#blinkita-law-17">The Law or Right to Decree (Divine Invocation)</a> · <a href="#blinkita-law-56">The Law of Meditation</a> · <a href="#blinkita-law-71">The Law of Prayer and Meditation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-56">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 56 / 105</span><span className="academy-law-status">Contemplative practice</span></div>
@@ -7694,6 +7754,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Established as a diverse set of human practices; specific effects depend on method, person and context. Avoid universal promises or presenting meditation as a replacement for healthcare.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which form of attention practice feels safe and suitable for you, and what would tell you it is time to pause or adapt it?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-8">The Law of Challenge</a> · <a href="#blinkita-law-17">The Law or Right to Decree (Divine Invocation)</a> · <a href="#blinkita-law-55">The Law of Mantras</a> · <a href="#blinkita-law-71">The Law of Prayer and Meditation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-57">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 57 / 105</span><span className="academy-law-status">Hermetic philosophical principle</span></div>
@@ -7724,6 +7786,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theosophical/esoteric cosmology. Astronomical observations and metaphysical interpretations are different kinds of claims and need different forms of support.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What does the image of returning to a source mean as a personal metaphor, without treating the cosmology as an established astronomical fact?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-60">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 60 / 105</span><span className="academy-law-status">Ethical and philosophical principle</span></div>
@@ -7799,6 +7863,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Respect for autonomy and consent is an ethical position; claims about unseen beings being prevented from intervening are metaphysical beliefs that this source does not verify.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you offer help that respects another person's agency while still responding appropriately when safety is at risk?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-30">The Law of Forgiveness</a> · <a href="#blinkita-law-31">The Law of Free Will, or Choice</a> · <a href="#blinkita-law-40">The Law of Honesty</a> · <a href="#blinkita-law-45">The Law of Justice</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-63">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 63 / 105</span><span className="academy-law-status">Metaphysical and comparative religious concept</span></div>
@@ -7809,6 +7875,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical proposition and comparative religious theme, not an established scientific law. Interdependence can also be examined in ecological and social systems without assuming a single metaphysical source.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Can you recognise interdependence while still respecting difference, individuality and cultural specificity?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-64">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 64 / 105</span><span className="academy-law-status">Esoteric cosmology and creative metaphor</span></div>
@@ -7839,6 +7907,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Behavioural observation with practical psychological relevance. The catalogue's language of a universal law is broader than the evidence warrants, but repetition and habit formation are legitimate areas of study.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify one repeating pattern. What tends to trigger it, what does it provide in the short term, and what small alternative could you practise?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-2">The Law of Action</a> · <a href="#blinkita-law-18">The Law of Discipline</a> · <a href="#blinkita-law-23">The Law of Economy of Force</a> · <a href="#blinkita-law-28">The Law of Fixation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-67">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 67 / 105</span><span className="academy-law-status">Theological and philosophical belief</span></div>
@@ -7859,6 +7929,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>The existence of cycles in nature is empirically observable; the claim that spiritual development follows one universal periodic law is interpretive.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What rhythms of effort and recovery can you actually observe in your life, and what evidence would help you distinguish rest from avoidance?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-15">The Law of Cycles</a> · <a href="#blinkita-law-16">The Law of Cyclic Return</a> · <a href="#blinkita-law-77">The Law of Rebirth</a> · <a href="#blinkita-law-81">The Law of Rhythm</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-69">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 69 / 105</span><span className="academy-law-status">Astrological and esoteric correspondence</span></div>
@@ -7869,6 +7941,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Astronomical interactions are scientific topics; astrological correspondences are cultural and interpretive frameworks. They should not be conflated.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When reading a planetary correspondence, can you identify which part is an astronomical measurement and which part is an astrological interpretation?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-11">The Law of Color</a> · <a href="#blinkita-law-48">The Law of the Lotus</a> · <a href="#blinkita-law-70">The Law of Polarity</a> · <a href="#blinkita-law-76">The Law of Radiation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-70">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 70 / 105</span><span className="academy-law-status">Hermetic philosophical principle and physical analogy</span></div>
@@ -7879,6 +7953,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>A philosophical principle as presented in The Kybalion, using analogies to physical phenomena. It is not a universal scientific law that resolves every binary or contradiction.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one pair of opposites. Where is there a genuine continuum, and where might the comparison hide important differences?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-11">The Law of Color</a> · <a href="#blinkita-law-48">The Law of the Lotus</a> · <a href="#blinkita-law-69">The Law of Planetary Affinity</a> · <a href="#blinkita-law-76">The Law of Radiation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-71">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 71 / 105</span><span className="academy-law-status">Religious and contemplative practices</span></div>
@@ -7889,6 +7965,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Established human practices with many documented forms. Claims of divine communication or guaranteed outcomes are matters of faith and interpretation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What distinguishes prayer, meditation and quiet reflection in the tradition or personal practice you are studying?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-8">The Law of Challenge</a> · <a href="#blinkita-law-17">The Law or Right to Decree (Divine Invocation)</a> · <a href="#blinkita-law-55">The Law of Mantras</a> · <a href="#blinkita-law-56">The Law of Meditation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-72">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 72 / 105</span><span className="academy-law-status">Contemplative and philosophical teaching</span></div>
@@ -7909,6 +7987,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical principle consistent with planning and learning approaches. It is not a guarantee that every goal can be achieved if the process is followed.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose a goal and define its next small step, the resource it requires and the signal that would tell you to adjust the plan.</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-2">The Law of Action</a> · <a href="#blinkita-law-18">The Law of Discipline</a> · <a href="#blinkita-law-23">The Law of Economy of Force</a> · <a href="#blinkita-law-28">The Law of Fixation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-74">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 74 / 105</span><span className="academy-law-status">Philosophical and esoteric concept</span></div>
@@ -7919,6 +7999,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Broad philosophical and esoteric proposition. Specific claims about cosmic or deva energies belong to the source's metaphysical framework, not established empirical explanation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would progress mean in this particular area of life, and how could you measure it without comparing your path to someone else's?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-75">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 75 / 105</span><span className="academy-law-status">Religious and metaphysical belief</span></div>
@@ -7985,6 +8067,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed terminology. Physical radiation is scientifically studied; the proposed stages of spiritual liberation and higher vibration are metaphysical interpretations not demonstrated by the physical definition.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When a spiritual text uses a scientific term, what definition is it using, and what evidence would be needed to connect the two meanings?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-11">The Law of Color</a> · <a href="#blinkita-law-48">The Law of the Lotus</a> · <a href="#blinkita-law-69">The Law of Planetary Affinity</a> · <a href="#blinkita-law-70">The Law of Polarity</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-77">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 77 / 105</span><span className="academy-law-status">Religious and philosophical doctrine</span></div>
@@ -7995,6 +8079,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious and philosophical doctrine with varied interpretations. The compilation's particular account of old debts and relationships is not an established explanation for individual life circumstances.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can the idea of beginning again encourage ethical living without turning another person's suffering into a supposed debt from a previous life?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-15">The Law of Cycles</a> · <a href="#blinkita-law-16">The Law of Cyclic Return</a> · <a href="#blinkita-law-68">The Law of Periodicity</a> · <a href="#blinkita-law-81">The Law of Rhythm</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-78">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 78 / 105</span><span className="academy-law-status">Resilience metaphor</span></div>
@@ -8025,6 +8111,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle combined with unverifiable cosmological claims. Boundaries, accountability and codependent patterns can be examined in relationships; pre-birth soul agreements cannot be inferred from this text.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What is genuinely yours to take responsibility for here, and what are you carrying that belongs to someone else?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-30">The Law of Forgiveness</a> · <a href="#blinkita-law-31">The Law of Free Will, or Choice</a> · <a href="#blinkita-law-40">The Law of Honesty</a> · <a href="#blinkita-law-45">The Law of Justice</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-81">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 81 / 105</span><span className="academy-law-status">Hermetic philosophical principle and natural analogy</span></div>
@@ -8035,6 +8123,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Natural cycles are observable; the universal pendulum rule is a philosophical and metaphysical extension. It should not be used to explain away mental-health difficulties or to promise that every high will be balanced by an equal low.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which rhythms can you observe directly in nature or your own routines, and which parts of the pendulum metaphor are interpretation rather than measurement?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-15">The Law of Cycles</a> · <a href="#blinkita-law-16">The Law of Cyclic Return</a> · <a href="#blinkita-law-68">The Law of Periodicity</a> · <a href="#blinkita-law-77">The Law of Rebirth</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-82">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 82 / 105</span><span className="academy-law-status">Ethical and relational principle</span></div>
@@ -8045,6 +8135,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle with practical relevance to communication and boundaries. The claim that every person already holds all the guidance they need is a spiritual ideal, not a universal fact; people can need information, care and expert support.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Before offering guidance, how can you check whether it is wanted, and how can you remain supportive if the other person chooses differently?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-30">The Law of Forgiveness</a> · <a href="#blinkita-law-31">The Law of Free Will, or Choice</a> · <a href="#blinkita-law-40">The Law of Honesty</a> · <a href="#blinkita-law-45">The Law of Justice</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-83">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 83 / 105</span><span className="academy-law-status">Ethical principle concerning autonomy and boundaries</span></div>
@@ -8055,6 +8147,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical and civic principle related to autonomy, consent and personal boundaries. The phrase 'birth vision' is the source's spiritual interpretation, not an externally verifiable assignment.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where do you need more space to make your own choices, and where do other people's rights and needs need to be considered too?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-30">The Law of Forgiveness</a> · <a href="#blinkita-law-31">The Law of Free Will, or Choice</a> · <a href="#blinkita-law-40">The Law of Honesty</a> · <a href="#blinkita-law-45">The Law of Justice</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-84">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 84 / 105</span><span className="academy-law-status">Theosophical cosmology and religious symbolism</span></div>
@@ -8085,6 +8179,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical and spiritual principle. Prosocial behaviour and community contribution can be observed; claims about a governing cosmic law or karmic penalties belong to the source's metaphysical framework.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What form of service can you offer responsibly, without promising more than you can sustain or taking away another person's agency?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-87">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 87 / 105</span><span className="academy-law-status">Historical esoteric and biological language</span></div>
@@ -8125,6 +8221,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Acoustics and some effects of music on experience are studied scientifically; broad claims of universal sound healing and vibration-based cures are not established by the source.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What effect can you actually observe from a sound practice, and what larger healing claim would require stronger independent evidence?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-11">The Law of Color</a> · <a href="#blinkita-law-48">The Law of the Lotus</a> · <a href="#blinkita-law-69">The Law of Planetary Affinity</a> · <a href="#blinkita-law-70">The Law of Polarity</a></p></div>
               </article>
             </div>
             <div className="academy-reflection">
@@ -8181,6 +8279,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical interpretation. Observable behaviour can be evaluated; a metaphysical higher-self reflection is a matter of belief, not a measurable status.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which everyday action would make one of your stated values visible to another person?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-92">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 92 / 105</span><span className="academy-law-status">Spiritual development and ethical responsibility</span></div>
@@ -8191,6 +8291,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual framework with a sound ethical emphasis on responsibility. Claims about karmic consequences and elevated powers are not independently established by the compilation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How could you remain grounded, accountable and open to feedback while exploring an intense spiritual experience?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-5">The Law of Ascension</a> · <a href="#blinkita-law-13">The Law of Consciousness</a> · <a href="#blinkita-law-14">The Law of Continuity of Consciousness</a> · <a href="#blinkita-law-25">The Law of Expansion</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-93">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 93 / 105</span><span className="academy-law-status">Esoteric claims about soul communication</span></div>
@@ -8211,6 +8313,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious and contemplative interpretation. The promised automatic merger with a higher reality is a faith claim, not a guaranteed process that can be verified from this source.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What can you release control over while keeping your judgment, dignity and responsibility intact?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-8">The Law of Challenge</a> · <a href="#blinkita-law-17">The Law or Right to Decree (Divine Invocation)</a> · <a href="#blinkita-law-55">The Law of Mantras</a> · <a href="#blinkita-law-56">The Law of Meditation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-95">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 95 / 105</span><span className="academy-law-status">Theosophical cosmology</span></div>
@@ -8241,6 +8345,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified parapsychological claim. The proposed mechanism is not supported by established physics in the form presented here.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>If you believe you received information intuitively, what independent check could distinguish telepathy from inference, coincidence or prior knowledge?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-11">The Law of Color</a> · <a href="#blinkita-law-48">The Law of the Lotus</a> · <a href="#blinkita-law-69">The Law of Planetary Affinity</a> · <a href="#blinkita-law-70">The Law of Polarity</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-98">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 98 / 105</span><span className="academy-law-status">Prayer and ritual practice</span></div>
@@ -8251,6 +8357,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ritual and religious practice. Repetition may have personal meaning; guaranteed external effects are not demonstrated by the source.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What role does repetition play in your own practice: focus, remembrance, emotional regulation, tradition or a belief about external results?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-8">The Law of Challenge</a> · <a href="#blinkita-law-17">The Law or Right to Decree (Divine Invocation)</a> · <a href="#blinkita-law-55">The Law of Mantras</a> · <a href="#blinkita-law-56">The Law of Meditation</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-99">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 99 / 105</span><span className="academy-law-status">Spiritual philosophy and present-centred practice</span></div>
@@ -8271,6 +8379,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical ideal. It should not be turned into a rule that requires tolerating harm or suppressing legitimate needs.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you honour someone's dignity while setting a firm boundary around behaviour that harms you or others?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-101">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 101 / 105</span><span className="academy-law-status">Metaphysical and religious principle</span></div>
@@ -8281,6 +8391,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical and religious belief with ethical applications. The claim that all substance is one divine consciousness is not established by this compilation as a scientific finding.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a sense of shared humanity strengthen solidarity while still respecting difference and individual boundaries?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-102">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 102 / 105</span><span className="academy-law-status">Yogic and esoteric claim</span></div>
@@ -8291,6 +8403,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified yogic/parapsychological claim. Ethical empathy and interpersonal influence are real, but the proposed extraordinary power is not established here.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How do you distinguish empathy, attentive listening and ordinary influence from a claim to know or direct another person's mind?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-20">The Law of Divine Flow</a> · <a href="#blinkita-law-21">The Law of Divine Love and Oneness</a> · <a href="#blinkita-law-33">The Law of Good Will</a> · <a href="#blinkita-law-36">The Law of Group Life</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-103">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 103 / 105</span><span className="academy-law-status">Physical terminology used in a metaphysical framework</span></div>
@@ -8301,6 +8415,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Physical vibration is scientifically established. The compilation's extension to a universal hierarchy of spiritual states is metaphysical and is not validated by the physics vocabulary alone.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When someone says a person or place has a 'higher vibration', is this a metaphor for mood and atmosphere, or a measurable physical claim? What evidence would distinguish them?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-11">The Law of Color</a> · <a href="#blinkita-law-48">The Law of the Lotus</a> · <a href="#blinkita-law-69">The Law of Planetary Affinity</a> · <a href="#blinkita-law-70">The Law of Polarity</a></p></div>
               </article>
               <article className="academy-law-entry" id="blinkita-law-104">
                 <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 104 / 105</span><span className="academy-law-status">Theological and religious doctrine</span></div>
@@ -8321,6 +8437,8 @@ export default function BlinkitaAcademy() {
                 </div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed psychological language and esoteric doctrine. Self-regulation can be studied, but the proposed differences among soul extensions are not empirically established.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What supports your ability to follow through: clear purpose, manageable steps, rest, supportive relationships, resources or practice?</p></div>
+              
+                <div className="academy-law-related"><span>RELATED PRINCIPLES</span><p><a href="#blinkita-law-2">The Law of Action</a> · <a href="#blinkita-law-18">The Law of Discipline</a> · <a href="#blinkita-law-23">The Law of Economy of Force</a> · <a href="#blinkita-law-28">The Law of Fixation</a></p></div>
               </article>
             </div>
             <div className="academy-reflection">
