@@ -94,7 +94,7 @@ export default function AcademyDomainCertificates() {
       <div className="academy-domain-certificates-heading">
         <span>YOUR BLINKITA ACADEMY CERTIFICATES</span>
         <h3 id="academy-domain-certificates-title">Knowledge milestones, recognised.</h3>
-        <p>Pass a domain knowledge assessment to unlock its certificate. Complete all thirteen assessments to earn the Nine-Domain Knowledge Certificate.</p>
+        <p>Pass a domain knowledge assessment to unlock its certificate. Complete all thirteen assessments to earn the Thirteen-Domain Knowledge Certificate.</p>
       </div>
       <label className="academy-domain-certificates-name" htmlFor="academy-domain-certificate-name">
         <strong>NAME ON YOUR CERTIFICATES</strong>
@@ -119,7 +119,7 @@ export default function AcademyDomainCertificates() {
       <div className={`academy-domain-master-certificate${masterEarned ? " is-earned" : ""}`}>
         <div>
           <span>THE COMPLETE THIRTEEN-DOMAIN MILESTONE</span>
-          <h4>Nine-Domain Knowledge Certificate</h4>
+          <h4>Thirteen-Domain Knowledge Certificate</h4>
           <p>{masterEarned ? "All thirteen domain knowledge assessments are recorded as passed." : `${academyDomains.length - earnedDomains.length} more domain assessment(s) to pass before this certificate is unlocked.`}</p>
         </div>
         <button type="button" disabled={!masterEarned} onClick={printMaster}>PRINT THIRTEEN-DOMAIN CERTIFICATE</button>
