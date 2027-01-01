@@ -1973,6 +1973,42 @@ const academyQuestionBank = {
 
 
 
+
+  "academy-article-spirit-first-third-person": [
+    {
+      "question": "What is a first-person account especially suited to contribute to consciousness research?",
+      "options": [
+        "A direct measurement of another person's brain activity.",
+        "A description of the experience as lived by the person having it.",
+        "An objective record of every external event.",
+        "A guarantee that the person's interpretation is correct."
+      ],
+      "correctIndex": 1,
+      "explanation": "First-person accounts provide access to how an experience is lived and described. They are valuable data, while still requiring careful methods and interpretation."
+    },
+    {
+      "question": "What is a key limitation of third-person measurements?",
+      "options": [
+        "They can never be repeated.",
+        "They are always less reliable than memory.",
+        "They can reveal observable patterns but do not automatically disclose the private meaning or felt quality of an experience.",
+        "They are unrelated to consciousness research."
+      ],
+      "correctIndex": 2,
+      "explanation": "Behavioural, physiological and neural measurements are important, but an external indicator is not identical to the person's subjective experience."
+    },
+    {
+      "question": "What does a neurophenomenological approach aim to do?",
+      "options": [
+        "Replace all first-person accounts with brain scans.",
+        "Treat spiritual interpretation as a scientific measurement.",
+        "Prove that subjective experience is independent of the body.",
+        "Relate disciplined first-person descriptions to third-person observations in a reciprocal research process."
+      ],
+      "correctIndex": 3,
+      "explanation": "Neurophenomenology seeks a careful dialogue between lived accounts and external measurements, allowing each perspective to inform the investigation without collapsing them into one."
+    }
+  ],
   "academy-article-spirit-consciousness-research": [
     {
       "question": "Which statement best distinguishes attention from awareness?",
