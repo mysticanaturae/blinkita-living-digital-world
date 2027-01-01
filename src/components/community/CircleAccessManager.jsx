@@ -51,18 +51,18 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
 
     React.useEffect(() => {
         let active = true;
-        if (!signedIn || !linked) return undefined;
+        if (!signedIn) return undefined;
         (async () => {
             try {
                 const [memberships, details] = await Promise.all([
                     PublicMultiverseCloud.listMyCircleMemberships(),
-                    Promise.all(circles.filter(circle => circle.isCloud && circle.visibility === "invite-only").map(async circle => {
+                    linked ? Promise.all(circles.filter(circle => circle.isCloud && circle.visibility === "invite-only").map(async circle => {
                         const [invitations, members] = await Promise.all([
                             PublicMultiverseCloud.listMyCircleInvitations(circle.id),
                             PublicMultiverseCloud.listMyCircleMembers(circle.id)
                         ]);
                         return [circle.id, { invitations, members }];
-                    }))
+                    })) : Promise.resolve([])
                 ]);
                 if (!active) return;
                 setJoinedCircles(memberships);
@@ -147,14 +147,14 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
         }
     }
 
-    if (!signedIn || !linked) {
+    if (!signedIn) {
         return (
             <section className="community-circle-access">
                 <div className="community-circle-access-heading">
                     <span className="community-circle-eyebrow">CIRCLE ACCESS</span>
                     <h3>Invitations and membership</h3>
                 </div>
-                <p>{!signedIn ? "Sign in to your BLINKITA account to accept invitations and manage Circle access." : "Link your Creator identity to manage invitations and memberships across devices."}</p>
+                <p>Sign in to your BLINKITA account to accept invitations and manage Circle access.</p>
                 {notice && <p className="community-circle-notice" role="status">{notice}</p>}
             </section>
         );
@@ -181,7 +181,8 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
                 </div>
             )}
 
-            {circles.filter(circle => circle.isCloud && circle.visibility === "invite-only" && circle.status === "active").length > 0 && (
+            {!linked && <p>Joined Circles belong to your BLINKITA account. Link a Creator identity only if you also want to create and manage Circles as an owner.</p>}
+            {linked && circles.filter(circle => circle.isCloud && circle.visibility === "invite-only" && circle.status === "active").length > 0 && (
                 <div className="community-circle-access-grid">
                     {circles.filter(circle => circle.isCloud && circle.visibility === "invite-only" && circle.status === "active").map(circle => {
                         const data = circleData[circle.id] || { invitations: [], members: [] };
