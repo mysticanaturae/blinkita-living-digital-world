@@ -7147,12 +7147,74 @@ export default function BlinkitaAcademy() {
               <strong>Source claim → careful interpretation → evidence status → reflection</strong>
               <p>The collection mixes ethical advice, psychological observations, metaphysical cosmology and religious beliefs. None becomes a scientific law merely because it is numbered or uses the word “law”.</p>
             </div>
+            <div className="academy-law-numbering-note">
+              <span>SOURCE-CRITICAL EDITORIAL NOTE</span>
+              <strong>The base PDF numbers the list 16–20, then jumps to 22.</strong>
+              <p>Entries 16–20 below restore the five numbered headings visible in the selected Free-Ebooks PDF witness. The paragraph following Law 20 has no printed number or heading before Law 22. The catalogue retains it as a separate research record, but its descriptive title “Divine Love and Oneness” is editorial, not a title verified in the source. We do not silently repair the source numbering or present an inferred heading as an original title.</p>
+              <a href="https://www.free-ebooks.net/self-improvement/105-Universal-Laws-You-Need/pdf?dl=&preview=" target="_blank" rel="noreferrer">Open the provisional base PDF witness ↗</a>
+            </div>
             <h3>Entries 16–30</h3>
             <div className="academy-law-entry-list">
 
+              <article className="academy-law-entry" id="blinkita-law-16">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 16 / 105</span><span className="academy-law-status">Spiritual/metaphysical belief</span></div>
+                <h4>The Law of Cyclic Return</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source connects cyclic return with reincarnation, describing a soul's return to embodied life and a process of spiritual development and karmic completion.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This is a reincarnation-based account of identity and moral or spiritual development across lives. Reincarnation is understood differently across religious and philosophical traditions; this particular description belongs to the source's own framework.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious/metaphysical belief. The entry does not provide independently testable evidence that personal identity or karma continues through successive lives.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How does the idea of long-term moral development influence the way a person treats others in this lifetime?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-17">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 17 / 105</span><span className="academy-law-status">Spiritual practice and belief</span></div>
+                <h4>The Law or Right to Decree (Divine Invocation)</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes a form of spoken invocation or decree, repeated three times and framed as a request made under the Law of Grace.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This can be studied as a ritualised form of prayer, affirmation or petition within the source's esoteric worldview. Repetition may help a practitioner focus attention and express intention; that does not establish that a decree compels supernatural intervention or guarantees an external result.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/ritual belief. The claimed intervention of ascended beings and karmic exemption is not established by the document as an independently verified effect.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When using prayer or spoken intention, how can you respect the freedom and consent of others and remain responsible for your own actions?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-18">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 18 / 105</span><span className="academy-law-status">Practical/philosophical principle</span></div>
+                <h4>The Law of Discipline</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents discipline and commitment as ways to develop skill, focus, independence and the capacity to pursue goals.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A practical principle about sustained effort, deliberate practice and creating conditions that support meaningful progress. Discipline is most useful when balanced with recovery, flexibility, resources and realistic expectations.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Self-regulation and deliberate practice are studied in psychology and education, but this does not make the source's wider spiritual framing a universal natural law.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one skill or commitment and identify a sustainable practice rhythm that includes rest and feedback.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-19">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 19 / 105</span><span className="academy-law-status">Theosophical/esoteric cosmology</span></div>
+                <h4>The Law of Disintegration</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes disintegration through an esoteric cosmology of planes, initiations, sheaths and a monadic vehicle.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The language belongs to a specialised Theosophical and esoteric vocabulary. It can be interpreted as a symbolic account of transformation or the relinquishing of forms, but its technical terms should be traced to their own textual tradition rather than treated as established descriptions of physical or biological processes.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric/metaphysical cosmology. The passage does not provide an empirical model of matter, the body or a measurable process of spiritual initiation.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When a spiritual text uses specialised vocabulary, which terms can you trace to a named author or tradition, and which remain unclear?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-20">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 20 / 105</span><span className="academy-law-status">Spiritual/metaphysical teaching</span></div>
+                <h4>The Law of Divine Flow</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source associates divine flow with present-moment awareness, love, service to others and actions understood as aligned with a higher self.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A spiritual ideal of acting with care and less self-centred reactivity. In everyday terms, it can invite reflection on attention, values and service, while leaving metaphysical explanations open to interpretation.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical teaching. Present-moment awareness and prosocial behaviour can be studied separately, but the source's claim of a literal divine flow is not established as a scientific law.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would present-moment attention and service look like in one ordinary decision, without assuming that every outcome is divinely directed?</p></div>
+              </article>
+
+
               <article className="academy-law-entry" id="blinkita-law-21">
-                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 21 / 105</span><span className="academy-law-status">Metaphysical belief</span></div>
-                <h4>The Law of Divine Love and Oneness</h4>
+                <div className="academy-law-entry-top"><span>UNNUMBERED SOURCE PASSAGE · EDITORIAL RECORD 21 / 105</span><span className="academy-law-status">Metaphysical belief · editorial heading</span></div>
+                <h4>Unnumbered Passage: Divine Love and Oneness</h4>
                 <div className="academy-law-entry-grid">
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes the soul’s movement toward union with the divine while retaining individual identity.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A metaphysical account of unity, relationship and spiritual belonging. It can be explored as a tradition’s account of ultimate reality, not as a measurable destination.</p></div>
