@@ -1933,6 +1933,41 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Spiritual interpretations must not override autonomy, safety or accountability. Meaning-making is not a reason to excuse harm or pressure someone to remain in danger."
     }
+  ],
+  "academy-article-spirit-personal-philosophy": [
+    {
+      "question": "Which description best captures a personal philosophy that avoids dogma?",
+      "options": [
+        "A fixed set of rules that must never be questioned.",
+        "A living framework of values and working beliefs that can be examined and revised.",
+        "A collection of statements borrowed from one respected teacher.",
+        "A system that explains every event through one universal cause."
+      ],
+      "correctIndex": 1,
+      "explanation": "A thoughtful personal philosophy offers direction while remaining open to reflection, evidence, ethical questions and change."
+    },
+    {
+      "question": "Why is it useful to distinguish a value, a belief and a factual claim?",
+      "options": [
+        "Because values are always scientifically measurable.",
+        "Because beliefs should never influence decisions.",
+        "Because different kinds of claims require different forms of reasoning and support.",
+        "Because personal experience is irrelevant to every question."
+      ],
+      "correctIndex": 2,
+      "explanation": "Values express what matters, beliefs describe what someone considers true or meaningful, and factual claims can require evidence suited to the claim."
+    },
+    {
+      "question": "Which is a warning sign that a philosophy or group is becoming dogmatic?",
+      "options": [
+        "Members are encouraged to ask questions and examine sources.",
+        "People can disagree without losing their dignity or autonomy.",
+        "A belief is revised when credible new information appears.",
+        "Questions and contradictory evidence are treated as disloyalty."
+      ],
+      "correctIndex": 3,
+      "explanation": "Dogmatism protects claims from examination and can use shame, authority or pressure to discourage independent judgement."
+    }
   ]
 };
 
