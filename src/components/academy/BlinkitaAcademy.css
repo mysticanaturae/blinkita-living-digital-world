@@ -11615,3 +11615,181 @@
 @media (max-width: 480px) {
   .blinkita-academy .academy-domain-certificates-grid { grid-template-columns: 1fr; }
 }
+
+
+/* BLINKITA Academy · human capstone review workspace */
+.blinkita-academy .academy-capstone-review {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(75,107,91,.18);
+}
+.blinkita-academy .academy-capstone-review-intro > span {
+  color: #8a6a35;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.blinkita-academy .academy-capstone-review-intro h4 {
+  margin: 7px 0 6px;
+  color: #285a4b;
+  font-family: Georgia,serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.blinkita-academy .academy-capstone-review-intro p {
+  margin: 6px 0;
+  color: #66766e;
+  font-size: .76rem;
+  line-height: 1.65;
+}
+.blinkita-academy .academy-capstone-review-intro .academy-capstone-review-boundary {
+  margin-top: 12px;
+  padding: 11px 13px;
+  border-left: 3px solid #b99559;
+  background: rgba(250,247,238,.78);
+  color: #746e61;
+  font-size: .7rem;
+}
+.blinkita-academy .academy-domain-review-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0 12px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: rgba(53,111,91,.07);
+}
+.blinkita-academy .academy-domain-review-progress strong {
+  color: #285a4b;
+  font-family: Georgia,serif;
+  font-size: 1.35rem;
+}
+.blinkita-academy .academy-domain-review-progress span {
+  color: #63776d;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+}
+.blinkita-academy .academy-capstone-review-list { display: grid; gap: 8px; }
+.blinkita-academy .academy-capstone-review-item {
+  overflow: hidden;
+  border: 1px solid rgba(83,111,97,.2);
+  border-radius: 10px;
+  background: rgba(255,255,255,.85);
+}
+.blinkita-academy .academy-capstone-review-item > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 15px;
+  cursor: pointer;
+  list-style: none;
+}
+.blinkita-academy .academy-capstone-review-item > summary::-webkit-details-marker { display: none; }
+.blinkita-academy .academy-capstone-review-item > summary > span:first-child { display: grid; gap: 4px; }
+.blinkita-academy .academy-capstone-review-item > summary strong { color: #435f51; font-size: .75rem; }
+.blinkita-academy .academy-capstone-review-item > summary small { color: #8a8172; font-size: .57rem; font-weight: 800; letter-spacing: .06em; }
+.blinkita-academy .academy-capstone-review-item.is-passed { border-color: rgba(57,115,97,.4); }
+.blinkita-academy .academy-capstone-review-item.is-passed > summary small { color: #397361; }
+.blinkita-academy .academy-capstone-review-body {
+  display: grid;
+  gap: 12px;
+  padding: 0 15px 16px;
+}
+.blinkita-academy .academy-capstone-review-body > label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.blinkita-academy .academy-capstone-review-body label > strong,
+.blinkita-academy .academy-capstone-review-rubric > strong {
+  color: #356b58;
+  font-size: .63rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+}
+.blinkita-academy .academy-capstone-review-task {
+  margin: 0;
+  padding: 11px 13px;
+  border-left: 3px solid #b99559;
+  background: rgba(250,247,238,.7);
+  color: #596b62;
+  font-size: .74rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-capstone-review-body input:not([type="checkbox"]),
+.blinkita-academy .academy-capstone-review-body textarea,
+.blinkita-academy .academy-capstone-review-body select {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid rgba(83,111,97,.24);
+  border-radius: 7px;
+  background: #fff;
+  color: #344f43;
+  font: inherit;
+  font-size: .74rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-capstone-review-body textarea { resize: vertical; }
+.blinkita-academy .academy-capstone-review-rubric {
+  display: grid;
+  gap: 9px;
+  padding: 12px;
+  border: 1px solid rgba(83,111,97,.15);
+  border-radius: 9px;
+  background: rgba(245,249,246,.65);
+}
+.blinkita-academy .academy-capstone-review-rubric label {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(180px,.7fr);
+  align-items: center;
+  gap: 10px;
+  color: #596b62;
+  font-size: .7rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-capstone-review-attestation {
+  display: flex;
+  flex-direction: row !important;
+  align-items: flex-start;
+  gap: 9px !important;
+  color: #66766e;
+  font-size: .7rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-capstone-review-attestation input { margin-top: 3px; accent-color: #397361; }
+.blinkita-academy .academy-capstone-review-save,
+.blinkita-academy .academy-capstone-review-result button {
+  justify-self: start;
+  padding: 10px 14px;
+  border: 1px solid #397361;
+  border-radius: 7px;
+  background: #397361;
+  color: #fff;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  cursor: pointer;
+}
+.blinkita-academy .academy-capstone-review-result {
+  padding: 12px;
+  border: 1px solid rgba(169,137,82,.28);
+  border-radius: 9px;
+  background: rgba(250,247,238,.72);
+}
+.blinkita-academy .academy-capstone-review-result.is-passed {
+  border-color: rgba(57,115,97,.35);
+  background: rgba(239,247,241,.8);
+}
+.blinkita-academy .academy-capstone-review-result > strong { color: #8a6a35; font-size: .68rem; }
+.blinkita-academy .academy-capstone-review-result.is-passed > strong { color: #397361; }
+.blinkita-academy .academy-capstone-review-result p { margin: 5px 0; color: #66766e; font-size: .72rem; line-height: 1.55; }
+.blinkita-academy .academy-capstone-review-result small { display: block; margin: 7px 0; color: #78847d; font-size: .64rem; }
+.blinkita-academy .academy-domain-master-certificate button:disabled { opacity: .55; }
+@media (max-width: 620px) {
+  .blinkita-academy .academy-capstone-review-rubric label { grid-template-columns: 1fr; }
+  .blinkita-academy .academy-capstone-review-save,
+  .blinkita-academy .academy-capstone-review-result button { width: 100%; }
+}
