@@ -5,6 +5,7 @@ import academyCurriculum, { academyMembershipLevels, academyDomains } from "./ac
 import academyDomainCertifications from "./academyDomainCertifications";
 import AcademyDomainAssessment from "./AcademyDomainAssessment";
 import AcademyCapstoneWorkspace from "./AcademyCapstoneWorkspace";
+import AcademyDomainCertificates from "./AcademyDomainCertificates";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 import AcademyModuleAssessment from "./AcademyModuleAssessment";
 import AcademyFinalAssessment from "./AcademyFinalAssessment";
@@ -341,6 +342,8 @@ export default function BlinkitaAcademy() {
           </div>
           <p className="academy-domains-note">“Available” means the related learning content or framework is already represented in the current Academy. “Coming Soon” identifies planned content that has not yet been built into a complete Academy learning experience.</p>
         </section>
+
+        <AcademyDomainCertificates />
 
         <div className="academy-programs">
           {academyCurriculum.map((program) => (
