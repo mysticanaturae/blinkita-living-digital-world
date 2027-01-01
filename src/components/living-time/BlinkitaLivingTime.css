@@ -331,3 +331,17 @@
         gap: 7px;
     }
 }
+
+
+.living-time-moon-phases {
+    margin-top: 28px;
+}
+.living-time-moon-phases .living-time-section-heading h3 {
+    color: #31584f;
+}
+.living-time-moon-phases .living-time-event-card {
+    background: linear-gradient(120deg, #fffefa, #f2f4f8);
+}
+.living-time-moon-phases .living-time-event-card span {
+    color: #8573a5;
+}

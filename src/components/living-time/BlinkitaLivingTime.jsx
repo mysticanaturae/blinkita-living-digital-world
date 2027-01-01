@@ -13,6 +13,11 @@ import {
     getUpcomingAstronomicalEvents
 } from "../../core/time/astronomy/AstronomicalEvents.js";
 import planetaryEvents2027 from "../../core/time/astronomy/data/planetary-events-2027.json";
+import moonPhases2027 from "../../core/time/astronomy/data/moon-phases-2027.json";
+import {
+    formatMoonPhaseTime,
+    getUpcomingMoonPhases
+} from "../../core/time/astronomy/MoonPhases.js";
 import "./BlinkitaLivingTime.css";
 
 function getBelizeDate() {
@@ -78,6 +83,7 @@ export default function BlinkitaLivingTime() {
         new Date(),
         5
     );
+    const upcomingMoonPhases = getUpcomingMoonPhases(moonPhases2027, new Date(), 4);
     const todayTzolkin = calculateTzolkin(today);
     const birthMatrix = getWorldState()?.creator?.identity?.birthMatrix || null;
     const personalTime = calculateLivingTime(birthMatrix, todayTzolkin);
@@ -210,6 +216,40 @@ export default function BlinkitaLivingTime() {
                     Period dates are inclusive Belize calendar dates. The exact astronomical
                     ingress can occur during that date and is preserved separately as a UTC instant.
                 </p>
+                <div className="living-time-upcoming-events living-time-moon-phases">
+                    <div className="living-time-section-heading">
+                        <span className="living-time-page-eyebrow">USNO · ASTRONOMICAL APPLICATIONS DEPARTMENT</span>
+                        <h3>Upcoming Moon phases</h3>
+                        <p>New and full Moon moments, shown in Belize local time.</p>
+                    </div>
+                    {upcomingMoonPhases.length ? (
+                        <div className="living-time-event-list">
+                            {upcomingMoonPhases.map(event => (
+                                <article className="living-time-event-card" key={event.id}>
+                                    <div>
+                                        <span>{event.phase === "new" ? "NEW MOON" : "FULL MOON"}</span>
+                                        <strong>{event.phase === "new" ? "New Moon" : "Full Moon"}</strong>
+                                    </div>
+                                    <time dateTime={event.utc}>
+                                        {formatMoonPhaseTime(event, {
+                                            timeZone: "America/Belize",
+                                            locale: "en-US"
+                                        })}
+                                    </time>
+                                    <small>Belize · UTC−6</small>
+                                </article>
+                            ))}
+                        </div>
+                    ) : (
+                        <p className="living-time-data-note">
+                            No further Moon phase events are available in this calendar edition.
+                        </p>
+                    )}
+                    <p className="living-time-data-note">
+                        Phase times are preserved to the minute from the standalone BLINKITA 13
+                        calendar and cross-checked against the published USNO 2027 phase table.
+                    </p>
+                </div>
                 <div className="living-time-upcoming-events">
                     <div className="living-time-section-heading">
                         <span className="living-time-page-eyebrow">JPL HORIZONS · IAU CONSTELLATION BOUNDARIES</span>
