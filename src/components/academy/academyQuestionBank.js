@@ -2338,7 +2338,29 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Ethical service listens to the people affected, respects their agency, considers impact and recognises the helper's own limits."
     }
+  ],,
+
+  "academy-article-spirit-comparative-traditions": [
+    {
+      "question": "What is the most responsible starting point when comparing two spiritual traditions?",
+      "options": ["Assume that similar words have identical meanings.","Identify the historical, linguistic and community context of each source.","Search for one universal teaching shared by all traditions.","Ignore differences that make comparison difficult."],
+      "correctIndex": 1,
+      "explanation": "A careful comparison first locates each source in its own context and understands its terms before identifying similarities or differences."
+    },
+    {
+      "question": "Why is the claim that all religions teach exactly the same thing misleading?",
+      "options": ["Traditions never influence one another.","Every tradition has only one fixed interpretation.","Traditions may share questions or ethical concerns while making distinct and sometimes incompatible claims.","Comparative study should avoid all discussion of similarities."],
+      "correctIndex": 2,
+      "explanation": "Shared concerns do not erase differences in beliefs about reality, the self, revelation, liberation, authority, ritual and ethical life."
+    },
+    {
+      "question": "What is especially important when studying Indigenous knowledge?",
+      "options": ["Assume anything found online is free to reproduce.","Translate every concept into a familiar world religion.","Treat all Indigenous communities as one tradition.","Consider community authority, context, consent and protocols for sharing knowledge."],
+      "correctIndex": 3,
+      "explanation": "Indigenous knowledge can be collectively held or governed by community protocols. Public availability does not automatically grant permission to reproduce or commercialise it."
+    }
   ],
+
 
 
 };
