@@ -71,6 +71,14 @@ export default function BlinkitaCommunity() {
     const [cloudConnection, setCloudConnection] = React.useState("checking");
     const [cloudAccountLinked, setCloudAccountLinked] = React.useState(false);
     const [cloudNotice, setCloudNotice] = React.useState("");
+    const [publicProfile, setPublicProfile] = React.useState(null);
+    const [publicProfileName, setPublicProfileName] = React.useState(() => getWorldState()?.creator?.identity?.name || "");
+    const [publicProfileLocality, setPublicProfileLocality] = React.useState("");
+    const [publicProfileCountry, setPublicProfileCountry] = React.useState("");
+    const [publicProfileBio, setPublicProfileBio] = React.useState("");
+    const [publicProfileDiscoverable, setPublicProfileDiscoverable] = React.useState(false);
+    const [publicProfileConsent, setPublicProfileConsent] = React.useState(false);
+    const [publicProfileBusy, setPublicProfileBusy] = React.useState(false);
 
     React.useEffect(() => {
         let active = true;
@@ -88,6 +96,17 @@ export default function BlinkitaCommunity() {
                     return;
                 }
                 setCloudConnection("signed-in");
+                const savedProfile = await PublicMultiverseCloud.getMyPublicProfile();
+                if (!active) return;
+                if (savedProfile) {
+                    setPublicProfile(savedProfile);
+                    setPublicProfileName(savedProfile.display_name || "");
+                    setPublicProfileLocality(savedProfile.locality || "");
+                    setPublicProfileCountry(savedProfile.country || "");
+                    setPublicProfileBio(savedProfile.bio || "");
+                    setPublicProfileDiscoverable(savedProfile.is_discoverable === true);
+                    setPublicProfileConsent(savedProfile.is_discoverable === true);
+                }
                 const creatorId = getWorldState()?.creator?.id;
                 if (creatorId) {
                     const link = await PublicMultiverseCloud.getLocalCreatorLink(creatorId);
@@ -119,7 +138,7 @@ export default function BlinkitaCommunity() {
         }
     }
 
-    function refreshCircles() {
+    async function savePublicProfile(event) {\n        event.preventDefault();\n        setPublicProfileBusy(true);\n        try {\n            const saved = await PublicMultiverseCloud.saveMyPublicProfile({ displayName: publicProfileName, locality: publicProfileLocality, country: publicProfileCountry, bio: publicProfileBio, isDiscoverable: publicProfileDiscoverable }, { consent: publicProfileConsent });\n            setPublicProfile(saved);\n            setCloudNotice(publicProfileDiscoverable ? "Your curated Creator profile is now discoverable in the BLINKITA MULTIVERSE." : "Your Creator profile is saved privately. It is not discoverable.");\n        } catch (error) { setCloudNotice(error.message || "The public profile could not be saved."); }\n        finally { setPublicProfileBusy(false); }\n    }\n\n    async function turnOffPublicProfile() {\n        setPublicProfileBusy(true);\n        try {\n            const updated = await PublicMultiverseCloud.turnOffPublicProfile();\n            setPublicProfile(current => current ? { ...current, ...updated, is_discoverable: false } : current);\n            setPublicProfileDiscoverable(false);\n            setPublicProfileConsent(false);\n            setCloudNotice("Your public profile is no longer discoverable. Your saved profile details remain private in your account.");\n        } catch (error) { setCloudNotice(error.message || "Public visibility could not be switched off."); }\n        finally { setPublicProfileBusy(false); }\n    }\n\n    function refreshCircles() {
         setCircles(Circles.list());
     }
 
@@ -223,6 +242,37 @@ export default function BlinkitaCommunity() {
                 {cloudConnection === "signed-in" && !cloudAccountLinked && <button type="button" className="community-circle-submit" onClick={linkCreatorAccount}>LINK CREATOR IDENTITY</button>}
                 {cloudConnection === "checking" && <span className="community-account-status">Checking account connection…</span>}
             </section>
+
+            {cloudConnection === "signed-in" && cloudAccountLinked && (
+                <section className="community-public-profile" aria-labelledby="community-public-profile-title">
+                    <div className="community-public-profile-heading">
+                        <span className="community-circle-eyebrow">YOUR MULTIVERSE PRESENCE</span>
+                        <h2 id="community-public-profile-title">Your Creator profile</h2>
+                        <p>Choose the small set of details that can represent you across BLINKITA. Your account email, private work and local records are never included here.</p>
+                    </div>
+                    <form className="community-public-profile-form" onSubmit={savePublicProfile}>
+                        <label>PUBLIC NAME<input value={publicProfileName} onChange={event => setPublicProfileName(event.target.value)} maxLength={80} required /></label>
+                        <label>YOUR TOWN OR REGION<input value={publicProfileLocality} onChange={event => setPublicProfileLocality(event.target.value)} maxLength={100} required placeholder="For example, Hopkins" /></label>
+                        <label>COUNTRY<input value={publicProfileCountry} onChange={event => setPublicProfileCountry(event.target.value)} maxLength={100} required placeholder="For example, Belize" /></label>
+                        <label className="community-public-profile-bio">A SHORT INTRODUCTION <span>OPTIONAL</span><textarea value={publicProfileBio} onChange={event => setPublicProfileBio(event.target.value)} rows={3} maxLength={240} placeholder="What are you creating or connecting around?" /></label>
+                        <label className="community-public-profile-consent">
+                            <input type="checkbox" checked={publicProfileDiscoverable} onChange={event => setPublicProfileDiscoverable(event.target.checked)} />
+                            <span>Make my Creator profile discoverable in the BLINKITA MULTIVERSE. Only the details above will be public.</span>
+                        </label>
+                        {publicProfileDiscoverable && (
+                            <label className="community-public-profile-consent">
+                                <input type="checkbox" checked={publicProfileConsent} onChange={event => setPublicProfileConsent(event.target.checked)} />
+                                <span>I give explicit permission for these profile details to be publicly visible. I understand I can switch this off at any time.</span>
+                            </label>
+                        )}
+                        <div className="community-public-profile-actions">
+                            <button type="submit" className="community-circle-submit" disabled={publicProfileBusy}>{publicProfileBusy ? "SAVING…" : "SAVE CREATOR PROFILE"}</button>
+                            {publicProfile?.is_discoverable && <button type="button" className="community-circle-archive" onClick={turnOffPublicProfile} disabled={publicProfileBusy}>TURN OFF PUBLIC VISIBILITY</button>}
+                        </div>
+                        <p className="community-account-status" role="status">{publicProfile?.is_discoverable ? "Your profile is currently discoverable." : "Your profile is private until you choose to make it discoverable."}</p>
+                    </form>
+                </section>
+            )}
 
             <ExpandableSection
                 className="community-circles-disclosure"
