@@ -1972,6 +1972,42 @@ const academyQuestionBank = {
 
 
 
+
+  "academy-article-spirit-consciousness-research": [
+    {
+      "question": "Which statement best distinguishes attention from awareness?",
+      "options": [
+        "Attention and awareness are exactly the same process in every theory.",
+        "Attention prioritises information for processing; awareness concerns what is experienced or accessible, and the two can interact without being identical.",
+        "Awareness only occurs when a person speaks aloud.",
+        "Attention is a measure of spiritual development."
+      ],
+      "correctIndex": 1,
+      "explanation": "Attention selects or prioritises information. Awareness concerns experience or access to information. They interact, but research shows they should not simply be treated as synonyms."
+    },
+    {
+      "question": "What does identifying a neural correlate of consciousness establish?",
+      "options": [
+        "It completely explains why subjective experience exists.",
+        "It proves that all conscious experience is identical across people.",
+        "It identifies brain activity associated with a conscious state or content, without automatically settling every philosophical question.",
+        "It shows that first-person reports are never useful."
+      ],
+      "correctIndex": 2,
+      "explanation": "Neural correlates are important for understanding brain processes associated with consciousness, but correlation alone does not settle the full explanatory or philosophical problem."
+    },
+    {
+      "question": "Why do researchers combine reports, behaviour, physiology and brain measurements?",
+      "options": [
+        "Because every method has limitations and multiple indicators can provide a more careful picture.",
+        "Because brain measurements always reveal exactly what a person experiences.",
+        "Because verbal reports are always false.",
+        "Because behaviour is unrelated to conscious states."
+      ],
+      "correctIndex": 0,
+      "explanation": "No single measure captures every dimension of consciousness. Combining methods helps researchers interpret evidence while recognising uncertainty and clinical limitations."
+    }
+  ],
   "academy-article-spirit-worldviews": [
     {
       "question": "What is the central difference between physicalist and dualist approaches?",
