@@ -63,8 +63,8 @@ function downloadBookBackup(book) {
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function downloadReadingEdition(book) {
-  const edition = LibraryBooks.exportHtml(book);
+async function downloadReadingEdition(book) {
+  const edition = await LibraryBooks.exportHtml(book);
   if (!edition) return;
   const blob = new Blob([edition.content], { type: "text/html;charset=utf-8" });
   const url = URL.createObjectURL(blob);
@@ -87,6 +87,7 @@ export default function BlinkitaLibrary() {
   const [activeAsset, setActiveAsset] = useState(null);
   const [assetUrl, setAssetUrl] = useState("");
   const [archiveFilter, setArchiveFilter] = useState("all");
+  const [bookImageUrls, setBookImageUrls] = useState({});
 
   useEffect(() => {
     let active = true;
@@ -108,6 +109,18 @@ export default function BlinkitaLibrary() {
   }, [activeAsset]);
 
   const activeBook = books.find(book => book.id === activeBookId) || null;
+
+  useEffect(() => {
+    let active = true;
+    const refs = activeBook ? [activeBook.coverImage, activeBook.backCoverImage, ...(activeBook.chapters || []).map(chapter => chapter.image)].filter(Boolean) : [];
+    const ids = [...new Set(refs.map(item => item.assetId).filter(Boolean))];
+    const urls = {};
+    Promise.all(ids.map(async id => {
+      const record = await CreativeArchive.get(id);
+      if (record?.blob) urls[id] = URL.createObjectURL(record.blob);
+    })).then(() => { if (active) setBookImageUrls(urls); else Object.values(urls).forEach(URL.revokeObjectURL); });
+    return () => { active = false; Object.values(urls).forEach(URL.revokeObjectURL); };
+  }, [activeBookId, books]);
 
   function refreshBooks() {
     setBooks(LibraryBooks.list());
@@ -326,6 +339,7 @@ export default function BlinkitaLibrary() {
             </div>
             <header className="library-reader-cover">
               <span className="library-section-eyebrow">BLINKITA · DIGITAL READING EDITION</span>
+              {activeBook.coverImage?.assetId && bookImageUrls[activeBook.coverImage.assetId] && <img className="library-reader-cover-image" src={bookImageUrls[activeBook.coverImage.assetId]} alt={activeBook.title + " cover"} />}
               <h2 id="library-reader-title">{activeBook.title}</h2>
               {activeBook.subtitle && <p className="library-reader-subtitle">{activeBook.subtitle}</p>}
               {activeBook.author && <p className="library-reader-author">BY {activeBook.author}</p>}
@@ -347,10 +361,13 @@ export default function BlinkitaLibrary() {
                   <span className="library-section-eyebrow">CHAPTER {String(index + 1).padStart(2, "0")}</span>
                   <h3>{chapter.title}</h3>
                   {chapter.purpose && <p className="library-reader-purpose">{chapter.purpose}</p>}
+                  {chapter.image?.assetId && bookImageUrls[chapter.image.assetId] && <figure className="library-reader-chapter-image"><img src={bookImageUrls[chapter.image.assetId]} alt={chapter.imageCaption || chapter.title} />{chapter.imageCaption && <figcaption>{chapter.imageCaption}</figcaption>}</figure>}
                   <div className="library-reader-text">{chapter.content}</div>
                 </section>
               ))}
             </div>
+            {activeBook.backCoverImage?.assetId && bookImageUrls[activeBook.backCoverImage.assetId] && <img className="library-reader-back-image" src={bookImageUrls[activeBook.backCoverImage.assetId]} alt="Back cover artwork" />}
+            {activeBook.backCoverText && <p className="library-reader-backcopy">{activeBook.backCoverText}</p>}
             <footer className="library-reader-footer">CREATED WITH BLINKITA STUDIO · YOUR KNOWLEDGE, KEPT ALIVE</footer>
             <div className="library-reader-manage">
               <button type="button" className="library-remove-button" onClick={() => removeBook(activeBook)}>REMOVE FROM MY LIBRARY</button>
