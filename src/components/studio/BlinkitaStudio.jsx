@@ -435,6 +435,14 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   return (
     <section className="studio-book-workspace" aria-labelledby="studio-book-title">
       <div className="studio-book-topbar">
+        <div>
+          <span className="studio-section-eyebrow">BOOK CREATOR™ · YOUR MANUSCRIPT</span>
+          <h2 id="studio-book-title">{project.title}</h2>
+          <p>Your book takes shape one clear decision and one chapter at a time. Your changes save automatically in this browser.</p>
+        </div>
+        <button type="button" className="studio-secondary-button" onClick={onClose}>← BACK TO MY CREATIONS</button>
+      </div>
+
       {project.creationPlan && (
         <div className="studio-ai-creation-plan">
           <span className="studio-section-eyebrow">YOUR AI-GENERATED BOOK BLUEPRINT · REVIEW AND MAKE IT YOURS</span>
@@ -447,14 +455,6 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           <p className="studio-ai-plan-note">This is a starting blueprint, not a finished manuscript. You remain the author and final decision-maker.</p>
         </div>
       )}
-
-        <div>
-          <span className="studio-section-eyebrow">BOOK CREATOR™ · YOUR MANUSCRIPT</span>
-          <h2 id="studio-book-title">{project.title}</h2>
-          <p>Your book takes shape one clear decision and one chapter at a time. Your changes save automatically in this browser.</p>
-        </div>
-        <button type="button" className="studio-secondary-button" onClick={onClose}>← BACK TO MY CREATIONS</button>
-      </div>
 
       {project.sourceArchive && (
         <div className="studio-source-origin" role="note">
