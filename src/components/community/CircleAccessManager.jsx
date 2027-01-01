@@ -39,6 +39,7 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
                 setSearchParams(next, { replace: true });
                 const memberships = await PublicMultiverseCloud.listMyCircleMemberships();
                 if (active) setJoinedCircles(memberships);
+                window.dispatchEvent(new CustomEvent("blinkita-circle-membership-updated"));
                 onRefresh?.();
             } catch (error) {
                 if (active) setNotice(error.message || "The Circle invitation could not be accepted.");
@@ -238,6 +239,7 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
                                 try {
                                     await PublicMultiverseCloud.leaveMyCircle(circle.id);
                                     setJoinedCircles(previous => previous.filter(item => item.id !== circle.id));
+                                    window.dispatchEvent(new CustomEvent("blinkita-circle-membership-updated"));
                                     setNotice(`You have left “${circle.name}”.`);
                                 } catch (error) {
                                     setNotice(error.message || "You could not leave this Circle.");
