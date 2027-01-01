@@ -72,6 +72,46 @@ function BookWorkspace({ project, onUpdate, onClose }) {
       : "Your digital reading edition is now saved in your Library on this device.");
   }
 
+  const promotion = book.promotion || { hook: "", description: "", offer: "", callToAction: "", channels: "" };
+
+  function updatePromotion(field, value) {
+    updateBook({ promotion: { ...promotion, [field]: value } });
+  }
+
+  function exportPromotionKit() {
+    const lines = [
+      `${project.title} · BLINKITA BOOK PROMOTION KIT`,
+      book.subtitle || "",
+      book.author ? `By ${book.author}` : "",
+      "",
+      "THE OPENING HOOK",
+      promotion.hook || "[Write one sentence that makes the right reader curious.]",
+      "",
+      "BOOK DESCRIPTION",
+      promotion.description || project.brief || "[Describe the book and the value it offers.]",
+      "",
+      "THE READER OFFER",
+      promotion.offer || book.promise || "[What will the reader gain or experience?]",
+      "",
+      "CALL TO ACTION",
+      promotion.callToAction || "[Tell the reader what to do next.]",
+      "",
+      "PROMOTION CHANNELS",
+      promotion.channels || "[Website, email, social media, partners, events...]",
+      "",
+      "AUTHOR / RIGHTS",
+      book.author || "",
+      book.copyright || ""
+    ];
+    const blob = new Blob([lines.join("\\n")], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `${project.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "my-book"}-promotion-kit.txt`;
+    link.click();
+    URL.revokeObjectURL(url);
+  }
+
   function exportManuscript() {
     const lines = [
       project.title,
@@ -215,6 +255,36 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           )}
         </div>
       </div>
+
+      <details className="studio-book-planning studio-book-promotion">
+        <summary>BOOK PROMOTION KIT <span>Prepare the message that introduces your book</span></summary>
+        <div className="studio-book-foundation-grid">
+          <label className="studio-field">
+            <span>THE OPENING HOOK</span>
+            <textarea rows={2} value={promotion.hook} onChange={event => updatePromotion("hook", event.target.value)} placeholder="One clear sentence that makes the right reader want to know more..." />
+          </label>
+          <label className="studio-field">
+            <span>BOOK DESCRIPTION</span>
+            <textarea rows={4} value={promotion.description} onChange={event => updatePromotion("description", event.target.value)} placeholder="Describe what the book explores, who it serves and why it matters..." />
+          </label>
+          <label className="studio-field">
+            <span>WHAT DOES THE READER RECEIVE?</span>
+            <textarea rows={3} value={promotion.offer} onChange={event => updatePromotion("offer", event.target.value)} placeholder="The knowledge, experience, practical value or transformation the book offers..." />
+          </label>
+          <label className="studio-field">
+            <span>CALL TO ACTION</span>
+            <input value={promotion.callToAction} onChange={event => updatePromotion("callToAction", event.target.value)} placeholder="For example: Discover the book / Get your copy" />
+          </label>
+          <label className="studio-field">
+            <span>WHERE WILL YOU PROMOTE IT?</span>
+            <textarea rows={2} value={promotion.channels} onChange={event => updatePromotion("channels", event.target.value)} placeholder="Website, newsletter, Facebook, Instagram, partners, events..." />
+          </label>
+        </div>
+        <div className="studio-form-actions">
+          <p className="studio-editor-save-state"><span className="studio-save-dot" /> PROMOTION NOTES SAVE WITH YOUR STUDIO PROJECT</p>
+          <button type="button" className="studio-export-button" onClick={exportPromotionKit}>↓ DOWNLOAD PROMOTION KIT (.TXT)</button>
+        </div>
+      </details>
     </section>
   );
 }
