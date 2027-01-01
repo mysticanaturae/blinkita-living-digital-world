@@ -9,6 +9,6 @@ This directory contains the 2027 planetary and lunar constellation-ingress datas
 - Display timezone in source records: `America/Belize`
 - Source: JPL Horizons geocentric apparent ephemerides + IAU Delporte constellation boundaries
 
-The JSON snapshot is retained as source data. Do not edit individual event records by hand. Regeneration and provenance improvements belong in a separately reviewed data-generation workflow.
+The JSON snapshot is retained as source data. Do not edit individual event records by hand. Regeneration and provenance improvements belong in a separately reviewed data-generation workflow. The full 278-event snapshot is covered by the astronomical dataset regression test.
 
 Known provenance gaps in the source snapshot: it does not record a generation timestamp, exact request-parameter snapshot, boundary-dataset checksum/version or generator revision. These must be added before automated refreshes are treated as a production data pipeline.
