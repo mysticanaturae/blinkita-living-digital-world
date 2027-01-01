@@ -23,6 +23,24 @@ function readDraft(domainId) {
   }
 }
 
+function buildSubmissionPackage(domainId, domainTitle, certification, draft) {
+  return {
+    schema: "blinkita-academy-capstone-submission",
+    schemaVersion: 1,
+    domainId,
+    domainTitle,
+    projectTitle: draft.projectTitle || "",
+    projectBrief: certification.task,
+    evidenceRequested: certification.evidence,
+    presentationFormat: draft.format || "",
+    externalLink: draft.externalLink || "",
+    sections: Object.fromEntries(projectFields.map(field => [field.id, draft[field.id] || ""])),
+    exportedAt: new Date().toISOString(),
+    status: "learner-prepared-export-not-submitted",
+    notice: "This file is a learner-prepared project package. Exporting it does not submit it to BLINKITA Academy or verify its author."
+  };
+}
+
 function buildExport(domainTitle, certification, draft) {
   const lines = [
     "BLINKITA ACADEMY · DOMAIN CAPSTONE DRAFT",
@@ -100,6 +118,24 @@ export default function AcademyCapstoneWorkspace({ domainId, domainTitle, certif
     });
   };
 
+  const exportSubmissionPackage = () => {
+    const payload = buildSubmissionPackage(domainId, domainTitle, certification, draft);
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = `blinkita-${domainId}-capstone-submission.json`;
+    document.body.appendChild(anchor);
+    anchor.click();
+    anchor.remove();
+    URL.revokeObjectURL(url);
+    addAcademyLearningRecord({
+      type: "capstone_submission_package_export",
+      title: `${domainTitle} · Capstone submission package`,
+      detail: "Exported a portable JSON project package. It has not been submitted or reviewed."
+    });
+  };
+
   const completedFields = projectFields.filter(field => (draft[field.id] || "").trim().length > 0).length;
 
   return (
@@ -152,7 +188,9 @@ export default function AcademyCapstoneWorkspace({ domainId, domainTitle, certif
       </div>
       <div className="academy-capstone-actions">
         <button type="button" onClick={exportDraft}>EXPORT MY PROJECT DRAFT (.TXT)</button>
+        <button type="button" onClick={exportSubmissionPackage}>PREPARE PROJECT PACKAGE (.JSON)</button>
       </div>
+      <p className="academy-capstone-disclaimer">The JSON package can be transferred to a reviewer and imported into the review workspace. It is still a manual file handoff, not a secure online submission. Share it only through a channel you trust.</p>
       <p className="academy-capstone-disclaimer">Your draft is private to this browser storage. It is not uploaded or submitted to BLINKITA Academy, and it has not been reviewed. The exported text file is yours to keep. Formal project submission, mentor feedback and competence certification will require a connected review process.</p>
     </section>
   );
