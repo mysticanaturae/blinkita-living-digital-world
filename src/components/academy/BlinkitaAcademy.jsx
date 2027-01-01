@@ -7433,6 +7433,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents choice as the capacity to direct one’s creative energy and to choose again after learning from consequences.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Free will is a major philosophical and theological question. In practical life, agency is real but constrained by biology, circumstances, social structures and other people’s choices.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>An employee wants to change an unfair situation at work. They cannot control a manager's response or the wider economy, but they can document what happened, seek advice, use available procedures and decide what boundary or next step is realistic.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical and spiritual claim. The entry does not settle debates about determinism, nor does it mean every person has equal freedom or control.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which part of this situation is genuinely within your influence, and which part is not?</p></div>
               
@@ -7446,6 +7447,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source uses a Hermetic masculine–feminine polarity and interprets these qualities as present in all people and on multiple planes.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This is a symbolic framework found in some esoteric systems. Its terms should not be treated as a scientific description of gender, sex or personality, nor imposed as a binary on individuals.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person enjoys qualities they associate with both traditionally masculine and feminine symbolism, such as initiative and receptivity. They explore those ideas as metaphors without assuming that these qualities belong to particular bodies or identities.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Historical/esoteric symbolism. Contemporary understandings of sex, gender identity and expression are more complex; the source’s polarity model is a belief framework, not a universal fact.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Can you explore qualities such as receptivity, initiative, tenderness and strength without assigning them to a particular sex or gender?</p></div>
               </article>
@@ -7457,6 +7459,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source links intention, thought and action with the energy people contribute to collective life.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Goodwill can be understood in observable ethical terms: wishing others well and acting with care, fairness and responsibility. Claims that thoughts emit a measurable spiritual force require separate evidence.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A neighbour says they care about the community and then helps an older resident carry groceries. Goodwill becomes meaningful to another person through a concrete act, not through an invisible force that needs to be assumed.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle combined with metaphysical language. Kind actions have social consequences; a universal subtle energy mechanism is not demonstrated by this text.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What small action would turn goodwill from an intention into something another person can actually experience?</p></div>
               
@@ -7470,6 +7473,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes grace as help, mercy or healing that may be received beyond what a person has earned, sometimes in relation to karma.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Grace is an important theological idea in several traditions, but its meaning differs between them. It can invite humility and compassion without promising that a spiritual request will override consequences.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A teacher responds to a learner's mistake with patience while still helping them understand its consequences. This can express grace as mercy joined with responsibility, without promising that every consequence disappears.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological/metaphysical belief. The claim that grace cancels karmic consequences is tradition-specific and not independently verifiable through this list.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where could you offer mercy without denying responsibility or the need to repair harm?</p></div>
               </article>
@@ -7481,6 +7485,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source says people joining in prayer, creation or service can amplify the effects of their shared purpose.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Collective action can increase capacity through cooperation, shared skills, mutual support and coordinated effort. The outcome still depends on purpose, power dynamics and how the group works.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A group of residents organises a community garden. Shared tools, knowledge and work make the project possible, while clear roles and fair decision-making help prevent a few people from carrying the whole burden.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Group coordination and social influence are observable; a multiplied supernatural effect is a spiritual interpretation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What shared purpose would benefit from cooperation, and what agreements would keep the group respectful and accountable?</p></div>
               </article>
@@ -7492,6 +7497,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source calls for care and identification beyond family or nation, extending toward humanity as a whole.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This can be read as an ethic of solidarity and concern for people beyond one’s immediate group. It need not erase local identities, cultural difference or personal boundaries.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A family supports a local food programme while remaining attentive to the specific needs of their own neighbourhood. Concern for humanity can widen solidarity without erasing local relationships or cultural identity.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/philosophical principle. The metaphysical idea of one shared spiritual life belongs to particular worldviews.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How could you widen your circle of concern while remaining attentive to the real needs of your local community?</p></div>
               
@@ -7505,6 +7511,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source uses the image of climbing a mountain together and associates progress with patience and collective effort.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Shared progress often depends on access, trust, learning, fair participation and sustained work. A group’s success is not guaranteed simply by having a common goal.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A team sets a shared goal and checks whether every member has the resources, information and voice needed to contribute. Progress is measured by participation and learning, not only by the speed of the strongest members.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle with symbolic imagery. The mountain and elevation language should not be mistaken for a universal law of spiritual advancement.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would make progress more accessible to every member of a group, rather than only its most powerful voices?</p></div>
               </article>
@@ -7516,6 +7523,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes healing energy using terms such as prana, chi or spirit and presents compassionate intention as part of healing service.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Different traditions use distinct concepts such as prana and qi. Compassion, attention and supportive relationships can matter in care, but energy-healing claims require evidence and must not replace appropriate medical assessment or treatment.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person accompanies a loved one to a medical appointment, listens and offers practical support. They may also practise a spiritual ritual if it is welcome, while keeping medical assessment and treatment decisions with qualified health professionals.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed spiritual and health-related claim. The list does not establish that a practitioner channels a measurable energy that treats disease. Complementary practices must be presented transparently and safely.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you offer presence and care while respecting medical evidence, consent and the limits of your role?</p></div>
               </article>
@@ -7527,6 +7535,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source invites a person to align personal preferences with a higher guidance associated with love and wisdom.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This can be explored as a spiritual practice of examining motives and values. It is important to distinguish a personally meaningful sense of guidance from an unquestionable command attributed to an external authority.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Someone feels strongly that they have received inner guidance to make a major life change. Before acting, they examine whether the choice is safe, ethical, financially realistic and open to discussion with trusted people.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical belief. Inner certainty alone cannot verify the origin or authority of a perceived message.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When you feel guided, how do you test whether the direction is ethical, safe and consistent with your values?</p></div>
               
@@ -7540,6 +7549,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source places self-honesty before honest communication and action with others.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Self-awareness and truthful communication support trust. Honesty also requires care, context and respect for privacy; it does not justify cruelty or disclosure that violates another person’s confidence.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A colleague needs to give difficult feedback. They describe what happened accurately, avoid humiliating language and protect private information that does not need to be shared.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/practical principle. Its application involves balancing truthfulness with safety, confidentiality and compassion.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What truth do you need to acknowledge privately before you can communicate clearly and respectfully?</p></div>
               
@@ -7553,6 +7563,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source affirms each person’s right to define their own being and to change over time.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Identity can be understood as an evolving sense of self shaped by memory, relationships, culture, choices and social context. Self-definition matters, while identity is also relational and may be constrained by external conditions.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A young adult questions a career path chosen by their family. They explore their own interests and values while recognising that identity is also shaped by culture, relationships, responsibilities and available opportunities.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical and ethical principle. The source offers an affirmation, not a complete psychological theory of identity.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which part of your identity feels chosen and alive, and which part may have been assigned to you by others?</p></div>
               </article>
@@ -7564,6 +7575,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source warns that good intentions without action can create a misleading self-image and asks people to align aims with behaviour.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Intentions can guide decisions, but their ethical value is tested through actions, consequences and willingness to repair harm. A stated intention does not erase impact.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person intends to be more present with their children. They make the intention visible by putting away their phone during a regular shared activity and asking what the children want to talk about.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/ethical principle. A useful standard is to compare declared aims with observable conduct and outcomes.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one intention you often name. What behaviour would make it visible this week?</p></div>
               
@@ -7577,6 +7589,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source encourages people to listen inwardly rather than depend entirely on others for identity and worth.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Intuition can reflect rapid pattern recognition, learned experience and bodily signals. It can also be influenced by fear, expectation, bias and incomplete information. Important decisions benefit from reflection and external checks.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A traveller has an uneasy first impression of a situation. Instead of ignoring the feeling or treating it as certainty, they pause, check observable details and seek another perspective before deciding.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed psychological and spiritual claim. Intuitive judgment is a real experience, but the source does not establish that it provides infallible access to hidden truth.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What is your first impression, what might be influencing it, and what independent information could help you assess it?</p></div>
               
@@ -7590,6 +7603,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents an old yogic belief that slower, gentler breathing conserves life force and is associated with longevity.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Slow, comfortable breathing may support relaxation and stress regulation for some people. That does not establish that a person has a fixed store of life force or that breathing slowly extends lifespan.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person uses gentle, comfortable breathing to settle before a stressful conversation. They stop if they feel dizzy or strained and do not treat the exercise as a way to control lifespan or replace medical care.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Traditional yogic belief combined with a limited health-related claim. Do not treat this entry as medical advice or a proven longevity law; avoid forced breath retention or uncomfortable practices.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Notice your natural breathing without forcing it. Does a comfortable, unhurried exhale help you feel calmer? Stop if you feel dizzy or uncomfortable.</p></div>
               </article>
@@ -7601,6 +7615,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes justice as a restoration of balance in the universe and encourages fair dealing and trust.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Justice can be examined through ethical reasoning, law, accountability and social institutions. The belief that cosmic balance always restores itself is a separate metaphysical claim and should not be used to dismiss real injustice.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>After a conflict, a team reviews what happened, hears the people affected and agrees on practical repair. It does not assume that time or cosmic balance will automatically make the harm right.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed ethical and metaphysical claim. Human justice systems are imperfect; the list does not prove that every harm is automatically balanced by the universe.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would fairness require in this situation in practical terms, including accountability and repair?</p></div>
               
