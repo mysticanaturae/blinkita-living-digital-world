@@ -5,9 +5,13 @@ alter table public.blinkita_circle_messages replica identity full;
 
 do $$
 begin
-  if exists (
+  if not exists (
     select 1 from pg_publication where pubname = 'supabase_realtime'
-  ) and not exists (
+  ) then
+    create publication supabase_realtime;
+  end if;
+
+  if not exists (
     select 1
     from pg_publication_tables
     where pubname = 'supabase_realtime'
