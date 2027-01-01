@@ -13,7 +13,8 @@ function readBooks() {
 
 function writeBooks(books) {
   try {
-    globalThis.localStorage?.setItem(STORAGE_KEY, JSON.stringify(books));
+    if (!globalThis.localStorage) return false;
+    globalThis.localStorage.setItem(STORAGE_KEY, JSON.stringify(books));
     return true;
   } catch (error) {
     console.warn("Library books could not be saved:", error);
