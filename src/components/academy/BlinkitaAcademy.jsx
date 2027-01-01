@@ -64,6 +64,7 @@ const academyLessonLinks = {
   "creating a personal philosophy without dogma": "academy-article-spirit-personal-philosophy",
   "how different traditions define spirit and soul": "academy-article-spirit-definitions-soul-spirit",
   "body, mind, soul and spirit as philosophical models": "academy-article-spirit-four-models",
+  "embodied life and the experience of being human": "academy-article-spirit-embodied-life",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7536,6 +7537,86 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-four-models" />
           <AcademyLessonProgress lessonId="academy-article-spirit-four-models" lessonTitle="Body, mind, soul and spirit as philosophical models" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-embodied-life" aria-labelledby="spirit-embodied-life-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 01 · LESSON 03</span>
+          <h2 id="spirit-embodied-life-title">Embodied Life and the Experience of Being Human</h2>
+          <p>Explore how human experience unfolds through the living body, perception, action, relationships and the environments we inhabit.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">Human life is not experienced from a distance. We see from somewhere, move through particular spaces, feel changes in the body, learn through action and meet the world through relationships. The word <em>embodiment</em> points to this basic fact: our experience is shaped by being living, sensing and acting bodies. It does not mean that every thought can be reduced to a bodily sensation, or that one philosophical explanation has settled the nature of consciousness.</p>
+
+            <h3>1. What does it mean to live as an embodied person?</h3>
+            <p>Embodied life includes biological processes, sensory capacities, movement, posture, emotion, attention, habits and the practical skills through which we engage with the world. We do not first receive a complete picture of reality and then decide how to move. Much of everyday understanding develops through doing: reaching, walking, speaking, listening, making, resting and responding.</p>
+            <p>Our bodies also have histories. Learning, injury, practice, ageing, nourishment, stress, culture and access to supportive environments can shape what feels easy, difficult, safe or familiar. These influences differ between people; no single account describes every body.</p>
+
+            <h3>2. Perception is active, not just passive reception</h3>
+            <p>Perception involves more than the eyes or ears collecting information. The brain and body organise sensory input in relation to attention, expectation, memory, movement and the task at hand. When we look for a doorway, for example, we are not merely recording shapes: we are perceiving an opening in relation to the possibility of moving through it.</p>
+            <p>Different senses contribute to a changing picture of the world. Vision, hearing, touch, balance, smell, taste and information from inside the body interact. Context matters: the same sound can feel welcoming in one setting and alarming in another.</p>
+
+            <h3>3. Interoception: sensing the body's internal condition</h3>
+            <p><em>Interoception</em> is a broad term for processes through which the nervous system senses and represents signals from within the body. These can include heartbeat, breathing, temperature, hunger, fullness, thirst, discomfort and other internal changes. Interoceptive signals contribute to bodily regulation and can influence how we experience emotion and wellbeing.</p>
+            <p>Not everyone notices these signals in the same way, and attention to the body is not always comfortable. Anxiety, trauma, illness, medication, neurodivergence and context can affect bodily experience. A sensation is information to explore, not an automatic diagnosis or proof of a particular emotional or spiritual cause.</p>
+
+            <h3>4. Movement and action help shape understanding</h3>
+            <p>We learn many things by moving and acting. A musician develops timing through listening and repeated practice; a craftsperson understands a material partly through handling it; a child learns spatial relationships by exploring. Thinking and action are often closely coordinated.</p>
+            <p>This is one reason some researchers and philosophers study embodied cognition: the ways bodily capacities, action and environmental interaction may contribute to cognitive processes. The field includes different theories and levels of claim. It does not establish that every mental process is simply a movement or bodily state.</p>
+
+            <h3>5. The body is situated in relationships and environments</h3>
+            <p>Embodiment is not an isolated individual project. Language, family, community, work, architecture, climate, technology, cultural expectations and social power all shape how people can move and participate. A staircase, for example, may be ordinary access for one person and a barrier for another. The environment is part of the lived situation.</p>
+            <p>Human connection is embodied too: voice, facial expression, distance, gesture, shared rhythm and attentive presence can influence interaction. These signals are interpreted within cultural and personal contexts; they should not be treated as universal codes that reveal another person's inner state with certainty.</p>
+
+            <h3>6. Phenomenology: studying lived experience</h3>
+            <p>Phenomenology is a philosophical approach that investigates the structures and qualities of experience as it is lived. Rather than beginning only with an external measurement, it asks how the world appears to a person: how time is felt, how a place is inhabited, how another person is encountered, or how the body is experienced in action.</p>
+            <p>First-person description and third-person research can complement one another, while answering different questions. A person's account of pain matters, and clinical investigation may also examine possible causes and treatments. Neither perspective should be mistaken for the whole story.</p>
+
+            <h3>7. A practical observation: one experience, several layers</h3>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>Situation:</strong><p>You walk into a new place and meet unfamiliar people.</p></div>
+              <div className="academy-law-entry"><strong>Body and senses:</strong><p>You notice light, sound, temperature, posture, breathing and the distance between people.</p></div>
+              <div className="academy-law-entry"><strong>Attention and interpretation:</strong><p>You notice some faces, interpret expressions and decide where to direct your attention.</p></div>
+              <div className="academy-law-entry"><strong>Action and relationship:</strong><p>You choose whether to approach, speak, wait, ask a question or leave.</p></div>
+              <div className="academy-law-entry"><strong>Meaning:</strong><p>Your past experiences, values and cultural expectations influence what the encounter means to you.</p></div>
+            </div>
+            <p>These layers are not separate compartments. They interact in a single lived situation, and your interpretation may change as you learn more about the people and the place.</p>
+
+            <h3>8. Practice: a grounded embodied-awareness journal</h3>
+            <ol>
+              <li>Choose a neutral, everyday activity such as making tea, walking a familiar route or listening to a piece of music.</li>
+              <li>Describe the setting and what you can directly observe through your senses.</li>
+              <li>Notice movement, posture, pace and any internal bodily signals without trying to force a particular sensation.</li>
+              <li>Record where your attention goes and what thoughts or expectations arise.</li>
+              <li>Notice how the environment and other people shape the activity.</li>
+              <li>Separate observation from interpretation. Write down what you do not know.</li>
+            </ol>
+            <p>Keep the practice brief and comfortable. You can keep your eyes open, move naturally, stop at any time or choose an external observation instead of focusing inward. If body-focused attention feels distressing, do not push through it.</p>
+
+            <h3>9. Reflection: what does your lived experience teach you?</h3>
+            <div className="academy-reflection">
+              <strong>Personal inquiry</strong>
+              <p>When do I understand something more clearly by doing it rather than only thinking about it?</p>
+              <p>Which bodily signals are easy for me to notice, and which are difficult or ambiguous?</p>
+              <p>How do my surroundings make participation easier or harder?</p>
+              <p>When might my interpretation of a sensation or another person's gesture be mistaken?</p>
+              <p>What changes when I consider body, attention, action, relationship and meaning together?</p>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and source context</h3>
+              <p><a href="https://plato.stanford.edu/entries/phenomenology/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Phenomenology</a> — a scholarly introduction to the study of lived experience and its structures.</p>
+              <p><a href="https://plato.stanford.edu/entries/embodied-cognition/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Embodied Cognition</a> — an overview of approaches that examine the role of bodily capacities and environmental interaction in cognition.</p>
+              <p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC436417${""}/" target="_blank" rel="noreferrer">Interoception and the body</a> — use current review literature to explore how internal bodily signals are sensed and represented; research terminology and models continue to develop.</p>
+            </div>
+            <p className="academy-article-editorial-note">Embodied awareness is not about controlling every sensation or finding a hidden message in every bodily change. It begins with a simpler discipline: noticing what is happening, respecting the limits of what you can know, and meeting your lived experience with curiosity and care.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-embodied-life" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-embodied-life" lessonTitle="Embodied life and the experience of being human" />
         </details>
       </section>
 
