@@ -1684,6 +1684,41 @@ const academyQuestionBank = {
       "explanation": "A claim about age is not the same as verified historical evidence. Record the attribution and identify what remains unknown."
     }
   ],
+  "academy-article-spirit-hermetic-sources": [
+    {
+      "question": "Who was Hermes Trismegistus in the historical study of Hermetic literature?",
+      "options": [
+        "A securely identified Egyptian king who personally wrote every Hermetic text.",
+        "A legendary sage shaped by the association of the Egyptian Thoth and Greek Hermes, to whom diverse writings were attributed.",
+        "A Renaissance scholar who invented all Hermetic writings.",
+        "The author of one surviving book written in a single year."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hermes Trismegistus is a composite legendary authority associated with Thoth and Hermes. The surviving Hermetica are diverse works by historically anonymous authors and from different contexts."
+    },
+    {
+      "question": "What is the Corpus Hermeticum?",
+      "options": [
+        "A single book written by Hermes in ancient dynastic Egypt.",
+        "A Renaissance collection of alchemical recipes only.",
+        "A collection of seventeen Greek philosophical treatises associated with Hermes Trismegistus.",
+        "The original name of every Greek, Latin and Arabic Hermetic text."
+      ],
+      "correctIndex": 2,
+      "explanation": "The Corpus Hermeticum is a collection of seventeen Greek philosophical treatises in its familiar form. It belongs to a wider and more varied body of Hermetic writings."
+    },
+    {
+      "question": "Why is it important to distinguish late antique Hermetic texts from Renaissance interpretations?",
+      "options": [
+        "Because later readers interpreted and used ancient writings in their own historical settings, which may differ from the texts' original contexts.",
+        "Because Renaissance readers never studied ancient sources.",
+        "Because every Renaissance interpretation is automatically false.",
+        "Because a text's historical setting has no bearing on its meaning."
+      ],
+      "correctIndex": 0,
+      "explanation": "Historical context helps distinguish what a source says in its own setting from the meanings and uses later readers developed."
+    }
+  ],
   "academy-article-spirit-extraordinary-claims": [
     {
       "question": "A person sincerely reports an unusual experience and gives it a far-reaching explanation. What should a careful learner do?",
