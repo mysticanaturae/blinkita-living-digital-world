@@ -7,6 +7,7 @@ import { Ambassadors } from "../../ecosystem/Ambassadors.js";
 import { getSession } from "../../lib/supabaseClient.js";
 import { PublicMultiverseCloud } from "../../ecosystem/PublicMultiverseCloud.js";
 import CircleAccessManager from "./CircleAccessManager.jsx";
+import CircleDiscussionPanel from "./CircleDiscussionPanel.jsx";
 
 const communityPaths = [
     {
@@ -576,6 +577,11 @@ export default function BlinkitaCommunity() {
                     signedIn={cloudConnection === "signed-in"}
                     linked={cloudAccountLinked}
                     onRefresh={loadMyCloudCircles}
+                />
+
+                <CircleDiscussionPanel
+                    circles={allCircles}
+                    signedIn={cloudConnection === "signed-in"}
                 />
             </ExpandableSection>
 
