@@ -141,7 +141,7 @@ for select to authenticated using (id = auth.uid() or public.academy_is_reviewer
 
 drop policy if exists "Learners update own display name" on public.academy_profiles;
 create policy "Learners update own display name" on public.academy_profiles
-for update to authenticated using (id = auth.uid()) with check (id = auth.uid() and role = (select role from public.academy_profiles p where p.id = auth.uid()));
+for update to authenticated using (id = auth.uid()) with check (id = auth.uid() and role = public.academy_current_role());
 
 drop policy if exists "Learners manage own progress" on public.academy_learning_progress;
 create policy "Learners manage own progress" on public.academy_learning_progress
