@@ -8367,6 +8367,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes aligning thoughts, words and actions with one's higher self, treating everyday conduct as a lived expression of prayer.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This can be read as an ethical invitation to make values visible through conduct: honesty, care, responsibility and consistency. The idea of a higher self is spiritual language and should not be used to claim that one person is spiritually superior to another.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Človek pravi, da mu je pomembna iskrenost. Ko naredi napako, jo prizna, popravi, kar lahko, in se ne sklicuje na svojo duhovnost kot dokaz, da je nad kritiko. Njegova vrednota postane vidna skozi ravnanje.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical interpretation. Observable behaviour can be evaluated; a metaphysical higher-self reflection is a matter of belief, not a measurable status.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which everyday action would make one of your stated values visible to another person?</p></div>
               
@@ -8379,6 +8380,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source links expanded states of awareness with self-control, stability and a heightened responsibility not to misuse perceived powers.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Experiences described as awakening vary widely across traditions and individuals. Grounding, sleep, emotional stability, consent and ordinary responsibilities matter. Unusual perceptions are not proof of special authority, and no teacher should use awakening language to demand obedience or money.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Po intenzivni meditativni izkušnji si oseba vzame čas za počitek, pogovor z zaupanja vredno osebo in običajne dnevne obveznosti. Izkušnjo lahko raziskuje, ne da bi jo razglasila za dokaz posebne moči ali avtoritete.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual framework with a sound ethical emphasis on responsibility. Claims about karmic consequences and elevated powers are not independently established by the compilation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How could you remain grounded, accountable and open to feedback while exploring an intense spiritual experience?</p></div>
               
@@ -8391,6 +8393,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes a practice called soul talk in which one soul is said to communicate with another beyond ordinary bodily awareness.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This is a metaphysical claim about out-of-body experience and communication with another soul. It may be studied as a belief or reported experience, but the text does not establish that information is transferred independently of ordinary communication or memory. Grief and vulnerability deserve particular care; no one should be pressured to accept a claimed message from a deceased person.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Žalujoči človek sanja o pokojni materi in sanje doživi kot pomembno osebno izkušnjo. Lahko mu prinesejo tolažbo, vendar nihče ne bi smel trditi, da ima zaradi njih preverjeno sporočilo pokojne ali zahtevati denar za posredovanje takšnega sporočila.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified metaphysical claim. Personal experiences can be meaningful without being treated as independently confirmed evidence.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would help you distinguish a personally meaningful inner experience from a claim that another person could independently verify?</p></div>
               </article>
@@ -8401,6 +8404,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes surrender as relinquishing the separate ego and trusting a higher reality.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Surrender can mean releasing the illusion of total control, accepting uncertainty or dedicating action to a value. It must not mean abandoning discernment, consent, safety, financial autonomy or responsibility. Healthy spiritual practice allows questions and boundaries.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Nekdo sprejme, da ne more nadzorovati izida zdravniškega pregleda, in se osredotoči na vprašanja, ki jih lahko zastavi ter odločitve, ki jih lahko sprejme. Predaja negotovosti ne pomeni odpovedi zdravljenju ali lastni presoji.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious and contemplative interpretation. The promised automatic merger with a higher reality is a faith claim, not a guaranteed process that can be verified from this source.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What can you release control over while keeping your judgment, dignity and responsibility intact?</p></div>
               
@@ -8413,6 +8417,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source classifies synthesis as a major law associated with the will aspect and describes reality as an integrated whole rather than a collection of separate parts.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>As a philosophical lens, synthesis invites us to connect information and perspectives without erasing their differences. In Theosophical writing, the term has a specific cosmological place. It should not be presented as a universally accepted scientific law or as proof that disagreement is unreal.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Pri načrtovanju skupnostnega projekta ekipa poveže znanje prebivalcev, strokovnjakov in lokalnih organizacij. Skupna rešitev upošteva njihove razlike, namesto da bi en pogled razglasila za edinega pravilnega.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theosophical metaphysical framework and philosophical metaphor. The collection's classification should be compared with the original texts before being attributed more broadly.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you bring different perspectives into a coherent understanding without flattening their real differences?</p></div>
               </article>
@@ -8423,6 +8428,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source frames teaching as passing on knowledge when doing so benefits others and serves their interests.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Responsible teaching includes accuracy, context, attribution, clear limits and respect for the learner's autonomy. Teachers should distinguish what they know, what they infer and what they believe. Good teaching develops independent judgment rather than dependence on the teacher.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Učitelj pri razlagi jasno pove, kateri podatki izvirajo iz raziskav, kaj je njegova osebna razlaga in kaj pripada duhovnemu izročilu. Učence spodbuja, naj preverjajo vire in oblikujejo lastna vprašanja.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical educational principle. The value of sharing knowledge can be examined through educational practice; the source's spiritual framing is interpretive.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What should a teacher disclose when a lesson contains evidence, personal experience and spiritual belief side by side?</p></div>
               </article>
@@ -8433,6 +8439,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes thoughts as messages transmitted through subtle fields and received through a mental or heart-centred channel.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Telepathy is a claim of information transfer without ordinary sensory communication. The proposed astral and etheric mechanism in this source is not an established physical explanation. Experiments in parapsychology have been debated, and this list alone cannot establish the phenomenon. Ordinary inference, expectation, selective memory and nonverbal cues should also be considered.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Prijatelj se oglasi ravno takrat, ko nanj pomisliš. Preden dogodek razglasiš za telepatijo, upoštevaš tudi naključje, navade, prejšnje pogovore in dejstvo, da se spomniš zadetkov bolj kot številnih trenutkov, ko se ni zgodilo nič.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified parapsychological claim. The proposed mechanism is not supported by established physics in the form presented here.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>If you believe you received information intuitively, what independent check could distinguish telepathy from inference, coincidence or prior knowledge?</p></div>
               
@@ -8445,6 +8452,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source suggests that repeating a prayer or request three times intensifies the request's energy.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Repetition can structure attention, intention and ritual. The number three has symbolic importance in many traditions, but the text does not establish a universal mechanism by which repeating a request exactly three times guarantees an outcome.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Oseba trikrat ponovi molitev, ker ji ponavljanje pomaga zbrati pozornost in izraziti predanost. Rezultat prošnje pa ni zagotovljen s številom ponovitev; pomembna je osebna in tradicijska vloga obreda.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ritual and religious practice. Repetition may have personal meaning; guaranteed external effects are not demonstrated by the source.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What role does repetition play in your own practice: focus, remembrance, emotional regulation, tradition or a belief about external results?</p></div>
               
@@ -8457,6 +8465,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source places creative action in the present and describes past and future through karma, memory and higher-dimensional interpretations of time.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>The present is where action occurs, but the past remains consequential through history, memory and material effects, while the future can be studied and planned. Physics treats time as a measurable dimension in models of the universe; this spiritual entry's claims about dimensions and vibration are not established by that fact. Being present should not invalidate trauma, responsibility or planning.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Med pripravo pomembnega projekta človek ostane pozoren na današnjo nalogo, hkrati pa upošteva pretekle izkušnje in načrtuje naslednje korake. Prisotnost v trenutku mu pomaga delovati, ne izbriše pa posledic preteklosti ali odgovornosti do prihodnosti.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed philosophical and metaphysical claims. Present-centred practice can be useful; the source's account of fourth-dimensional time and karmic rewriting is not an established scientific description.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you stay present while still learning from the past and making responsible plans for the future?</p></div>
               </article>
@@ -8467,6 +8476,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes love without judgment or reservation as recognition of shared spiritual nature and a path toward connection with the higher self.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Unconditional regard can mean recognising a person's dignity. It does not require unconditional access, trust or continued relationship. Love can coexist with boundaries, accountability, consequences and leaving unsafe situations. A healthy interpretation distinguishes a person's worth from the acceptability of their behaviour.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Oseba ima rada družinskega člana, vendar ne sprejema njegovega žaljivega vedenja. Pove, kaj mora prenehati, postavi mejo in po potrebi omeji stike; spoštovanje človekovega dostojanstva ne pomeni dovoljenja za škodljivo ravnanje.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical ideal. It should not be turned into a rule that requires tolerating harm or suppressing legitimate needs.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you honour someone's dignity while setting a firm boundary around behaviour that harms you or others?</p></div>
               
@@ -8479,6 +8489,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes all beings as expressions of one divine reality and interprets separation as a limited perspective of embodied existence.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Unity is a central idea in several religious and philosophical traditions, but its meaning differs across them. It can inspire solidarity and ecological responsibility. It should not erase individual identity, cultural difference, disagreement or the reality of unequal power.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>V soseski ljudje sodelujejo pri pomoči po neurju. Skupna skrb jih poveže, vendar se še vedno razlikujejo po jeziku, prepričanjih in potrebah; enotnost ne zahteva, da postanejo enaki.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical and religious belief with ethical applications. The claim that all substance is one divine consciousness is not established by this compilation as a scientific finding.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a sense of shared humanity strengthen solidarity while still respecting difference and individual boundaries?</p></div>
               
@@ -8491,6 +8502,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source attributes to an advanced yogi a capacity to transfer information or influence another person's mind through a state beyond ego.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Compassion and empathy are observable human capacities, but they are not the same as remotely transferring information or controlling another mind. Claims of influence without consent require especially careful scrutiny and should never be used to excuse manipulation or coercion.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Med pogovorom nekdo opazi, da je prijatelj zaskrbljen, in ga vpraša, kako mu lahko pomaga. To je empatija in pozorno poslušanje, ne dokaz, da lahko bere ali usmerja njegove misli brez njegove vednosti.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified yogic/parapsychological claim. Ethical empathy and interpersonal influence are real, but the proposed extraordinary power is not established here.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How do you distinguish empathy, attentive listening and ordinary influence from a claim to know or direct another person's mind?</p></div>
               
@@ -8503,6 +8515,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents vibration as a foundational principle underlying matter, energy, mind and spirit, and uses differences in vibration to explain differences between forms.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>In physics, vibration and oscillation are measurable motions with defined quantities such as frequency and amplitude. Those concepts do not demonstrate that moral qualities, consciousness or spiritual advancement can be ranked on one universal frequency scale. A metaphorical use of vibration should be labelled as such.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Ko glasbenik uglašuje instrument, lahko izmeri frekvenco tona. Ko nekdo reče, da je prostor »visoke vibracije«, pa običajno opisuje vzdušje ali osebni vtis; tega ni mogoče samodejno pretvoriti v znanstveno lestvico duhovne vrednosti.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Physical vibration is scientifically established. The compilation's extension to a universal hierarchy of spiritual states is metaphysical and is not validated by the physics vocabulary alone.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When someone says a person or place has a 'higher vibration', is this a metaphor for mood and atmosphere, or a measurable physical claim? What evidence would distinguish them?</p></div>
               
@@ -8515,6 +8528,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes creation as moving toward divine goodness and presents divine will as the underlying direction of form and purpose.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Different religious traditions understand divine will in different ways, including personal, impersonal, providential and non-theistic accounts. In practical ethics, a claim to know God's will should not override another person's consent, safety or rights, and should remain open to humility and interpretation.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Človek se pri pomembni odločitvi opre na svojo vero in molitev, vendar preveri tudi dejstva ter upošteva soglasje in pravice drugih. Prepričanje o Božji volji mu ne daje pravice odločati namesto druge osebe.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological belief. The collection states one particular view but does not establish it as universal across religions or as an empirical law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a person act from faith and conscience while remaining humble about claiming to know the will of God for someone else?</p></div>
               </article>
@@ -8525,6 +8539,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes will power as an individual capacity that differs between soul extensions and personalities, shaped by the conditions of an incarnation.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>In everyday psychology, persistence, self-regulation, motivation and agency are influenced by many factors, including health, resources, environment, learning and social support. Willpower is not an unlimited resource and should not be used to blame people facing constraints. The soul-family explanation belongs to the source's metaphysical system.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Nekdo želi vzpostaviti novo navado, zato si cilj razdeli na majhne korake, pripravi okolje in prosi prijatelja za podporo. Če mu načrt ne uspe, ga prilagodi, namesto da bi neuspeh pripisal pomanjkanju značaja ali volje.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed psychological language and esoteric doctrine. Self-regulation can be studied, but the proposed differences among soul extensions are not empirically established.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What supports your ability to follow through: clear purpose, manageable steps, rest, supportive relationships, resources or practice?</p></div>
               
