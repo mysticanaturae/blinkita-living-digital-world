@@ -306,7 +306,19 @@ export default function BlinkitaAcademy() {
                             {program.modules.map((module, index) => (
                               <details key={module.title}>
                                 <summary><span>MODULE {String(index + 1).padStart(2, "0")}</span><strong>{module.title}</strong><span className="academy-module-toggle" aria-hidden="true">+</span></summary>
-                                <ol>{module.lessons.map((lesson) => <li key={lesson}><span>{lesson}</span><small>COMING SOON</small></li>)}</ol>
+                                <ol>{module.lessons.map((lesson) => (
+                                  <li key={lesson}>
+                                    {academyLessonLinks[lesson] ? (
+                                      <a className="academy-lesson-link" href={`#${academyLessonLinks[lesson]}`} onClick={() => {
+                                        const target = document.getElementById(academyLessonLinks[lesson]);
+                                        const article = target?.querySelector("details.academy-article");
+                                        if (article) article.open = true;
+                                      }}>{lesson}<span aria-hidden="true">↗</span></a>
+                                    ) : (
+                                      <span className="academy-lesson-upcoming"><span>{lesson}</span><small>COMING SOON</small></span>
+                                    )}
+                                  </li>
+                                ))}</ol>
                               </details>
                             ))}
                           </div>
@@ -356,7 +368,7 @@ export default function BlinkitaAcademy() {
 
         <div className="academy-programs">
           {academyCurriculum.map((program) => (
-            <details className="academy-program" key={program.id}>
+            <details className="academy-program" key={program.id} id={`academy-program-${program.id}`}>
               <summary className="academy-program-summary">
                 <span className="academy-program-number">{program.number}</span>
                 <span className="academy-program-main">
