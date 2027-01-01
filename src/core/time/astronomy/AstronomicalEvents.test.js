@@ -1,0 +1,70 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+
+import {
+    formatAstronomicalEventTime,
+    getAstronomicalEventsForDate,
+    normalizeAstronomicalEvent,
+    validateAstronomicalDataset
+} from "./AstronomicalEvents.js";
+
+const event = {
+    body: "sun",
+    bodyName: "Sonce",
+    date: "2027-06-21",
+    time: "21:28",
+    utc: "2027-06-22T03:28Z",
+    from: "Tau",
+    to: "Gem",
+    direction: "direct",
+    raDeg: 90.1535367,
+    decDeg: 23.4355678
+};
+
+const dataset = {
+    schemaVersion: 1,
+    period: { start: "2026-12-18", end: "2027-12-17" },
+    timeZone: "America/Belize",
+    source: "JPL Horizons geocentric apparent ephemerides + IAU Delporte constellation boundaries",
+    coordinateFrame: "ICRF inertial apparent RA/Dec (J2000 boundary frame)",
+    sampling: { standard: "1 h", moon: "15 min", crossingRefinement: "1 m" },
+    status: "generated_from_jpl_horizons",
+    events: [event]
+};
+
+test("astronomical events retain UTC instants and stable identities", () => {
+    const normalized = normalizeAstronomicalEvent(event);
+
+    assert.equal(normalized.id, "sun:2027-06-22T03:28Z:Tau:Gem");
+    assert.equal(normalized.utc, "2027-06-22T03:28Z");
+    assert.equal(normalized.date, "2027-06-21");
+    assert.equal(normalized.time, "21:28");
+});
+
+test("dataset validation checks that local display values agree with UTC", () => {
+    assert.deepEqual(validateAstronomicalDataset(dataset), { valid: true, errors: [] });
+
+    const invalid = {
+        ...dataset,
+        events: [{ ...event, time: "03:28" }]
+    };
+    assert.equal(validateAstronomicalDataset(invalid).valid, false);
+});
+
+test("date lookup uses the requested timezone rather than the machine timezone", () => {
+    assert.equal(getAstronomicalEventsForDate(dataset, "2027-06-21").length, 1);
+    assert.equal(getAstronomicalEventsForDate(dataset, "2027-06-22").length, 0);
+    assert.equal(getAstronomicalEventsForDate(dataset, "2027-06-22", "UTC").length, 1);
+});
+
+test("event time can be formatted in another display timezone", () => {
+    assert.match(formatAstronomicalEventTime(event, {
+        timeZone: "UTC",
+        locale: "en-GB"
+    }), /22 Jun 2027/);
+});
+
+test("invalid astronomical records are not normalized", () => {
+    assert.equal(normalizeAstronomicalEvent({ ...event, raDeg: 360 }), null);
+    assert.equal(normalizeAstronomicalEvent({ ...event, utc: "2027-02-30T03:28Z" }), null);
+});

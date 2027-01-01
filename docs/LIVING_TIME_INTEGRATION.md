@@ -112,3 +112,41 @@ The standalone calendar currently has browser-local unlock flags. These are not 
 ## Current implementation boundary
 
 The initial Living Time page is a navigation and orientation layer. It displays the native Tzolk'in calculation and explains the independent astronomical calendar. It does not yet import calendar data, personal notes, natal data or access entitlements. No Supabase migration is required for this initial UI layer.
+
+
+## Source-code forensic findings · BLINKITA 13 calendar
+
+The standalone calendar source was inspected directly in `mysticanaturae/blinkita13-calendar2027`.
+
+### Calendar periods and solar ingresses
+
+- The source `index.html` defines 13 inclusive calendar periods from 2026-12-18 through 2027-12-17.
+- Each period begins on the Belize local calendar date on which the Sun's constellation ingress is recorded. The exact ingress instant can fall later in that local date; it must remain a separate UTC timestamp rather than being represented as midnight.
+- The 13 period starts are Sagittarius, Capricornus, Aquarius, Pisces, Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpius and Ophiuchus.
+- The extracted calendar core preserves both the inclusive date range and the exact UTC solar-ingress instant for each period. Period lookup uses explicit date-only values and does not depend on the host computer timezone.
+
+### Planetary and lunar events
+
+- `data/planetary-events-2027.json` contains 278 generated events for the period 2026-12-18 through 2027-12-17.
+- Its current schema includes schema version, coverage period, `America/Belize` display timezone, JPL Horizons / IAU Delporte source description, coordinate frame, sampling settings, generation status, events and initial positions for outer planets.
+- Event records contain the body, localized name, Belize date and time, UTC instant, previous and next constellation, apparent direction, right ascension and declination.
+- The standalone calendar loads this dataset asynchronously and groups events by its precomputed Belize local date.
+- Primary Moon phases are held separately in a hard-coded `moonEvents` object in `index.html`. The printable page attributes these phases to the U.S. Naval Observatory, but the event object itself does not carry per-event source or generation metadata. This needs a normalized data file and source verification before migration.
+- The generator in `tools/generate_planetary_events.py` queries JPL Horizons using geocentric observer centre `500@399`, ICRF apparent RA/Dec, hourly sampling for most bodies, 15-minute sampling for the Moon and one-minute crossing refinement. The generated JSON currently does not include a generation timestamp, exact Horizons request parameter snapshot, boundary dataset version/checksum or generator revision. These are provenance improvements still required.
+- The boundary dataset on the calendar development branch contains 89 features and 88 distinct IAU constellation IDs. The generator explicitly validates the 88 distinct IDs; consumers must not assume the raw feature count itself is 88.
+
+### Personal data and browser storage
+
+- Daily notes use `blinkita13_note_YYYY-MM-DD`; Moon notes use `blinkita13_moon_note_YYYY-MM-DD`. Both remain in browser localStorage.
+- The personal natal profile uses a separate key, `blinkita.personalNatal.v1`, documented in `PERSONALIZACIJA-2027.md`. It is user-owned birth information and must not be imported or synchronized without explicit consent.
+- The sky viewer is a separate interactive visualization using d3-celestial and bundled star / constellation datasets. It is not the source of the JPL event timestamps and should be integrated as a distinct visualization layer after data licensing and asset provenance are reviewed.
+
+### First extracted OS core
+
+The initial testable modules are:
+
+- `src/core/time/astronomy/Blinkita13Calendar.js` — the 13 period definitions, inclusive date lookup, day counts and continuity validation.
+- `src/core/time/astronomy/AstronomicalEvents.js` — event normalization, dataset validation, timezone-aware date lookup and local display formatting.
+- Corresponding Node regression tests verify all 13 periods cover exactly 365 contiguous dates and that UTC event instants map to the correct Belize date, including the Sun's Gemini ingress that occurs on 2027-06-22 UTC but 2027-06-21 in Belize.
+
+This is an extraction of the calendar's existing data contract and date handling, not yet a port of the JPL calculation generator, boundary geometry engine, Moon-phase source data, planetarium renderer or personal-note persistence. The standalone calendar remains unchanged.
