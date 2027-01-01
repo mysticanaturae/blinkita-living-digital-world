@@ -216,7 +216,8 @@ export async function supabaseTableRequest(table, {
 if (typeof globalThis.addEventListener === "function") {
   globalThis.addEventListener("storage", (event) => {
     if (event.key === SESSION_STORAGE_KEY) {
-      notifyAuthListeners("SIGNED_IN", readStoredSession());
+      const nextSession = readStoredSession();
+      notifyAuthListeners(nextSession ? "SIGNED_IN" : "SIGNED_OUT", nextSession);
     }
   });
 }
