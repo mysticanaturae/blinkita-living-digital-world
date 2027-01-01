@@ -357,6 +357,11 @@ export default function BlinkitaCommunity() {
         refreshCircles();
     }
 
+    const allCircles = [
+        ...cloudCircles.map(circle => ({ ...circle, isCloud: true })),
+        ...circles.map(circle => ({ ...circle, isCloud: false }))
+    ];
+
     return (
         <main className="blinkita-community">
             <section className="community-header">
@@ -474,7 +479,7 @@ export default function BlinkitaCommunity() {
                             <span className="community-circle-symbol" aria-hidden="true">◎</span>
                             <div>
                                 <h2>CREATE A CIRCLE</h2>
-                                <p>Start with a name and choose how visible this Circle should be.</p>
+                                <p>{cloudConnection === "signed-in" && cloudAccountLinked ? "Create a Circle in your BLINKITA account. It will be available across your signed-in devices." : "Create a Circle in this browser. Link your Creator identity to manage Circles across devices."}</p>
                             </div>
                         </div>
 
@@ -509,7 +514,7 @@ export default function BlinkitaCommunity() {
                             </select>
                         </label>
 
-                        <button type="submit" className="community-circle-submit">CREATE MY CIRCLE</button>
+                        <button type="submit" className="community-circle-submit" disabled={circleBusy}>{circleBusy ? "SAVING…" : "CREATE MY CIRCLE"}</button>
                         {notice && <p className="community-circle-notice" role="status">{notice}</p>}
                     </form>
 
@@ -519,12 +524,12 @@ export default function BlinkitaCommunity() {
                                 <span className="community-circle-eyebrow">YOUR SPACE</span>
                                 <h2>YOUR CIRCLES</h2>
                             </div>
-                            <span className="community-circle-count">{circles.length}</span>
+                            <span className="community-circle-count">{allCircles.length}</span>
                         </div>
 
-                        {circles.length ? (
+                        {allCircles.length ? (
                             <div className="community-circle-items">
-                                {circles.map(circle => (
+                                {allCircles.map(circle => (
                                     <article className="community-circle-item" key={circle.id}>
                                         <div className="community-circle-item-top">
                                             <span className="community-circle-symbol" aria-hidden="true">◎</span>
@@ -533,12 +538,29 @@ export default function BlinkitaCommunity() {
                                         <h3>{circle.name}</h3>
                                         {circle.description && <p>{circle.description}</p>}
                                         <div className="community-circle-meta">
-                                            <span>{circle.members.length} {circle.members.length === 1 ? "member" : "members"}</span>
+                                            <span>{circle.isCloud ? "BLINKITA account" : `${circle.members.length} ${circle.members.length === 1 ? "member" : "members"} · this browser`}</span>
                                             <span>{circle.status}</span>
                                         </div>
-                                        <button type="button" className="community-circle-archive" onClick={() => archiveCircle(circle.id)}>
-                                            ARCHIVE CIRCLE
-                                        </button>
+                                        {circle.isCloud && editingCircleId === circle.id ? (
+                                            <form className="community-circle-edit-form" onSubmit={event => saveCloudCircle(event, circle.id)}>
+                                                <label>CIRCLE NAME<input value={editCircleName} onChange={event => setEditCircleName(event.target.value)} maxLength={80} required /></label>
+                                                <label>DESCRIPTION<textarea value={editCircleDescription} onChange={event => setEditCircleDescription(event.target.value)} rows={2} maxLength={500} /></label>
+                                                <label>VISIBILITY<select value={editCircleVisibility} onChange={event => setEditCircleVisibility(event.target.value)}>
+                                                    <option value="private">Private</option>
+                                                    <option value="invite-only">Invite-only</option>
+                                                    <option value="discoverable">Discoverable</option>
+                                                </select></label>
+                                                <div className="community-circle-edit-actions">
+                                                    <button type="submit" className="community-circle-submit" disabled={circleBusy}>{circleBusy ? "SAVING…" : "SAVE CHANGES"}</button>
+                                                    <button type="button" className="community-circle-archive" onClick={() => setEditingCircleId("")}>CANCEL</button>
+                                                </div>
+                                            </form>
+                                        ) : (
+                                            <div className="community-circle-card-actions">
+                                                {circle.isCloud && <button type="button" className="community-circle-archive" onClick={() => beginEditCloudCircle(circle)}>EDIT CIRCLE</button>}
+                                                <button type="button" className="community-circle-archive" onClick={() => archiveCircle(circle.id, circle.isCloud)} disabled={circleBusy}>ARCHIVE CIRCLE</button>
+                                            </div>
+                                        )}
                                     </article>
                                 ))}
                             </div>
@@ -552,9 +574,7 @@ export default function BlinkitaCommunity() {
                     </div>
 
                     <p className="community-circle-foundation-note">
-                        <strong>Current foundation:</strong> Circles are saved locally in this browser. Invitations,
-                        cross-account membership, shared Market listings and community discovery will be connected
-                        when the platform backend is ready. Private Market drafts are never shared.
+                        <strong>Storage and access:</strong> When your Creator identity is linked to a BLINKITA account, new Circles are saved in the cloud and can be edited or archived here. Existing browser Circles remain local and are not moved automatically. Discoverable Circles appear publicly only while your Creator profile is discoverable. Invite-only access and member invitations are the next stage. Private Market drafts are never shared.
                     </p>
                 </section>
             </ExpandableSection>
