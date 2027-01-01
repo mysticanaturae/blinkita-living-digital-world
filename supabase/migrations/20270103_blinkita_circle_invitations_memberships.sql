@@ -139,9 +139,9 @@ stable
 security definer
 set search_path = public, pg_temp
 as $
-  select exists (
+  select p_user_id = auth.uid() and exists (
     select 1 from public.blinkita_circle_memberships m
-    where m.circle_id = p_circle_id and m.member_user_id = p_user_id
+    where m.circle_id = p_circle_id and m.member_user_id = auth.uid()
   );
 $;
 
