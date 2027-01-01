@@ -382,3 +382,125 @@
   .market-status-panel { padding: 21px; }
   .market-path-action { width: 100%; justify-content: center; }
 }
+
+/* PRIVATE MARKET DRAFT WORKSPACE */
+.market-workspace,.market-listings-section{width:min(1180px,100%);margin:22px auto 0;padding:clamp(20px,3vw,32px);box-sizing:border-box;border:1px solid rgba(53,111,91,.14);border-radius:18px;background:rgba(255,255,250,.72)}
+.market-section-heading span{color:#a8752e;font-size:.62rem;font-weight:800;letter-spacing:.16em}
+.market-section-heading h2{margin:8px 0;color:#19483f;font:400 clamp(1.5rem,3vw,2.2rem)/1.2 Georgia,serif}
+.market-section-heading p{margin:0 0 18px;color:#687f74;font-size:.86rem}
+.market-listing-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.market-listing-form label{display:flex;flex-direction:column;gap:7px;color:#315f53;font-size:.73rem;font-weight:800;letter-spacing:.04em}
+.market-listing-form input,.market-listing-form select,.market-listing-form textarea,.market-filters input,.market-filters select{width:100%;box-sizing:border-box;padding:12px 13px;border:1px solid rgba(53,111,91,.18);border-radius:10px;background:#fffefb;color:#19483f;font:400 .88rem Arial,sans-serif;letter-spacing:normal}
+.market-listing-form textarea{resize:vertical;line-height:1.6}
+.market-form-wide{grid-column:1/-1}
+.market-price-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.market-form-footer{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:8px}
+.market-form-footer p{margin:0;color:#788b80;font-size:.73rem;line-height:1.5}
+.market-form-footer button{padding:12px 18px;border:0;border-radius:999px;background:#1d6659;color:white;font-size:.66rem;font-weight:800;letter-spacing:.08em;cursor:pointer}
+.market-form-message{grid-column:1/-1;margin:0;color:#1d6659;font-size:.8rem}
+.market-filters{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:14px}
+.market-listings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.market-listing-card{padding:20px;border:1px solid rgba(53,111,91,.13);border-radius:14px;background:#fffef9}
+.market-listing-card-top,.market-listing-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#a8752e;font-size:.66rem}
+.market-draft-status{font-weight:800;letter-spacing:.08em}
+.market-listing-card h3{margin:12px 0 7px;color:#19483f;font:400 1.2rem Georgia,serif}
+.market-listing-card>p{color:#687f74;font-size:.84rem;line-height:1.65;white-space:pre-wrap}
+.market-listing-meta{margin-top:14px;color:#587268}
+.market-delete-draft{margin-top:16px;padding:7px 11px;border:1px solid rgba(160,90,70,.2);border-radius:999px;background:transparent;color:#93614f;font-size:.62rem;letter-spacing:.06em;cursor:pointer}
+.market-empty{padding:28px 0;color:#19483f}
+.market-empty p{color:#687f74;font-size:.84rem;line-height:1.6}
+@media(max-width:700px){.market-listing-form,.market-listings,.market-filters{grid-template-columns:1fr}.market-form-footer{align-items:stretch;flex-direction:column}.market-form-footer button{width:100%}.market-form-wide{grid-column:auto}}
+
+.market-form-actions,.market-card-actions{display:flex;align-items:center;gap:8px}
+.market-cancel-edit,.market-edit-draft{padding:8px 11px;border:1px solid rgba(39,129,111,.22);border-radius:999px;background:transparent;color:#1d6659;font-size:.62rem;font-weight:800;letter-spacing:.06em;cursor:pointer}
+.market-card-actions{margin-top:14px;flex-wrap:wrap}
+.market-card-actions .market-delete-draft{margin-top:0}
+@media(max-width:700px){.market-form-actions{width:100%;flex-direction:column}.market-form-actions button{width:100%}}
+
+
+/* BLINKITA MARKET — unified destination architecture */
+.market-spaces-section {
+  width: min(1180px, 100%);
+  margin: 24px auto 0;
+}
+.market-spaces-section > .market-section-heading {
+  margin: 0 0 18px;
+}
+.market-spaces-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.market-space-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  padding: 23px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 17px;
+  background: linear-gradient(145deg, rgba(255,255,250,.96), rgba(234,243,234,.9));
+  box-shadow: 0 10px 28px rgba(37,82,66,.05);
+}
+.market-space-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.market-space-icon {
+  color: #b47e2d;
+  font-size: 1.8rem;
+}
+.market-space-status {
+  color: #8a7963;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-align: right;
+}
+.market-space-status.is-available {
+  color: #26745f;
+}
+.market-space-card h3 {
+  margin: 0 0 9px;
+  color: #19483f;
+  font-size: .83rem;
+  font-weight: 800;
+  letter-spacing: .09em;
+}
+.market-space-description {
+  margin: 0 0 9px;
+  color: #315f53;
+  font-size: .88rem;
+  line-height: 1.6;
+}
+.market-space-detail {
+  margin: 0 0 18px;
+  color: #71857a;
+  font-size: .78rem;
+  line-height: 1.65;
+}
+.market-space-card .market-path-action {
+  align-self: flex-start;
+  margin-top: auto;
+}
+.market-multiverse-note {
+  max-width: 900px;
+  margin: 18px auto 0;
+  color: #71857a;
+  font-size: .78rem;
+  line-height: 1.7;
+  text-align: center;
+}
+.market-multiverse-note strong {
+  color: #a8752e;
+  letter-spacing: .08em;
+}
+#market-workspace {
+  scroll-margin-top: 24px;
+}
+@media (max-width: 700px) {
+  .market-spaces-grid { grid-template-columns: 1fr; }
+  .market-space-card { min-height: 0; padding: 21px; }
+}

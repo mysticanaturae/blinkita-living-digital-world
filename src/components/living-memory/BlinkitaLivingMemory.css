@@ -564,3 +564,25 @@
   .living-memory-card { min-height: 0; padding: 20px; }
   .living-memory-entry-heading { flex-direction: column; align-items: flex-start; gap: 6px; }
 }
+
+/* DAILY CREATIVE COMPASS */
+.daily-attention-panel{width:min(1100px,100%);margin:0 auto 18px;padding:clamp(22px,4vw,38px);box-sizing:border-box;border:1px solid rgba(53,111,91,.16);border-radius:20px;background:linear-gradient(145deg,#fffef9,#eaf3eb);box-shadow:0 12px 30px rgba(37,82,66,.06)}
+.daily-attention-kicker,.daily-attention-tone span,.daily-project-stage{color:#a8752e;font-size:.64rem;font-weight:800;letter-spacing:.14em}
+.daily-attention-heading{display:flex;align-items:center;gap:16px;margin-top:16px}
+.daily-attention-symbol{font-size:2.6rem;color:#b47e2d}
+.daily-attention-heading h2{margin:0;color:#19483f;font:400 clamp(1.8rem,4vw,2.7rem)/1.1 Georgia,serif}
+.daily-attention-heading p{margin:6px 0 0;color:#687f74}
+.daily-attention-tone{display:flex;align-items:center;gap:12px;margin-top:20px}
+.daily-attention-tone strong{color:#19483f;font-size:.88rem}
+.daily-attention-focus{max-width:800px;color:#587268;line-height:1.75}
+.daily-attention-projects{margin-top:25px;padding-top:20px;border-top:1px solid rgba(53,111,91,.13)}
+.daily-attention-projects-heading{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.daily-attention-projects-heading h3{margin:0;color:#19483f;font-size:.72rem;letter-spacing:.1em}
+.daily-attention-projects-heading span{color:#a8752e;font-size:.7rem}
+.daily-attention-project{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid rgba(53,111,91,.1)}
+.daily-attention-project h4{margin:5px 0;color:#19483f;font-size:1rem}
+.daily-attention-project p,.daily-attention-empty p{margin:5px 0;color:#687f74;font-size:.82rem;line-height:1.6}
+.daily-attention-project button,.daily-attention-empty button{flex-shrink:0;padding:10px 14px;border:1px solid rgba(39,129,111,.24);border-radius:999px;background:#fffef9;color:#1d6659;font-size:.64rem;font-weight:800;letter-spacing:.06em;cursor:pointer}
+.daily-attention-empty{padding:18px 0;color:#19483f}
+.daily-attention-note{margin:18px 0 0;color:#819087;font-size:.72rem;line-height:1.6}
+@media(max-width:620px){.daily-attention-project,.daily-attention-projects-heading{align-items:flex-start;flex-direction:column}.daily-attention-project button{width:100%}.daily-attention-heading{align-items:flex-start}}

@@ -8,6 +8,7 @@ import {
 } from "../../core/studio/StudioProjects";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
+import StudioVersionPanel from "./StudioVersionPanel";
 
 const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
@@ -203,6 +204,14 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           <button type="button" className="studio-secondary-button" onClick={() => navigate("/world/library")}>RETURN TO MY CREATIVE ARCHIVE →</button>
         </div>
       )}
+      {project.importInfo?.kind === "pdf" && (
+        <div className="studio-source-origin studio-pdf-review-note" role="note">
+          <span className="studio-section-eyebrow">PDF TEXT IMPORT · REVIEW BEFORE DESIGN</span>
+          <strong>{project.importInfo.pageCount} pages extracted from the original PDF</strong>
+          <p>Text and a suggested chapter structure were imported. Please review headings, paragraph order and page breaks. Original page layout, images, tables and scanned text are not carried into this editable manuscript.</p>
+        </div>
+      )}
+      <StudioVersionPanel project={project} onRestore={onUpdate} />
       <div className="studio-book-layout">
         <aside className="studio-book-sidebar">
           <span className="studio-section-eyebrow">YOUR BOOK STRUCTURE</span>
@@ -634,6 +643,7 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
         <button type="button" className="studio-secondary-button" onClick={onClose}>← BACK TO MY CREATIONS</button>
       </div>
 
+      <StudioVersionPanel project={project} onRestore={onUpdate} />
       <div className="studio-workspace-stage-panel">
         <span className="studio-section-eyebrow">YOUR CREATION PATH</span>
         <div className="studio-workspace-stage-list">

@@ -1326,3 +1326,22 @@
 .studio-palette-ocean:before{background:linear-gradient(155deg,#145d70,#4a91a0)}.studio-palette-earth:before{background:linear-gradient(155deg,#8a4d38,#c58a62)}.studio-palette-midnight:before{background:linear-gradient(155deg,#171d39,#424c77)}.studio-palette-rose:before{background:linear-gradient(155deg,#74495d,#b77f91)}
 .studio-cover-help{grid-column:1/-1;margin:0;color:#71847a;font-size:.74rem;line-height:1.65}
 @media(max-width:760px){.studio-cover-designer{grid-template-columns:1fr}.studio-cover-live{width:min(100%,330px);margin:0 auto}.studio-cover-help{grid-column:auto}}
+
+/* Project version history */
+.studio-version-panel{margin:0 0 22px;padding:18px 20px;border:1px solid #dce6df;border-radius:14px;background:#f8fbf8}
+.studio-version-panel summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;color:#244d42;font-size:.76rem;font-weight:800;letter-spacing:.1em}
+.studio-version-panel summary::-webkit-details-marker{display:none}
+.studio-version-panel-summary-note{color:#71847a;font-size:.72rem;font-weight:500;letter-spacing:0}
+.studio-version-panel-content{display:grid;gap:14px;padding-top:16px}
+.studio-version-create{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.studio-version-create input{min-width:0;padding:11px 13px;border:1px solid #d7e1da;border-radius:8px;background:#fff;color:#244d42;font:inherit}
+.studio-version-list{display:grid;gap:8px}
+.studio-version-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 12px;border:1px solid #e2e9e4;border-radius:9px;background:#fff}
+.studio-version-item-copy{display:grid;gap:3px;min-width:0}
+.studio-version-item-copy strong{overflow-wrap:anywhere;color:#31574c;font-size:.82rem}
+.studio-version-item-copy small{color:#7a8b82;font-size:.68rem}
+.studio-version-empty,.studio-version-notice{margin:0;color:#71847a;font-size:.76rem;line-height:1.6}
+.studio-version-notice{color:#31574c}
+.studio-version-restore{flex:none;padding:8px 11px;border:1px solid #cbd9d0;border-radius:7px;background:#fff;color:#31574c;font-size:.68rem;font-weight:800;cursor:pointer}
+.studio-version-restore:hover{background:#eaf2ec}
+@media(max-width:600px){.studio-version-create{grid-template-columns:1fr}.studio-version-item{align-items:flex-start;flex-direction:column}}

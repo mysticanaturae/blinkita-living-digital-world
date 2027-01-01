@@ -5,6 +5,7 @@ import ExpandableSection from "../shared/ExpandableSection";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
 import { StudioProjects } from "../../core/studio/StudioProjects";
+import { extractPdfBook } from "../../core/library/PdfBookImporter";
 
 const libraryPaths = [
   {
@@ -88,6 +89,7 @@ export default function BlinkitaLibrary() {
   const [assetUrl, setAssetUrl] = useState("");
   const [archiveFilter, setArchiveFilter] = useState("all");
   const [bookImageUrls, setBookImageUrls] = useState({});
+  const [convertingPdfId, setConvertingPdfId] = useState(null);
 
   useEffect(() => {
     let active = true;
@@ -188,6 +190,51 @@ export default function BlinkitaLibrary() {
     navigate("/world/studio", { state: { openProjectId: project.id, sourceArchiveAssetId: asset.id } });
   }
 
+  async function convertPdfToBook(asset) {
+    if (convertingPdfId) return;
+    setConvertingPdfId(asset.id);
+    setArchiveNotice(`Reading ${asset.name} and preparing an editable book...`);
+    try {
+      const record = await CreativeArchive.get(asset.id);
+      if (!record?.blob) throw new Error("The original PDF could not be found in your Creative Archive.");
+      const pdfFile = new File([record.blob], asset.name, { type: asset.type || "application/pdf" });
+      const result = await extractPdfBook(pdfFile);
+      if (!result.ok) {
+        const messages = {
+          "no-text": "This PDF appears to contain scanned page images or no selectable text. The original is preserved; OCR support is needed to convert this file.",
+          "not-pdf": "Please select a PDF file.",
+          "extract-failed": `The PDF could not be converted. ${result.message || "Please try another PDF."}`
+        };
+        setArchiveNotice(messages[result.reason] || "The PDF could not be converted.");
+        return;
+      }
+      const baseTitle = result.title || asset.name.replace(/\.pdf$/i, "");
+      const project = StudioProjects.create({
+        title: baseTitle,
+        type: "book",
+        brief: `Imported from ${asset.name} (${result.pageCount} pages). The original PDF remains preserved in My Creative Archive. Review the extracted chapter structure, correct page breaks and headings, and refine the manuscript before publishing.`,
+        sourceArchiveAsset: asset
+      });
+      if (!project) throw new Error("The book workspace could not be created. Check available browser storage.");
+      const updated = StudioProjects.update(project.id, {
+        stage: "create",
+        book: { ...project.book, author: result.author || "", chapters: result.chapters },
+        importInfo: { kind: "pdf", pageCount: result.pageCount, extractedAt: new Date().toISOString() },
+        history: [
+          ...(project.history || []),
+          { id: `event-pdf-import-${Date.now()}`, type: "pdf_imported", title: "Manuscript extracted from PDF", createdAt: new Date().toISOString(), details: `${result.pageCount} pages · ${result.chapters.length} editable sections` }
+        ]
+      });
+      if (!updated) throw new Error("The PDF text was extracted, but the Studio project could not be saved. The original PDF is still preserved in the Archive.");
+      setArchiveNotice(`PDF converted: ${result.pageCount} pages extracted into ${result.chapters.length} editable section(s). Review the structure in Studio. The original remains in your Archive.`);
+      navigate("/world/studio", { state: { openProjectId: project.id, sourceArchiveAssetId: asset.id } });
+    } catch (error) {
+      setArchiveNotice(error.message || "The PDF could not be converted.");
+    } finally {
+      setConvertingPdfId(null);
+    }
+  }
+
   async function removeArchiveAsset(asset) {
     if (!window.confirm(`Remove “${asset.name}” from your Creative Archive on this device?`)) return;
     try {
@@ -256,6 +303,7 @@ export default function BlinkitaLibrary() {
           <span>PDF & DOCUMENTS</span><span>AUDIO & MUSIC</span><span>VIDEO</span><span>IMAGES</span><span>PRESENTATIONS</span><span>SPREADSHEETS</span><span>PROJECT FILES</span>
         </div>
         {archiveNotice && <p className="library-notice" role="status">{archiveNotice}</p>}
+        <p className="library-pdf-import-note">PDF text extraction runs in your browser. The PDF itself is not uploaded. Scanned or image-only PDFs need OCR before their text can be converted.</p>
         <div className="library-archive-toolbar">
           <span>{archiveItems.length} {archiveItems.length === 1 ? "FILE" : "FILES"} IN YOUR ARCHIVE</span>
           <select aria-label="Filter archive files" value={archiveFilter} onChange={event => setArchiveFilter(event.target.value)}>
@@ -281,6 +329,11 @@ export default function BlinkitaLibrary() {
                 <div className="library-archive-actions">
                   <button type="button" onClick={() => setActiveAsset(asset)}>OPEN / PREVIEW</button>
                   <button type="button" onClick={() => createStudioProjectFromAsset(asset)}>CREATE STUDIO PROJECT</button>
+                  {(asset.type === "application/pdf" || asset.name.toLowerCase().endsWith(".pdf")) && (
+                    <button type="button" className="library-pdf-convert" disabled={convertingPdfId === asset.id} onClick={() => convertPdfToBook(asset)}>
+                      {convertingPdfId === asset.id ? "EXTRACTING PDF..." : "CONVERT PDF TO BOOK"}
+                    </button>
+                  )}
                   <button type="button" onClick={() => downloadArchiveAsset(asset)}>DOWNLOAD</button>
                   <button type="button" onClick={() => removeArchiveAsset(asset)}>REMOVE</button>
                 </div>
