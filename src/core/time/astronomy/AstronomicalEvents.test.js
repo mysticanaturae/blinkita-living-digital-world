@@ -77,11 +77,10 @@ test("upcoming event lookup returns future transitions in chronological order", 
     const upcoming = getUpcomingAstronomicalEvents(
         source,
         new Date("2027-06-22T00:00:00Z"),
-        1
+        2
     );
 
-    assert.equal(upcoming.length, 1);
-    assert.equal(upcoming[0].body, "venus");
+    assert.deepEqual(upcoming.map(item => item.body), ["sun", "venus"]);
 });
 
 test("event time can be formatted in another display timezone", () => {
