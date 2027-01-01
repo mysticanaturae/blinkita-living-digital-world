@@ -45,6 +45,24 @@ export default function OfferCreator() {
   }, []);
 
   const selected = useMemo(() => assets.find(item => item.id === selectedId), [assets, selectedId]);
+
+  useEffect(() => {
+    const asset = assets.find(item => item.id === selectedId);
+    if (!asset) return undefined;
+    const isPlainText = /^text\/(plain|markdown|csv)$/i.test(asset.type || "") || /\.(txt|md|csv)$/i.test(asset.name || "");
+    if (!isPlainText) return undefined;
+    let active = true;
+    CreativeArchive.get(asset.id)
+      .then(record => record?.blob?.text?.())
+      .then(content => {
+        if (active && typeof content === "string" && content.trim()) {
+          setSourceMaterial(current => [current, content.slice(0, 120000)].filter(Boolean).join("\n\n"));
+        }
+      })
+      .catch(() => {});
+    return () => { active = false; };
+  }, [selectedId, assets]);
+
   const sourceItems = assets.filter(item => item.category !== "archive");
 
   async function chooseSource(id) {
@@ -54,6 +72,7 @@ export default function OfferCreator() {
     const asset = assets.find(item => item.id === id);
     if (!asset) { setDraft(EMPTY); setSourceMaterial(""); return; }
     const saved = asset.offerDraft;
+    setAiResult(saved?.aiPreparation || null);
     const intelligence = asset.bookIntelligence;
     setSourceMaterial([asset.description || "", (asset.tags || []).join(", "), intelligence?.profile?.summary || "", ...(intelligence?.profile?.chapterSummaries || []).map(chapter => [chapter.title, chapter.summary].filter(Boolean).join(": "))].filter(Boolean).join("\n\n"));
     setDraft(saved || {
