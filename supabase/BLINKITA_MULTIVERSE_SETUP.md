@@ -17,7 +17,7 @@ This guide prepares the Supabase database for account-linked Creator profiles, c
 3. `supabase/migrations/20270102_blinkita_creator_identity_links.sql` — private local Creator-to-account identity link.
 4. `supabase/migrations/20270103_blinkita_circle_invitations_memberships.sql` — Circle membership, one-use invitation tokens and authenticated invitation acceptance.
 5. `supabase/migrations/20270104_blinkita_circle_discussions.sql` — private text messages and owner/member policies.
-6. `supabase/migrations/20270105_blinkita_circle_realtime.sql` — adds the messages table to the `supabase_realtime` publication when that publication exists.
+6. `supabase/migrations/20270105_blinkita_circle_realtime.sql` — ensures the `supabase_realtime` publication exists and adds the messages table.
 7. `supabase/migrations/20270106_blinkita_circle_invitation_integrity.sql` — removes direct invitation-row updates and adds a narrowly scoped owner-only revocation function.
 
 If the base schema was previously attempted and failed, first inspect the database rather than blindly rerunning it. The base file uses `create table if not exists` and replaces its policies/triggers, but the correct starting point should still be confirmed.
