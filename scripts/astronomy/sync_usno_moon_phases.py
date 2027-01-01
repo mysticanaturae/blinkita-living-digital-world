@@ -124,7 +124,7 @@ def main() -> int:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     RAW_OUTPUT.write_bytes(raw_response)
     NORMALIZED_OUTPUT.write_text(
-        json.dumps(dataset, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(dataset, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     print(f"Saved {len(dataset['events'])} USNO Moon phase events.")
