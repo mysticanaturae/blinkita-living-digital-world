@@ -1,0 +1,184 @@
+.academy-account-panel {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) minmax(280px, 1.1fr);
+  gap: 1.5rem 2rem;
+  align-items: center;
+  margin: 1.5rem 0 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgba(39, 91, 75, 0.16);
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fbfaf5 0%, #f3f7f2 100%);
+  box-shadow: 0 12px 34px rgba(31, 65, 51, 0.055);
+}
+
+.academy-account-intro h2 {
+  margin: 0.35rem 0 0.55rem;
+  color: #214d3d;
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+}
+
+.academy-account-intro p,
+.academy-account-not-ready p,
+.academy-account-signed-in p {
+  margin: 0;
+  color: #586b60;
+  line-height: 1.65;
+}
+
+.academy-account-eyebrow {
+  color: #9a7a42;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.academy-account-not-ready,
+.academy-account-signed-in {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid rgba(39, 91, 75, 0.13);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.academy-account-status-dot {
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  margin-top: 0.4rem;
+  border-radius: 50%;
+  background: #b18b4f;
+}
+
+.academy-account-status-dot.is-active {
+  background: #368364;
+  box-shadow: 0 0 0 4px rgba(54, 131, 100, 0.12);
+}
+
+.academy-account-not-ready strong,
+.academy-account-signed-in strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #254d3d;
+}
+
+.academy-account-signed-in {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.academy-account-signed-in small {
+  display: block;
+  margin-top: 0.3rem;
+  color: #8a754e;
+}
+
+.academy-account-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.academy-account-form label {
+  display: grid;
+  gap: 0.4rem;
+  color: #365747;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.academy-account-form label:first-child:nth-last-child(3) {
+  grid-column: 1 / -1;
+}
+
+.academy-account-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #d7e0d8;
+  border-radius: 9px;
+  background: #fff;
+  color: #263c32;
+  font: inherit;
+}
+
+.academy-account-form input:focus {
+  outline: 2px solid rgba(54, 131, 100, 0.25);
+  border-color: #579477;
+}
+
+.academy-account-actions {
+  display: grid;
+  grid-column: 1 / -1;
+  gap: 0.65rem;
+}
+
+.academy-account-actions button,
+.academy-account-signed-in button {
+  min-height: 42px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #285b47;
+  border-radius: 9px;
+  background: #285b47;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.academy-account-actions button:disabled,
+.academy-account-signed-in button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.academy-account-actions .academy-account-mode {
+  border-color: transparent;
+  background: transparent;
+  color: #38644f;
+}
+
+.academy-account-feedback {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.academy-account-feedback.is-error {
+  color: #a43e37;
+}
+
+.academy-account-feedback.is-success {
+  color: #28704f;
+}
+
+.academy-account-privacy {
+  grid-column: 1 / -1;
+  margin: -0.5rem 0 0;
+  color: #7b887e;
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 720px) {
+  .academy-account-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .academy-account-form {
+    grid-template-columns: 1fr;
+  }
+
+  .academy-account-form label:first-child:nth-last-child(3) {
+    grid-column: auto;
+  }
+
+  .academy-account-signed-in {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
