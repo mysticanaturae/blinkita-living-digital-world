@@ -1649,6 +1649,41 @@ const academyQuestionBank = {
       "explanation": "Many natural cycles are observable, but the wider claim that everything that falls must rise again is not established by that observation."
     }
   ],
+  "academy-article-spirit-teaching-transmission": [
+    {
+      "question": "Why should oral traditions not automatically be described as unreliable or incomplete?",
+      "options": [
+        "Because spoken knowledge is always identical in every retelling.",
+        "Because communities may have deliberate methods of preserving, checking and renewing knowledge through relationships and practice.",
+        "Because oral traditions never change.",
+        "Because written records are always less accurate."
+      ],
+      "correctIndex": 1,
+      "explanation": "Oral traditions have their own forms of continuity, memory, responsibility and renewal. Their methods should be understood in context rather than judged by assumptions about writing."
+    },
+    {
+      "question": "What should a learner do when a modern translation differs from another version of a spiritual text?",
+      "options": [
+        "Assume the newest translation is automatically correct.",
+        "Choose the version with the most inspiring wording.",
+        "Identify the editions, source language and translation choices, then compare context and reliable commentary.",
+        "Combine both versions and present the result as the original."
+      ],
+      "correctIndex": 2,
+      "explanation": "Translations involve choices. Comparing editions, language, context and commentary helps clarify where differences may come from."
+    },
+    {
+      "question": "A website calls a teaching thousands of years old but provides no traceable evidence. How should this be recorded?",
+      "options": [
+        "As ancient fact because the website states it confidently.",
+        "As an origin claim made by the website, with the historical date marked unverified.",
+        "As proof that the teaching has no value.",
+        "As a fact once several other websites repeat the same claim."
+      ],
+      "correctIndex": 1,
+      "explanation": "A claim about age is not the same as verified historical evidence. Record the attribution and identify what remains unknown."
+    }
+  ],
   "academy-article-spirit-natural-philosophical-spiritual": [
     {
       "question": "What makes a scientific law different from a philosophical or spiritual principle?",
