@@ -76,6 +76,7 @@ const academyLessonLinks = {
   "Purpose, service and ethical living": "academy-article-spirit-purpose-service-ethics",
   "Comparing spiritual traditions without flattening differences": "academy-article-spirit-comparative-traditions",
   "Contemplative, mystical and philosophical approaches": "academy-article-spirit-contemplative-mystical-philosophical",
+  "Sacred texts, interpretation and historical context": "academy-article-spirit-sacred-texts-context",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5546,6 +5547,152 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-contemplative-mystical-philosophical" />
           <AcademyLessonProgress lessonId="academy-article-spirit-contemplative-mystical-philosophical" lessonTitle="Contemplative, Mystical and Philosophical Approaches" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-sacred-texts-context" aria-labelledby="spirit-sacred-texts-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 04 · LESSON 03</span>
+          <h2 id="spirit-sacred-texts-title">Sacred Texts, Interpretation and Historical Context</h2>
+          <p>Learn to read sacred texts with attention to their language, history, literary form, transmission, community and continuing interpretation.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">A sacred text rarely arrives in our hands as an untouched message from the distant past. It reaches us through people, languages, memories, manuscripts, recitation, translation, institutions and generations of interpretation. For many communities, a text is also more than a historical document: it is scripture, revelation, wisdom, law, a guide to practice, or a living source of identity.</p>
+            <p>To study such a text responsibly, we need more than a quotation and a modern translation. We need to ask how it came to exist, how it was transmitted, who reads it, what kind of text it is, and how different communities understand its authority. Historical study and religious commitment can ask different questions; neither should be misrepresented as the other.</p>
+
+            <h3>1. What makes a text sacred?</h3>
+            <p>There is no single definition that fits every tradition. A text may be regarded as divine revelation, inspired scripture, remembered teaching, a record of a prophet or teacher, a collection of law and commentary, liturgy, poetry, philosophical instruction or a repository of ancestral knowledge.</p>
+            <p>Some communities recognise a defined canon; others preserve multiple collections, commentaries, oral teachings or local textual traditions. Some texts are recited, sung, memorised, copied, studied, enacted in ritual or treated with particular forms of care. Their sacred status is shaped not only by words on a page but also by relationships, practices and institutions.</p>
+            <p>It is therefore important to ask who regards a text as sacred, in what setting, and what authority it carries. A text may be central to one community and not considered scripture by another.</p>
+
+            <h3>2. A text has a history before it becomes a book</h3>
+            <p>Many texts have complex histories of composition, collection, editing, copying, performance and preservation. A text may contain material from different periods or authors. A work attributed to a revered figure may have been transmitted and shaped by later communities. These questions are investigated through historical, linguistic, literary, archaeological and manuscript evidence.</p>
+            <p>Textual scholarship distinguishes composition from compilation, the date of a surviving manuscript from the date of the work it preserves, and an author's possible contribution from later editorial activity. These distinctions are not always easy to establish, and scholarly conclusions can remain debated.</p>
+            <p>For believers, a historical account of a text's development does not by itself settle its spiritual authority. For historians, a community's belief about divine origin is important evidence about that community's understanding, but it is not the same kind of claim as a datable manuscript or inscription.</p>
+
+            <h3>3. Oral transmission and written transmission</h3>
+            <p>Oral and written forms are not simple opposites. Traditions may preserve teachings through memorisation, recitation, song, ritual, commentary and writing at the same time. Written texts can be read aloud and memorised; oral teachings can influence later written collections. The balance differs by community, period, genre and purpose.</p>
+            <p>Some Vedic traditions developed highly disciplined oral methods for preserving recitation, including attention to sound and accent. Early Buddhist teachings were transmitted orally before being committed to writing in particular communities and periods. Rabbinic traditions also developed rich relationships between written texts and oral interpretation. These are distinct histories, not examples of one universal process.</p>
+            <p>Oral transmission should not be assumed to be careless or inherently less reliable than writing. It has its own methods, checks, specialists and social responsibilities. Written transmission also involves human choices, copying practices and material conditions.</p>
+
+            <div className="academy-spirit-text-layers" role="group" aria-label="The layers through which a sacred text reaches a reader">
+              <div className="academy-spirit-text-layers-title">FROM TRADITION TO PRESENT-DAY READING</div>
+              <div className="academy-spirit-text-layer"><span>01</span><strong>Oral teaching and performance</strong><small>Recitation, memory, song, ritual and instruction.</small></div>
+              <div className="academy-spirit-text-layer"><span>02</span><strong>Composition and collection</strong><small>Authors, communities, editors, schools and historical settings.</small></div>
+              <div className="academy-spirit-text-layer"><span>03</span><strong>Manuscripts and transmission</strong><small>Copying, variants, preservation, material history and canon formation.</small></div>
+              <div className="academy-spirit-text-layer"><span>04</span><strong>Translation and interpretation</strong><small>Language choices, commentary, institutions and diverse readings.</small></div>
+              <div className="academy-spirit-text-layer"><span>05</span><strong>Living use today</strong><small>Worship, study, identity, ethical practice and contemporary meaning.</small></div>
+            </div>
+            <p>This diagram is a study aid. Real textual histories are not always linear; oral, written, interpretive and ritual processes can overlap and influence one another.</p>
+
+            <h3>4. Manuscripts are material witnesses</h3>
+            <p>A manuscript is a physical witness to a text at a particular point in its history. Its material, handwriting, layout, corrections, marginal notes, binding, provenance and condition can all provide evidence. A manuscript may preserve an earlier reading, a later adaptation, a local version or a copy made for a particular use.</p>
+            <p>Textual criticism compares surviving witnesses to understand how a text was copied and how readings differ. It does not mean casually declaring a text false. It is a disciplined method for examining the evidence, identifying variants and explaining why editors prefer one reading or leave a question unresolved.</p>
+            <p>The oldest surviving copy is not necessarily the original composition, and the oldest manuscript is not automatically the most accurate in every passage. Scholars weigh multiple kinds of evidence, including age, textual relationships, language, context and patterns of copying.</p>
+
+            <figure className="academy-lesson-visual">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Codex_Fuldensis_296-297.jpg" alt="A page spread from Codex Fuldensis, a sixth-century Latin manuscript of the Vulgate Bible." loading="lazy" />
+              <figcaption>Codex Fuldensis, a Latin Vulgate manuscript dated 541–546 CE. Manuscript commissioned by Bishop Victor. Image: Wikimedia Commons, faithful reproduction of a public-domain work.</figcaption>
+            </figure>
+
+            <h3>5. Translation is interpretation</h3>
+            <p>Translation is not a mechanical replacement of one word with another. Languages divide meaning in different ways. A word may carry a range of associations, grammatical roles, historical references or ritual meanings that have no single equivalent in another language.</p>
+            <p>Translators make decisions about literalness, readability, poetic rhythm, cultural explanation, theological terminology and the intended audience. Two translations may therefore differ without one being automatically dishonest. The differences should be examined, especially where a key argument or teaching depends on a particular word.</p>
+            <p>When reading a translation, record the translator, edition, publication date and any stated translation approach. Compare more than one translation when the wording matters. Use a reliable lexicon or scholarly commentary if you need to examine an original-language term.</p>
+
+            <h3>6. The original language matters, but it is not a magic key</h3>
+            <p>Knowing a language can reveal nuance that a translation hides, but individual words do not have one timeless meaning. Grammar, idiom, genre, historical usage and the wider passage all matter. A dictionary entry alone cannot determine what a word means in a specific sentence.</p>
+            <p>It is also possible to misuse original-language terms to make a preferred interpretation sound authoritative. A claim that “the original word really means…” should be checked against dictionaries, grammar, specialist scholarship and actual usage in the text.</p>
+            <p>For readers who do not know the source language, reputable translations and scholarly introductions are valuable. Intellectual honesty means acknowledging the limits of one's language skills rather than pretending that a brief online gloss settles a complex question.</p>
+
+            <h3>7. Genre changes how a passage should be read</h3>
+            <p>A sacred collection may include law, genealogy, mythic narrative, historical memory, poetry, prayer, parable, prophecy, philosophical dialogue, ritual instruction, commentary and letters. These forms do not communicate in the same way.</p>
+            <p>A poem should not be read as if every image were a scientific description. A legal passage has a different function from a lament. A parable is not a newspaper report. A philosophical dialogue may present questions and competing positions rather than a single direct statement of doctrine.</p>
+            <p>Before interpreting a passage, ask what kind of writing it is, how the genre works in its culture, and what the text is trying to do for its audience.</p>
+
+            <h3>8. Historical and cultural context</h3>
+            <p>Texts emerge within particular social worlds. Political structures, economic life, geography, family organisation, gender roles, education, conflict, trade, ritual and neighbouring cultures may all shape a text's language and concerns.</p>
+            <p>Context does not explain away every spiritual meaning. It helps us avoid importing assumptions from our own era and mistaking them for the original setting. It also allows us to see how a passage may have addressed a concrete question for its first audiences.</p>
+            <p>Historical context is not a single background paragraph that solves everything. It is a body of evidence that must be matched carefully to the passage and the question being asked.</p>
+
+            <h3>9. Canon, authority and the boundaries of scripture</h3>
+            <p>A canon is a collection of texts recognised as authoritative by a particular community or institution. Canons differ between traditions and sometimes within them. Their formation may involve long histories of debate, use, teaching, ritual, institutional decisions and inherited practice.</p>
+            <p>Some communities have different scriptural collections or arrangements. Jewish, Catholic, Protestant and Orthodox Christian canons, for example, are not identical. Buddhist canons also differ across traditions and languages. Hindu traditions draw on a vast and diverse textual landscape rather than one universally closed book collection.</p>
+            <p>To discuss “the scripture” of a tradition, name the collection and community you mean. Avoid treating one version as the only version when meaningful differences exist.</p>
+
+            <h3>10. Interpretation across time</h3>
+            <p>Texts are read by people living in different historical circumstances. Communities develop commentaries, legal schools, theological arguments, liturgical uses, devotional readings and philosophical interpretations. A passage may be understood differently across centuries, regions and institutions.</p>
+            <p>Historical-critical interpretation often asks about a text's earliest recoverable setting, language, composition and audience. Canonical or theological interpretation may ask how the text functions within a recognised collection or faith tradition. Literary interpretation studies narrative, imagery, structure and voice. Reception history examines how readers and communities have understood and used the text over time.</p>
+            <p>These methods answer different questions. One should not silently substitute a modern personal reading for the historical meaning, or present a historical reconstruction as if it exhausts the text's religious significance for contemporary practitioners.</p>
+
+            <h3>11. Sacred texts and living communities</h3>
+            <p>A text is not always understood by reading it alone. Communities may preserve interpretive traditions through teachers, elders, scholars, ritual specialists, commentaries, oral explanations, worship and everyday practice. Some knowledge is public; some is restricted or shared only within particular relationships or settings.</p>
+            <p>When studying a living tradition, ask how practitioners actually use the text today. Do they read it privately, recite it collectively, sing it, memorise it, interpret it through commentaries, or connect it to particular ceremonies? Whose interpretations are recognised, and where do disagreements exist?</p>
+            <p>Do not assume that one contemporary teacher speaks for an entire tradition. Nor should a community's living interpretation be dismissed because it differs from a scholar's reconstruction of an earlier period. The two may be addressing different questions.</p>
+
+            <h3>12. Maya knowledge, oral tradition and historical evidence</h3>
+            <p>When approaching Maya knowledge, it is especially important to distinguish the surviving hieroglyphic inscriptions and codices, archaeological evidence, colonial-period documents, contemporary community knowledge, oral histories and the teachings of particular Maya Ajq'ijab' or other knowledge holders. These sources are related, but they are not interchangeable.</p>
+            <p>Not all Maya knowledge was written in books. Oral transmission, ritual practice, language, place, community responsibility and relationships between generations remain important in many living Maya contexts. The surviving written record is incomplete and reflects particular historical circumstances, including colonial disruption and the destruction or loss of manuscripts.</p>
+            <p>At the same time, oral knowledge should not be used as a licence to invent a single timeless account of “the Maya”. Maya peoples speak different languages and belong to diverse communities. Teachings and protocols may vary by region, lineage and knowledge holder.</p>
+            <p>When a modern interpretation connects a Maya calendar concept to another religious or philosophical system, label whether the connection is supported by historical evidence, offered by a specific contemporary teacher, or proposed as a personal synthesis. Do not present an analogy as a proven ancient textual link.</p>
+
+            <h3>13. A responsible method for reading a sacred passage</h3>
+            <ol>
+              <li><strong>Identify the text:</strong> Give its title, collection, community and edition.</li>
+              <li><strong>Locate the passage:</strong> Record its chapter, section, verse, page or manuscript reference where applicable.</li>
+              <li><strong>Identify genre:</strong> Ask whether it is poetry, law, narrative, prayer, commentary, dialogue or another form.</li>
+              <li><strong>Check the translation:</strong> Name the translator and compare versions if a key term is important.</li>
+              <li><strong>Study context:</strong> Identify the likely period, audience, language, place and historical questions.</li>
+              <li><strong>Read the wider passage:</strong> Do not build a conclusion from one isolated sentence.</li>
+              <li><strong>Compare interpretations:</strong> Include community commentaries, historical scholarship and differing readings where relevant.</li>
+              <li><strong>Separate claim types:</strong> State what the text says, what scholars infer, what a community teaches and what you personally interpret.</li>
+              <li><strong>Record uncertainty:</strong> Note disputed dates, unclear wording, gaps in evidence or unresolved debates.</li>
+            </ol>
+
+            <h3>14. Practical exercise: follow one passage through its history</h3>
+            <p>Choose a short passage from a text you have permission and sufficient context to study. It may be a poem, teaching, prayer, narrative or philosophical passage. Avoid beginning with a sentence already detached from its surrounding work.</p>
+            <ul>
+              <li>Write down the exact edition, translator and location of the passage.</li>
+              <li>Read the surrounding section and identify its genre.</li>
+              <li>Find one reliable scholarly introduction or commentary.</li>
+              <li>Compare a second translation, noting words or phrases that change.</li>
+              <li>Find out whether the passage has a history of oral recitation, manuscript transmission or commentary.</li>
+              <li>Look for how a living community or recognised teacher understands it today.</li>
+              <li>Write two paragraphs: one describing the evidence and historical context, the other explaining your own response and interpretation.</li>
+            </ul>
+            <p>Finish by completing these statements: “The source allows me to say…”, “The evidence does not establish…”, and “My own interpretation is…”. This makes the boundaries of your knowledge visible.</p>
+
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>Have you ever read a passage differently after learning its historical or cultural context?</p>
+              <p>What can be gained, and what can be lost, when a sacred text is translated?</p>
+              <p>How can a community preserve a living interpretation while also allowing historical research and critical questions?</p>
+              <p>What responsibility do you have when sharing or interpreting knowledge that belongs to a living community?</p>
+            </div>
+
+            <h3>Video learning and further research</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Yale Open Courses · Critical Approaches to the Bible</strong><p>Professor Christine Hayes introduces source criticism, literary forms, historical context and the relationship between textual evidence and archaeology.</p><a href="https://oyc.yale.edu/religious-studies/rlst-145/lecture-5" target="_blank" rel="noreferrer">Watch the Yale lecture</a></div>
+              <div className="academy-video-resource"><strong>Yale Open Courses · Interpreting Scripture: Medieval Interpretations</strong><p>Explores historical-critical reading alongside pre-modern interpretive approaches, including allegorical readings by influential Christian interpreters.</p><a href="https://oyc.yale.edu/religious-studies/rlst-152/lecture-22" target="_blank" rel="noreferrer">Watch the lecture</a></div>
+              <div className="academy-video-resource"><strong>KU Leuven · From Ancient Manuscripts to Modern Bible Translations</strong><p>A university lecture on manuscript witnesses, textual criticism and the decisions involved in modern translation.</p><a href="https://www.kuleuven.be/lectio/events/archive/lecture-from-ancient-manuscripts-to-modern-bible-translations-candido" target="_blank" rel="noreferrer">Explore the lecture</a></div>
+              <div className="academy-video-resource"><strong>Stanford University · Misquoting Jesus: Textual Criticism</strong><p>A public lecture by New Testament scholar Bart D. Ehrman on manuscript transmission and textual variants. It is one scholarly perspective and should be read alongside other specialist work.</p><a href="https://www.youtube.com/watch?v=pfheSAcCsrE" target="_blank" rel="noreferrer">Watch the lecture</a></div>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://www.benjamins.com/catalog/hts.5.rel5" target="_blank" rel="noreferrer">Jacobus A. Naudé · Religious Texts and Oral Tradition (2021)</a> — examines oral-written relationships across Hindu, Buddhist and Taoist traditions.</p>
+              <p><a href="https://www.cambridge.org/core/books/abs/reconstructing-early-buddhism/sangha-and-the-oral-transmission/57CB82F33AB60B2412E0AA87E1DCE693" target="_blank" rel="noreferrer">Roderick S. Bucknell · The Saṅgha and the Oral Transmission (2022)</a> — historical discussion of early Buddhist oral transmission and textual comparison.</p>
+              <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8789374/" target="_blank" rel="noreferrer">Mark, M. (2022) · Early Buddhist Texts: Their Composition and Transmission</a> — peer-reviewed discussion of composition, memorisation and change during transmission.</p>
+              <p><a href="https://digital.bcs.edu.sg/wp-content/uploads/2020/09/3-R-Routledge-Handbook-of-Research-Methods-in-the-Study-of-Religion.pdf" target="_blank" rel="noreferrer">The Routledge Handbook of Research Methods in the Study of Religion</a> — source-critical reading, philology, language, historical context and genre.</p>
+              <p><a href="https://www.britishmuseum.org/collection/galleries/egyptian-sculpture" target="_blank" rel="noreferrer">The British Museum · Collection and object research</a> — an example of how material objects and inscriptions can be studied through provenance and collection records.</p>
+            </div>
+            <p className="academy-article-editorial-note">A sacred text deserves more than a quick quotation. It deserves attention to the people who carried it, the languages that shaped it, the communities that live with it and the limits of what we can responsibly claim about it.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-sacred-texts-context" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-sacred-texts-context" lessonTitle="Sacred Texts, Interpretation and Historical Context" />
         </details>
       </section>
 
