@@ -1200,3 +1200,46 @@
   min-height:46px;
   cursor:pointer;
 }
+
+/* BOOK PROMOTION WORKSPACE */
+.studio-book-promotion {
+  width: min(1180px, 100%);
+  margin: 18px auto 0;
+  padding: 22px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255,255,250,.96), rgba(234,243,234,.9));
+  box-shadow: 0 9px 24px rgba(37,82,66,.04);
+}
+.studio-book-promotion > summary {
+  color: #19483f;
+  cursor: pointer;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.studio-book-promotion > summary span {
+  display: block;
+  margin-top: 6px;
+  color: #687f74;
+  font-size: .8rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.studio-book-promotion .studio-book-foundation-grid {
+  margin-top: 20px;
+}
+.studio-book-promotion .studio-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+.studio-book-promotion .studio-editor-save-state {
+  margin: 0;
+}
+@media (max-width: 620px) {
+  .studio-book-promotion { padding: 17px; }
+  .studio-book-promotion .studio-form-actions { align-items: stretch; }
+}
