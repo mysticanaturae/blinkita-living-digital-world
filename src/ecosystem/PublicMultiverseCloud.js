@@ -235,14 +235,13 @@ export const PublicMultiverseCloud = {
         if (!id) throw new Error("A Circle reference is required.");
         const token = createSecureInvitationToken();
         const tokenHash = await hashInvitationToken(token);
-        const expiresAt = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString();
         const rows = await request("blinkita_circle_invitations", {
             method: "POST",
             session,
-            body: { circle_id: id, invited_by: userId, token_hash: tokenHash, expires_at: expiresAt }
+            body: { circle_id: id, invited_by: userId, token_hash: tokenHash }
         });
         if (!rows?.[0]?.id) throw new Error("The invitation could not be created.");
-        return { id: rows[0].id, token, expiresAt: rows[0].expires_at || expiresAt };
+        return { id: rows[0].id, token, expiresAt: rows[0].expires_at };
     },
 
     async listMyCircleInvitations(circleId) {
