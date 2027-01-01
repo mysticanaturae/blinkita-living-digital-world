@@ -77,6 +77,7 @@ const academyLessonLinks = {
   "Comparing spiritual traditions without flattening differences": "academy-article-spirit-comparative-traditions",
   "Contemplative, mystical and philosophical approaches": "academy-article-spirit-contemplative-mystical-philosophical",
   "Sacred texts, interpretation and historical context": "academy-article-spirit-sacred-texts-context",
+  "Respectful dialogue across worldviews": "academy-article-spirit-respectful-dialogue",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5693,6 +5694,114 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-sacred-texts-context" />
           <AcademyLessonProgress lessonId="academy-article-spirit-sacred-texts-context" lessonTitle="Sacred Texts, Interpretation and Historical Context" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-respectful-dialogue" aria-labelledby="spirit-respectful-dialogue-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 04 · LESSON 04</span>
+          <h2 id="spirit-respectful-dialogue-title">Respectful Dialogue Across Worldviews</h2>
+          <p>Learn to meet different beliefs with curiosity, clarity and boundaries while remaining honest about your own convictions.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">A meaningful conversation across worldviews is not a contest in which one person must win and another must surrender. It is an encounter between people who may use different words for reality, hold different sources of authority and carry different histories. Respect does not require you to abandon your convictions. It asks you to represent your own position honestly, listen carefully to the other person and recognise where understanding, disagreement or a clear boundary is the most responsible outcome.</p>
+
+            <h3>1. Dialogue is not the same as debate or persuasion</h3>
+            <p>Debate tests arguments and may aim to establish which position is better supported. Persuasion tries to influence what another person believes or does. Conversion seeks a change of religious or philosophical commitment. Dialogue has a different primary purpose: to understand how another person makes sense of the world, to make one's own perspective intelligible and to discover where real agreement or disagreement lies. These forms of engagement can overlap, but confusion about the purpose often creates frustration.</p>
+            <p>Before a difficult conversation, ask: are we trying to understand, decide something together, examine evidence, resolve a practical problem or persuade one another? Naming the purpose helps both people consent to the kind of conversation they are entering.</p>
+
+            <h3>2. Respect does not require agreement</h3>
+            <p>Respect means recognising another person's dignity and right to speak, not declaring every claim equally credible or every action acceptable. You can listen carefully and still conclude that a claim is unsupported, harmful or incompatible with your values. You can also recognise a person's sincerity without treating sincerity as proof.</p>
+            <p>Pluralism is not the claim that all religions or philosophies teach the same thing. It is the active work of engaging difference while allowing people to remain rooted in their own commitments. Genuine dialogue makes room for real differences rather than covering them with polite generalisations.</p>
+
+            <h3>3. Begin with curiosity and accurate representation</h3>
+            <p>Ask what a person means before responding to a phrase that sounds familiar. Words such as God, spirit, soul, liberation, prayer, ancestor, energy and consciousness do not carry one universal definition. A person may use a term in a way that differs from its use in a text, institution or another community.</p>
+            <p>Try to summarise the other person's position in language they would recognise. Then ask whether you have understood correctly. This is sometimes called charitable interpretation: you make a serious effort to understand the strongest reasonable version of a view before criticising it. It does not mean inventing a stronger argument than the speaker actually holds.</p>
+
+            <h3>4. Speak from your own position, not for an entire tradition</h3>
+            <p>Use first-person language: “In my experience…”, “The teacher I learned from explained…”, “In this text I understand…”, or “My current interpretation is…”. Avoid turning one person's experience into a universal statement about millions of people.</p>
+            <p>Religious and cultural traditions contain internal diversity. People disagree about interpretation, authority, practice, gender, history and change. A tradition is not a single voice, and no individual should automatically be treated as its spokesperson. When you are unsure, say so and identify whose teaching or interpretation you are describing.</p>
+
+            <h3>5. Listen without preparing a counterattack</h3>
+            <p>Listening is more than waiting for a pause. Notice the speaker's actual words, the experience behind them and the question they are trying to answer. Reflect back the central point, ask one clarifying question and allow silence before moving to your response.</p>
+            <p>A useful question is: “What part of this matters most to you?” Another is: “What experience or source shaped this understanding?” These questions invite context without demanding that someone disclose private or sacred material.</p>
+
+            <div className="academy-spirit-dialogue-map" role="img" aria-label="A five-part dialogue process: clarify purpose, listen, reflect back, share your own perspective, and agree on a next step or boundary">
+              <div className="academy-spirit-dialogue-map-title">A PRACTICAL DIALOGUE SEQUENCE</div>
+              <div className="academy-spirit-dialogue-flow">
+                <div><span>01 · PURPOSE</span><strong>Why are we talking?</strong><small>Understanding, cooperation, inquiry or decision</small></div>
+                <i aria-hidden="true">↓</i>
+                <div><span>02 · LISTEN</span><strong>What do they mean?</strong><small>Attend to words, context and lived experience</small></div>
+                <i aria-hidden="true">↓</i>
+                <div><span>03 · REFLECT</span><strong>Did I understand?</strong><small>Summarise and invite correction</small></div>
+                <i aria-hidden="true">↓</i>
+                <div><span>04 · CONTRIBUTE</span><strong>What do I believe?</strong><small>Speak honestly without claiming to speak for everyone</small></div>
+                <i aria-hidden="true">↓</i>
+                <div><span>05 · CHOOSE</span><strong>What happens next?</strong><small>Continue, cooperate, disagree or set a boundary</small></div>
+              </div>
+              <p className="academy-spirit-dialogue-map-note">The aim is not automatic agreement. The aim is a clearer, more responsible encounter.</p>
+            </div>
+
+            <h3>6. Notice power, history and unequal conditions</h3>
+            <p>Not every conversation begins on equal ground. Colonial histories, racism, religious persecution, forced conversion, displacement, institutional authority and economic inequality can shape who is expected to explain themselves and whose knowledge is treated as credible. Asking a marginalised person to educate others for free, defend an entire community or disclose painful experiences can reproduce the very imbalance a dialogue claims to address.</p>
+            <p>Good intentions do not erase unequal power. Make room for people to decline, correct the framing or choose the terms of participation. Where a community has its own protocols for knowledge sharing, those protocols matter more than an outsider's wish to access everything.</p>
+
+            <h3>7. Cultural respect includes the right to keep knowledge private</h3>
+            <p>Some teachings, ceremonies, names, songs, stories, places or practices are not intended for unrestricted public circulation. Knowledge may belong to a family, community, particular custodians or a specific relationship of learning. Public curiosity does not create permission to record, reproduce, teach or commercialise it.</p>
+            <p>UNESCO's ethical principles for intangible cultural heritage emphasise the primary role of communities in safeguarding their heritage and the importance of transparent collaboration, dialogue and free, prior and informed consent. These principles offer a useful starting point, while actual protocols must be learned from the relevant community and knowledge holders.</p>
+
+            <h3>8. Spiritual authority and personal sovereignty</h3>
+            <p>People may recognise authority in elders, teachers, lineages, scriptures, institutions, scholarly research, community practice or direct experience. These sources do not all function in the same way. A teacher may have deep knowledge without being infallible. A personal experience may be meaningful without proving a universal claim. An institution may preserve a tradition while also holding power that deserves scrutiny.</p>
+            <p>Personal sovereignty means taking responsibility for what you believe, practise and share. It does not mean dismissing every form of expertise, nor does it give anyone ownership of another community's knowledge. A mature learner can remain open to correction without surrendering their judgement.</p>
+
+            <h3>9. Disagree with claims without devaluing people</h3>
+            <p>Separate the person from the proposition. Ask what evidence supports a factual claim, what assumptions it depends on and what would count as a reason to revise it. If a claim concerns a tradition, look for sources from within that tradition as well as reliable historical or academic work. If people are discussing values, clarify which values are shared and where they genuinely conflict.</p>
+            <p>Avoid false equivalence. A documented historical event, a scientific finding, a theological commitment and a personal interpretation are different kinds of claims and require different methods of evaluation. Respectful dialogue does not require pretending that all evidence is equal.</p>
+
+            <h3>10. When a boundary is wiser than continuing</h3>
+            <p>Dialogue is not always safe or useful. If someone is threatening, coercive, repeatedly demeaning, discriminatory or unwilling to respect a clear boundary, you do not owe them unlimited access to your attention. You may pause, change the subject, move the conversation to a safer setting or leave.</p>
+            <p>Useful boundary language can be simple: “I am willing to discuss the idea, but not while I am being insulted.” “That knowledge is not mine to share.” “We have reached a real disagreement, and I am comfortable leaving it there.” Ending a conversation can be an act of discernment rather than failure.</p>
+
+            <h3>11. Dialogue in digital spaces</h3>
+            <p>Online conversations reward speed, certainty and performance. A short post rarely contains the full context of a person's beliefs or a community's history. Before sharing a quotation, image or claim, check its source, date, translation and context. Do not treat a viral clip as a complete representation of a tradition or an individual.</p>
+            <p>When a discussion becomes hostile, public correction may not be the most constructive response. Sometimes a source, a private clarification or a decision not to amplify misinformation is more effective. Digital visibility is not the same as understanding.</p>
+
+            <h3>12. A note on Maya knowledge and living communities</h3>
+            <p>There is no single, uniform “Maya worldview” that can be represented by one person, one book or one modern spiritual system. Maya peoples include many communities, languages, histories and living knowledge traditions. A respectful conversation identifies the specific community, language, teacher, source or lineage being discussed wherever that information is available.</p>
+            <p>When sharing learning from a Maya Ajq'ij, elder, family or community, distinguish what was taught directly, what is documented in historical or academic sources, what is your own experience and what you have developed as a personal synthesis. Do not imply that one teaching represents every Maya community. Do not share restricted knowledge without permission.</p>
+
+            <h3>13. A practical exercise: the listening and clarity practice</h3>
+            <p>Choose a topic on which you and another person genuinely differ, but where a conversation can take place safely. Agree that the purpose is understanding rather than winning. Give each person a few uninterrupted minutes to speak. The listener then summarises the position and asks whether the summary is accurate. Only after the speaker confirms or corrects it does the listener share their own perspective.</p>
+            <p>Afterwards, write down three things: what you understand more clearly now, what disagreement remains, and what boundary or next step would make the relationship more honest and respectful. You do not need to change your belief for the conversation to have been worthwhile.</p>
+
+            <figure className="academy-article-figure">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Interreligious_Dialogue.jpg" alt="Participants from different religious backgrounds seated together at an interreligious dialogue gathering." loading="lazy" />
+              <figcaption>Interreligious dialogue at the International Mariapolis Center, 6 September 2024. Image by Focolare Media; photographer not identified. Wikimedia Commons, CC BY 4.0. <a href="https://commons.wikimedia.org/wiki/File:Interreligious_Dialogue.jpg" target="_blank" rel="noreferrer">Image source and licence</a>.</figcaption>
+            </figure>
+
+            <h3>Further learning: watch and explore</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Teaching Students to Listen and Talk Across Difference</strong><p>Harvard Graduate School of Education discusses listening, conflict and constructive engagement across different viewpoints.</p><a href="https://www.youtube.com/watch?v=ste5SxNey98" target="_blank" rel="noreferrer">Watch the Harvard discussion ↗</a></div>
+              <div className="academy-video-resource"><strong>Dialogue Across Difference</strong><p>The Institute for Islamic, Christian, and Jewish Studies explains dialogue as a practice of curiosity, patience and courage without requiring agreement.</p><a href="https://icjs.org/dialogue-across-difference/" target="_blank" rel="noreferrer">Explore the dialogue resource ↗</a></div>
+              <div className="academy-video-resource"><strong>Cooperation in Action</strong><p>Interfaith America offers short films showing how people build relationships and cooperate across religious and political differences.</p><a href="https://www.interfaithamerica.org/resources/interfaith-in-action-videos/" target="_blank" rel="noreferrer">Watch the video collection ↗</a></div>
+            </div>
+
+            <h3>Further reading and source notes</h3>
+            <div className="academy-article-reading-list">
+              <p><a href="https://pluralism.org/about" target="_blank" rel="noreferrer">Harvard Pluralism Project · About Pluralism</a> — pluralism as active engagement across difference, not relativism or simple tolerance.</p>
+              <p><a href="https://pluralism.org/interfaith-dialogue" target="_blank" rel="noreferrer">Harvard Pluralism Project · Interfaith Dialogue</a> — a resource for understanding interreligious engagement and cooperation.</p>
+              <p><a href="https://ich.unesco.org/en/ethics-and-ich-00866" target="_blank" rel="noreferrer">UNESCO · Ethical Principles for Safeguarding Intangible Cultural Heritage</a> — community participation, mutual respect, dialogue and informed consent.</p>
+              <p><a href="https://opentextbc.ca/indigenousdigitalliteracies/chapter/culturally-appropriate-knowledge-sharing/" target="_blank" rel="noreferrer">Indigenous Digital Literacies · Protocols for Culturally Appropriate Knowledge Sharing</a> — knowledge ownership and community protocols.</p>
+              <p><a href="https://digscholarship.unco.edu/joci/vol4/iss1/8/" target="_blank" rel="noreferrer">Keator, Savage et al. (2017) · Interfaith Dialogue: The Art of Listening</a> — listening as a practice for building just communities.</p>
+              <p><a href="https://students.ucsd.edu/sponsor/ethics-spirit/programs/dialogue/index.html" target="_blank" rel="noreferrer">University of California San Diego · Interreligious Dialogue</a> — dialogue as speaking and listening, witness and openness.</p>
+            </div>
+            <p className="academy-article-editorial-note">You can remain rooted in what you know and still make room for another person's humanity. The quality of dialogue is measured not by how quickly people agree, but by how honestly they listen, speak, question and respect boundaries.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-respectful-dialogue" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-respectful-dialogue" lessonTitle="Respectful Dialogue Across Worldviews" />
         </details>
       </section>
 
