@@ -90,6 +90,7 @@ export default function BlinkitaLibrary() {
   const [archiveFilter, setArchiveFilter] = useState("all");
   const [bookImageUrls, setBookImageUrls] = useState({});
   const [aiBusyAssetId, setAiBusyAssetId] = useState(null);
+  const [aiError, setAiError] = useState("");
 
   useEffect(() => {
     let active = true;
@@ -175,6 +176,7 @@ export default function BlinkitaLibrary() {
   async function analyseArchiveBook(asset) {
     if (aiBusyAssetId) return;
     setAiBusyAssetId(asset.id);
+    setAiError("");
     setArchiveNotice(`Reading “${asset.name}” and preparing its Book Intelligence Profile...`);
     try {
       const record = await CreativeArchive.get(asset.id);
@@ -216,7 +218,9 @@ export default function BlinkitaLibrary() {
       setActiveAsset(refreshed.find(item => item.id === asset.id) || asset);
       setArchiveNotice(`AI analysis completed for “${asset.name}”. The original PDF remains unchanged in your Creative Archive.`);
     } catch (error) {
-      setArchiveNotice(error.message || "The book could not be analysed. Your original PDF remains unchanged.");
+      const message = error.message || "The book could not be analysed. Your original PDF remains unchanged.";
+      setAiError(message);
+      setArchiveNotice(message);
     } finally {
       setAiBusyAssetId(null);
     }
@@ -358,6 +362,8 @@ export default function BlinkitaLibrary() {
             {assetUrl && activeAsset.category === "document" && (activeAsset.type === "application/pdf" || activeAsset.name.toLowerCase().endsWith(".pdf")) && <iframe title={activeAsset.name} src={assetUrl} />}
             {assetUrl && activeAsset.category === "image" && <img src={assetUrl} alt={activeAsset.name} />}
             {assetUrl && !["audio", "video", "image"].includes(activeAsset.category) && !(activeAsset.type === "application/pdf" || activeAsset.name.toLowerCase().endsWith(".pdf")) && <p>This file is safely stored in its original format. Use Download to open it in a compatible application.</p>}
+            {aiError && <p className="library-notice" role="alert">{aiError}</p>}
+            {aiBusyAssetId === activeAsset.id && <p className="library-notice" role="status">The manuscript is being read and analysed. Keep this window open while the Book Intelligence Profile is prepared.</p>}
             {activeAsset.bookIntelligence && (
               <section className="library-book-intelligence" aria-label="AI Book Intelligence Profile">
                 <span className="library-section-eyebrow">BLINKITA AI BOOK INTELLIGENCE</span>
