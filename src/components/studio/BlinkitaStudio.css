@@ -432,6 +432,7 @@
 
 .studio-field input,
 .studio-field textarea,
+.studio-field select,
 .studio-project-search {
   width: 100%;
   box-sizing: border-box;
@@ -447,6 +448,7 @@
 
 .studio-field input:focus,
 .studio-field textarea:focus,
+.studio-field select:focus,
 .studio-project-search:focus {
   border-color: #65a99a;
   box-shadow: 0 0 0 3px rgba(82,160,143,.11);
@@ -1191,4 +1193,10 @@
   width:100%;
   margin-top:7px;
   justify-content:center;
+}
+
+
+.studio-field select {
+  min-height:46px;
+  cursor:pointer;
 }
