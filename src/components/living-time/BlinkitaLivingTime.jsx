@@ -292,7 +292,7 @@ export default function BlinkitaLivingTime() {
                     <div className="living-time-section-heading">
                         <span className="living-time-page-eyebrow">USNO · ASTRONOMICAL APPLICATIONS DEPARTMENT</span>
                         <h3>Upcoming Moon phases</h3>
-                        <p>New and full Moon moments, shown in Belize local time.</p>
+                        <p>All four primary phase moments, shown in Belize local time.</p>
                     </div>
                     {upcomingMoonPhases.length ? (
                         <div className="living-time-event-list">
