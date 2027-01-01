@@ -1056,7 +1056,7 @@ export default function BlinkitaStudio() {
     const query = search.trim().toLowerCase();
     if (!query) return projects;
     return projects.filter(project =>
-      [project.title, project.brief, project.type, project.stage]
+      [project.title, project.brief, project.type, project.creationType, project.creationLabel, project.stage]
         .some(value => String(value || "").toLowerCase().includes(query))
     );
   }, [projects, search]);
