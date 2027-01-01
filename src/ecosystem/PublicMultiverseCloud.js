@@ -292,6 +292,19 @@ export const PublicMultiverseCloud = {
         });
     },
 
+
+    async leaveMyCircle(circleId) {
+        const { session } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        if (!id) throw new Error("A Circle reference is required.");
+        return request("blinkita_circle_memberships", {
+            method: "DELETE",
+            session,
+            query: `circle_id=eq.${encodeURIComponent(id)}`,
+            prefer: "return=minimal"
+        });
+    },
+
     async acceptCircleInvitation(token) {
         const { session } = await authenticatedContext();
         const tokenHash = await hashInvitationToken(token);
