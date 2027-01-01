@@ -739,37 +739,60 @@ export const academyDomains = [
     id: "creation",
     number: "12",
     name: "BLINKITA CREATION",
-    essence: "Creativity, art, imagination, communication and the ability to bring meaningful ideas into the world.",
+    essence: "Creative intelligence in action: the ability to imagine, explore, design, make, refine and bring meaningful original work into the world.",
     programOutlines: [
       {
         id: "creation-foundations",
         name: "CREATIVE INTELLIGENCE & EXPRESSION · KNOWLEDGE PROGRAM",
-        description: "Explore creative thinking, artistic expression, storytelling, design and the process of developing ideas into meaningful work.",
+        description: "Understand creativity as a human capacity that combines curiosity, knowledge, imagination, skill and experimentation. Explore diverse forms of expression and learn how original work develops through practice, reflection and revision.",
         modules: [
-          { title: "Understanding Creativity", lessons: ["Creativity as a human capacity", "Curiosity, observation and imagination", "Divergent and convergent thinking", "Working with uncertainty and creative blocks"] },
-          { title: "Forms of Creative Expression", lessons: ["Visual art, colour and composition", "Music, sound, rhythm and movement", "Writing, storytelling and oral traditions", "Digital media and contemporary creative forms"] },
-          { title: "From Inspiration to Creation", lessons: ["Developing an idea through experimentation", "Choosing materials, tools and formats", "Reviewing and refining creative work", "Sharing work with context, consent and attribution"] }
+          { title: "Understanding Creative Intelligence", lessons: ["Creativity as a human capacity across everyday life and disciplines", "How knowledge, memory, imagination and experience interact", "Divergent and convergent thinking in creative work", "Curiosity, attention and the practice of noticing"] },
+          { title: "The Creative Mind and the Conditions for Ideas", lessons: ["Incubation, insight and the non-linear creative process", "The roles of play, exploration and deliberate practice", "Creative blocks, uncertainty and productive persistence", "How environment, rest and constraints influence creative work"] },
+          { title: "Imagination, Symbol and Meaning", lessons: ["How imagination transforms experience into possibility", "Metaphor, symbolism and associative thinking", "Personal meaning and shared cultural references", "Distinguish inspiration, interpretation and factual claims"] },
+          { title: "Forms of Creative Expression", lessons: ["Visual art, colour, form and composition", "Music, sound, rhythm and movement", "Writing, storytelling and oral expression", "Craft, performance, spatial and interdisciplinary forms"] },
+          { title: "Aesthetic Literacy and Perception", lessons: ["How people perceive form, balance, contrast and pattern", "Aesthetic choices across cultures and historical periods", "How images, sound and language shape interpretation", "Developing a personal point of view while remaining open to critique"] },
+          { title: "Creative Communication and Story", lessons: ["Find the central idea and intended audience of a work", "Structure a story, experience or visual message", "Use clarity, emotion and detail with intention", "Communicate context without dictating one interpretation"] },
+          { title: "Creative Ethics and Cultural Respect", lessons: ["Understand authorship, attribution and creative influence", "Respect cultural knowledge, living traditions and community context", "Use images, music, texts and materials with appropriate permission", "Consider representation, consent and the consequences of publishing"] }
+        ]
+      },
+      {
+        id: "creation-design-innovation",
+        name: "DESIGN THINKING, INNOVATION & PROTOTYPING · KNOWLEDGE PROGRAM",
+        description: "Learn how creative thinking can be applied to questions, challenges and opportunities. This pathway introduces human-centred design, research, idea development, prototyping, feedback and responsible innovation without turning every creative activity into a commercial venture.",
+        modules: [
+          { title: "Observe Needs and Frame Questions", lessons: ["Notice a situation before assuming what the problem is", "Listen to people and understand context with consent", "Separate observed needs from assumptions and proposed solutions", "Write a clear and useful design question"] },
+          { title: "Generate and Develop Ideas", lessons: ["Use brainstorming and other structured ideation methods", "Combine, adapt and challenge existing ideas", "Explore constraints as creative design conditions", "Select ideas using transparent and relevant criteria"] },
+          { title: "Design Principles and Experience", lessons: ["Understand function, form, usability and accessibility", "Explore visual hierarchy, interaction and sensory experience", "Design for different contexts, abilities and resources", "Balance simplicity, meaning and practical usefulness"] },
+          { title: "Prototypes, Experiments and Feedback", lessons: ["Choose a suitable low-fidelity prototype", "Test a question rather than seek praise for an idea", "Gather feedback ethically and interpret it carefully", "Revise, document or stop an idea based on what is learned"] },
+          { title: "Innovation, Systems and Responsibility", lessons: ["Distinguish invention, innovation, adaptation and improvement", "Understand how an idea affects connected systems", "Consider environmental, social and cultural consequences", "Recognise unintended effects and responsible limits"] },
+          { title: "Creative Collaboration and Interdisciplinary Work", lessons: ["Work across different forms of knowledge and expertise", "Clarify roles, credit and decision-making", "Use constructive critique and disagreement", "Combine contributions without erasing individual authorship"] }
         ]
       },
       {
         id: "creation-studio",
         name: "CREATIVE STUDIO · EXPERIENCE PROGRAM",
-        description: "Develop an original creative work through guided experimentation, making, reflection and presentation.",
+        description: "Develop an original work, design or practical creative response through guided observation, experimentation, making, feedback and presentation. Learners choose a medium that suits their interests, resources and intentions.",
         modules: [
-          { title: "Discover and Experiment", lessons: ["Create an observation and inspiration journal", "Explore materials and creative techniques", "Make small studies and prototypes"] },
-          { title: "Develop and Share", lessons: ["Choose and develop one original work", "Document the creative process", "Prepare a thoughtful presentation", "Reflect on learning and next steps"] }
+          { title: "Build a Personal Creative Practice", lessons: ["Create an observation and inspiration journal", "Choose a realistic rhythm for creative practice", "Explore materials, methods and creative prompts", "Notice personal habits, interests and recurring questions"] },
+          { title: "Explore and Experiment", lessons: ["Make small studies, sketches, drafts or sound experiments", "Try contrasting approaches and unfamiliar techniques", "Document discoveries, surprises and difficulties", "Choose what is worth developing further"] },
+          { title: "Develop an Original Concept", lessons: ["Define the intention and central question of the work", "Identify influences and acknowledge relevant sources", "Choose the medium, materials and scope", "Prepare a simple creative development plan"] },
+          { title: "Make, Test and Refine", lessons: ["Create a first complete version or prototype", "Review the work against its original intention", "Invite useful feedback and decide what to revise", "Refine details, structure and presentation"] },
+          { title: "Present and Share Responsibly", lessons: ["Prepare a clear presentation of the finished work", "Provide context, attribution and permissions where needed", "Choose an appropriate way to share or exhibit the work", "Respect audience, collaborator and cultural boundaries"] },
+          { title: "Reflect and Continue", lessons: ["Document the journey from first idea to final work", "Identify skills developed and questions that remain", "Reflect on feedback without making popularity the measure of value", "Create a realistic next project or continuing practice"] }
         ]
       }
     ],
     knowledge: [
-      { title: "Creative Thinking & Imagination", description: "Understand creative processes, curiosity, experimentation and original problem-solving.", status: "coming-soon" },
-      { title: "Art, Music, Movement & Storytelling", description: "Explore creative expression across visual, auditory, physical and narrative forms.", status: "coming-soon" },
-      { title: "Design, Communication & Visual Literacy", description: "Learn how form, image, sound and language communicate meaning.", status: "coming-soon" },
-      { title: "Creative Process & Responsible Publishing", description: "Understand development, attribution, consent, revision and sharing creative work.", status: "coming-soon" }
+      { title: "Creative Intelligence & Imagination", description: "Understand curiosity, imagination, creative cognition, artistic expression and the conditions that support original thinking.", status: "coming-soon" },
+      { title: "Aesthetic Literacy, Art & Storytelling", description: "Explore visual, auditory, narrative, performative and interdisciplinary forms of expression.", status: "coming-soon" },
+      { title: "Design Thinking & Innovation", description: "Learn to frame questions, develop ideas, design experiences and create responsible innovations.", status: "coming-soon" },
+      { title: "Prototyping, Feedback & Creative Ethics", description: "Understand experimentation, revision, attribution, consent, cultural respect and responsible publishing.", status: "coming-soon" }
     ],
     experience: [
-      { title: "Creative Expression Journal", description: "Develop a regular practice of observation, experimentation and personal expression.", status: "coming-soon" },
-      { title: "BLINKITA Creative Studio Projects", description: "Create an original piece or small collection and document its development.", status: "coming-soon" }
+      { title: "Creative Expression Journal", description: "Develop a regular practice of observation, experimentation, reflection and personal expression.", status: "coming-soon" },
+      { title: "BLINKITA Creative Studio Project", description: "Create an original work or design, document its development and present it with context and reflection.", status: "coming-soon" },
+      { title: "Design & Innovation Challenge", description: "Respond to a real question with research, an original concept, a prototype and a thoughtful review.", status: "coming-soon" },
+      { title: "Interdisciplinary Creation Portfolio", description: "Combine methods or insights from different fields in a coherent original project.", status: "coming-soon" }
     ]
   },
   {
