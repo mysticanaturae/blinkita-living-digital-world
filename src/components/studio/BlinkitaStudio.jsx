@@ -286,7 +286,7 @@ function BookWorkspace({ project, onUpdate, onClose }) {
         <div>
           <span className="studio-section-eyebrow">START WITH WORK YOU ALREADY HAVE</span>
           <h3 id="studio-pdf-import-title">Turn an existing PDF into an editable book.</h3>
-          <p>Import a text-based PDF and BLINKITA Studio will extract its selectable text into editable manuscript chapters. Text is processed in your browser; the PDF itself is not uploaded to BLINKITA servers. Your original stays safely preserved in My Creative Archive.</p>
+          <p>Import a text-based PDF and BLINKITA Studio will extract its selectable text into editable manuscript chapters. Text is processed in your browser; the PDF itself is not uploaded to BLINKITA servers. The first import loads the PDF reading engine from cdnjs. Your original stays safely preserved in My Creative Archive.</p>
           <label className={`studio-pdf-import-button ${pdfImportBusy ? "is-busy" : ""}`}>
             {pdfImportBusy ? "READING YOUR PDF..." : "↑ IMPORT PDF MANUSCRIPT"}
             <input type="file" accept=".pdf,application/pdf" disabled={pdfImportBusy} onChange={importPdf} />
