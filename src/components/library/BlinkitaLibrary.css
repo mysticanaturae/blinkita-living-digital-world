@@ -628,3 +628,38 @@
   .library-bookshelf-actions { width:100%; flex-direction:column; }
   .library-bookshelf-actions > * { width:100%; }
 }
+
+
+.library-book-author,.library-reader-author {
+  margin:10px 0 0;
+  color:#a8752e;
+  font-size:.64rem;
+  font-weight:800;
+  letter-spacing:.12em;
+}
+.library-reader-copyright {
+  margin:20px 0 0;
+  color:#8b958d;
+  font-size:.7rem;
+  line-height:1.6;
+}
+.library-reader-toc {
+  width:min(760px,100%);
+  margin:0 auto;
+  padding:25px 28px;
+  border:1px solid #e5e1d5;
+  border-radius:12px;
+  background:#fbfaf4;
+}
+.library-reader-toc h3 {
+  margin:0 0 13px;
+  color:#285b4e;
+  font:400 1.35rem Georgia,"Times New Roman",serif;
+}
+.library-reader-toc ol { margin:0; padding-left:22px; }
+.library-reader-toc li { padding:4px 0; color:#71847a; font-size:.82rem; }
+.library-reader-toc a { color:#285b4e; text-decoration:none; }
+.library-reader-toc a:hover { text-decoration:underline; }
+@media print {
+  .library-reader-toc { break-after:page; border:0; border-radius:0; padding:0; }
+}
