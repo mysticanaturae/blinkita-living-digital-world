@@ -72,6 +72,7 @@ const academyLessonLinks = {
   "Open questions and the limits of current knowledge": "academy-article-spirit-open-questions-consciousness",
   "How people create and discover meaning": "academy-article-spirit-meaning-discovery",
   "Free will, agency and personal responsibility": "academy-article-spirit-free-will-agency",
+  "Karma and moral causation across traditions": "academy-article-spirit-karma-moral-causation",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5001,6 +5002,131 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-free-will-agency" />
           <AcademyLessonProgress lessonId="academy-article-spirit-free-will-agency" lessonTitle="Free Will, Agency and Personal Responsibility" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-karma-moral-causation" aria-labelledby="spirit-karma-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 03 · LESSON 03</span>
+          <h2 id="spirit-karma-title">Karma and Moral Causation Across Traditions</h2>
+          <p>Explore how Hindu, Buddhist and Jain traditions understand action and consequence, how their accounts differ, and why karma should never be reduced to fate, instant reward or victim-blaming.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">“What goes around comes around” is often used as a quick definition of karma. It is memorable, but it is not an adequate account of a concept with a long and varied history. In South Asian religious and philosophical traditions, karma concerns action and its consequences. Different schools disagree about what kind of action matters, how consequences arise, what continues across lives, and how liberation is possible.</p>
+            <p>This lesson compares traditions rather than blending them into one universal law. It also distinguishes religious and philosophical claims from what empirical science can investigate. Respectful comparison begins by allowing each tradition to speak in its own terms.</p>
+
+            <h3>1. The word karma: action, not a cosmic scorecard</h3>
+            <p>The Sanskrit word <em>karma</em> is related to action or deed; the Pali form is <em>kamma</em>. In religious-philosophical contexts it can refer to morally significant action and to the consequences associated with it. The concept developed across different periods and schools of Indian thought, and its meaning is not identical in every text or community.</p>
+            <p>Popular culture often turns karma into a simple moral scoreboard: good people receive good events and bad people receive bad events. Classical accounts are generally more complex. They can involve intention, duty, attachment, passion, rebirth, ethical discipline, and the possibility of liberation. They do not all describe an immediate or mechanically predictable exchange between one deed and one event.</p>
+
+            <div className="academy-spirit-karma-map" role="group" aria-label="A comparison of three distinct South Asian traditions and their understandings of karma">
+              <div className="academy-spirit-karma-map-title">THREE TRADITIONS · RELATED QUESTIONS · DISTINCT EXPLANATIONS</div>
+              <div className="academy-spirit-karma-grid">
+                <div><span>HINDU TRADITIONS</span><strong>Action, dharma and its fruits</strong><small>Duty, intention, attachment and the diverse paths described in different schools and texts.</small></div>
+                <div><span>BUDDHIST TRADITIONS</span><strong>Intention and conditioned results</strong><small>Volitional action, ethical cultivation, dependent arising and rebirth without a permanent self.</small></div>
+                <div><span>JAIN TRADITIONS</span><strong>Karmic matter and the jīva</strong><small>Actions and passions bind karmic matter to the living soul; nonviolence and discipline support liberation.</small></div>
+              </div>
+              <p>This is a concise orientation, not a complete description of the internal diversity within any tradition.</p>
+            </div>
+
+            <h3>2. Karma in Hindu traditions</h3>
+            <p>Hindu traditions are diverse, and there is no single formulation that represents every school, scripture or community. Many accounts connect action, moral consequence and rebirth, while differing over the nature of the self, the role of divine grace, ritual, knowledge, devotion and liberation.</p>
+            <p>The <em>Bhagavad Gītā</em> is especially influential in discussions of action. Its teaching of <em>karma-yoga</em> addresses how to act with discernment and commitment without becoming inwardly enslaved by attachment to the fruits of action. This is not a recommendation to be careless about outcomes. It asks how one can act responsibly while recognising that outcomes are not entirely under one's control.</p>
+            <p><em>Dharma</em> is a broad and context-sensitive concept that can include duty, ethical order, right conduct and responsibilities. The relationship between dharma and karma is interpreted differently across Hindu philosophical traditions. The Gītā's teaching should therefore be read in its literary, ethical and theological context, not reduced to a slogan about manifesting whatever one desires.</p>
+
+            <h3>3. Karma in Buddhism: intention matters</h3>
+            <p>In Buddhist teachings, karma or kamma is strongly connected with volitional action. A well-known formulation in the early Buddhist discourses identifies intention (<em>cetanā</em>) as central to karma: one intends, and then acts through body, speech or mind. The ethical quality of an action is therefore closely connected to the motivation and mental states from which it arises.</p>
+            <p>Greed, hatred and delusion are commonly described as unwholesome roots; generosity, loving-kindness and wisdom are associated with wholesome cultivation. This does not mean that intention is the only consideration in every Buddhist ethical analysis. Consequences, awareness, habits and the broader path of practice also matter.</p>
+            <p>Buddhist accounts of karma are connected with rebirth and saṃsāra, but Buddhism generally rejects the idea of an unchanging, permanent self that travels unchanged from one life to another. Traditions explain continuity in different ways, often through causal continuity rather than an eternal personal essence. This makes the Buddhist account importantly different from Jain and many Hindu accounts of the self.</p>
+            <p>Karma is not simply fate. Buddhist teachings also recognise multiple conditions and causes for events. Not every illness, accident, loss or hardship should be attributed to a person's past action. Reducing every experience to karma distorts the complexity of dependent arising and can undermine compassion.</p>
+
+            <h3>4. Karma in Jain traditions: a distinctive account</h3>
+            <p>Jain philosophy offers a particularly distinctive account. It understands the <em>jīva</em>, or living soul, as an enduring conscious substance. Karma is described not merely as an abstract moral record but as subtle material that can bind to the soul through activity and passions. The details of this theory are developed systematically in Jain philosophical literature.</p>
+            <p>In this framework, harmful passions such as anger, pride, deceit and greed contribute to karmic bondage. Ethical discipline, self-restraint, nonviolence (<em>ahiṃsā</em>), carefulness and ascetic practices are important means of limiting new bondage and supporting the shedding of accumulated karma. Liberation is understood as the soul's release from karmic matter.</p>
+            <p>Jain accounts also differ from Buddhist accounts in how they treat the relationship between intention, action and karmic consequences. It would be inaccurate to say that all Indian traditions make intention the sole determinant of karma.</p>
+
+            <h3>5. Comparing the traditions without flattening them</h3>
+            <p>These traditions share a concern with the ethical significance of action and with consequences that may extend beyond the immediate moment. Yet their metaphysical explanations differ. Many Hindu schools affirm an enduring self or ātman; Buddhism rejects a permanent self; Jainism affirms individual jīvas and describes karma as subtle matter binding to them.</p>
+            <p>They also differ in their accounts of liberation. Hindu traditions may emphasise knowledge, devotion, disciplined action or other paths depending on the school. Buddhist paths emphasise the ending of ignorance, craving and suffering through ethical conduct, meditation and wisdom. Jain paths emphasise right vision, right knowledge and right conduct, together with rigorous nonviolence and discipline.</p>
+            <p>These are broad introductions. Each tradition contains multiple schools, historical developments, living communities and debates. No short summary can replace study of its own texts and teachers.</p>
+
+            <h3>6. Sikh perspectives and the role of divine grace</h3>
+            <p>Sikh teachings also discuss karma, rebirth, ethical action and liberation, while placing these within a distinctive framework centred on the One, remembrance of the divine, truthful living, service and grace (<em>nadar</em>). Karma is not best understood in isolation from <em>hukam</em>, the divine order, or from the possibility of transformation through divine grace and a life oriented toward truth.</p>
+            <p>Sikh thought should not be treated as simply another version of Hindu or Buddhist karma. Its theological foundations, scripture and community history are distinct. This example reminds us that shared vocabulary does not mean identical doctrine.</p>
+
+            <h3>7. Is karma the same as cause and effect?</h3>
+            <p>No. Ordinary causation concerns the many ways events and conditions bring about other events. Moral causation concerns how actions, intentions and dispositions are understood to shape an agent's ethical or spiritual condition. A person may experience the natural consequences of an action in this life: trust may be strengthened or damaged, a habit may become easier to repeat, and relationships may change.</p>
+            <p>Religious karma theories often make further metaphysical claims, including claims about rebirth and consequences that may mature beyond one lifetime. Those claims belong to particular religious and philosophical worldviews. They are not established scientific laws in the same way as experimentally supported physical or psychological mechanisms.</p>
+
+            <figure className="academy-lesson-visual">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Germinados.jpg" alt="Small green seedlings emerging from soil in seed trays, illustrating growth as a metaphor for how actions and conditions can develop over time." loading="lazy" />
+              <figcaption>Seedlings emerging from soil. Photograph: Markus Spiske, via Wikimedia Commons, CC0 1.0. The image is used as a metaphor for gradual development, not as scientific evidence for karmic doctrine.</figcaption>
+            </figure>
+
+            <h3>8. The seed metaphor: useful, but limited</h3>
+            <p>Some traditions use the language of seeds and fruits to explain how actions can have consequences that mature later. The metaphor can help us think about how repeated behaviour shapes character, how intentions influence relationships, and how conditions affect what grows.</p>
+            <p>But a metaphor is not a complete causal explanation. A seed does not determine its future independently of soil, water, climate, other organisms and chance. In the same way, human outcomes are shaped by many interacting conditions. We should not infer that every painful event is deserved or that every kind action guarantees an easy life.</p>
+
+            <h3>9. Karma is not fatalism</h3>
+            <p>Fatalism suggests that outcomes are fixed regardless of what a person does. Karma doctrines are not generally identical to that view. Many traditions emphasise ethical action, practice, restraint, insight and the possibility of transformation. Present action can matter even when a person believes that past actions have consequences.</p>
+            <p>At the same time, we should avoid the opposite oversimplification: the idea that a person can control every outcome by thinking positively or choosing correctly. Agency is real but limited. Circumstances, other people's actions, institutions, health, material conditions and chance all influence what happens.</p>
+
+            <h3>10. The ethical danger of blaming people for suffering</h3>
+            <p>One of the most harmful popular uses of karma is to tell someone who is ill, abused, displaced, poor or grieving that they must have caused their suffering through past actions. This claim is not something an observer can responsibly establish. It can silence people, excuse injustice and turn a spiritual concept into a tool of judgement.</p>
+            <p>Compassion requires responding to suffering with care, practical help and attention to its actual causes. Even within traditions that affirm karma, the moral task is not to speculate about another person's hidden past. It is to act with wisdom, restraint and compassion in the present.</p>
+            <p>Understanding consequences should deepen responsibility, not become a licence to condemn people who are already vulnerable.</p>
+
+            <h3>11. Psychological and social consequences of action</h3>
+            <p>Without making metaphysical claims, we can observe many ways actions shape future experience. Repeated behaviour can strengthen habits. Honesty or deception can influence trust. Acts of care can support relationships. Aggression can create fear and conflict. Institutions and collective decisions can distribute opportunity or harm across generations.</p>
+            <p>These are social, behavioural and psychological processes that can be studied through evidence. They are not proof of a cosmic mechanism that guarantees every person receives a morally equivalent outcome. Sometimes harmful people prosper; sometimes generous people suffer. Ethical action remains important even when the world does not deliver immediate justice.</p>
+
+            <h3>12. A note on comparing Maya worldviews</h3>
+            <p>When comparing traditions, it is tempting to use a familiar term such as karma for every worldview that recognises reciprocity, consequence, balance or responsibility. That can create false equivalences. Maya peoples and communities have diverse historical and contemporary understandings of time, relationship, obligation, life and the sacred. These should be studied through their own languages, sources and living knowledge keepers.</p>
+            <p>There is no basis for simply translating the Tzolk’in into a karmic system or assuming that Maya calendar knowledge teaches the same doctrine as Hindu, Buddhist or Jain karma. Similar questions about action and consequence do not establish identical answers.</p>
+
+            <h3>13. A practical exercise: intention, action, impact and repair</h3>
+            <p>Choose one recent interaction or decision that is safe to reflect on. Avoid using this exercise to reopen a traumatic experience or to judge yourself harshly. Write a few sentences for each step:</p>
+            <ol>
+              <li><strong>Intention:</strong> What was I trying to do? What need, fear, value or expectation was active?</li>
+              <li><strong>Action:</strong> What did I actually say or do, in concrete terms?</li>
+              <li><strong>Impact:</strong> What happened to me, to another person or to the relationship? What do I know, and what am I only assuming?</li>
+              <li><strong>Conditions:</strong> What circumstances, pressures or missing information shaped the situation?</li>
+              <li><strong>Responsibility:</strong> Which part of the action was within my control? What would be fair to acknowledge?</li>
+              <li><strong>Repair or cultivation:</strong> Is there a harm to repair, a boundary to respect, or a beneficial habit to strengthen?</li>
+            </ol>
+            <p>Finish with one concrete action that is possible now. It might be an apology without excuses, a changed routine, a truthful conversation, a boundary, or a small act of service. The purpose is ethical learning, not a promise that the universe will reward you.</p>
+
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>How does the meaning of karma change when we distinguish Hindu, Buddhist and Jain accounts?</p>
+              <p>What is the difference between a psychological consequence and a metaphysical claim about rebirth?</p>
+              <p>How can we take responsibility for our actions without blaming people for circumstances beyond their control?</p>
+              <p>What action could create more care, honesty or repair in a relationship or community?</p>
+            </div>
+
+            <h3>14. Video learning</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Patheos · Karma Explained: Actions, Dharma, and Rebirth</strong><p>A short comparative introduction to karma in Hinduism, Buddhism and Jainism. Use it as an orientation, then explore the traditions in their own sources.</p><a href="https://www.youtube.com/watch?v=eeLCr7dvEH8" target="_blank" rel="noreferrer">Watch the comparative introduction</a></div>
+              <div className="academy-video-resource"><strong>Young Jains of America · Jainism 101: Karma Theory</strong><p>A community-produced introduction to the distinctive Jain account of karma, soul and rebirth.</p><a href="https://yja.org/jainism101" target="_blank" rel="noreferrer">Explore the Jainism 101 series</a></div>
+              <div className="academy-video-resource"><strong>Dr. Devdas Menon · The Bhagavad Gita's Message of Nishkama Karma</strong><p>A lecture on action without attachment to its fruits, drawing on the Bhagavad Gita and its teaching of karma-yoga.</p><a href="https://www.youtube.com/watch?v=kc99-1wKz4g" target="_blank" rel="noreferrer">Watch the lecture</a></div>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://plato.stanford.edu/entries/naturalism-india/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Naturalism in Classical Indian Philosophy</a> — discusses karma as moral causation in several Indian philosophical systems.</p>
+              <p><a href="https://plato.stanford.edu/entries/ethics-indian-buddhism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Ethics in Indian Buddhism</a> — explores intention, ethical cultivation and Buddhist moral thought.</p>
+              <p><a href="https://academic.oup.com/reference/62357/reference-article-abstract/554512552?login=false" target="_blank" rel="noreferrer">Oxford Bibliographies · Karma</a> — an overview of the history and varied meanings of karma in Hindu traditions.</p>
+              <p><a href="https://academic.oup.com/reference/62340/reference-article-abstract/554131597" target="_blank" rel="noreferrer">Oxford Bibliographies · Buddhist Theories of Causality</a> — introduces karma and other accounts of causality in Buddhist thought.</p>
+              <p><a href="https://www.cambridge.org/core/books/abs/an-introduction-to-buddhist-philosophy/kamma-samsara-and-rebirth/C2DFF5E32502D2097D55D0E257AB1A56" target="_blank" rel="noreferrer">Stephen J. Laumakis · An Introduction to Buddhist Philosophy</a> — chapter on kamma, saṃsāra and rebirth.</p>
+              <p><a href="https://link.springer.com/book/10.1007/978-1-349-11899-1" target="_blank" rel="noreferrer">Bruce R. Reichenbach · The Law of Karma: A Philosophical Study</a> — a philosophical comparison of karma, causation and fatalism.</p>
+            </div>
+            <p className="academy-article-editorial-note">Karma is best approached with intellectual humility. Study the traditions carefully, distinguish what they teach from what can be empirically tested, and let ethical reflection lead toward greater care rather than judgement.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-karma-moral-causation" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-karma-moral-causation" lessonTitle="Karma and Moral Causation Across Traditions" />
         </details>
       </section>
 
