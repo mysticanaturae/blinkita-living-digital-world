@@ -29,6 +29,7 @@ import BlinkitaAcademy from "../components/academy/BlinkitaAcademy";
 import BlinkitaLivingWorlds from "../components/living-worlds/BlinkitaLivingWorlds";
 import BlinkitaLibrary from "../components/library/BlinkitaLibrary";
 import BlinkitaCommunity from "../components/community/BlinkitaCommunity";
+import BlinkitaLivingTime from "../components/living-time/BlinkitaLivingTime";
 import BlinkitaMethod from "../components/method/BlinkitaMethod";
 import BlinkitaLivingMemory from "../components/living-memory/BlinkitaLivingMemory";
 import BlinkitaAI from "../components/ai/BlinkitaAI";
@@ -270,6 +271,15 @@ export default function AppRouter() {
         </PremiumWorldShell>
     }
 />
+<Route
+    path="/world/living-time"
+    element={
+        <PremiumWorldShell>
+            <BlinkitaLivingTime />
+        </PremiumWorldShell>
+    }
+/>
+
 <Route
     path="/world/method"
     element={
