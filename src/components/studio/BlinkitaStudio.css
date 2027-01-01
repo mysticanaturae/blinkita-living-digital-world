@@ -1298,3 +1298,30 @@
 .studio-phone-mockup{width:92px;border-width:5px;border-radius:17px}
 .studio-phone-mockup .studio-device-screen{width:100%;height:145px}
 .studio-phone-mockup .studio-device-screen img{height:58%}
+
+
+/* COVER DESIGNER — live art direction and book layout */
+.studio-cover-designer{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(250px,1fr);gap:18px;align-items:start;padding:16px;border:1px solid rgba(53,111,91,.14);border-radius:14px;background:rgba(255,255,252,.76)}
+.studio-cover-controls{display:grid;gap:12px}
+.studio-cover-live{position:relative;isolation:isolate;display:flex;align-items:stretch;aspect-ratio:2/3;min-height:360px;max-height:560px;overflow:hidden;border-radius:5px 12px 12px 5px;box-shadow:10px 12px 24px rgba(25,65,53,.2);background:#17483f;color:#fff}
+.studio-cover-live:before{position:absolute;z-index:-1;inset:0;content:"";background:linear-gradient(155deg,#17483f,#557b62)}
+.studio-cover-live-image{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;opacity:.76}
+.studio-cover-live-overlay{display:flex;flex-direction:column;justify-content:center;gap:12px;width:100%;padding:clamp(20px,4vw,34px);background:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.48))}
+.studio-cover-live-overlay>span{font:700 .55rem/1.5 Arial,sans-serif;letter-spacing:.2em}
+.studio-cover-live-overlay h3{margin:0;font:400 clamp(1.55rem,4vw,2.55rem)/1.06 Georgia,serif;overflow-wrap:anywhere}
+.studio-cover-live-overlay p{margin:0;font:italic .86rem/1.45 Georgia,serif}
+.studio-cover-live-overlay small{margin-top:18px;font:700 .62rem/1.5 Arial,sans-serif;letter-spacing:.14em}
+.studio-align-left .studio-cover-live-overlay{align-items:flex-start;text-align:left}
+.studio-align-center .studio-cover-live-overlay{align-items:center;text-align:center}
+.studio-cover-minimal{border-radius:2px}
+.studio-cover-minimal .studio-cover-live-overlay{background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.24))}
+.studio-cover-botanical{border-radius:18px 3px 18px 3px}
+.studio-cover-botanical:after{position:absolute;inset:12px;border:1px solid rgba(255,255,255,.52);content:"";pointer-events:none}
+.studio-cover-celestial .studio-cover-live-overlay{background:radial-gradient(ellipse at 50% 38%,rgba(11,23,49,.12),rgba(11,23,49,.68))}
+.studio-palette-emerald{background:#17483f}
+.studio-palette-ocean{background:#145d70}
+.studio-palette-earth{background:#8a4d38}
+.studio-palette-midnight{background:#171d39}
+.studio-palette-rose{background:#74495d}
+.studio-cover-help{grid-column:1/-1;margin:0;color:#71847a;font-size:.74rem;line-height:1.65}
+@media(max-width:760px){.studio-cover-designer{grid-template-columns:1fr}.studio-cover-live{width:min(100%,330px);margin:0 auto}.studio-cover-help{grid-column:auto}}
