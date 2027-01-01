@@ -263,7 +263,7 @@ export default function BlinkitaAcademy() {
           <div className="academy-domains-heading">
             <span className="academy-curriculum-eyebrow">THE BLINKITA KNOWLEDGE &amp; EXPERIENCE ACADEMY</span>
             <h3 id="academy-domains-title">Thirteen learning domains. Two ways to learn.</h3>
-            <p>Explore thirteen connected dimensions of human life and future readiness: BODY, MIND, SOUL, SPIRIT, TIME, LIFE, HUMANITY, DIGITAL, BUSINESS, CIVILIZATION, RESILIENCE, CREATION and CIRCLE. Each domain brings together a Knowledge Academy for understanding and an Experience Academy for practical learning.</p>
+            <p>Explore thirteen connected dimensions of human life and future readiness: TIME, BODY, MIND, SOUL, SPIRIT, LIFE, HUMANITY, DIGITAL, BUSINESS, CIVILIZATION, RESILIENCE, CREATION and CIRCLE. Each domain brings together a Knowledge Academy for understanding and an Experience Academy for practical learning.</p>
           </div>
           <div className="academy-domains-grid">
             {academyDomains.map((domain) => (
