@@ -385,6 +385,50 @@ async function prepareOffer(input, credential) {
 }
 
 
+
+async function discoverCreationIdeas(input, credential) {
+  const brief = cleanString(input.brief, 5000).trim();
+  const preference = cleanString(input.preference, 80) || "open";
+  const prompt = `Help a person discover a meaningful digital creation they could make. They may have no idea yet.
+Do not assume they are an expert, entrepreneur, author, therapist or teacher. Do not pressure them to monetise personal experience.
+Start from interests, knowledge, lived experience, skills, questions they enjoy exploring and the people they would like to serve.
+Suggest five genuinely different, achievable concepts across suitable formats. If the brief is empty, make the ideas broad and welcoming, and state what each would require from the creator.
+Do not invent qualifications, results, testimonials, research, credentials or professional permissions.
+For hypnosis, meditation or wellbeing content, avoid clinical treatment claims and identify when specialist review is needed.
+Keep the creator in control: these are proposals to review, not facts about them.
+
+Preferred format: ${preference}
+Creator's own words: ${brief || "No idea or background supplied yet. Help them explore a range of accessible starting points."}
+
+Return valid JSON only:
+{
+ "welcome":"A short reassuring sentence.",
+ "ideas":[
+  {"title":"Working title","format":"book | hypnosis | audio | course | workbook | digital-product | workshop | retreat | service | other","formatLabel":"Human-readable format","concept":"What it would be and contain.","audience":"Who it could serve.","readerNeed":"The question or need it addresses.","promise":"A realistic description of what someone may learn, explore or receive.","outline":["Part 1","Part 2","Part 3"],"whyItFits":"Why it connects to supplied information, or say exploratory idea.","firstStep":"One small next action.","creatorInput":["Important detail to decide or confirm."]}
+ ]
+}
+Return exactly five ideas. Keep fields concise and specific. Use the language of the creator's brief when supplied; otherwise use English.`;
+  const result = await requestGateway(prompt, credential, 5000);
+  const allowed = new Set(["book","hypnosis","audio","course","workbook","digital-product","workshop","retreat","service","other"]);
+  const list = (value, max=12) => Array.isArray(value) ? value.filter(x=>typeof x==="string").slice(0,max).map(x=>x.slice(0,700)) : [];
+  const ideas = (Array.isArray(result?.ideas) ? result.ideas.slice(0,5) : []).map((idea,index)=>({
+    id:"idea-"+(index+1),
+    title:cleanString(idea?.title,180)||"Creative idea "+(index+1),
+    format:allowed.has(idea?.format)?idea.format:"other",
+    formatLabel:cleanString(idea?.formatLabel,100)||"Digital creation",
+    concept:cleanString(idea?.concept,2200),
+    audience:cleanString(idea?.audience,900),
+    readerNeed:cleanString(idea?.readerNeed,900),
+    promise:cleanString(idea?.promise,900),
+    outline:list(idea?.outline,12),
+    whyItFits:cleanString(idea?.whyItFits,900),
+    firstStep:cleanString(idea?.firstStep,700),
+    creatorInput:list(idea?.creatorInput,10)
+  })).filter(idea=>idea.concept);
+  if(!ideas.length) throw new Error("The AI could not prepare usable creation ideas. Please try again with a little more context.");
+  return {welcome:cleanString(result?.welcome,500),ideas};
+}
+
 async function transcribeMediaChunk(input, credential) {
   const audio = cleanString(input.audio, MAX_AUDIO_BASE64_CHARACTERS + 1);
   const mediaType = cleanString(input.mediaType, 120).split(";")[0].toLowerCase();
@@ -469,6 +513,16 @@ export default async function bookAssistantHandler(req, res) {
       return send(res, 200, { transcript });
     } catch (error) {
       return send(res, error.status || 502, { code: error.code || "MEDIA_TRANSCRIPTION_FAILED", error: error.message || "The media transcription could not be completed." });
+    }
+  }
+
+
+  if (payload?.action === "discover-ideas") {
+    try {
+      const discovery = await discoverCreationIdeas(payload.discovery || {}, credential);
+      return send(res, 200, { discovery, model: MODEL });
+    } catch (error) {
+      return send(res, error.status || 502, { code: error.code || "AI_IDEA_DISCOVERY_FAILED", error: error.message || "BLINKITA AI could not prepare creation ideas." });
     }
   }
 

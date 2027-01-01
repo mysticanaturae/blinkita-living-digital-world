@@ -65,12 +65,15 @@ export const StudioProjects = {
     return readProjects().sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
   },
 
-  create({ title, type, brief, sourceArchiveAsset = null }) {
+  create({ title, type, brief, sourceArchiveAsset = null, creationType = null, creationLabel = null, creationPlan = null }) {
     const now = new Date().toISOString();
     const project = {
       id: globalThis.crypto?.randomUUID?.() || `studio-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
       title: title.trim(),
       type,
+      creationType,
+      creationLabel,
+      creationPlan,
       brief: brief.trim(),
       sourceArchive: sourceArchiveAsset ? {
         assetId: sourceArchiveAsset.id,

@@ -9,6 +9,7 @@ import {
 import { LibraryBooks } from "../../core/library/LibraryBooks";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
 import { importPdfAsChapters } from "../../core/studio/PdfBookImport";
+import CreationDiscovery from "./CreationDiscovery";
 
 const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
@@ -1161,6 +1162,8 @@ export default function BlinkitaStudio() {
         )
       ) : (
         <>
+          <CreationDiscovery onCreated={project => { refreshProjects(); setOpenProjectId(project.id); }} />
+
           <section className="studio-start-panel" aria-labelledby="studio-start-title">
             <div className="studio-start-copy">
               <span className="studio-section-eyebrow">YOUR NEXT CREATION STARTS HERE</span>
