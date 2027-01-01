@@ -11862,3 +11862,72 @@
 @media (max-width: 620px) {
   .academy-spirit-claim-grid { grid-template-columns: 1fr; }
 }
+
+
+/* SPIRIT · Lesson 03: transmission pathways */
+.academy-spirit-transmission-map {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid rgba(91, 130, 119, 0.24);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(231, 242, 237, 0.72), rgba(248, 245, 235, 0.82));
+}
+.academy-spirit-transmission-label {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  line-height: 1.5;
+}
+.academy-spirit-transmission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.academy-spirit-transmission-grid > div {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.84);
+}
+.academy-spirit-transmission-grid span {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #71877d;
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.academy-spirit-transmission-grid strong {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--academy-heading, #263b34);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+.academy-spirit-transmission-grid p {
+  margin: 0 0 0.7rem;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+.academy-spirit-transmission-grid small {
+  display: block;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(91, 130, 119, 0.16);
+  color: #71877d;
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+.academy-spirit-transmission-map > p {
+  margin: 1rem 0 0;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+@media (max-width: 620px) {
+  .academy-spirit-transmission-grid { grid-template-columns: 1fr; }
+}
