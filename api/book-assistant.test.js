@@ -78,6 +78,49 @@ test("POST uses the Vercel runtime OIDC header to authenticate to AI Gateway", a
   restoreEnvironment();
 });
 
+
+test("POST analyses oversized books in bounded batches and synthesises one complete strategy", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  const calls = [];
+  globalThis.fetch = async (url, options) => {
+    const body = JSON.parse(options.body);
+    calls.push(body);
+    const prompt = body.messages[1].content;
+    if (prompt.includes("MANUSCRIPT SECTION")) {
+      return { ok: true, json: async () => ({ choices: [{ message: { content: JSON.stringify({
+        summary: "A grounded section summary.",
+        themes: ["continuity"],
+        readerProblems: ["How can I continue?"],
+        readerOutcomes: ["A clearer understanding"],
+        chapterSummaries: [{ id: "chapter-1", title: "Long chapter", summary: "Section summary." }],
+        chapterPurposes: [{ id: "chapter-1", purpose: "Develops the central idea." }],
+        evidence: { summary: { chapter: "Long chapter", quote: "An exact excerpt." } },
+        needsAuthorInput: []
+      }) } }] }) };
+    }
+    return { ok: true, json: async () => ({ choices: [{ message: { content: JSON.stringify({
+      profile: { title: "Long Book", summary: "A synthesis of the full manuscript.", themes: ["continuity"], readerProblems: [], readerOutcomes: [], chapterSummaries: [] },
+      fields: { description: "A complete-book description." },
+      chapterPurposes: [{ id: "chapter-1", purpose: "Develops the central idea." }],
+      marketing: { positioning: "A distinctive position." },
+      evidence: {},
+      needsAuthorInput: []
+    }) } }] }) };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    headers: {},
+    body: { action: "prepare", book: { title: "Long Book", chapters: [{ id: "chapter-1", title: "Long chapter", content: "A useful sentence.\\n\\n".repeat(6500) }] } }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(response.body.analysisPasses, 2);
+  assert.equal(calls.length, 3);
+  assert.equal(response.body.draft.profile.title, "Long Book");
+  assert.equal(response.body.draft.marketing.positioning, "A distinctive position.");
+  restoreEnvironment();
+});
+
 test("POST rejects empty manuscripts before calling the provider", async () => {
   process.env.AI_GATEWAY_API_KEY = "test-key";
   globalThis.fetch = async () => { throw new Error("Provider should not be called"); };
