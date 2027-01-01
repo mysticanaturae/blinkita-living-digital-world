@@ -1543,39 +1543,40 @@ const academyQuestionBank = {
     }
   ],
 
-  "academy-article-spirit-105-laws-comparison": [
+
+  "academy-article-spirit-105-laws-catalogue-01-15": [
     {
-      "question": "Why is the Free-Ebooks PDF selected as the provisional base witness?",
+      "question": "What is the main purpose of the evidence-status field in each catalogue entry?",
       "options": [
-        "It is proven to be the original publication.",
-        "Its title page identifies the original author.",
-        "It provides a paginated, accessible working copy of the numbered collection, while its authority remains unverified.",
-        "It is the only version that contains 105 entries."
-      ],
-      "correctIndex": 2,
-      "explanation": "The choice is an editorial convenience for consistent transcription, not a claim that this PDF is the earliest or authoritative edition."
-    },
-    {
-      "question": "What does the wording difference between “God Source” and “Most High Source” tell us?",
-      "options": [
-        "It proves the documents have unrelated origins.",
-        "It is a textual variant that should be recorded rather than silently harmonised.",
-        "It proves one version is scientifically accurate.",
-        "It shows that the numbered laws have changed order."
+        "To decide whether a spiritual teaching is personally meaningful.",
+        "To distinguish the type of claim and whether factual elements have independent support.",
+        "To rank the laws by spiritual importance.",
+        "To prove that every entry is scientifically false."
       ],
       "correctIndex": 1,
-      "explanation": "A wording difference is evidence of variation between witnesses. It does not, by itself, establish which wording came first."
+      "explanation": "The evidence-status field separates claim categories and the support available for factual statements. It does not decide personal meaning."
     },
     {
-      "question": "What is the correct way to handle a spiritual statement presented as a universal law?",
+      "question": "Why should the scientific meaning of “chemical affinity” be separated from the metaphysical wording in Law 9?",
       "options": [
-        "Treat every numbered statement as a scientific law.",
-        "Reject it because it is not a scientific formula.",
-        "Record its wording and source, then identify its claim category and evidence status separately.",
-        "Assume the most repeated version is the original."
+        "Because the same term can be used in different explanatory frameworks, and one does not prove the other.",
+        "Because chemistry does not study atoms.",
+        "Because all spiritual language is meaningless.",
+        "Because the source gives a complete modern chemistry explanation."
       ],
-      "correctIndex": 2,
-      "explanation": "Source fidelity and careful classification allow spiritual teachings to be studied respectfully without presenting them as scientifically established laws."
+      "correctIndex": 0,
+      "explanation": "Scientific concepts and metaphysical interpretations need separate definitions and evidence. Shared vocabulary is not proof of shared mechanism."
+    },
+    {
+      "question": "Which statement best describes the Law of Cycles entry?",
+      "options": [
+        "Science proves that every personal loss must be followed by an equivalent gain.",
+        "Natural cycles such as day and night exist, but the source extends this observation into a broader philosophical claim.",
+        "There are no recurring patterns in nature.",
+        "All events occur on fixed cycles of exactly the same duration."
+      ],
+      "correctIndex": 1,
+      "explanation": "Many natural cycles are observable, but the wider claim that everything that falls must rise again is not established by that observation."
     }
   ],
   "academy-article-spirit-universal-principles": [
