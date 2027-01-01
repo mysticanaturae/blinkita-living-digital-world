@@ -741,3 +741,47 @@
 .community-directory-empty p { margin: 0; color: #687f74; font-size: .82rem; }
 .community-directory-privacy { padding-top: 13px; border-top: 1px solid rgba(53,111,91,.1); }
 @media (max-width: 700px) { .community-directory { padding: 18px; } .community-directory-grid { grid-template-columns: 1fr; } .community-directory-card-top { align-items: flex-start; } }
+
+/* CLOUD CIRCLE MANAGEMENT */
+.community-circle-card-actions,
+.community-circle-edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.community-circle-edit-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(53,111,91,.12);
+}
+.community-circle-edit-form label {
+  display: grid;
+  gap: 6px;
+  color: #527265;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.community-circle-edit-form input,
+.community-circle-edit-form textarea,
+.community-circle-edit-form select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 9px;
+  padding: 10px 11px;
+  background: rgba(255,255,255,.88);
+  color: #19483f;
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.community-circle-submit:disabled,
+.community-circle-archive:disabled {
+  opacity: .55;
+  cursor: wait;
+}
