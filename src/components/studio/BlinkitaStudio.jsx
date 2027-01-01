@@ -14,6 +14,7 @@ const EMPTY_FORM = { title: "", type: "book", brief: "" };
 function BookWorkspace({ project, onUpdate, onClose }) {
   const navigate = useNavigate();
   const book = project.book || { subtitle: "", author: "", language: "en", copyright: "", coverImage: null, backCoverText: "", backCoverImage: null, audience: "", promise: "", voice: "", chapters: [] };
+  const bookImageSignature = [book.coverImage?.assetId, book.backCoverImage?.assetId, ...book.chapters.map(chapter => chapter.image?.assetId || "")].join("|");
   const [activeChapterId, setActiveChapterId] = useState(book.chapters[0]?.id || "");
   const [publishNotice, setPublishNotice] = useState("");
   const [isPublished, setIsPublished] = useState(false);
@@ -27,7 +28,7 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     Promise.all(ids.map(async id => { const record = await CreativeArchive.get(id); if (record?.blob) urls[id] = URL.createObjectURL(record.blob); }))
       .then(() => { if (active) setImageUrls(urls); else Object.values(urls).forEach(URL.revokeObjectURL); });
     return () => { active = false; Object.values(urls).forEach(URL.revokeObjectURL); };
-  }, [book.coverImage?.assetId, book.backCoverImage?.assetId, book.chapters.map(chapter => chapter.image?.assetId || "").join("|")]);
+  }, [bookImageSignature]);
 
   async function addBookImage(file, target, chapterId = null) {
     if (!file) return;
