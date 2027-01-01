@@ -24,6 +24,10 @@ If the base schema was previously attempted and failed, first inspect the databa
 
 ## Post-install verification
 
+After all six migrations have completed, run `supabase/verify_multiverse_setup.sql` in the Supabase SQL Editor. This read-only verification script checks that all seven required tables exist, RLS is enabled on each, the three protected invitation/member functions are present and executable by authenticated users, Circle messages are included in the Realtime publication, direct invitation UPDATE policies are absent, and private identity/membership/invitation/message tables have no anonymous policies. It raises an error at the first failed check and emits a success notice only when all checks pass.
+
+The individual queries below remain available when you need to inspect a particular part of the installation.
+
 Run this read-only query in the SQL Editor. It checks that the expected tables exist and that Row Level Security is enabled.
 
 ```sql
