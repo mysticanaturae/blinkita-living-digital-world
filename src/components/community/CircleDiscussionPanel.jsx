@@ -23,6 +23,7 @@ export default function CircleDiscussionPanel({ circles = [], signedIn = false }
         .filter((circle, index, list) => list.findIndex(item => item.id === circle.id) === index)
         .filter(circle => circle.status === "active");
     const circleKey = ownerCircles.map(circle => circle.id).sort().join("|");
+    const availableCircleIds = availableCircles.map(circle => circle.id).join("|");
 
     React.useEffect(() => {
         let active = true;
@@ -58,7 +59,7 @@ export default function CircleDiscussionPanel({ circles = [], signedIn = false }
         if (!availableCircles.some(circle => circle.id === selectedCircleId)) {
             setSelectedCircleId(availableCircles[0].id);
         }
-    }, [availableCircles.map(circle => circle.id).join("|"), selectedCircleId]);
+    }, [availableCircleIds, selectedCircleId]);
 
     const loadMessages = React.useCallback(async (circleId = selectedCircleId) => {
         if (!circleId || !signedIn) return;
