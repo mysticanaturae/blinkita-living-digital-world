@@ -1,4 +1,3 @@
-import { useMemo } from "react";
 import { getWorldState } from "../../core/state/WorldState";
 import {
     calculateLivingTime,
@@ -66,7 +65,7 @@ const constellationNames = {
 };
 
 export default function BlinkitaLivingTime() {
-    const today = useMemo(() => getBelizeDate(), []);
+    const today = getBelizeDate();
     const currentPeriod = getBlinkita13PeriodForDate(today);
     const currentPeriodIndex = BLINKITA_13_CALENDAR.periods.findIndex(
         period => period.id === currentPeriod?.id
@@ -74,16 +73,14 @@ export default function BlinkitaLivingTime() {
     const nextPeriod = currentPeriodIndex >= 0
         ? BLINKITA_13_CALENDAR.periods[currentPeriodIndex + 1] || null
         : null;
-    const upcomingEvents = useMemo(
-        () => getUpcomingAstronomicalEvents(planetaryEvents2027, new Date(), 5),
-        []
+    const upcomingEvents = getUpcomingAstronomicalEvents(
+        planetaryEvents2027,
+        new Date(),
+        5
     );
-    const todayTzolkin = useMemo(() => calculateTzolkin(today), [today]);
+    const todayTzolkin = calculateTzolkin(today);
     const birthMatrix = getWorldState()?.creator?.identity?.birthMatrix || null;
-    const personalTime = useMemo(
-        () => calculateLivingTime(birthMatrix, todayTzolkin),
-        [birthMatrix, todayTzolkin]
-    );
+    const personalTime = calculateLivingTime(birthMatrix, todayTzolkin);
     const tone = tzolkinTones.find(item => item.number === todayTzolkin.tone.number);
     const dateLabel = new Intl.DateTimeFormat("en-US", {
         timeZone: "UTC",
