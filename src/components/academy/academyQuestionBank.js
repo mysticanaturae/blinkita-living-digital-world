@@ -2466,8 +2466,6 @@ const academyQuestionBank = {
     }
   ],
 
-,
-
   "academy-article-spirit-discernment-humility-authority": [
     {
       "question": "Which statement best distinguishes a direct experience from an interpretation?",
