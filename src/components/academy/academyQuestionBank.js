@@ -2255,6 +2255,28 @@ const academyQuestionBank = {
       "explanation": "The collaboration was designed to compare theories using predictions agreed in advance. Its findings challenged some predictions and informed the debate, but did not establish a final theory of consciousness."
     }
   ],
+
+  "academy-article-spirit-meaning-discovery": [
+    {
+      "question": "Which three dimensions are commonly used in psychological research to describe meaning in life?",
+      "options": ["Happiness, wealth and popularity.","Coherence, purpose and significance.","Memory, intelligence and attention.","Freedom, productivity and certainty."],
+      "correctIndex": 1,
+      "explanation": "A widely used framework distinguishes coherence (life makes sense), purpose (valued direction) and significance (a sense that life matters)."
+    },
+    {
+      "question": "Which statement best distinguishes meaning from happiness?",
+      "options": ["Meaning and happiness are identical in every psychological model.","A meaningful activity must always feel pleasant.","Meaning can involve valued commitment and contribution even when an experience is difficult or not immediately pleasurable.","Happiness is always harmful to a meaningful life."],
+      "correctIndex": 2,
+      "explanation": "Meaning and positive feeling can overlap, but they are not the same. Some demanding experiences are meaningful, while some pleasant moments may not contribute to a person's larger sense of direction."
+    },
+    {
+      "question": "What is a careful way to understand Frankl's discussion of meaning in suffering?",
+      "options": ["Everyone should remain in painful situations because suffering is always beneficial.","A person is responsible for causing or deserving their suffering.","Every tragedy contains a hidden lesson that must be found immediately.","People may sometimes choose an attitude toward circumstances they cannot change, but this does not justify harm or deny the need for support and practical change."],
+      "correctIndex": 3,
+      "explanation": "Frankl's framework explores meaning and attitude in the face of unavoidable circumstances. It should never be used to romanticise suffering, excuse injustice or discourage safety, care and treatment."
+    }
+  ],
+
 };
 
 export default academyQuestionBank;
