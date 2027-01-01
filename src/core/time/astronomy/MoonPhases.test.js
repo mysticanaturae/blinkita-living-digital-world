@@ -20,13 +20,16 @@ const sample = {
 
 test("Moon phase dataset preserves source local times and UTC instants", () => {
     assert.deepEqual(validateMoonPhaseDataset(moonPhases2027), { valid: true, errors: [] });
-    assert.equal(moonPhases2027.events.length, 26);
+    assert.equal(moonPhases2027.events.length, 54);
     assert.equal(moonPhases2027.events[0].utc, "2026-12-24T01:28Z");
-    assert.equal(moonPhases2027.events[1].utc, "2027-01-07T20:24Z");
+    assert.equal(moonPhases2027.events[1].phase, "last_quarter");
+    assert.equal(moonPhases2027.events[2].utc, "2027-01-07T20:24Z");
+    assert.equal(moonPhases2027.events.at(-1).utc, "2028-01-18T19:26Z");
 });
 
 test("date lookup returns only the requested local date", () => {
     assert.equal(getMoonPhasesForDate(moonPhases2027, "2027-01-07")[0].phase, "new");
+    assert.equal(getMoonPhasesForDate(moonPhases2027, "2027-01-15")[0].phase, "first_quarter");
     assert.deepEqual(getMoonPhasesForDate(moonPhases2027, "2027-01-08"), []);
     assert.deepEqual(getMoonPhasesForDate(moonPhases2027, "2027-02-30"), []);
 });
@@ -34,7 +37,7 @@ test("date lookup returns only the requested local date", () => {
 test("upcoming phases are ordered by their exact UTC instant", () => {
     const phases = getUpcomingMoonPhases(moonPhases2027, "2027-01-01T00:00Z", 3);
     assert.deepEqual(phases.map(event => event.id), [
-        "2027-01-07:new", "2027-01-22:full", "2027-02-06:new"
+        "2027-01-07T20:24Z:new", "2027-01-15T20:34Z:first_quarter", "2027-01-22T12:17Z:full"
     ]);
 });
 
