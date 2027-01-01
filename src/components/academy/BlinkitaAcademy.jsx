@@ -78,6 +78,7 @@ const academyLessonLinks = {
   "Contemplative, mystical and philosophical approaches": "academy-article-spirit-contemplative-mystical-philosophical",
   "Sacred texts, interpretation and historical context": "academy-article-spirit-sacred-texts-context",
   "Respectful dialogue across worldviews": "academy-article-spirit-respectful-dialogue",
+  "Spirituality within ordinary embodied life": "academy-article-spirit-ordinary-embodied-life",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5801,7 +5802,108 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">You can remain rooted in what you know and still make room for another person's humanity. The quality of dialogue is measured not by how quickly people agree, but by how honestly they listen, speak, question and respect boundaries.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-respectful-dialogue" />
+
           <AcademyLessonProgress lessonId="academy-article-spirit-respectful-dialogue" lessonTitle="Respectful Dialogue Across Worldviews" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-ordinary-embodied-life" aria-labelledby="spirit-ordinary-embodied-life-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 05 · LESSON 01</span>
+          <h2 id="spirit-ordinary-embodied-life-title">Spirituality Within Ordinary Embodied Life</h2>
+          <p>Explore how meaning, attention, values and spiritual practice can take shape through the body, relationships and the ordinary rhythms of daily life.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">Spirituality is often imagined as something that happens somewhere else: in a retreat, a ceremony, a temple, a forest, a meditation room or an extraordinary experience. Yet much of human life takes place in ordinary settings. We wake, eat, wash, work, care for others, move through the world, make decisions, experience pain, repair relationships and rest. For many people, these ordinary activities are also where values become visible and where a sense of meaning is tested. This lesson explores spirituality as lived and embodied experience without assuming that every person understands it in religious or supernatural terms.</p>
+
+            <h3>1. Spirituality is lived, not only believed</h3>
+            <p>Beliefs and ideas matter, but they are not the whole of a person's life. Researchers studying lived religion and everyday spirituality examine what people actually do: how they pray, care, celebrate, grieve, prepare food, mark time, relate to places and make ethical decisions. Such practices can be formal or informal, communal or individual, religious or non-religious.</p>
+            <p>It is useful to distinguish a stated belief from a lived pattern. Someone may describe compassion as a central value, for example, while the daily expression of that value appears in how they speak to a tired family member, treat a stranger or respond when they have made a mistake. Practice does not prove the truth of a metaphysical belief, but it shows how a worldview is embodied in conduct.</p>
+
+            <h3>2. The body is part of spiritual experience</h3>
+            <p>Human beings do not experience life as disembodied minds. Posture, movement, breath, fatigue, pain, pleasure, sensory perception, hunger, touch and voice all shape how we encounter the world. In religious and spiritual settings, bodies participate through kneeling, bowing, dancing, fasting, singing, walking, washing, sitting in silence or sharing a meal. The meaning of these actions depends on the tradition and context in which they are practised.</p>
+            <p>Embodiment does not mean that every bodily sensation is a spiritual message. Sensations are real experiences, but their causes and meanings can be complex. A racing heart may accompany awe, excitement, illness, fear or exertion. Attentive awareness begins by noticing what is happening without rushing to assign a single explanation.</p>
+
+            <h3>3. Ordinary activities can become attentive practices</h3>
+            <p>Walking, gardening, cooking, cleaning, caring for a child, making something by hand or listening to another person can become occasions for attention and reflection. The activity itself does not automatically become sacred or transformative. Its meaning is shaped by intention, context, relationship and the quality of attention brought to it.</p>
+            <p>For one person, preparing a meal may be an expression of prayer and gratitude. For another, it may be a practical act of care with no religious meaning. Both accounts deserve to be described accurately. A practice should not be presented as universal simply because it is meaningful to one person or community.</p>
+
+            <div className="academy-spirit-ordinary-map" role="group" aria-label="A model showing how ordinary activity can become meaningful lived practice through attention, values, relationship and reflection">
+              <div className="academy-spirit-ordinary-map-title">FROM ORDINARY ACTIVITY TO LIVED MEANING</div>
+              <div className="academy-spirit-ordinary-map-grid">
+                <div><span>01 · ACTIVITY</span><strong>What is happening?</strong><small>Walking, preparing food, working, resting or caring.</small></div>
+                <div><span>02 · ATTENTION</span><strong>What do I notice?</strong><small>Sensations, thoughts, surroundings and needs.</small></div>
+                <div><span>03 · VALUES</span><strong>What matters here?</strong><small>Care, honesty, gratitude, responsibility or reverence.</small></div>
+                <div><span>04 · RELATIONSHIP</span><strong>Who or what is involved?</strong><small>Other people, place, community and the living world.</small></div>
+                <div><span>05 · RESPONSE</span><strong>What will I do?</strong><small>A practical action, a boundary, repair or a moment of rest.</small></div>
+              </div>
+              <p className="academy-spirit-ordinary-map-note">This is a reflective learning model, not a universal spiritual law. Meaning may emerge in different ways, and not every ordinary activity needs to be spiritualised.</p>
+            </div>
+
+            <h3>4. Presence is not constant calm</h3>
+            <p>Being present does not mean feeling peaceful every moment, suppressing difficult emotions or maintaining uninterrupted attention. Human attention naturally moves. People become distracted, tired, worried, overwhelmed or absorbed in practical demands. A realistic practice is the ability to notice that attention has wandered and, when appropriate, gently return to what matters.</p>
+            <p>Presence can include acknowledging grief, anger, uncertainty or exhaustion. It does not require pretending that hardship is beautiful or that every painful event contains a hidden lesson. Sometimes the most grounded response is to seek help, rest, protect oneself or change an unjust situation.</p>
+
+            <h3>5. Relationships are part of embodied life</h3>
+            <p>Spiritual values are often tested in relationship. Listening, keeping a promise, apologising, sharing responsibility, caring for someone who is vulnerable and respecting another person's boundaries are not abstract ideas. They require time, emotional effort and practical action.</p>
+            <p>Care should not be confused with self-erasure. Compassion does not require accepting abuse, remaining in unsafe situations or carrying responsibilities that belong to other people. Healthy spiritual integration includes dignity, consent, reciprocity and the ability to say no.</p>
+
+            <h3>6. Nature, place and belonging</h3>
+            <p>Many people experience nature as a source of wonder, humility, connection or reverence. Others understand their relationship with land and water through specific religious, ancestral or Indigenous knowledge traditions. These relationships are not interchangeable. A general feeling of connection to nature should not be presented as equivalent to the knowledge, responsibilities or protocols of a particular community.</p>
+            <p>Place matters. Weather, landscape, local ecology, history, language, family and community shape the way people live and interpret the world. When learning from Indigenous perspectives, identify the people and place involved, listen to knowledge holders and avoid turning distinct traditions into a generic message about “ancient wisdom.”</p>
+
+            <h3>7. Ritual and rhythm in everyday life</h3>
+            <p>A ritual is an action shaped by symbolic meaning, repetition, shared convention or a deliberate transition. Some rituals are formal and community-defined; others are personal habits such as lighting a candle, pausing before a meal, marking a birthday or taking a quiet walk at the end of the day. These categories should not be confused. A personal routine does not automatically carry the authority or cultural status of a community's ceremony.</p>
+            <p>Rhythms can help people make space for what they value. A short pause before beginning work, a weekly family meal or a regular time for reflection may create continuity. The practice is useful when it supports life, not when it becomes a rigid rule that produces guilt or fear.</p>
+
+            <h3>8. Work, creativity and service</h3>
+            <p>Work can express skill, contribution, responsibility and creativity. It can also be exhausting, poorly paid, unsafe or shaped by unequal conditions. Calling all work a spiritual practice can hide exploitation and place an unfair burden on people who need better conditions. Meaningful work should not be used as an excuse to ignore rest, fair treatment or material needs.</p>
+            <p>Creativity can be a way of paying attention, giving form to an idea or contributing something useful or beautiful. Service can express solidarity and care when it respects the needs and agency of the people involved. Neither requires a person to be endlessly productive or available to everyone.</p>
+
+            <h3>9. Gratitude without denying reality</h3>
+            <p>Gratitude can direct attention towards support, beauty, generosity and resources that might otherwise go unnoticed. It does not require someone to be grateful for harm, injustice, illness, exploitation or loss. Gratitude and grief can exist together. Appreciation is most honest when it leaves room for the full truth of a person's circumstances.</p>
+            <p>Rather than forcing a positive interpretation, try asking: what helped me today? What deserves acknowledgement? What remains difficult and needs attention? This allows gratitude to coexist with discernment and action.</p>
+
+            <h3>10. Discernment: meaning is not the same as proof</h3>
+            <p>A meaningful experience can change how a person understands their life. That significance deserves respectful attention. It does not automatically establish an external or supernatural explanation. A coincidence may feel deeply personal; a dream may prompt reflection; a bodily sensation may invite care. Further claims about causes, predictions or other people require evidence appropriate to the claim.</p>
+            <p>Discernment asks several questions: what did I directly experience? What interpretation am I adding? What other explanations are possible? Does this interpretation encourage responsible action, or does it create fear, dependency or pressure? Can I remain open to correction?</p>
+
+            <h3>11. Spiritual bypassing and avoidance</h3>
+            <p>Spiritual language can sometimes be used to avoid ordinary responsibilities or painful realities. This is often called spiritual bypassing: using spiritual beliefs or practices to sidestep difficult emotions, unresolved conflict, accountability, trauma or practical problems. Examples include telling someone to “raise their vibration” instead of listening to their distress, calling a boundary unspiritual, or treating illness as evidence of a person's failure to think positively.</p>
+            <p>Reflection can support people, but it should not replace medical care, psychological support, material assistance, conflict resolution or action against harm when these are needed. A spiritual interpretation should never be used to blame someone for suffering or to discourage appropriate help.</p>
+
+            <h3>12. A practical exercise: one ordinary moment, fully noticed</h3>
+            <p>Choose an ordinary activity that is safe and realistic for you: preparing a drink, watering a plant, walking outside, washing a dish or listening to someone. Spend a few minutes doing only that activity as attentively as you comfortably can. Notice the body, the surroundings, the thoughts that arise and the practical needs involved.</p>
+            <p>Afterwards, write a few sentences: What did I notice? Which value was present or needed? Who or what was affected by this activity? Is there one small action that would make my next response more caring, honest or responsible? Do not judge the exercise by whether you felt peaceful or had an unusual experience.</p>
+
+            <figure className="academy-article-figure">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Man_tending_to_plants_in_a_lush_garden_during_bright_daytime.jpg" alt="A person tending plants among green foliage in a sunlit garden, illustrating attentive care through an ordinary activity." loading="lazy" />
+              <figcaption>Gardening as an ordinary embodied activity involving attention and care. Photograph by Shixart1985, Wikimedia Commons, CC BY 2.0. <a href="https://commons.wikimedia.org/wiki/File:Man_tending_to_plants_in_a_lush_garden_during_bright_daytime.jpg" target="_blank" rel="noreferrer">Image source and licence</a>.</figcaption>
+            </figure>
+
+            <h3>Further learning: watch and explore</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Are You Here Right Now? The Surprising Power of Paying Attention</strong><p>Darlene Mininni discusses presence and attention in ordinary life, from a health psychology perspective.</p><a href="https://www.youtube.com/watch?v=m-aJNdtg68o" target="_blank" rel="noreferrer">Watch the TEDxUCLA talk ↗</a></div>
+              <div className="academy-video-resource"><strong>How to Tap into Your Awareness</strong><p>Yongey Mingyur Rinpoche introduces accessible ways to work with awareness and the changing flow of experience.</p><a href="https://www.ted.com/talks/yongey_mingyur_rinpoche_how_to_tap_into_your_awareness_and_why_meditation_is_easier_than_you_think" target="_blank" rel="noreferrer">Watch the TED talk ↗</a></div>
+              <div className="academy-video-resource"><strong>Be More Present in Your Life</strong><p>Thomas Levine reflects on presence, everyday experience and the role of practice in responding to life's challenges.</p><a href="https://www.youtube.com/watch?v=SaTHkT3wEUw" target="_blank" rel="noreferrer">Watch the TEDx talk ↗</a></div>
+            </div>
+
+            <h3>Further reading and source notes</h3>
+            <div className="academy-article-reading-list">
+              <p><a href="https://www.scielo.org.za/scielo.php?pid=S2074-77052022000100054&amp;script=sci_arttext" target="_blank" rel="noreferrer">Walker (2022) · “Where the unbelievable and the obvious collide”: Spiritual practices and everyday life</a> — an open-access study of ordinary activities, embodied practices and lived spirituality.</p>
+              <p><a href="https://academic.oup.com/book/25763/chapter-abstract/193329171" target="_blank" rel="noreferrer">McGuire (2007) · Embodied Practices: Negotiation and Resistance</a> — a study of bodies, senses, movement and everyday lived religion.</p>
+              <p><a href="https://academic.oup.com/princeton-scholarship-online/book/37492/chapter-abstract/331680356" target="_blank" rel="noreferrer">Wuthnow (2020) · Bodies</a> — research on the role of bodies in religious practices and everyday devotion.</p>
+              <p><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.994508/full" target="_blank" rel="noreferrer">Celidwen &amp; Keltner (2023) · Kin relationality and ecological belonging</a> — a cultural psychology review exploring relationality, ecological belonging and cultural variation in Indigenous perspectives.</p>
+              <p><a href="https://www.cambridge.org/core/journals/religious-studies/article/abs/embodied-world-construction-a-phenomenology-of-ritual/B8783EE7136301A0CA6A29EE5EEDD231" target="_blank" rel="noreferrer">Williams (2023) · Embodied world construction: a phenomenology of ritual</a> — an academic discussion of how ritual can shape perception and experience.</p>
+              <p><a href="https://www.nctsn.org/resources/spiritual-bypassing" target="_blank" rel="noreferrer">Further context on spiritual bypassing</a> — use this topic as a prompt for critical reflection, not as a diagnosis of another person.</p>
+            </div>
+            <p className="academy-article-editorial-note">A meaningful life is not built only in exceptional moments. It is also shaped through ordinary choices: how we inhabit the body, care for relationships, respond to the world and take responsibility for what our values ask of us.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-ordinary-embodied-life" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-ordinary-embodied-life" lessonTitle="Spirituality Within Ordinary Embodied Life" />
         </details>
       </section>
 
