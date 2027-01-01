@@ -2403,6 +2403,27 @@ const academyQuestionBank = {
     }
   ],
 
+  "academy-article-spirit-nature-belonging-reverence": [
+    {
+      "question": "Why should comparative study avoid describing all Indigenous peoples as having one shared worldview?",
+      "options": ["Because Indigenous knowledge is never connected with land.", "Because distinct peoples and communities have their own languages, histories, rights and knowledge protocols.", "Because only written sources count as knowledge.", "Because Indigenous communities never discuss ecological matters."],
+      "correctIndex": 1,
+      "explanation": "Indigenous peoples are diverse. Responsible study identifies the specific people, place, source and knowledge holders rather than imposing a single universal description."
+    },
+    {
+      "question": "What is the relationship between reverence for nature and environmental responsibility?",
+      "options": ["A feeling of reverence automatically protects an ecosystem.", "Spiritual beliefs make ecological science unnecessary.", "Reverence can motivate care, but practical protection also requires knowledge, accountability and collective action.", "Environmental responsibility belongs only to individuals."],
+      "correctIndex": 2,
+      "explanation": "Meaning and reverence can support care, but ecological outcomes also depend on science, governance, community participation and structural conditions."
+    },
+    {
+      "question": "What is an important ethical principle when working with Indigenous cultural or ecological knowledge?",
+      "options": ["Assume all knowledge should be publicly available.", "Share teachings if they seem beneficial.", "Treat one person's account as universal.", "Respect community authority, protocols and free, prior and informed consent."],
+      "correctIndex": 3,
+      "explanation": "Knowledge sharing should respect the rights and protocols of the communities and knowledge holders concerned, including their right to withhold or limit access."
+    }
+  ],
+
   "academy-article-spirit-ordinary-embodied-life": [
     {
       "question": "What does it mean to approach spirituality as embodied and lived experience?",
