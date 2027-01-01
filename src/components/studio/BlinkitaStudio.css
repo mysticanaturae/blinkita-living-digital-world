@@ -1243,3 +1243,25 @@
   .studio-book-promotion { padding: 17px; }
   .studio-book-promotion .studio-form-actions { align-items: stretch; }
 }
+
+
+.studio-source-origin {
+  display: grid;
+  gap: 0.55rem;
+  margin: 1.25rem 0 1.5rem;
+  padding: 1.15rem 1.3rem;
+  border: 1px solid rgba(177, 145, 79, 0.34);
+  border-radius: 14px;
+  background: rgba(248, 245, 235, 0.72);
+}
+.studio-source-origin strong {
+  color: var(--studio-ink, #243b34);
+  overflow-wrap: anywhere;
+}
+.studio-source-origin p {
+  margin: 0;
+  line-height: 1.55;
+}
+.studio-source-origin .studio-secondary-button {
+  justify-self: start;
+}
