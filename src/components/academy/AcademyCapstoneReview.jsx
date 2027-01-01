@@ -55,6 +55,48 @@ export default function AcademyCapstoneReview({ learnerName = "" }) {
     };
   }, []);
 
+  const importProjectPackage = (domain, file) => {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const payload = JSON.parse(String(reader.result || ""));
+        if (
+          payload.schema !== "blinkita-academy-capstone-submission" ||
+          payload.schemaVersion !== 1 ||
+          payload.domainId !== domain.id ||
+          !payload.sections ||
+          typeof payload.sections !== "object"
+        ) {
+          window.alert("This file is not a valid project package for the selected domain.");
+          return;
+        }
+        const sections = payload.sections;
+        setDrafts(current => ({
+          ...current,
+          [domain.id]: {
+            ...(current[domain.id] || freshDraft(domain.id)),
+            projectTitle: String(payload.projectTitle || sections.projectTitle || ""),
+            materialReviewed: [
+              "Imported learner project package",
+              "Exported: " + String(payload.exportedAt || "date not supplied"),
+              "Presentation format: " + String(payload.presentationFormat || "not selected"),
+              "External link: " + String(payload.externalLink || "not provided"),
+              "",
+              ...Object.entries(sections).map(([key, value]) => key.toUpperCase() + ":\n" + String(value || ""))
+            ].join("\n\n"),
+            importedPackage: true
+          }
+        }));
+        window.alert("Project package imported into this review form. Please inspect the actual work and complete every assessment field before saving a review.");
+      } catch {
+        window.alert("The selected file could not be read as a project package.");
+      }
+    };
+    reader.onerror = () => window.alert("The selected file could not be read.");
+    reader.readAsText(file);
+  };
+
   const update = (domainId, field, value) => setDrafts(current => ({
     ...current,
     [domainId]: { ...(current[domainId] || freshDraft(domainId)), [field]: value }
@@ -116,6 +158,7 @@ export default function AcademyCapstoneReview({ learnerName = "" }) {
           <summary><span><strong>{domain.number} · {domain.name}</strong><small>{passed ? "COMPETENCE REVIEW PASSED" : saved ? "REVIEW SAVED · REVISION REQUIRED" : "AWAITING PROJECT REVIEW"}</small></span><span aria-hidden="true">+</span></summary>
           <div className="academy-capstone-review-body">
             <p className="academy-capstone-review-task">{blueprint.task}</p>
+            <label className="academy-capstone-review-import"><strong>IMPORT LEARNER PROJECT PACKAGE (.JSON)</strong><input type="file" accept="application/json,.json" onChange={event => { importProjectPackage(domain, event.target.files?.[0]); event.target.value = ""; }}/><small>Importing fills the project details for your review. It does not verify authorship or replace inspection of the original work.</small></label>
             <label><strong>PROJECT TITLE</strong><input value={draft.projectTitle} onChange={event => update(domain.id, "projectTitle", event.target.value)} placeholder="Title of the project reviewed"/></label>
             <label><strong>WHAT MATERIAL DID YOU PERSONALLY REVIEW?</strong><textarea rows="3" value={draft.materialReviewed} onChange={event => update(domain.id, "materialReviewed", event.target.value)} placeholder="Identify the documents, demonstration, presentation, prototype or evidence you inspected."/></label>
             <div className="academy-capstone-review-rubric"><strong>ASSESSMENT RUBRIC · RATE EACH CRITERION</strong>
