@@ -5,12 +5,14 @@ import {
   STUDIO_STAGES,
   StudioProjects
 } from "../../core/studio/StudioProjects";
+import { LibraryBooks } from "../../core/library/LibraryBooks";
 
 const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
 function BookWorkspace({ project, onUpdate, onClose }) {
   const book = project.book || { subtitle: "", audience: "", promise: "", voice: "", chapters: [] };
   const [activeChapterId, setActiveChapterId] = useState(book.chapters[0]?.id || "");
+  const [publishNotice, setPublishNotice] = useState("");
   const activeChapter = book.chapters.find(chapter => chapter.id === activeChapterId) || book.chapters[0];
 
   function updateBook(patch) {
@@ -41,6 +43,23 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     const remaining = book.chapters.filter(chapter => chapter.id !== chapterId);
     updateBook({ chapters: remaining });
     if (activeChapterId === chapterId) setActiveChapterId(remaining[0].id);
+  }
+
+  function publishBook() {
+    const result = LibraryBooks.publish(project);
+    if (!result.ok) {
+      const messages = {
+        "not-a-book": "This workspace is not a book project.",
+        "empty-manuscript": "Add some chapter text before publishing a reading edition.",
+        "storage-unavailable": "The browser could not save this edition. Export a backup and try again."
+      };
+      setPublishNotice(messages[result.reason] || "The book could not be added to your Library.");
+      return;
+    }
+    onUpdate({ stage: "publish" });
+    setPublishNotice(result.updated
+      ? "Your Library edition has been updated. Open Library to read or export it."
+      : "Your digital reading edition is now saved in your Library on this device.");
   }
 
   function exportManuscript() {
@@ -102,6 +121,8 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           </div>
           <button type="button" className="studio-add-chapter" onClick={addChapter}>＋ ADD A CHAPTER</button>
           <button type="button" className="studio-export-button" onClick={exportManuscript}>↓ EXPORT MANUSCRIPT (.TXT)</button>
+          <button type="button" className="studio-publish-button" onClick={publishBook}>PUBLISH READING EDITION →</button>
+          {publishNotice && <p className="studio-publish-notice" role="status">{publishNotice}</p>}
         </aside>
 
         <div className="studio-book-main">
