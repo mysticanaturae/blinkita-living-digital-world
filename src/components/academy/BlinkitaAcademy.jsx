@@ -74,6 +74,7 @@ const academyLessonLinks = {
   "Free will, agency and personal responsibility": "academy-article-spirit-free-will-agency",
   "Karma and moral causation across traditions": "academy-article-spirit-karma-moral-causation",
   "Purpose, service and ethical living": "academy-article-spirit-purpose-service-ethics",
+  "Comparing spiritual traditions without flattening differences": "academy-article-spirit-comparative-traditions",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5265,6 +5266,155 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-purpose-service-ethics" />
           <AcademyLessonProgress lessonId="academy-article-spirit-purpose-service-ethics" lessonTitle="Purpose, Service and Ethical Living" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-comparative-traditions" aria-labelledby="spirit-comparative-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 04 · LESSON 01</span>
+          <h2 id="spirit-comparative-title">Comparing Spiritual Traditions Without Flattening Differences</h2>
+          <p>Learn how to study religious and spiritual worldviews with curiosity, historical care and intellectual honesty, recognising meaningful connections without pretending that every tradition teaches the same thing.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">When we encounter a spiritual idea that feels familiar, it is tempting to translate it immediately into the language we already know. A teaching about compassion becomes “the same as” another tradition's teaching about love. A ritual of renewal becomes a version of a practice we have seen elsewhere. A sacred account of time becomes a universal calendar theory. The resemblance may be worth exploring, but resemblance alone does not establish identity.</p>
+            <p>Comparative study is most valuable when it allows traditions to illuminate one another while preserving their particular histories, languages, concepts and living communities. The aim is not to collect similarities until every difference disappears. It is to learn how to ask better questions, listen carefully and recognise both connection and genuine disagreement.</p>
+
+            <h3>1. What comparative study is for</h3>
+            <p>Comparative philosophy of religion examines concepts, arguments, practices and questions across different religious and philosophical traditions. It can ask how traditions understand reality, the self, suffering, liberation, the divine, ethical life, knowledge, ritual and community. Some comparisons focus on similarities; others reveal important differences or challenge assumptions within the traditions being studied.</p>
+            <p>Comparison is not a contest in which one tradition must win. Nor is it a search for a single hidden doctrine beneath all religions. A careful comparison makes its question explicit, identifies what is being compared and explains why the comparison is useful.</p>
+            <p>There is also a difference between studying a tradition from the outside and participating in it as a practitioner. Academic research can investigate texts, institutions, histories and practices. It cannot automatically replace the knowledge, commitments or lived experience of the people who belong to that tradition.</p>
+
+            <div className="academy-spirit-comparison-map" role="group" aria-label="A four-part method for respectful comparative study">
+              <div className="academy-spirit-comparison-map-title">A METHOD FOR COMPARISON WITHOUT ERASURE</div>
+              <div className="academy-spirit-comparison-grid">
+                <div><span>01 · LOCATE</span><strong>Where and when?</strong><small>Historical period, place, language, community and social setting.</small></div>
+                <div><span>02 · UNDERSTAND</span><strong>What does it mean there?</strong><small>Terms, texts, practices, internal debates and practitioners' explanations.</small></div>
+                <div><span>03 · COMPARE</span><strong>What is similar or different?</strong><small>Shared questions, distinct answers, evidence and limits of analogy.</small></div>
+                <div><span>04 · REFLECT</span><strong>What can we responsibly say?</strong><small>Qualified conclusions, unanswered questions and respectful dialogue.</small></div>
+              </div>
+              <p>This framework is a practical study method, not a claim that every tradition can be reduced to four stages.</p>
+            </div>
+
+            <h3>2. Traditions are not sealed boxes</h3>
+            <p>Religious traditions develop through contact, migration, translation, debate, trade, conquest, intermarriage, institutions and shared places. Ideas move; communities adapt; practices are reinterpreted. Historians therefore avoid imagining that every tradition developed in complete isolation from every other one.</p>
+            <p>At the same time, historical exchange does not mean that all traditions are interchangeable. Influence can be partial, contested or asymmetrical. A concept may be borrowed and transformed, or a practice may look similar while carrying a different meaning. We need evidence before claiming a direct historical connection.</p>
+            <p>For example, Hindu, Buddhist, Jain and Sikh traditions emerged in South Asian contexts and have interacted over long periods. They share some vocabulary and historical conversations, but differ substantially in their accounts of self, liberation, authority, practice and ultimate reality. Similar origins do not make them one religion.</p>
+
+            <h3>3. Similar words can carry different meanings</h3>
+            <p>Translation is never a perfectly neutral transfer. A word may have a range of meanings shaped by grammar, historical use, philosophical debate and ritual context. Translating a term into a familiar English word can help, but it can also hide important distinctions.</p>
+            <p>Consider <em>dharma</em>, <em>dhamma</em>, <em>dao</em>, <em>logos</em>, <em>spirit</em>, <em>soul</em>, <em>ātman</em> and <em>anattā</em>. These words arise from different linguistic and intellectual histories. Some may be compared around a carefully stated question, but they should not be treated as direct synonyms.</p>
+            <p>A responsible study records the original term, explains how it is used in the particular source or community, and states what is lost when it is translated. Where the meaning is disputed, the disagreement should be shown rather than concealed.</p>
+
+            <h3>4. Similar practices do not prove identical beliefs</h3>
+            <p>Many traditions include prayer, meditation, fasting, pilgrimage, chanting, offerings, ethical vows, initiation, healing, sacred stories or communal ceremonies. The outward form may resemble a practice elsewhere. Yet the purpose, authority, theology, social role and expected result can differ.</p>
+            <p>Silence in one contemplative practice may be understood as attention to the breath; in another it may be linked to prayer, divine presence, disciplined awareness or a particular path of liberation. The posture alone does not tell us what participants believe they are doing.</p>
+            <p>When comparing a practice, ask who performs it, when, with what preparation, under whose guidance, using which words or objects, and how participants themselves explain its significance.</p>
+
+            <h3>5. A brief map of different questions and answers</h3>
+            <p>The examples below are deliberately broad. Each named tradition contains internal diversity, historical change and disagreement. They are starting points for inquiry, not complete definitions.</p>
+            <ul>
+              <li><strong>Hindu traditions:</strong> diverse schools discuss dharma, karma, devotion, knowledge, ritual, liberation and different understandings of ultimate reality and self.</li>
+              <li><strong>Buddhist traditions:</strong> teachings address suffering, impermanence, dependent arising, non-self, ethical conduct, meditation and liberation; schools differ in doctrine and practice.</li>
+              <li><strong>Jain traditions:</strong> emphasise the jīva, karma, nonviolence, restraint, many-sidedness of reality and liberation.</li>
+              <li><strong>Sikh tradition:</strong> centres on devotion to the One, truthful living, remembrance, service, equality and the teachings of the Guru Granth Sahib.</li>
+              <li><strong>Jewish traditions:</strong> include covenant, Torah, interpretation, law, prayer, peoplehood, ethics and diverse understandings of God and communal life.</li>
+              <li><strong>Christian traditions:</strong> centre in different ways on Jesus Christ, scripture, worship, grace, salvation, community and varied theological interpretations.</li>
+              <li><strong>Muslim traditions:</strong> centre on tawḥīd, the Qur'an, the prophethood of Muhammad, worship, ethical life and diverse legal, theological and spiritual traditions.</li>
+              <li><strong>Indigenous and land-based traditions:</strong> are highly diverse and often inseparable from particular lands, languages, kinship, ancestral responsibilities and community knowledge. They should not be treated as one global category.</li>
+              <li><strong>Secular philosophical approaches:</strong> can address ethics, meaning, human flourishing, knowledge and responsibility without relying on religious revelation or supernatural claims.</li>
+            </ul>
+
+            <h3>6. The problem of “all religions teach the same thing”</h3>
+            <p>The statement often comes from a generous wish for peace. It can remind people that care, restraint, generosity and concern for others appear in many traditions. But as a factual claim it is too broad. Traditions make different and sometimes incompatible claims about God or gods, the nature of the self, revelation, rebirth, salvation, liberation, authority, ritual and the structure of the world.</p>
+            <p>To say that every religion teaches the same thing can unintentionally silence the very people we wish to respect. Their differences may be central to their identity and practice. Genuine respect does not require agreement, and dialogue does not require pretending that disagreement is unimportant.</p>
+            <p>A more careful statement is that traditions may share certain ethical concerns or human questions while offering distinct answers, practices and accounts of reality.</p>
+
+            <h3>7. The opposite problem: treating traditions as completely unrelated</h3>
+            <p>It is equally misleading to imagine that traditions are isolated worlds with no shared history. Trade routes, empires, translation movements, diaspora communities, philosophical debates and everyday encounters have shaped religious life across regions. People have disagreed, borrowed, resisted, adapted and learned from one another.</p>
+            <p>Comparative work can uncover these relationships, but claims of influence need historical evidence: dated texts, inscriptions, linguistic analysis, material culture, documented contact or reliable community histories. A modern similarity is not enough to prove an ancient connection.</p>
+
+            <h3>8. Insider and outsider perspectives</h3>
+            <p>An insider perspective may draw on participation, inherited knowledge, religious commitments, language, ritual experience and community relationships. An outsider perspective may use historical, sociological, anthropological, philosophical or textual methods. Both can offer insight; both can also have blind spots.</p>
+            <p>Insiders do not all agree with one another. There may be differences by region, lineage, gender, generation, class, denomination or personal conviction. Outsiders should not assume that one spokesperson represents everyone. Practitioners should not be treated as if their accounts are automatically beyond analysis, either.</p>
+            <p>Strong study places sources in conversation: primary texts, historical scholarship, community voices, material evidence and contemporary practice. It identifies who is speaking and what kind of knowledge their source can support.</p>
+
+            <figure className="academy-lesson-visual">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Interfaith.jpg" alt="Participants gathered at an interfaith meeting, illustrating dialogue between people from different religious backgrounds." loading="lazy" />
+              <figcaption>Interfaith meeting. Photograph: Maryamhasan, Wikimedia Commons, CC BY-SA 4.0. The image is illustrative of dialogue and does not represent every interreligious context.</figcaption>
+            </figure>
+
+            <h3>9. Dialogue is not the same as debate or conversion</h3>
+            <p>Interreligious dialogue can have several purposes: learning about another community, building trust, addressing shared concerns, reducing prejudice, working together or discussing philosophical disagreement. Participants may not share the same goals, and not every encounter needs to become a theological debate.</p>
+            <p>Dialogue differs from debate when the primary aim is mutual understanding rather than victory. It differs from conversion when participation does not require someone to abandon their beliefs. It can include disagreement, but disagreement should be expressed with accuracy and respect.</p>
+            <p>Good dialogue involves listening, asking genuine questions, checking whether one has understood, and allowing the other person to correct one's interpretation. It also recognises power differences and does not demand that marginalised communities educate others at their own expense.</p>
+
+            <h3>10. Approaching Indigenous knowledge with particular care</h3>
+            <p>Indigenous knowledge systems are not simply ancient versions of world religions or collections of spiritual ideas available for anyone to combine. They may be embedded in specific languages, territories, kinship systems, ceremonies, responsibilities, laws and relationships with ancestors and the living world.</p>
+            <p>Some knowledge is shared publicly; other knowledge is restricted, initiated, collectively held or governed by community protocols. Access to a story, image or symbol online does not automatically grant permission to reproduce it, commercialise it or reinterpret it as one's own teaching.</p>
+            <p>Responsible study asks whose knowledge it is, who has authority to share it, what permissions are needed, how the community wishes to be represented, and whether the work returns benefit or creates harm. Attribution matters, but it is not always a substitute for consent.</p>
+
+            <h3>11. Studying Maya traditions without inventing equivalences</h3>
+            <p>Maya peoples are living communities with distinct languages, histories, political realities and spiritual practices. The historical Maya world was never a single uniform culture, and contemporary Maya communities are not merely remnants of an ancient civilisation.</p>
+            <p>When studying Maya calendars, ceremonies, sacred landscapes or community knowledge, distinguish archaeological and epigraphic evidence from contemporary practice, oral knowledge, community interpretation and personal spiritual experience. Each source has its own context and standards of interpretation.</p>
+            <p>Do not automatically translate Maya concepts into Hindu karma, Buddhist non-self, Western astrology or another system because an analogy feels meaningful. A comparison can be explored as a hypothesis or personal interpretation, but it must be labelled as such and must not be presented as an established historical relationship without evidence.</p>
+            <p>Respectful study also recognises the authority of Maya knowledge keepers and the diversity of communities. A single teacher or source cannot represent all Maya peoples or all interpretations of the calendar.</p>
+
+            <h3>12. Evidence, interpretation and levels of certainty</h3>
+            <p>Different claims require different kinds of evidence. A claim about the date of a manuscript may be examined through material analysis and historical research. A claim about how a ritual is performed today may require observation and community testimony. A claim about a person's spiritual experience is best approached through careful first-person description and respectful inquiry. A metaphysical claim may be analysed philosophically or theologically, even when it cannot be tested by ordinary empirical methods.</p>
+            <p>It helps to label the kind of statement being made:</p>
+            <ul>
+              <li><strong>Documented historical claim:</strong> supported by identifiable historical, archaeological or textual evidence.</li>
+              <li><strong>Community teaching:</strong> attributed to a named tradition, lineage, institution or knowledge holder, with its scope stated.</li>
+              <li><strong>Scholarly interpretation:</strong> an argument made by researchers that may be debated or revised.</li>
+              <li><strong>Personal experience:</strong> meaningful to the person describing it, without automatically establishing a universal fact.</li>
+              <li><strong>Philosophical or theological position:</strong> a reasoned or faith-based account of reality, ethics or ultimate questions.</li>
+              <li><strong>BLINKITA interpretation:</strong> the user's own integrative framework, clearly distinguished from historical consensus or the teachings of another community.</li>
+            </ul>
+
+            <h3>13. A practical exercise: compare one question carefully</h3>
+            <p>Choose one question, such as “What makes a life ethical?”, “What is the self?”, “How should suffering be understood?” or “What does liberation mean?” Select two traditions you have enough reliable sources to study. Do not try to compare every aspect of them at once.</p>
+            <ol>
+              <li><strong>Define the question:</strong> Write exactly what you want to understand.</li>
+              <li><strong>Locate each source:</strong> Identify the tradition, historical period, text or community, author and context.</li>
+              <li><strong>Learn the terms:</strong> Record key words in their original language where possible and note translation limits.</li>
+              <li><strong>Describe each view on its own terms:</strong> Before comparing, write a fair summary that a knowledgeable practitioner might recognise.</li>
+              <li><strong>Identify overlap:</strong> What question, value or practice seems genuinely shared?</li>
+              <li><strong>Identify difference:</strong> What assumptions, meanings or conclusions do not match?</li>
+              <li><strong>Check the evidence:</strong> Is the similarity historical, conceptual, practical, metaphorical or only your own impression?</li>
+              <li><strong>State a careful conclusion:</strong> Explain what the comparison helps you understand and what it cannot establish.</li>
+            </ol>
+            <p>Finish with the sentence: “These traditions can be compared in relation to ______, while remaining distinct in ______.” This simple structure helps preserve both connection and difference.</p>
+
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>Which assumptions do you tend to bring when you encounter an unfamiliar spiritual tradition?</p>
+              <p>Can you name a similarity that is meaningful without claiming that two concepts are identical?</p>
+              <p>Whose voice or authority might be missing from the sources you are using?</p>
+              <p>How would you distinguish a historical fact, a community teaching, a personal experience and your own interpretation?</p>
+            </div>
+
+            <h3>14. Video and learning resources</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Interfaith America · Interfaith Literacy Toolkit</strong><p>A learning resource with introductory material and videos that help learners understand religious diversity and challenge common misconceptions.</p><a href="https://www.interfaithamerica.org/resources/interfaith-literacy-toolkit/" target="_blank" rel="noreferrer">Explore the toolkit and videos</a></div>
+              <div className="academy-video-resource"><strong>Harvard Pluralism Project · What Is Pluralism?</strong><p>An introduction to pluralism as an active engagement with religious diversity, rather than simply the existence of different communities.</p><a href="https://pluralism.org/what-is-pluralism" target="_blank" rel="noreferrer">Explore the Harvard resource</a></div>
+              <div className="academy-video-resource"><strong>Stanford Encyclopedia of Philosophy · Comparative Philosophy of Religion</strong><p>A research-based introduction to the methods, history and philosophical challenges of comparing religious traditions.</p><a href="https://plato.stanford.edu/entries/religion-comparative/" target="_blank" rel="noreferrer">Read the scholarly overview</a></div>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://plato.stanford.edu/entries/religion-comparative/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Comparative Philosophy of Religion</a> — methods, dialogue, historical comparison and comparative religious ethics.</p>
+              <p><a href="https://www.interfaithamerica.org/resources/interfaith-literacy-toolkit/" target="_blank" rel="noreferrer">Interfaith America · Interfaith Literacy Toolkit</a> — introductory resources and community perspectives on religious diversity.</p>
+              <p><a href="https://pluralism.org/" target="_blank" rel="noreferrer">Harvard University · Pluralism Project</a> — research and educational resources on religious diversity in the United States.</p>
+              <p><a href="https://www.cambridge.org/core/elements/sikh-ethics/931645585C0461FFC33D034EF558360C" target="_blank" rel="noreferrer">Keshav Singh · Sikh Ethics, Cambridge University Press (2026)</a> — an example of scholarship that studies a tradition's own ethical framework while preserving its distinctive features.</p>
+              <p><a href="https://www.unesco.org/en/indigenous-peoples" target="_blank" rel="noreferrer">UNESCO · Indigenous Peoples</a> — context for Indigenous rights, cultural diversity and the importance of Indigenous knowledge and participation.</p>
+            </div>
+            <p className="academy-article-editorial-note">The deepest form of respect is not to make every tradition sound like our own. It is to become curious enough to understand another worldview on its own terms, honest enough to recognise real differences, and humble enough to revise our interpretation when we learn more.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-comparative-traditions" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-comparative-traditions" lessonTitle="Comparing Spiritual Traditions Without Flattening Differences" />
         </details>
       </section>
 
