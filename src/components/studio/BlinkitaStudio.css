@@ -1323,5 +1323,6 @@
 .studio-palette-earth{background:#8a4d38}
 .studio-palette-midnight{background:#171d39}
 .studio-palette-rose{background:#74495d}
+.studio-palette-ocean:before{background:linear-gradient(155deg,#145d70,#4a91a0)}.studio-palette-earth:before{background:linear-gradient(155deg,#8a4d38,#c58a62)}.studio-palette-midnight:before{background:linear-gradient(155deg,#171d39,#424c77)}.studio-palette-rose:before{background:linear-gradient(155deg,#74495d,#b77f91)}
 .studio-cover-help{grid-column:1/-1;margin:0;color:#71847a;font-size:.74rem;line-height:1.65}
 @media(max-width:760px){.studio-cover-designer{grid-template-columns:1fr}.studio-cover-live{width:min(100%,330px);margin:0 auto}.studio-cover-help{grid-column:auto}}
