@@ -1684,6 +1684,41 @@ const academyQuestionBank = {
       "explanation": "A claim about age is not the same as verified historical evidence. Record the attribution and identify what remains unknown."
     }
   ],
+  "academy-article-spirit-corpus-hermeticum": [
+    {
+      "question": "What is the best way to approach the Corpus Hermeticum as a historical source?",
+      "options": [
+        "Treat all seventeen treatises as one uninterrupted argument written by one author.",
+        "Read each treatise in its own context, noting its speaker, subject and relationship to the wider collection.",
+        "Assume every later Hermetic teaching appears in the collection in the same form.",
+        "Read only modern summaries because the original texts are too diverse."
+      ],
+      "correctIndex": 1,
+      "explanation": "The Corpus is a collection of treatises with different voices, forms and emphases. Individual passages should be interpreted in their own literary and historical context."
+    },
+    {
+      "question": "What is the significance of the thirteenth treatise, commonly called On Rebirth?",
+      "options": [
+        "It presents a modern physical fitness method.",
+        "It provides a historical record of a single initiation ceremony used unchanged across all ancient schools.",
+        "It discusses symbolic spiritual transformation through a dialogue between Hermes and Tat.",
+        "It is the original source of every later idea about reincarnation."
+      ],
+      "correctIndex": 2,
+      "explanation": "The thirteenth treatise uses the language of rebirth for a transformation in understanding and spiritual orientation. It should not be automatically equated with every later use of the term."
+    },
+    {
+      "question": "How should the Coptic Hermetic writings found at Nag Hammadi be understood in relation to the Greek Corpus Hermeticum?",
+      "options": [
+        "They are additional witnesses to Hermetic ideas and transmission, but they are not simply interchangeable copies of the Greek collection.",
+        "They prove that every Nag Hammadi text is Hermetic.",
+        "They are the original Greek manuscripts of all seventeen treatises.",
+        "They show that the Corpus Hermeticum was written in Coptic first."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nag Hammadi preserves several Hermetic works or related witnesses among a much wider collection. Their language, manuscript setting and textual histories need to be studied individually."
+    }
+  ],
   "academy-article-spirit-hermetic-sources": [
     {
       "question": "Who was Hermes Trismegistus in the historical study of Hermetic literature?",
