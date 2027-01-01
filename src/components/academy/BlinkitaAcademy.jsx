@@ -54,6 +54,7 @@ const academyLessonLinks = {
   "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
   "Building the next referenced catalogue: laws 16–30": "academy-article-spirit-105-laws-catalogue-16-30",
   "Building the next referenced catalogue: laws 31–45": "academy-article-spirit-105-laws-catalogue-31-45",
+  "Building the next referenced catalogue: laws 46–60": "academy-article-spirit-105-laws-catalogue-46-60",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -6111,6 +6112,201 @@ export default function BlinkitaAcademy() {
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-31-45" lessonTitle="The research catalogue: laws 31–45" />
         </details>
       </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson academy-law-catalogue-lesson" id="academy-article-spirit-105-laws-catalogue-46-60" aria-labelledby="academy-spirit-105-laws-catalogue-46-60-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 07</span>
+          <h2 id="academy-spirit-105-laws-catalogue-46-60-title">The Research Catalogue: Laws 46–60</h2>
+          <p>Examine karma, knowledge, love, symbolic energy, manifestation, mantra, meditation, mentalism and monadic return without confusing spiritual interpretation with established evidence.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE CATALOGUE</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">Entries 46–60 continue the working catalogue of a circulating modern compilation. Their vocabulary draws on several philosophical, religious and esoteric streams. The entries below are paraphrased and examined as individual claims. Their numbering does not make them a single ancient canon, and their appearance in this collection does not establish scientific validity.</p>
+            <div className="academy-law-catalogue-note">
+              <span>CATALOGUE METHOD · VERSION 0.4</span>
+              <strong>Source claim → context → evidence status → responsible application</strong>
+              <p>Keep the original spiritual idea visible while asking what tradition it belongs to, what can be observed independently and where interpretation begins. Meaning can be explored without turning belief into proof.</p>
+            </div>
+            <h3>Entries 46–60</h3>
+            <div className="academy-law-entry-list">
+              <article className="academy-law-entry" id="blinkita-law-46">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 46 / 105</span><span className="academy-law-status">Religious and philosophical concept</span></div>
+                <h4>The Law of Karma</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The compilation describes karma as cause and effect: actions have consequences and invite greater care in how we act.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Karma has distinct meanings across Hindu, Buddhist, Jain and other traditions. It cannot responsibly be reduced to the slogan that everything that happens to someone is deserved or caused by a past deed. Conditions, chance, systems and other people's actions also shape life.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious and philosophical concept with diverse historical interpretations. Moral causation and rebirth are understood differently across traditions; this list does not prove a cosmic mechanism or explain an individual's suffering.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you take responsibility for the consequences of your own actions without blaming yourself or another person for circumstances beyond their control?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-47">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 47 / 105</span><span className="academy-law-status">Ethical principle with metaphysical language</span></div>
+                <h4>The Law of Knowledge</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source links knowledge with energy, its application and the responsibility to use understanding wisely.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A grounded interpretation is that knowledge creates responsibilities: how information is used can help, harm, empower or mislead. The statement that all knowledge is literally energy belongs to the source's metaphysical vocabulary and needs a separate definition.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle combined with metaphysical language. The practical effects of applying knowledge can be examined; the universal energy claim is not established by the entry.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What do you know that now asks something of you: more care, a correction, a boundary or a useful action?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-48">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 48 / 105</span><span className="academy-law-status">Esoteric symbolism</span></div>
+                <h4>The Law of the Lotus</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The lotus is used as an image of the unfolding self, associated in this source with knowledge, love and sacrifice.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The lotus can serve as a meaningful symbol of growth, unfolding and the possibility of beauty emerging from difficult conditions. Its meanings vary across Buddhist, Hindu and other cultural settings; no single interpretation should be imposed on all of them.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Symbolic and tradition-dependent interpretation, not a natural law. Historical and religious context matters when interpreting the lotus in a particular text or image.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What does the image of gradual unfolding mean to you, and how might that meaning differ from the meaning it carries in another tradition?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-49">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 49 / 105</span><span className="academy-law-status">Theosophical and spiritual philosophy</span></div>
+                <h4>The Law of Love</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes love as a movement from personal desire toward a wider, more generous form of care and connection.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This can be explored as an ethical and relational ideal: care, respect, compassion and responsibility. Love should not be confused with possession, self-erasure, tolerating abuse or the absence of boundaries.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical principle. The specific planes and stages in the source belong to its esoteric cosmology rather than a universally accepted psychological model.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where could love become more visible through respect, honest communication and a boundary that protects dignity?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-50">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 50 / 105</span><span className="academy-law-status">Theosophical/esoteric terminology</span></div>
+                <h4>The Law of the Lower Four</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The compilation refers to a union of four lower aspects or layers of human experience, using terminology drawn from esoteric writing.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The phrase needs its original author and textual context before its precise meaning can be established. It should not be casually translated into a modern body–mind model or treated as an established anatomical or psychological classification.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Specialist esoteric terminology with context-dependent meaning. The short catalogue description is not enough to establish a single authoritative definition.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Before adopting a technical spiritual term, what source would you need to read to understand how its author defines it?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-51">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 51 / 105</span><span className="academy-law-status">Esoteric metaphor</span></div>
+                <h4>The Law of Magnetic Control</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source uses the language of magnetic control to describe mastery or direction of subtle inner forces.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>It may be explored as a metaphor for attention, self-regulation and the ability to remain oriented toward chosen values. Physical magnetism is a measurable phenomenon, but that does not demonstrate a magnetic force governing personality or spiritual development.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric metaphor. Do not infer a physical mechanism from shared words such as magnetic, force or attraction.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What helps you regain direction when attention is pulled in several competing directions?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-52">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 52 / 105</span><span className="academy-law-status">Esoteric and relational metaphor</span></div>
+                <h4>The Law of Magnetic Impulse</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>Also called the law of polar union in this version, it describes an impulse drawing apparently separate elements toward harmony.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>As a metaphor, it can prompt reflection on complementarity and cooperation. Relationships and groups, however, are not governed by a universal attraction rule: consent, compatibility, communication, history and circumstances matter.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric metaphor, not a demonstrated law of human relationships or a direct application of atomic physics.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What makes two different perspectives work together without requiring either person to disappear?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-53">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 53 / 105</span><span className="academy-law-status">Esoteric model</span></div>
+                <h4>The Law of Magnetism</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes magnetism as a subtle force that gathers the aspects of a personality into an integrated whole.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Integration can be a useful metaphor for bringing values, emotions, intentions and actions into greater coherence. This is different from claiming that a measurable magnetic field produces psychological integration.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric model using the language of physical science metaphorically. The psychological interpretation is a reflective analogy, not a verified magnetic mechanism.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which parts of your daily life feel aligned, and where do your stated values and actions pull in different directions?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-54">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 54 / 105</span><span className="academy-law-status">Spiritual belief with practical components</span></div>
+                <h4>The Law of Manifestation</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source links thought, intention, sound, symbol and action with bringing an idea into form and suggests that inner qualities can be reflected in outer life.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Intentions can shape attention, planning, persistence and behaviour; these actions can influence some outcomes. They do not guarantee results or control other people, structural conditions, illness, loss or chance. People are not responsible for every hardship that enters their lives.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Goal-setting and action can be studied, while claims that thoughts alone attract external events remain metaphysical beliefs and should not be presented as proven causal laws.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Translate one intention into an action you can take, a condition you cannot control and a support you may need.</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-55">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 55 / 105</span><span className="academy-law-status">Religious and contemplative practice</span></div>
+                <h4>The Law of Mantras</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The compilation describes a mantra as a sacred sound or phrase used to connect the practitioner with a divine reality or focus of devotion.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Mantra practices differ across Hindu, Buddhist, Jain and other traditions. A mantra is not simply a generic affirmation or a magical formula detached from its language, lineage, meaning and practice context. Learn from appropriate sources and respect restrictions where they exist.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Tradition-specific religious and contemplative practice. Experiences and interpretations vary; claims of supernatural effects need to be identified as beliefs rather than assumed facts.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>If you encounter a mantra, can you identify its language, tradition, meaning and the guidance of the community that maintains the practice?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-56">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 56 / 105</span><span className="academy-law-status">Contemplative practice</span></div>
+                <h4>The Law of Meditation</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents meditation as sustained attention and suggests that regular practice can support calm and clarity.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Meditation is a broad family of practices, including focused attention, open monitoring, compassion practices, movement and contemplative traditions. Experiences and benefits vary. It is not a cure-all, and some people find certain practices uncomfortable or distressing; adapting or stopping is appropriate.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Established as a diverse set of human practices; specific effects depend on method, person and context. Avoid universal promises or presenting meditation as a replacement for healthcare.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which form of attention practice feels safe and suitable for you, and what would tell you it is time to pause or adapt it?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-57">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 57 / 105</span><span className="academy-law-status">Hermetic philosophical principle</span></div>
+                <h4>The Law of Mentalism</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The phrase “The All is Mind” is used to describe a universe grounded in a greater mind or consciousness and to emphasise the importance of thought.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Mentalism is one of the seven principles presented in the modern text The Kybalion. It is a philosophical and metaphysical proposition, not scientific proof that the universe is literally mental or that human thought controls physical reality.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Hermetic/New Thought philosophical principle as presented in a modern text. Its historical context should be distinguished from ancient Hermetic writings and from empirical scientific theories.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How do your thoughts shape your experience of a situation, and what remains outside the reach of your thinking?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-58">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 58 / 105</span><span className="academy-law-status">Theological and metaphysical belief</span></div>
+                <h4>The Law of Miracles</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source connects miracles with spiritual understanding of creation and invites openness to events experienced as extraordinary.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Miracles have different meanings in religious traditions, from divine intervention to events interpreted as signs or wonders. A testimony can be meaningful to a person or community without serving as reproducible evidence for a general mechanism.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological and metaphysical belief. Extraordinary claims require careful examination; the term miracle itself does not establish a causal explanation.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Can you remain open to wonder while being honest about what you know, what you experienced and what you cannot verify?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-59">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 59 / 105</span><span className="academy-law-status">Theosophical cosmology</span></div>
+                <h4>The Law of Monadic Return</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The entry describes spiritual evolution as a long return toward a divine source and invokes esoteric correspondences involving the Great Bear, the Pleiades and Sirius.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This belongs to a specific esoteric cosmology and should be studied in its textual setting. The astronomical existence of stars and constellations does not demonstrate the proposed spiritual influences or a literal journey of a monad through them.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theosophical/esoteric cosmology. Astronomical observations and metaphysical interpretations are different kinds of claims and need different forms of support.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What does the image of returning to a source mean as a personal metaphor, without treating the cosmology as an established astronomical fact?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-60">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 60 / 105</span><span className="academy-law-status">Ethical and philosophical principle</span></div>
+                <h4>The Law of No Judgments</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source contrasts a universal spirit said not to judge with human habits of comparison, control and idealised standards.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Suspending premature judgment can make room for curiosity and compassion. It does not require abandoning discernment, naming harm, setting boundaries or holding people accountable. Understanding a person is not the same as approving every action.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological claim combined with an ethical reflection. The idea that a universal spirit does not judge is a belief; the practical distinction between curiosity and accountability can be examined in relationships and institutions.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where could you replace a harsh assumption with curiosity while still being clear about the behaviour, its impact and the boundary required?</p></div>
+              </article>
+            </div>
+            <div className="academy-reflection">
+              <span>INTEGRATION · QUESTIONS FOR YOUR RESEARCH JOURNAL</span>
+              <ol>
+                <li>Which of these entries belongs to a named religious or philosophical tradition, and which remains difficult to trace?</li>
+                <li>Where does the source use scientific-sounding language metaphorically?</li>
+                <li>How can you explore karma without blaming people for illness, poverty, abuse or loss?</li>
+                <li>What is the difference between an intention that guides action and a claim that thought guarantees an outcome?</li>
+                <li>How can compassion coexist with discernment, accountability and personal boundaries?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCE WITNESSES &amp; CONTEXT</span>
+              <p><a href="https://infusedlights.com/blogs/light-library/105-universal-laws" target="_blank" rel="noreferrer">105 Universal Laws · Infused Lights · contemporary online presentation and commentary</a></p>
+              <p><a href="https://eraoflight.com/2021/04/01/laws-to-shift-from-3d-to-5d-universal-living/" target="_blank" rel="noreferrer">Laws to Shift from 3D to 5D Universal Living · Era of Light · 2021 witness</a></p>
+              <p><a href="https://www.deidremadsen.com/the-pulse-blog/awakening-ascension/item/laws-to-shift-from-3d-5d-universal-living" target="_blank" rel="noreferrer">3D–5D Universal Laws · Deidre Madsen · another published version</a></p>
+              <p><a href="https://jupilier.blogspot.com/search/label/Universal%20Laws" target="_blank" rel="noreferrer">Vacuum State: Universal Laws · archived 2007 seminar notes and a reference to an earlier document</a></p>
+              <p><a href="https://www.gutenberg.org/ebooks/14209" target="_blank" rel="noreferrer">The Kybalion · compare the modern seven-principle text with historical Hermetic sources</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Editorial note: The circulating 105-law collection has multiple versions and uncertain authorship. This catalogue records one working sequence and compares published witnesses; it does not claim that all 105 entries share one origin or that they are scientifically established universal laws.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-46-60" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-46-60" lessonTitle="The research catalogue: laws 46–60" />
+        </details>
+      </section>
+
 
       <ExpandableSection
         className="academy-principle-disclosure"
