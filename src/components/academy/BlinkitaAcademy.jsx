@@ -53,6 +53,7 @@ const academyPaths = [
 ];
 
 const academyLessonLinks = {
+  "What 5D+ means within BLINKITA Academy": "academy-article-5d-plus-orientation",
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "Natural laws, philosophical principles and spiritual beliefs": "academy-article-spirit-natural-philosophical-spiritual",
   "How spiritual teachings are transmitted and interpreted": "academy-article-spirit-teaching-transmission",
@@ -161,8 +162,8 @@ export default function BlinkitaAcademy() {
           BLINKITA ACADEMY™
         </div>
 
-        <h1>LEARN BY CREATING</h1>
-        <p>Start with the world you want to bring into existence. Discover the knowledge and skills that can help you shape it.</p>
+        <h1>ORIENT YOURSELF. EXPAND YOUR AWARENESS. CREATE WHAT COMES NEXT.</h1>
+        <p>BLINKITA Academy 5D+ brings together thirteen dimensions of human learning: time, body, mind, soul, spirit, nature, humanity, technology and the living systems that shape our world. Explore knowledge, develop practical abilities and bring deeper awareness into everyday life.</p>
 
       </section>
 
@@ -455,6 +456,89 @@ export default function BlinkitaAcademy() {
             </details>
           ))}
         </div>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-5d-plus-orientation" aria-labelledby="five-d-plus-orientation-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">BLINKITA ACADEMY · START HERE · ORIENTATION · LESSON 01</span>
+          <h2 id="five-d-plus-orientation-title">What 5D+ Means Within BLINKITA Academy</h2>
+          <p>Discover the Academy's 5D+ orientation: a contemporary framework for expanding awareness while remaining grounded in the body, relationships, the natural world and practical life.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">People often sense that the familiar ways of understanding themselves and the world are no longer enough. They may be searching for a wider perspective, a deeper connection with life or a more conscious way to meet rapid change. BLINKITA Academy uses the expression 5D+ to describe an expanded way of learning and living that connects inner awareness with practical responsibility.</p>
+
+            <h3>1. First, what does 5D+ mean here?</h3>
+            <p>The language of 3D, 4D, 5D and higher dimensions appears in different contemporary spiritual and personal-development communities. There is no single definition shared by all of them. Within BLINKITA Academy, 5D+ is used as a spiritual and educational model: a way to explore wider awareness, interconnectedness, perspective, compassion, discernment and the ability to bring insight into everyday choices.</p>
+            <p>This use must be distinguished from dimensions in mathematics and physics. In scientific contexts, dimensions describe measurable or mathematically defined features of space, time or a model. The spiritual language of 5D+ does not establish that a person has entered a scientifically verified physical dimension, changed frequency in a measurable sense or acquired abilities that can be assumed from a label.</p>
+
+            <h3>2. A learning lens, not a ranking of people</h3>
+            <p>For learning purposes, BLINKITA uses the following broad orientation. It is a teaching map, not a universal scale, diagnosis or claim that one person is more valuable than another.</p>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>3D · Embodied and practical orientation</strong><p>Attention to the body, material conditions, immediate needs, observable events, resources, boundaries and the practical world in which life unfolds.</p></div>
+              <div className="academy-law-entry"><strong>4D · Time, process and patterns</strong><p>Attention to change, memory, cycles, cause and consequence, development, relationships between events and the way choices unfold over time.</p></div>
+              <div className="academy-law-entry"><strong>5D · Connection and expanded perspective</strong><p>Attention to interdependence, compassion, awareness of wider systems, the relationship between inner life and outer action, and the ability to hold more than one perspective.</p></div>
+              <div className="academy-law-entry"><strong>5D+ · Integration and continuing development</strong><p>An ongoing practice of bringing awareness, discernment, creativity, ethical responsibility and practical cooperation into increasingly complex areas of life. The plus sign leaves room for different traditions and evolving interpretations rather than claiming a final level.</p></div>
+            </div>
+
+            <h3>3. Higher awareness must remain connected to ordinary life</h3>
+            <p>Expanded awareness is not measured by how unusual an experience sounds, how many spiritual terms someone knows or whether they identify with a higher dimension. It becomes meaningful through the quality of everyday choices: how we care for the body, communicate with others, handle disagreement, use resources, treat the natural world, evaluate information and take responsibility for the effects of our actions.</p>
+            <p>A person can have a powerful meditation, intuitive experience or spiritual insight and still need to learn practical skills, ask for help, check a claim or apologise after causing harm. These things do not cancel each other out. They belong to a whole human life.</p>
+
+            <h3>4. Thirteen domains for a whole-human journey</h3>
+            <p>BLINKITA Academy connects the 5D+ orientation with thirteen learning domains. Each one explores a different part of human life, and none is intended to replace the others.</p>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>TIME</strong><p>Calendars, cycles, astronomy, astrology and orientation in time and space.</p></div>
+              <div className="academy-law-entry"><strong>BODY</strong><p>Embodied wellbeing, health literacy, movement, nourishment and recovery.</p></div>
+              <div className="academy-law-entry"><strong>MIND</strong><p>Attention, perception, identity, beliefs, learning and critical thinking.</p></div>
+              <div className="academy-law-entry"><strong>SOUL</strong><p>Emotional life, values, meaning, relationships with self and inner connection.</p></div>
+              <div className="academy-law-entry"><strong>SPIRIT</strong><p>Philosophy, spiritual traditions, consciousness and the exploration of higher awareness.</p></div>
+              <div className="academy-law-entry"><strong>LIFE</strong><p>Nature, ecology, everyday living, place and our relationship with the Earth.</p></div>
+              <div className="academy-law-entry"><strong>HUMANITY</strong><p>Family, communication, cooperation and conscious communities.</p></div>
+              <div className="academy-law-entry"><strong>DIGITAL</strong><p>Technology, artificial intelligence, digital literacy and responsible innovation.</p></div>
+              <div className="academy-law-entry"><strong>BUSINESS</strong><p>Work, money, enterprise, economic understanding and creating value.</p></div>
+              <div className="academy-law-entry"><strong>CIVILIZATION</strong><p>History, cultural memory, social change and possible futures.</p></div>
+              <div className="academy-law-entry"><strong>RESILIENCE</strong><p>Practical preparedness, adaptability and the capacity to respond to disruption.</p></div>
+              <div className="academy-law-entry"><strong>CREATION</strong><p>Art, imagination, expression, design and bringing ideas into the world.</p></div>
+              <div className="academy-law-entry"><strong>CIRCLE</strong><p>Integration, shared learning, responsible contribution and the connection between domains.</p></div>
+            </div>
+
+            <h3>5. A simple map of integration</h3>
+            <p>The journey is not a ladder where a learner leaves earlier dimensions behind. It is an expanding circle of understanding: practical life provides the ground, time and experience reveal patterns, wider awareness brings new perspective, and integration turns learning into action.</p>
+            <div className="academy-lesson-diagram" role="img" aria-label="A learning map connecting embodied practical life, awareness of time and patterns, expanded perspective, and responsible integration into everyday action.">
+              <div className="academy-lesson-diagram-node"><strong>GROUND · Everyday life</strong><span>Body, needs, resources, place and relationships</span></div>
+              <div className="academy-lesson-diagram-arrow" aria-hidden="true">↓</div>
+              <div className="academy-lesson-diagram-node"><strong>NOTICE · Time and patterns</strong><span>Cycles, change, causes, memory and learning</span></div>
+              <div className="academy-lesson-diagram-arrow" aria-hidden="true">↓</div>
+              <div className="academy-lesson-diagram-node"><strong>EXPAND · Wider awareness</strong><span>Connection, perspective, compassion and discernment</span></div>
+              <div className="academy-lesson-diagram-arrow" aria-hidden="true">↓</div>
+              <div className="academy-lesson-diagram-node"><strong>INTEGRATE · Conscious action</strong><span>Ethics, creativity, cooperation and practical responsibility</span></div>
+            </div>
+
+            <h3>6. Learning without surrendering your own judgement</h3>
+            <p>BLINKITA Academy invites learners to explore spiritual, philosophical, scientific, historical and personal perspectives. These perspectives do not all answer the same questions or use the same standards of evidence. A spiritual model can be meaningful without being a scientific measurement. A personal experience deserves respectful attention without automatically proving a universal claim. A scientific explanation can be powerful while still leaving philosophical questions open.</p>
+            <p>Throughout the Academy, learners are encouraged to ask: What kind of claim is this? Who is making it? What supports it? What remains uncertain? How does it affect real people? What can I responsibly do with what I have learned?</p>
+
+            <h3>Your first orientation exercise</h3>
+            <ol>
+              <li>Choose one area of life where you are seeking greater clarity or change.</li>
+              <li>Identify which of the thirteen domains can help you understand it more fully.</li>
+              <li>Write one question you want to investigate, without deciding the answer in advance.</li>
+              <li>Choose one practical action that can be taken in ordinary life.</li>
+              <li>Record what you learn, what changes and what remains uncertain.</li>
+            </ol>
+            <p>The aim is not to adopt a label. It is to become more capable of seeing clearly, connecting knowledge and living with greater awareness and responsibility.</p>
+
+            <div className="academy-lesson-sources">
+              <h3>Further exploration</h3>
+              <p><a href="https://plato.stanford.edu/entries/consciousness/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Consciousness</a> — a scholarly introduction to philosophical questions about conscious experience.</p>
+              <p><a href="https://plato.stanford.edu/entries/spacetime-theories/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Space and Time: Inertial Frames</a> — an example of how scientific and philosophical discussions use precise concepts of space and time.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-5d-plus-orientation" />
+          <AcademyLessonProgress lessonId="academy-article-5d-plus-orientation" lessonTitle="What 5D+ means within BLINKITA Academy" />
+        </details>
       </section>
 
       <section className="academy-featured-lesson academy-article-destination" id="academy-article-living-digital-world" aria-labelledby="academy-first-lesson-title">
