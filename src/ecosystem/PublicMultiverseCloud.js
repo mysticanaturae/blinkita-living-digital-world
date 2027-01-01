@@ -257,11 +257,10 @@ export const PublicMultiverseCloud = {
         const { session } = await authenticatedContext();
         const id = cleanText(invitationId, 80);
         if (!id) throw new Error("An invitation reference is required.");
-        return request("blinkita_circle_invitations", {
-            method: "PATCH",
+        return request("rpc/blinkita_revoke_circle_invitation", {
+            method: "POST",
             session,
-            query: `id=eq.${encodeURIComponent(id)}&accepted_at=is.null&revoked_at=is.null`,
-            body: { revoked_at: new Date().toISOString() }
+            body: { p_invitation_id: id }
         });
     },
 
