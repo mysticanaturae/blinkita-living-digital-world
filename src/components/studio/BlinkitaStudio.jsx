@@ -154,6 +154,14 @@ function BookWorkspace({ project, onUpdate, onClose }) {
         <button type="button" className="studio-secondary-button" onClick={onClose}>← BACK TO MY CREATIONS</button>
       </div>
 
+      {project.sourceArchive && (
+        <div className="studio-source-origin" role="note">
+          <span className="studio-section-eyebrow">SOURCE FILE · ORIGINAL PRESERVED</span>
+          <strong>{project.sourceArchive.name}</strong>
+          <p>This project is a new working space linked to your archived original. Editing this project does not overwrite the source file.</p>
+          <button type="button" className="studio-secondary-button" onClick={() => navigate("/world/library")}>RETURN TO MY CREATIVE ARCHIVE →</button>
+        </div>
+      )}
       <div className="studio-book-layout">
         <aside className="studio-book-sidebar">
           <span className="studio-section-eyebrow">YOUR BOOK STRUCTURE</span>
@@ -493,6 +501,14 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
         <p className="studio-workspace-stage-hint">Move through each stage at your own pace. Your work saves automatically in this browser.</p>
       </div>
 
+      {project.sourceArchive && (
+        <div className="studio-source-origin" role="note">
+          <span className="studio-section-eyebrow">SOURCE FILE · ORIGINAL PRESERVED</span>
+          <strong>{project.sourceArchive.name}</strong>
+          <p>This is a separate project linked to your archived original. The source file remains unchanged. A dedicated editor for this media type is still in development.</p>
+          <button type="button" className="studio-secondary-button" onClick={() => navigate("/world/library")}>RETURN TO MY CREATIVE ARCHIVE →</button>
+        </div>
+      )}
       <div className="studio-specialist-layout">
         <aside className="studio-specialist-sidebar">
           <span className="studio-section-eyebrow">YOUR WORKSPACE</span>
