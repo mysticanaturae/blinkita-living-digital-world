@@ -55,6 +55,7 @@ const academyPaths = [
 const academyLessonLinks = {
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "Natural laws, philosophical principles and spiritual beliefs": "academy-article-spirit-natural-philosophical-spiritual",
+  "How spiritual teachings are transmitted and interpreted": "academy-article-spirit-teaching-transmission",
   "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
   "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
   "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
@@ -6866,6 +6867,107 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-natural-philosophical-spiritual" />
           <AcademyLessonProgress lessonId="academy-article-spirit-natural-philosophical-spiritual" lessonTitle="Natural laws, philosophical principles and spiritual beliefs" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-teaching-transmission" aria-labelledby="academy-spirit-teaching-transmission-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 01 · LESSON 03</span>
+          <h2 id="academy-spirit-teaching-transmission-title">How Spiritual Teachings Are Transmitted and Interpreted</h2>
+          <p>Explore how teachings travel through oral tradition, texts, practice, teachers and communities, and how meaning can change along the way.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A spiritual teaching rarely reaches us in a single, untouched form. It may be spoken, sung, remembered, written down, translated, taught through practice, adapted to a new community or interpreted by later generations. Each form of transmission can preserve meaning, emphasise a particular aspect or introduce change. Understanding how a teaching travelled is therefore part of understanding what it means.</p>
+
+            <h3>1. Oral transmission: knowledge carried through living practice</h3>
+            <p>Oral traditions transmit knowledge through speech, storytelling, recitation, song, poetry, ceremony, instruction and repeated communal practice. They are not simply written texts that have not yet been put on paper. In many communities, oral knowledge is sustained through relationships, responsibilities, place, language, memory and ways of participating.</p>
+            <p>Some forms of oral transmission value precise memorisation and careful repetition. Others allow a storyteller or teacher to adapt a narrative to the audience and occasion while preserving its central meaning. A tradition may combine both approaches. It is inaccurate to assume that everything transmitted orally is vague, unchanged or less reliable than writing. Each tradition has its own methods for preserving, checking and renewing knowledge.</p>
+            <p>At the same time, oral knowledge can be vulnerable when languages are suppressed, elders pass away without opportunities to teach, communities are displaced or practices are interrupted. Recording a story can support preservation, but a recording alone cannot replace the relationships, context and responsibilities through which knowledge is lived.</p>
+
+            <h3>2. Written texts: preservation, selection and authority</h3>
+            <p>Writing can make teachings available across distance and generations. Manuscripts, inscriptions, books, letters, commentaries and printed editions provide material traces that researchers can compare. Yet a written source is not automatically complete or neutral. Someone chose what to record, in which language, for which audience and under what circumstances.</p>
+            <p>Texts may have several versions. A passage can be copied with variations, edited, translated, rearranged or included in a collection alongside other material. Some traditions distinguish canonical texts from commentaries, later teachings, devotional literature or local interpretations. Other communities do not organise their knowledge through a single fixed canon. We should learn the structure of the particular tradition rather than assume that all traditions define authority in the same way.</p>
+            <p>When studying a text, identify the edition or manuscript you are using. A modern translation is a valuable doorway, but it is not identical to the source-language text. Translators make choices about words, tone, concepts and cultural references. Different translations may illuminate different aspects of the same passage.</p>
+
+            <h3>3. Teachers, lineages and communities</h3>
+            <p>Teachings can also be transmitted through teachers, families, initiatory relationships, monastic or scholarly institutions, ritual specialists, local communities and lineages. In some settings, a teacher's authority is connected to recognised training, initiation, service or a documented succession. In others, authority is distributed across elders, families, practitioners, texts and collective decision-making.</p>
+            <p>A lineage claim should be understood in its own cultural and historical context. It is not enough to use a title or repeat a prestigious name. Ask what the title means, who recognises it, what responsibilities accompany it and whether the community concerned has its own way of confirming a person's role. A person's sincere personal experience does not, by itself, establish a recognised position within a community.</p>
+            <p>Respectful study also means recognising that some knowledge is restricted, sacred, private or intended only for particular contexts. Public availability does not always mean that every teaching is appropriate to reproduce, commercialise or reinterpret. When in doubt, seek guidance from the relevant community and respect its boundaries.</p>
+
+            <div className="academy-spirit-transmission-map" role="img" aria-label="Diagram showing oral practice, written sources, teachers and community as interacting pathways through which teachings are transmitted and interpreted">
+              <span className="academy-spirit-transmission-label">PATHWAYS OF TRANSMISSION · OFTEN INTERCONNECTED</span>
+              <div className="academy-spirit-transmission-grid">
+                <div><span>01 · VOICE & MEMORY</span><strong>Oral tradition</strong><p>Story, song, recitation, language, memory and shared practice.</p><small>Ask: who carries the knowledge, and how is it maintained?</small></div>
+                <div><span>02 · DOCUMENTS</span><strong>Written sources</strong><p>Manuscripts, inscriptions, books, editions, translations and commentaries.</p><small>Ask: which version, language, date and editorial history?</small></div>
+                <div><span>03 · RELATIONSHIPS</span><strong>Teachers & lineages</strong><p>Instruction, apprenticeship, initiation, succession and lived example.</p><small>Ask: how is authority recognised and what responsibilities apply?</small></div>
+                <div><span>04 · COLLECTIVE LIFE</span><strong>Community & practice</strong><p>Ritual, ceremony, local interpretation, shared memory and renewal.</p><small>Ask: how does the community understand and safeguard the teaching?</small></div>
+              </div>
+              <p>These pathways often support one another. A teaching may be spoken and written, taught by a recognised practitioner and sustained through community practice.</p>
+            </div>
+
+            <h3>4. What happens when teachings move between languages and cultures?</h3>
+            <p>When a teaching travels, it enters new linguistic, social and historical settings. A translator may need to choose between several possible meanings. A teacher may explain an unfamiliar idea through a local analogy. A publisher may shorten a text for a new audience. A contemporary author may combine ideas from different sources into a new framework.</p>
+            <p>These processes can make a teaching accessible and meaningful to new readers. They can also blur distinctions. A word may not have an exact equivalent in another language. A ritual term may carry obligations and relationships that disappear when it is presented as a generic self-help concept. A modern summary may omit the historical setting that shaped the original teaching.</p>
+            <p>It is useful to distinguish translation, interpretation, adaptation, synthesis and appropriation. Translation attempts to carry meaning between languages. Interpretation explains how a passage is understood. Adaptation deliberately reshapes material for a new context. Synthesis combines ideas from different sources. Appropriation occurs when material is taken or presented without adequate recognition, permission or respect for the people and contexts to which it belongs. These categories can overlap, so the details matter.</p>
+
+            <h3>5. A careful method for tracing a teaching</h3>
+            <p>You do not need to become a specialist historian to begin a responsible source investigation. Start with a small number of questions and record what you can actually verify.</p>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Record the exact wording.</strong> Preserve the sentence or passage as you encountered it, including its title and surrounding context.</li>
+              <li><strong>Identify the immediate source.</strong> Note the author, speaker, teacher, website, book, recording or person who shared it with you.</li>
+              <li><strong>Follow the source trail.</strong> Look for earlier editions, source-language texts, references, named teachers or community accounts. Do not assume the earliest result in a search is the original.</li>
+              <li><strong>Check the transmission form.</strong> Is the material oral, written, translated, adapted, summarised or reconstructed from several sources?</li>
+              <li><strong>Locate the cultural and historical setting.</strong> Identify the community, period, language and purpose where these are known and relevant.</li>
+              <li><strong>Separate established facts from interpretation.</strong> Mark what is documented, what a source claims, what you infer and what remains unknown.</li>
+              <li><strong>Respect access and attribution.</strong> Do not publish restricted material or claim authority on behalf of a community without its consent.</li>
+            </ol>
+
+            <h3>6. How to read claims about ancient origins</h3>
+            <p>Words such as ancient, timeless, original and universal can be meaningful, but they can also be used as marketing language. A teaching may contain old elements while its present wording comes from a much later publication. A contemporary author may draw on several traditions without representing any one of them in full.</p>
+            <p>To assess an origin claim, look for dated manuscripts, inscriptions, archival records, reliable editions, named transmitters and independent scholarship. Ask whether the source actually supports the claim being made. If a modern website says a teaching is thousands of years old but provides no traceable source, record the origin as unverified rather than repeating the date as fact.</p>
+            <p>Historical uncertainty does not determine whether a teaching is personally meaningful. It simply tells us what we can responsibly say about its history. We can explore a teaching's value while being honest about what is and is not documented.</p>
+
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>Choose one spiritual teaching, proverb, prayer, principle or short passage that matters to you. Create a transmission record with these headings:</p>
+              <ol>
+                <li>Exact wording and where you encountered it.</li>
+                <li>Immediate source: author, speaker, teacher, text or community.</li>
+                <li>Form of transmission: oral, written, translated, adapted or mixed.</li>
+                <li>Earlier source or historical context that you could verify.</li>
+                <li>What is documented, what is interpreted and what remains unknown.</li>
+                <li>Any cultural, community or access boundaries that should be respected.</li>
+              </ol>
+              <p>Finish with two short paragraphs: first explain what the teaching means within its source context as far as you can establish; then describe what it means to you personally. Keep those two perspectives distinct.</p>
+            </div>
+
+            <h3>7. Key ideas to carry forward</h3>
+            <ul>
+              <li>Oral traditions are living systems of knowledge, not simply incomplete written records.</li>
+              <li>Written texts have histories: versions, editors, translations, commentaries and contexts.</li>
+              <li>Teachers and lineages may carry responsibilities and forms of recognition that should not be assumed or invented.</li>
+              <li>Translation and adaptation can open access while also changing emphasis or meaning.</li>
+              <li>Historical uncertainty can be acknowledged without dismissing personal meaning.</li>
+              <li>Respect includes accurate attribution and attention to community boundaries.</li>
+            </ul>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://ich.unesco.org/en/convention" target="_blank" rel="noreferrer">UNESCO · Convention for the Safeguarding of the Intangible Cultural Heritage ↗</a>
+              <a href="https://ich.unesco.org/en/oral-traditions-and-expressions-00053" target="_blank" rel="noreferrer">UNESCO · Oral Traditions and Expressions ↗</a>
+              <a href="https://www.loc.gov/collections/" target="_blank" rel="noreferrer">Library of Congress · Digital Collections and Primary Sources ↗</a>
+              <a href="https://www.bl.uk/collection-guides" target="_blank" rel="noreferrer">British Library · Collection Guides ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING NOTE</span>
+              <p>This lesson introduces general research practices. It does not claim that all spiritual traditions transmit knowledge in the same way. Specific communities define their own histories, authorities, permissions and practices.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-teaching-transmission" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-teaching-transmission" lessonTitle="How spiritual teachings are transmitted and interpreted" />
         </details>
       </section>
 
