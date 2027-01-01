@@ -4,6 +4,8 @@ import ExpandableSection from "../shared/ExpandableSection";
 import { getWorldState } from "../../core/state/WorldState.js";
 import { Circles } from "../../ecosystem/Circles.js";
 import { Ambassadors } from "../../ecosystem/Ambassadors.js";
+import { getSession } from "../../lib/supabaseClient.js";
+import { PublicMultiverseCloud } from "../../ecosystem/PublicMultiverseCloud.js";
 
 const communityPaths = [
     {
@@ -66,6 +68,56 @@ export default function BlinkitaCommunity() {
     const [ambassadorBio, setAmbassadorBio] = React.useState("");
     const [ambassadorConsent, setAmbassadorConsent] = React.useState(false);
     const [ambassadorNotice, setAmbassadorNotice] = React.useState("");
+    const [cloudConnection, setCloudConnection] = React.useState("checking");
+    const [cloudAccountLinked, setCloudAccountLinked] = React.useState(false);
+    const [cloudNotice, setCloudNotice] = React.useState("");
+
+    React.useEffect(() => {
+        let active = true;
+        async function checkCloudConnection() {
+            const status = PublicMultiverseCloud.getStatus();
+            if (!status.configured) {
+                if (active) setCloudConnection("not-configured");
+                return;
+            }
+            try {
+                const session = await getSession();
+                if (!active) return;
+                if (!session?.user?.id) {
+                    setCloudConnection("signed-out");
+                    return;
+                }
+                setCloudConnection("signed-in");
+                const creatorId = getWorldState()?.creator?.id;
+                if (creatorId) {
+                    const link = await PublicMultiverseCloud.getLocalCreatorLink(creatorId);
+                    if (active) setCloudAccountLinked(Boolean(link));
+                }
+            } catch (error) {
+                if (active) {
+                    setCloudConnection("error");
+                    setCloudNotice(error.message || "The account connection could not be checked.");
+                }
+            }
+        }
+        checkCloudConnection();
+        return () => { active = false; };
+    }, []);
+
+    async function linkCreatorAccount() {
+        const creatorId = getWorldState()?.creator?.id;
+        if (!creatorId) {
+            setCloudNotice("Your local Creator profile is not ready yet.");
+            return;
+        }
+        try {
+            await PublicMultiverseCloud.linkLocalCreator(creatorId);
+            setCloudAccountLinked(true);
+            setCloudNotice("Your local Creator identity is now privately linked to this BLINKITA account. No profile or local content has been published or transferred.");
+        } catch (error) {
+            setCloudNotice(error.message || "The Creator identity could not be linked.");
+        }
+    }
 
     function refreshCircles() {
         setCircles(Circles.list());
