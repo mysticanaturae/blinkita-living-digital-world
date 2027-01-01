@@ -123,7 +123,11 @@ export const CreativeArchive = {
       updatedAt: new Date().toISOString()
     };
     const saved = await transactionRequest("readwrite", store => store.put(updated));
-    emitArchiveActivity(EventTypes.ARCHIVE_ASSET_UPDATED, updated);
+    const isOfferDraftUpdate = patch.offerDraft !== undefined;
+    const isMarketDraftUpdate = patch.marketDraft !== undefined;
+    if (!isOfferDraftUpdate && !isMarketDraftUpdate) {
+      emitArchiveActivity(EventTypes.ARCHIVE_ASSET_UPDATED, updated);
+    }
     return saved;
   },
   async remove(id) {

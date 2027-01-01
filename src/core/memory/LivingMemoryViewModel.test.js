@@ -92,6 +92,32 @@ test("Living Memory separates stored world, creator, time, birth, discovery and 
 });
 
 
+test("private Market draft activity appears in World and Time memory without storing listing content", () => {
+    const layers = buildLivingMemoryLayers({
+        memory: {
+            events: [{
+                id: "market-draft-event",
+                type: "market_draft_saved",
+                message: "A private Market book listing draft was saved for: example.pdf.",
+                source: "living_world",
+                createdAt: "2027-01-01T12:00:00.000Z",
+                data: {
+                    sourceAssetId: "asset-1",
+                    sourceFileName: "example.pdf",
+                    draftKind: "book_listing",
+                    status: "draft"
+                }
+            }]
+        }
+    });
+    const byId = Object.fromEntries(layers.map(layer => [layer.id, layer]));
+    assert.equal(byId.world.items[0].type, "market_draft_saved");
+    assert.match(byId.world.items[0].message, /private Market book listing draft/);
+    assert.equal(byId.time.items[0].id, "market-draft-event");
+    assert.equal(JSON.stringify(byId.world.items[0]).includes("description"), false);
+});
+
+
 test("an empty world returns empty memory layers without fabricated records", () => {
     const layers = buildLivingMemoryLayers({});
     assert.equal(layers.length, 6);

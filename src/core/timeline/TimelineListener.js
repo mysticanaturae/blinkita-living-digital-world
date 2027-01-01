@@ -125,9 +125,12 @@ function handleWorldCreated(event){
 
 
 
+let initialized = false;
+
+
 export function initializeTimelineListener(){
 
-
+    if (initialized) return false;
 
     subscribe(
 
@@ -157,5 +160,7 @@ export function initializeTimelineListener(){
 
     );
 
+    initialized = true;
+    return true;
 
 }
