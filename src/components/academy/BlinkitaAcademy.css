@@ -10806,3 +10806,21 @@
   .academy-spirit-agency-flow > i { justify-self:center; transform:rotate(90deg); }
   .academy-spirit-agency-flow > div { min-height:0; }
 }
+
+
+/* SPIRIT · Module 03, Lesson 03: karma and moral causation */
+.academy-spirit-karma-map {
+  margin:1.5rem 0;
+  padding:clamp(1rem,2.5vw,1.5rem);
+  border:1px solid rgba(53,111,91,.2);
+  border-radius:18px;
+  background:linear-gradient(145deg,rgba(238,246,241,.92),rgba(250,247,238,.94));
+}
+.academy-spirit-karma-map-title { color:#71877d; font-size:.65rem; font-weight:750; letter-spacing:.1em; }
+.academy-spirit-karma-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.7rem; margin-top:1rem; }
+.academy-spirit-karma-grid > div { min-width:0; padding:1rem; border:1px solid rgba(53,111,91,.17); border-radius:13px; background:rgba(255,255,255,.9); }
+.academy-spirit-karma-grid span { display:block; color:#71877d; font-size:.62rem; font-weight:750; letter-spacing:.06em; }
+.academy-spirit-karma-grid strong { display:block; margin:.55rem 0; color:var(--academy-heading,#263b34); font-size:.83rem; line-height:1.35; }
+.academy-spirit-karma-grid small { display:block; color:var(--academy-muted,#64736d); font-size:.75rem; line-height:1.5; }
+.academy-spirit-karma-map > p { margin:.9rem 0 0; color:var(--academy-muted,#64736d); font-size:.77rem; line-height:1.5; }
+@media (max-width:760px) { .academy-spirit-karma-grid { grid-template-columns:1fr; } }
