@@ -572,6 +572,17 @@ export default function WorldBuilderHome() {
     }
 
 
+    function updateLayerNote(layerId, value) {
+        const nextLayers = { ...layerNotes, [layerId]: value };
+        setLayerNotes(nextLayers);
+        const latestStored = getStoredWorldBuilder();
+        saveWorldBuilder({
+            ...latestStored,
+            layers: nextLayers
+        });
+    }
+
+
     function nextQuestion() {
 
         if (
