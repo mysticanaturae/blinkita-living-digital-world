@@ -173,6 +173,6 @@ export default function AcademyCapstoneReview({ learnerName = "" }) {
         </details>;
       })}
     </div>
-    <div className={"academy-domain-master-certificate" + (allPassed ? " is-earned" : "")}><div><span>THE COMPLETE THIRTEEN-DOMAIN CAPSTONE MILESTONE</span><h4>Nine-Domain Demonstrated Competence</h4><p>{allPassed ? "All thirteen capstone reviews are recorded as meeting the competence threshold." : (13 - passedCount) + " more capstone review(s) must meet the competence threshold before this certificate is unlocked."}</p></div><button type="button" disabled={!allPassed} onClick={() => printMasterCompetenceCertificate(learnerName)}>PRINT THIRTEEN-DOMAIN COMPETENCE CERTIFICATE</button></div>
+    <div className={"academy-domain-master-certificate" + (allPassed ? " is-earned" : "")}><div><span>THE COMPLETE THIRTEEN-DOMAIN CAPSTONE MILESTONE</span><h4>Thirteen-Domain Demonstrated Competence</h4><p>{allPassed ? "All thirteen capstone reviews are recorded as meeting the competence threshold." : (13 - passedCount) + " more capstone review(s) must meet the competence threshold before this certificate is unlocked."}</p></div><button type="button" disabled={!allPassed} onClick={() => printMasterCompetenceCertificate(learnerName)}>PRINT THIRTEEN-DOMAIN COMPETENCE CERTIFICATE</button></div>
   </section>;
 }
