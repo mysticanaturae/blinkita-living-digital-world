@@ -1863,6 +1863,41 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Project Zero's routine encourages learners to explain what supports their interpretation and consider multiple perspectives."
     }
+  ],
+  "academy-article-spirit-testing-beliefs": [
+    {
+      "question": "What can a personal experience establish most directly?",
+      "options": [
+        "That the same explanation applies to everyone.",
+        "That the experience was meaningful or occurred from the person's point of view, while broader explanations need further examination.",
+        "That every interpretation attached to it is correct.",
+        "That alternative explanations are impossible."
+      ],
+      "correctIndex": 1,
+      "explanation": "A first-person account can be important evidence about lived experience. It does not automatically establish a universal explanation or causal mechanism."
+    },
+    {
+      "question": "What is confirmation bias?",
+      "options": [
+        "A tendency to favour or interpret information in ways that support existing beliefs.",
+        "A method for proving a claim through repetition.",
+        "A guarantee that experts are objective.",
+        "A rule that personal experience must be ignored."
+      ],
+      "correctIndex": 0,
+      "explanation": "Confirmation bias can affect anyone. Looking for credible information that challenges a view helps reduce its influence."
+    },
+    {
+      "question": "Which approach is strongest when evaluating an important claim?",
+      "options": [
+        "Trust the source that sounds most confident.",
+        "Accept a claim when many websites repeat the same wording.",
+        "Check the original context, inspect the evidence and compare independent credible sources.",
+        "Search only for information that agrees with your first impression."
+      ],
+      "correctIndex": 2,
+      "explanation": "Source evaluation includes authorship, context, methods, evidence and independent corroboration. Repetition alone does not make a claim reliable."
+    }
   ]
 };
 
