@@ -10996,3 +10996,34 @@
 .academy-spirit-meaning-path-note { margin:.8rem 0 0; color:var(--academy-muted,#64736d); font-size:.76rem; line-height:1.55; }
 @media (max-width:760px) { .academy-spirit-meaning-path-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .academy-spirit-meaning-path-grid > div:last-child { grid-column:1/-1; } }
 @media (max-width:420px) { .academy-spirit-meaning-path-grid { grid-template-columns:1fr; } .academy-spirit-meaning-path-grid > div:last-child { grid-column:auto; } }
+
+
+/* Visitor navigation between related principles in the 105-entry catalogue */
+.academy-law-related {
+  margin-top:.8rem;
+  padding-top:.65rem;
+  border-top:1px solid rgba(112,132,120,.18);
+}
+.academy-law-related > span {
+  display:block;
+  margin-bottom:.3rem;
+  color:#8b7956;
+  font-size:.58rem;
+  font-weight:800;
+  letter-spacing:.09em;
+}
+.academy-law-related p {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.25rem .55rem;
+  margin:0;
+  font-size:.72rem;
+  line-height:1.55;
+}
+.academy-law-related a {
+  color:#397361;
+  text-decoration:underline;
+  text-decoration-color:rgba(57,115,97,.35);
+  text-underline-offset:2px;
+}
+.academy-law-related a:hover { text-decoration-color:currentColor; }
