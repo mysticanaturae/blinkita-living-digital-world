@@ -1719,6 +1719,42 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Compassion and curiosity can coexist with naming harm, protecting safety and taking responsibility for actions."
     }
+  ],
+
+  "academy-article-spirit-105-laws-catalogue-61-75": [
+    {
+      "question": "What is a responsible interpretation of non-attachment?",
+      "options": [
+        "Avoid caring about people or outcomes.",
+        "Suppress emotions so nothing can affect you.",
+        "Care without trying to possess or completely control people and outcomes.",
+        "Withdraw from all responsibility."
+      ],
+      "correctIndex": 2,
+      "explanation": "Non-attachment in contemplative traditions is not simply indifference. The lesson distinguishes caring involvement from clinging, control or emotional suppression."
+    },
+    {
+      "question": "How should the Law of Planetary Affinity be distinguished from astronomy?",
+      "options": [
+        "Astrological meanings are direct measurements of planetary gravity.",
+        "Astronomy studies measurable planetary properties and interactions, while astrological correspondences are symbolic interpretations.",
+        "Planets do not interact physically.",
+        "All astrological traditions use one identical system."
+      ],
+      "correctIndex": 1,
+      "explanation": "Planetary motion and gravitational interactions are astronomical topics. Meanings assigned to planets in a horoscope belong to astrological interpretive traditions."
+    },
+    {
+      "question": "What makes a prophecy more suitable for careful evaluation?",
+      "options": [
+        "It can be reinterpreted after any event.",
+        "It is attributed to an unnamed source.",
+        "It is specific, dated, and independently checkable, with its conditions made clear.",
+        "It uses symbolic language that can mean many things."
+      ],
+      "correctIndex": 2,
+      "explanation": "Specificity, timing, stated conditions and independent checking help distinguish a testable prediction from a flexible interpretation after the event."
+    }
   ]
 };
 
