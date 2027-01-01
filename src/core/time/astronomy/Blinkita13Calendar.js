@@ -111,6 +111,24 @@ export function validateBlinkita13Calendar(calendar = BLINKITA_13_CALENDAR) {
 
         if (!period.id || !period.constellationId || !period.sunIngressUtc) {
             errors.push(`Period ${index + 1} is missing its astronomical identity.`);
+        } else {
+            const ingress = new Date(period.sunIngressUtc);
+            const localParts = Number.isNaN(ingress.getTime())
+                ? null
+                : new Intl.DateTimeFormat("en-CA", {
+                    timeZone: calendar.timeZone,
+                    year: "numeric",
+                    month: "2-digit",
+                    day: "2-digit"
+                }).formatToParts(ingress);
+            const local = localParts
+                ? Object.fromEntries(localParts.map(part => [part.type, part.value]))
+                : null;
+            const ingressDate = local ? `${local.year}-${local.month}-${local.day}` : null;
+
+            if (ingressDate !== period.startDate) {
+                errors.push(`Period ${period.id} does not begin on its Sun-ingress date in ${calendar.timeZone}.`);
+            }
         }
 
         if (index > 0) {

@@ -36,6 +36,7 @@ export function normalizeAstronomicalEvent(event) {
 
     const utcIsValid = typeof event.utc === "string"
         && UTC_PATTERN.test(event.utc)
+        && isValidDateKey(event.utc.slice(0, 10))
         && !Number.isNaN(Date.parse(event.utc));
 
     if (

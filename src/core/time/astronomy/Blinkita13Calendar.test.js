@@ -32,6 +32,20 @@ test("period lookup rejects invalid dates rather than silently normalizing them"
     assert.equal(getBlinkita13PeriodForDate(new Date("invalid")), null);
 });
 
+test("each period's exact solar ingress falls on its declared Belize start date", () => {
+    for (const period of BLINKITA_13_CALENDAR.periods) {
+        const ingress = new Date(period.sunIngressUtc);
+        const localDate = new Intl.DateTimeFormat("en-CA", {
+            timeZone: BLINKITA_13_CALENDAR.timeZone,
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit"
+        }).format(ingress);
+
+        assert.equal(localDate, period.startDate);
+    }
+});
+
 test("period validation detects a gap or overlap", () => {
     const broken = {
         ...BLINKITA_13_CALENDAR,
