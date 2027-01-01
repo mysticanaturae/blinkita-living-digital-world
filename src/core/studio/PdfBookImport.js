@@ -1,4 +1,4 @@
-const PDFJS_VERSION = "4.10.38";
+const PDFJS_VERSION = "6.5.438";
 const MAX_EXTRACTED_CHARACTERS = 1400000;
 let pdfJsPromise;
 
