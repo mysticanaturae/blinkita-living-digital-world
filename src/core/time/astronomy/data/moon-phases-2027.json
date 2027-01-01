@@ -2,26 +2,30 @@
   "schemaVersion": 1,
   "period": {
     "start": "2026-12-18",
-    "end": "2027-12-17"
+    "end": "2028-01-18"
   },
   "timeZone": "America/Belize",
   "localUtcOffset": "-06:00",
-  "phaseTypes": [
+  "phases": [
     "new",
-    "full"
+    "first_quarter",
+    "full",
+    "last_quarter"
   ],
   "source": {
     "name": "U.S. Naval Observatory · Astronomical Applications Department",
-    "reference": "The standalone BLINKITA 13 calendar attributes its new/full Moon phase reference table to the U.S. Naval Observatory. Converted local values cross-check against the USNO 2027 phase table to the nearest minute.",
-    "originalRepository": "mysticanaturae/blinkita13-calendar2027",
-    "originalFile": "index.html",
-    "originalData": "moonEvents",
+    "service": "Dates of Primary Phases of the Moon",
+    "apiUrl": "https://aa.usno.navy.mil/data/MoonPhases",
+    "queriedData": "2027 primary phases (52 events) plus December 2026 boundary phases",
     "precision": "minute",
-    "verification": "Cross-checked against published 2027 USNO phase values; exact source precision retained as minute-rounded local display values."
+    "retrievalDate": "2027-01-01",
+    "conversion": "UTC source instants converted to America/Belize (UTC−6); no daylight-saving adjustment.",
+    "originalCalendarSource": "mysticanaturae/blinkita13-calendar2027/index.html · inline moonEvents for new/full phases",
+    "verification": "All 26 new/full phase events retained from the standalone calendar and cross-checked against the USNO primary-phase service to the nearest minute. First/last quarter events are added from the same USNO service."
   },
   "events": [
     {
-      "id": "2026-12-23:full",
+      "id": "2026-12-24T01:28Z:full",
       "phase": "full",
       "date": "2026-12-23",
       "time": "19:28",
@@ -29,7 +33,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-01-07:new",
+      "id": "2026-12-30T18:59Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2026-12-30",
+      "time": "12:59",
+      "utc": "2026-12-30T18:59Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-01-07T20:24Z:new",
       "phase": "new",
       "date": "2027-01-07",
       "time": "14:24",
@@ -37,7 +49,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-01-22:full",
+      "id": "2027-01-15T20:34Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-01-15",
+      "time": "14:34",
+      "utc": "2027-01-15T20:34Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-01-22T12:17Z:full",
       "phase": "full",
       "date": "2027-01-22",
       "time": "06:17",
@@ -45,7 +65,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-02-06:new",
+      "id": "2027-01-29T10:55Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-01-29",
+      "time": "04:55",
+      "utc": "2027-01-29T10:55Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-02-06T15:56Z:new",
       "phase": "new",
       "date": "2027-02-06",
       "time": "09:56",
@@ -53,7 +81,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-02-20:full",
+      "id": "2027-02-14T07:58Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-02-14",
+      "time": "01:58",
+      "utc": "2027-02-14T07:58Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-02-20T23:23Z:full",
       "phase": "full",
       "date": "2027-02-20",
       "time": "17:23",
@@ -61,7 +97,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-03-08:new",
+      "id": "2027-02-28T05:16Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-02-27",
+      "time": "23:16",
+      "utc": "2027-02-28T05:16Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-03-08T09:29Z:new",
       "phase": "new",
       "date": "2027-03-08",
       "time": "03:29",
@@ -69,7 +113,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-03-22:full",
+      "id": "2027-03-15T16:25Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-03-15",
+      "time": "10:25",
+      "utc": "2027-03-15T16:25Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-03-22T10:44Z:full",
       "phase": "full",
       "date": "2027-03-22",
       "time": "04:44",
@@ -77,7 +129,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-04-06:new",
+      "id": "2027-03-30T00:54Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-03-29",
+      "time": "18:54",
+      "utc": "2027-03-30T00:54Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-04-06T23:51Z:new",
       "phase": "new",
       "date": "2027-04-06",
       "time": "17:51",
@@ -85,7 +145,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-04-20:full",
+      "id": "2027-04-13T22:56Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-04-13",
+      "time": "16:56",
+      "utc": "2027-04-13T22:56Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-04-20T22:27Z:full",
       "phase": "full",
       "date": "2027-04-20",
       "time": "16:27",
@@ -93,7 +161,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-05-06:new",
+      "id": "2027-04-28T20:18Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-04-28",
+      "time": "14:18",
+      "utc": "2027-04-28T20:18Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-05-06T10:58Z:new",
       "phase": "new",
       "date": "2027-05-06",
       "time": "04:58",
@@ -101,7 +177,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-05-20:full",
+      "id": "2027-05-13T04:44Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-05-12",
+      "time": "22:44",
+      "utc": "2027-05-13T04:44Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-05-20T10:59Z:full",
       "phase": "full",
       "date": "2027-05-20",
       "time": "04:59",
@@ -109,7 +193,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-06-04:new",
+      "id": "2027-05-28T13:58Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-05-28",
+      "time": "07:58",
+      "utc": "2027-05-28T13:58Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-06-04T19:40Z:new",
       "phase": "new",
       "date": "2027-06-04",
       "time": "13:40",
@@ -117,7 +209,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-06-18:full",
+      "id": "2027-06-11T10:56Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-06-11",
+      "time": "04:56",
+      "utc": "2027-06-11T10:56Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-06-19T00:44Z:full",
       "phase": "full",
       "date": "2027-06-18",
       "time": "18:44",
@@ -125,7 +225,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-07-03:new",
+      "id": "2027-06-27T04:54Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-06-26",
+      "time": "22:54",
+      "utc": "2027-06-27T04:54Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-07-04T03:02Z:new",
       "phase": "new",
       "date": "2027-07-03",
       "time": "21:02",
@@ -133,7 +241,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-07-18:full",
+      "id": "2027-07-10T18:39Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-07-10",
+      "time": "12:39",
+      "utc": "2027-07-10T18:39Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-07-18T15:45Z:full",
       "phase": "full",
       "date": "2027-07-18",
       "time": "09:45",
@@ -141,7 +257,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-08-02:new",
+      "id": "2027-07-26T16:55Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-07-26",
+      "time": "10:55",
+      "utc": "2027-07-26T16:55Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-08-02T10:05Z:new",
       "phase": "new",
       "date": "2027-08-02",
       "time": "04:05",
@@ -149,7 +273,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-08-17:full",
+      "id": "2027-08-09T04:54Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-08-08",
+      "time": "22:54",
+      "utc": "2027-08-09T04:54Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-08-17T07:29Z:full",
       "phase": "full",
       "date": "2027-08-17",
       "time": "01:29",
@@ -157,7 +289,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-08-31:new",
+      "id": "2027-08-25T02:27Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-08-24",
+      "time": "20:27",
+      "utc": "2027-08-25T02:27Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-08-31T17:41Z:new",
       "phase": "new",
       "date": "2027-08-31",
       "time": "11:41",
@@ -165,7 +305,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-09-15:full",
+      "id": "2027-09-07T18:31Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-09-07",
+      "time": "12:31",
+      "utc": "2027-09-07T18:31Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-09-15T23:03Z:full",
       "phase": "full",
       "date": "2027-09-15",
       "time": "17:03",
@@ -173,7 +321,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-09-29:new",
+      "id": "2027-09-23T10:20Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-09-23",
+      "time": "04:20",
+      "utc": "2027-09-23T10:20Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-09-30T02:36Z:new",
       "phase": "new",
       "date": "2027-09-29",
       "time": "20:36",
@@ -181,7 +337,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-10-15:full",
+      "id": "2027-10-07T11:47Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-10-07",
+      "time": "05:47",
+      "utc": "2027-10-07T11:47Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-10-15T13:47Z:full",
       "phase": "full",
       "date": "2027-10-15",
       "time": "07:47",
@@ -189,7 +353,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-10-29:new",
+      "id": "2027-10-22T17:29Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-10-22",
+      "time": "11:29",
+      "utc": "2027-10-22T17:29Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-10-29T13:36Z:new",
       "phase": "new",
       "date": "2027-10-29",
       "time": "07:36",
@@ -197,7 +369,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-11-13:full",
+      "id": "2027-11-06T08:00Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-11-06",
+      "time": "02:00",
+      "utc": "2027-11-06T08:00Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-11-14T03:26Z:full",
       "phase": "full",
       "date": "2027-11-13",
       "time": "21:26",
@@ -205,7 +385,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-11-27:new",
+      "id": "2027-11-21T00:48Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-11-20",
+      "time": "18:48",
+      "utc": "2027-11-21T00:48Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-11-28T03:24Z:new",
       "phase": "new",
       "date": "2027-11-27",
       "time": "21:24",
@@ -213,7 +401,15 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-12-13:full",
+      "id": "2027-12-06T05:22Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2027-12-05",
+      "time": "23:22",
+      "utc": "2027-12-06T05:22Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-12-13T16:09Z:full",
       "phase": "full",
       "date": "2027-12-13",
       "time": "10:09",
@@ -221,11 +417,43 @@
       "timeZone": "America/Belize"
     },
     {
-      "id": "2027-12-27:new",
+      "id": "2027-12-20T09:11Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2027-12-20",
+      "time": "03:11",
+      "utc": "2027-12-20T09:11Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2027-12-27T20:12Z:new",
       "phase": "new",
       "date": "2027-12-27",
       "time": "14:12",
       "utc": "2027-12-27T20:12Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2028-01-05T01:40Z:first_quarter",
+      "phase": "first_quarter",
+      "date": "2028-01-04",
+      "time": "19:40",
+      "utc": "2028-01-05T01:40Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2028-01-12T04:03Z:full",
+      "phase": "full",
+      "date": "2028-01-11",
+      "time": "22:03",
+      "utc": "2028-01-12T04:03Z",
+      "timeZone": "America/Belize"
+    },
+    {
+      "id": "2028-01-18T19:26Z:last_quarter",
+      "phase": "last_quarter",
+      "date": "2028-01-18",
+      "time": "13:26",
+      "utc": "2028-01-18T19:26Z",
       "timeZone": "America/Belize"
     }
   ]
