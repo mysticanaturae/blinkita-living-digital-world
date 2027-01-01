@@ -1162,3 +1162,47 @@
     justify-content: center;
   }
 }
+
+
+/* Editable notes for the seven connected World Builder layers. */
+.world-builder-home .world-builder-layer-content {
+  display:grid;
+  gap:12px;
+}
+.world-builder-home .world-builder-layer-description {
+  margin:0;
+  color:#71847a;
+  font-size:.8rem;
+  line-height:1.65;
+}
+.world-builder-home .world-builder-layer-editor {
+  display:grid;
+  gap:7px;
+}
+.world-builder-home .world-builder-layer-editor > span {
+  color:#a8752e;
+  font-size:.59rem;
+  font-weight:800;
+  letter-spacing:.13em;
+}
+.world-builder-home .world-builder-layer-editor textarea {
+  width:100%;
+  min-height:105px;
+  padding:13px 14px;
+  border:1px solid rgba(53,111,91,.18);
+  border-radius:11px;
+  outline:none;
+  color:#34564a;
+  background:rgba(255,255,250,.9);
+  font:400 .84rem/1.65 inherit;
+  resize:vertical;
+}
+.world-builder-home .world-builder-layer-editor textarea:focus {
+  border-color:rgba(48,139,117,.55);
+  box-shadow:0 0 0 3px rgba(48,139,117,.09);
+}
+.world-builder-home .world-builder-layer-save-note {
+  color:#89978e;
+  font-size:.65rem;
+  line-height:1.5;
+}
