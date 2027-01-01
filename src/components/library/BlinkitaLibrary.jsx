@@ -141,14 +141,19 @@ export default function BlinkitaLibrary() {
     const files = Array.from(event.target.files || []);
     if (!files.length) return;
     setArchiveNotice(`Importing ${files.length} file(s)...`);
-    const results = await CreativeArchive.addFiles(files);
-    const succeeded = results.filter(item => item.ok).length;
-    const failed = results.filter(item => !item.ok);
-    setArchiveItems(await CreativeArchive.list());
-    setArchiveNotice(failed.length
-      ? `${succeeded} file(s) imported. ${failed.length} could not be stored. Files over 250 MB are not accepted; check browser storage for other failures.`
-      : `${succeeded} file(s) added to your Creative Archive on this device.`);
-    event.target.value = "";
+    try {
+      const results = await CreativeArchive.addFiles(files);
+      const succeeded = results.filter(item => item.ok).length;
+      const failed = results.filter(item => !item.ok);
+      setArchiveItems(await CreativeArchive.list());
+      setArchiveNotice(failed.length
+        ? `${succeeded} file(s) imported. ${failed.length} could not be stored. Files over 250 MB are not accepted; check available browser storage for other failures.`
+        : `${succeeded} file(s) added to your Creative Archive on this device.`);
+    } catch (error) {
+      setArchiveNotice(error.message || "The Creative Archive could not access browser storage.");
+    } finally {
+      event.target.value = "";
+    }
   }
 
   async function removeArchiveAsset(asset) {
