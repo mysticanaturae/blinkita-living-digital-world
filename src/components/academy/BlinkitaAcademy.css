@@ -11294,3 +11294,159 @@
   .blinkita-academy .academy-domain-assessment-result { align-items: stretch; }
   .blinkita-academy .academy-domain-assessment-retry { width: 100%; }
 }
+
+
+/* Domain capstone workspace · locally saved learner drafts */
+.blinkita-academy .academy-capstone-workspace {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid rgba(169,137,82,.28);
+  border-radius: 14px;
+  background: linear-gradient(145deg,rgba(250,247,238,.72),rgba(255,255,255,.96));
+}
+.blinkita-academy .academy-capstone-workspace-heading > span {
+  color: #8a6a35;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.blinkita-academy .academy-capstone-workspace-heading h4 {
+  margin: 7px 0 5px;
+  color: #285a4b;
+  font-family: Georgia,serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.blinkita-academy .academy-capstone-workspace-heading p {
+  margin: 0;
+  color: #66766e;
+  font-size: .76rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-capstone-task-reminder {
+  margin-top: 15px;
+  padding: 13px 15px;
+  border-left: 3px solid #b99559;
+  background: rgba(255,255,255,.82);
+}
+.blinkita-academy .academy-capstone-task-reminder > strong,
+.blinkita-academy .academy-capstone-evidence-reminder > strong {
+  color: #356b58;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .09em;
+}
+.blinkita-academy .academy-capstone-task-reminder p {
+  margin: 6px 0 0;
+  color: #53665e;
+  font-size: .78rem;
+  line-height: 1.65;
+}
+.blinkita-academy .academy-capstone-evidence-reminder {
+  margin-top: 13px;
+  padding: 13px 15px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 9px;
+  background: rgba(245,249,246,.72);
+}
+.blinkita-academy .academy-capstone-evidence-reminder ul {
+  margin: 7px 0 0;
+  padding-left: 19px;
+  color: #63736b;
+  font-size: .74rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-capstone-evidence-reminder li+li { margin-top: 4px; }
+.blinkita-academy .academy-capstone-progress {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin: 14px 0 10px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: rgba(53,111,91,.07);
+  color: #557365;
+  font-size: .68rem;
+}
+.blinkita-academy .academy-capstone-fields {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 13px;
+}
+.blinkita-academy .academy-capstone-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+.blinkita-academy .academy-capstone-field:first-child { grid-column: 1/-1; }
+.blinkita-academy .academy-capstone-field > strong,
+.blinkita-academy .academy-capstone-extra-fields label > strong {
+  color: #356b58;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+}
+.blinkita-academy .academy-capstone-field > small,
+.blinkita-academy .academy-capstone-extra-fields label > small {
+  color: #78847d;
+  font-size: .68rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-capstone-field textarea,
+.blinkita-academy .academy-capstone-extra-fields input,
+.blinkita-academy .academy-capstone-extra-fields select {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 11px;
+  border: 1px solid rgba(83,111,97,.24);
+  border-radius: 8px;
+  background: rgba(255,255,255,.94);
+  color: #344f43;
+  font: inherit;
+  font-size: .78rem;
+  line-height: 1.55;
+}
+.blinkita-academy .academy-capstone-field textarea { min-height: 100px; resize: vertical; }
+.blinkita-academy .academy-capstone-field textarea:focus,
+.blinkita-academy .academy-capstone-extra-fields input:focus,
+.blinkita-academy .academy-capstone-extra-fields select:focus {
+  outline: 2px solid rgba(57,115,97,.24);
+  border-color: #579079;
+}
+.blinkita-academy .academy-capstone-extra-fields {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 13px;
+  margin-top: 15px;
+}
+.blinkita-academy .academy-capstone-extra-fields label { display: flex; min-width: 0; flex-direction: column; gap: 6px; }
+.blinkita-academy .academy-capstone-actions { display: flex; justify-content: flex-end; margin-top: 16px; }
+.blinkita-academy .academy-capstone-actions button {
+  padding: 10px 15px;
+  border: 1px solid #397361;
+  border-radius: 7px;
+  background: #397361;
+  color: #fff;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  cursor: pointer;
+}
+.blinkita-academy .academy-capstone-disclaimer {
+  margin: 12px 0 0;
+  padding-top: 11px;
+  border-top: 1px solid rgba(75,107,91,.15);
+  color: #7b817b;
+  font-size: .68rem;
+  line-height: 1.6;
+}
+@media (max-width: 650px) {
+  .blinkita-academy .academy-capstone-workspace { padding: 14px; }
+  .blinkita-academy .academy-capstone-fields,
+  .blinkita-academy .academy-capstone-extra-fields { grid-template-columns: 1fr; }
+  .blinkita-academy .academy-capstone-field:first-child { grid-column: auto; }
+  .blinkita-academy .academy-capstone-actions button { width: 100%; }
+}
