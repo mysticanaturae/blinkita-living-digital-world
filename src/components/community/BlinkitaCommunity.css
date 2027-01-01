@@ -785,3 +785,10 @@
   opacity: .55;
   cursor: wait;
 }
+
+.community-circle-form-help {
+  margin: -4px 0 14px;
+  color: #71857a;
+  font-size: .74rem;
+  line-height: 1.55;
+}
