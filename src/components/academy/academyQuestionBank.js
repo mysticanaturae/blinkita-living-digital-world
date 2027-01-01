@@ -1974,6 +1974,41 @@ const academyQuestionBank = {
 
 
 
+  "academy-article-spirit-major-consciousness-theories": [
+    {
+      "question": "Which statement best distinguishes metaphysical positions from scientific theories of consciousness?",
+      "options": [
+        "Metaphysical positions ask what is fundamentally real; scientific theories propose processes or structures that may explain conscious experience.",
+        "They are two names for exactly the same kind of claim.",
+        "Scientific theories settle every metaphysical question automatically.",
+        "Metaphysical positions are always religious beliefs."
+      ],
+      "correctIndex": 0,
+      "explanation": "Physicalism and dualism concern the nature of reality, while approaches such as Global Workspace Theory propose more specific accounts of conscious processing. The levels can inform one another without being identical."
+    },
+    {
+      "question": "What is the combination problem associated with panpsychism?",
+      "options": [
+        "How brain scans combine images from several angles.",
+        "How simple or basic experiential properties could combine into the unified, complex consciousness of a person.",
+        "How scientists combine several questionnaires.",
+        "How physicalism combines with dualism."
+      ],
+      "correctIndex": 1,
+      "explanation": "The combination problem asks how basic forms of mentality or experience, if they exist, could compose the unified experience associated with complex minds."
+    },
+    {
+      "question": "Which statement about Global Workspace Theory, IIT and higher-order theories is most accurate?",
+      "options": [
+        "They are all versions of substance dualism.",
+        "They are settled scientific facts that no longer require testing.",
+        "They are explanatory approaches with different proposals about conscious processing, and their claims remain open to empirical comparison and criticism.",
+        "They are alternative names for idealism."
+      ],
+      "correctIndex": 2,
+      "explanation": "These theories target different aspects of conscious processing. Their predictions and assumptions are actively investigated and debated; none should be presented as a final, universally accepted answer."
+    }
+  ],
   "academy-article-spirit-first-third-person": [
     {
       "question": "What is a first-person account especially suited to contribute to consciousness research?",
