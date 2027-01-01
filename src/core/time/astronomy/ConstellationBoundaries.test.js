@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import constellationBounds from "./data/iau-constellation-bounds.json" with { type: "json" };
+import planetaryEvents2027 from "./data/planetary-events-2027.json" with { type: "json" };
 import {
     getApparentEclipticLongitude,
     getApparentMotionDirection,
@@ -58,4 +59,22 @@ test("apparent ecliptic longitude and direction are normalized across zero degre
     assert.ok(getApparentEclipticLongitude(0, 0) < 360);
     assert.equal(getApparentMotionDirection(previous, current), "direct");
     assert.equal(getApparentMotionDirection(current, previous), "retrograde");
+});
+
+test("all 278 ephemeris event coordinates resolve to one of their recorded boundary regions", () => {
+    const mismatches = planetaryEvents2027.events
+        .map(event => ({
+            body: event.body,
+            utc: event.utc,
+            recordedFrom: event.from,
+            recordedTo: event.to,
+            classified: getConstellationAt(
+                constellationBounds.features,
+                event.raDeg,
+                event.decDeg
+            )
+        }))
+        .filter(event => ![event.recordedFrom, event.recordedTo].includes(event.classified));
+
+    assert.deepEqual(mismatches, []);
 });
