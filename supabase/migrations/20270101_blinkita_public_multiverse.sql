@@ -40,7 +40,7 @@ create table if not exists public.blinkita_circle_public_listings (
   listing_id text not null check (length(trim(listing_id)) between 1 and 160),
   title text not null check (length(trim(title)) between 1 and 120),
   category text not null default '' check (length(category) <= 60),
-  public_url text not null default '',
+  public_url text not null default '' check (length(public_url) <= 500 and (public_url = '' or public_url ~ '^https://')),
   status text not null default 'published' check (status = 'published'),
   visibility text not null default 'public' check (visibility = 'public'),
   shared_at timestamptz not null default now(),
@@ -132,7 +132,7 @@ using (
     join public.blinkita_creator_public_profiles p
       on p.user_id = c.owner_user_id
     where c.id = circle_id
-      and c.owner_user_id = owner_user_id
+      and c.owner_user_id = blinkita_circle_public_listings.owner_user_id
       and c.status = 'active'
       and c.visibility = 'discoverable'
       and p.is_discoverable = true
