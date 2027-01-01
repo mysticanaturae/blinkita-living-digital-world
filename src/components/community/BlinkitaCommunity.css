@@ -792,3 +792,145 @@
   font-size: .74rem;
   line-height: 1.55;
 }
+
+
+/* CIRCLE INVITATIONS AND MEMBERSHIP */
+.community-circle-access {
+  grid-column: 1 / -1;
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(255,255,250,.96), rgba(234,243,234,.9));
+}
+.community-circle-access-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.community-circle-access-heading h3 {
+  margin: 4px 0 6px;
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+.community-circle-access-heading p,
+.community-circle-access > p {
+  margin: 0;
+  color: #687f74;
+  font-size: .8rem;
+  line-height: 1.6;
+}
+.community-circle-access-count {
+  flex: 0 0 auto;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(48,139,117,.1);
+  color: #1e6555;
+  font-size: .68rem;
+  font-weight: 800;
+}
+.community-circle-access-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.community-circle-access-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 12px;
+  background: rgba(255,255,255,.7);
+}
+.community-circle-access-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.community-circle-access-card-heading h4 {
+  margin: 0;
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.community-circle-access-card-heading span,
+.community-circle-access-list > strong,
+.community-circle-access-joined > strong {
+  color: #a8752e;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+.community-circle-access-list,
+.community-circle-access-joined {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(53,111,91,.12);
+}
+.community-circle-access-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #687f74;
+  font-size: .74rem;
+  line-height: 1.5;
+}
+.community-circle-access-row button {
+  flex: 0 0 auto;
+  border: 0;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: rgba(30,101,85,.08);
+  color: #1e6555;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  cursor: pointer;
+}
+.community-circle-access-row button:hover { background: rgba(30,101,85,.15); }
+.community-circle-invite-link {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid rgba(180,126,45,.2);
+  border-radius: 12px;
+  background: rgba(255,255,255,.7);
+}
+.community-circle-invite-link label {
+  color: #a8752e;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+.community-circle-invite-link input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid rgba(53,111,91,.18);
+  border-radius: 8px;
+  background: white;
+  color: #45675b;
+  font-size: .75rem;
+}
+.community-circle-invite-link small {
+  color: #71857a;
+  font-size: .68rem;
+  line-height: 1.5;
+}
+@media (max-width: 700px) {
+  .community-circle-access { padding: 17px; }
+  .community-circle-access-grid { grid-template-columns: 1fr; }
+  .community-circle-access-heading { align-items: flex-start; }
+  .community-circle-access-row { align-items: flex-start; }
+}
