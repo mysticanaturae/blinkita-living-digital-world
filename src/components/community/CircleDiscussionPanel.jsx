@@ -32,15 +32,21 @@ export default function CircleDiscussionPanel({ circles = [], signedIn = false }
             setSelectedCircleId("");
             return undefined;
         }
-        (async () => {
+        async function refreshMemberships() {
             try {
                 const joined = await PublicMultiverseCloud.listMyCircleMemberships();
                 if (active) setJoinedCircles(joined);
             } catch (error) {
                 if (active) setNotice(error.message || "Your Circle list could not be loaded.");
             }
-        })();
-        return () => { active = false; };
+        }
+        const handleMembershipUpdate = () => refreshMemberships();
+        window.addEventListener("blinkita-circle-membership-updated", handleMembershipUpdate);
+        refreshMemberships();
+        return () => {
+            active = false;
+            window.removeEventListener("blinkita-circle-membership-updated", handleMembershipUpdate);
+        };
     }, [signedIn, circleKey]);
 
     React.useEffect(() => {
