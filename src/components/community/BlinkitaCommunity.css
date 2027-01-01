@@ -1111,3 +1111,31 @@
   .community-circle-message { max-width: 96%; }
   .community-circle-message-composer-footer { align-items: flex-end; }
 }
+
+
+/* CIRCLE DISCUSSION REALTIME STATUS */
+.community-circle-discussions-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.community-circle-realtime-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #87968d;
+  font-size: .6rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+.community-circle-realtime-status > span { font-size: .72rem; }
+.community-circle-realtime-status.is-connected { color: #1e8061; }
+.community-circle-realtime-status.is-connected > span { text-shadow: 0 0 8px rgba(30,128,97,.28); }
+.community-circle-realtime-status.is-reconnecting { color: #a8752e; }
+.community-circle-realtime-status.is-offline { color: #9b7868; }
+@media (max-width: 700px) {
+  .community-circle-discussions-tools { justify-content: flex-start; }
+}
