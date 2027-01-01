@@ -4,7 +4,7 @@
 
 create table if not exists public.blinkita_creator_identity_links (
   user_id uuid not null references auth.users(id) on delete cascade,
-  local_creator_id text not null check (length(trim(local_creator_id)) between 1 and 160),
+  local_creator_id text not null unique check (length(trim(local_creator_id)) between 1 and 160),
   linked_at timestamptz not null default now(),
   primary key (user_id, local_creator_id)
 );
