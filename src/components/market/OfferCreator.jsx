@@ -61,7 +61,7 @@ export default function OfferCreator() {
       })
       .catch(() => {});
     return () => { active = false; };
-  }, [selectedId, assets]);
+  }, [selectedId]);
 
   const sourceItems = assets.filter(item => item.category !== "archive");
 
@@ -70,7 +70,7 @@ export default function OfferCreator() {
     setNotice("");
     setError("");
     const asset = assets.find(item => item.id === id);
-    if (!asset) { setDraft(EMPTY); setSourceMaterial(""); return; }
+    if (!asset) { setDraft(EMPTY); setSourceMaterial(""); setAiResult(null); return; }
     const saved = asset.offerDraft;
     setAiResult(saved?.aiPreparation || null);
     const intelligence = asset.bookIntelligence;
