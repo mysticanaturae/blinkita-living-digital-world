@@ -23,6 +23,20 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   const [imageNotice, setImageNotice] = useState("");
   const [pdfImportNotice, setPdfImportNotice] = useState("");
   const [pdfImportBusy, setPdfImportBusy] = useState(false);
+  const [bookAiAvailable, setBookAiAvailable] = useState(null);
+  const [bookAiBusy, setBookAiBusy] = useState(false);
+  const [bookAiError, setBookAiError] = useState("");
+  const [bookAiDraft, setBookAiDraft] = useState(null);
+  const [replaceWithAiDraft, setReplaceWithAiDraft] = useState(false);
+  useEffect(() => {
+    let active = true;
+    fetch("/api/book-assistant", { headers: { Accept: "application/json" } })
+      .then(response => response.ok ? response.json() : null)
+      .then(data => { if (active) setBookAiAvailable(Boolean(data?.available)); })
+      .catch(() => { if (active) setBookAiAvailable(false); });
+    return () => { active = false; };
+  }, []);
+
   useEffect(() => {
     let active = true;
     const refs = [book.coverImage, book.backCoverImage, ...book.chapters.map(chapter => chapter.image)].filter(Boolean);
@@ -66,6 +80,96 @@ function BookWorkspace({ project, onUpdate, onClose }) {
         chapter.id === chapterId ? { ...chapter, ...patch } : chapter
       )
     });
+  }
+
+  async function prepareBookWithAI() {
+    const chapters = book.chapters
+      .map(chapter => ({
+        id: chapter.id,
+        title: String(chapter.title || "").slice(0, 240),
+        purpose: String(chapter.purpose || "").slice(0, 2000),
+        content: String(chapter.draft || "")
+      }))
+      .filter(chapter => chapter.content.trim());
+
+    if (!chapters.length) {
+      setBookAiError("Add or import your manuscript text before asking the assistant to analyse this book.");
+      return;
+    }
+
+    setBookAiBusy(true);
+    setBookAiError("");
+    setBookAiDraft(null);
+    try {
+      const response = await fetch("/api/book-assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          action: "prepare",
+          book: {
+            title: project.title,
+            subtitle: book.subtitle || "",
+            author: book.author || "",
+            language: book.language || "en",
+            description: project.brief || "",
+            chapters
+          }
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "The Book Assistant could not prepare this book. Please try again.");
+      if (!result.draft?.profile || !result.draft?.fields) throw new Error("The assistant returned an incomplete book analysis. Nothing has been changed.");
+      setBookAiDraft(result.draft);
+    } catch (error) {
+      setBookAiError(error.message || "The Book Assistant is temporarily unavailable.");
+    } finally {
+      setBookAiBusy(false);
+    }
+  }
+
+  function applyBookAiDraft() {
+    if (!bookAiDraft?.fields) return;
+    const fields = bookAiDraft.fields;
+    const choose = (current, suggested) => replaceWithAiDraft || !String(current || "").trim()
+      ? String(suggested || current || "")
+      : current;
+    const nextPromotion = {
+      ...promotion,
+      hook: choose(promotion.hook, fields.hook),
+      description: choose(promotion.description, fields.description),
+      offer: choose(promotion.offer, fields.offer),
+      callToAction: choose(promotion.callToAction, fields.callToAction),
+      channels: choose(promotion.channels, fields.channels)
+    };
+    const chapterPurposes = new Map((bookAiDraft.chapterPurposes || []).map(item => [item.id, item.purpose]));
+    const nextChapters = book.chapters.map(chapter => ({
+      ...chapter,
+      purpose: choose(chapter.purpose, chapterPurposes.get(chapter.id))
+    }));
+    const updated = onUpdate({
+      brief: choose(project.brief, fields.description),
+      book: {
+        ...book,
+        subtitle: choose(book.subtitle, fields.subtitle),
+        audience: choose(book.audience, fields.audience),
+        promise: choose(book.promise, fields.promise),
+        voice: choose(book.voice, fields.voice),
+        promotion: nextPromotion,
+        chapters: nextChapters,
+        intelligenceProfile: bookAiDraft.profile,
+        intelligenceEvidence: bookAiDraft.evidence || {},
+        intelligenceNeedsAuthorInput: bookAiDraft.needsAuthorInput || [],
+        intelligencePreparedAt: new Date().toISOString()
+      }
+    });
+    if (updated === false) {
+      setBookAiError("Your browser could not save the AI suggestions. Export a manuscript backup and check available storage.");
+      return;
+    }
+    setBookAiDraft(null);
+    setBookAiError("");
+    setReplaceWithAiDraft(false);
+    setPublishNotice("AI suggestions have been added to your book. Review and edit every field before publishing.");
   }
 
   async function importPdf(event) {
@@ -322,6 +426,59 @@ function BookWorkspace({ project, onUpdate, onClose }) {
         </aside>
 
         <div className="studio-book-main">
+          <section className="studio-book-ai" aria-labelledby="studio-book-ai-title">
+            <div className="studio-book-ai-heading">
+              <div>
+                <span className="studio-section-eyebrow">BLINKITA AI BOOK ASSISTANT</span>
+                <h3 id="studio-book-ai-title">Let your book explain itself.</h3>
+                <p>The assistant reads your editable manuscript and prepares a first draft for the book foundation, reader profile, chapter purposes and promotion kit. You stay in control of every field.</p>
+              </div>
+              <button type="button" className="studio-primary-button" onClick={prepareBookWithAI} disabled={bookAiBusy || !bookAiAvailable}>
+                {bookAiBusy ? "ANALYSING YOUR BOOK..." : "✧ PREPARE EVERYTHING WITH AI"}
+              </button>
+            </div>
+            <p className="studio-book-ai-privacy">Your manuscript text is sent securely to the configured AI provider for this analysis. Your original PDF remains in your Creative Archive and is not changed. The AI profile and accepted suggestions are saved with this Studio project in this browser.</p>
+            {bookAiAvailable === false && <p className="studio-book-ai-status" role="status">AI Book Assistant is not connected yet. Add an AI Gateway credential to the project environment to activate it. Your book and manual editing tools remain available.</p>}
+            {bookAiBusy && <p className="studio-book-ai-status" role="status">Reading {book.chapters.filter(chapter => chapter.draft?.trim()).length} manuscript section(s), identifying the book’s central ideas and preparing grounded suggestions…</p>}
+            {bookAiError && <p className="studio-book-ai-error" role="alert">{bookAiError}</p>}
+            {bookAiDraft && (
+              <div className="studio-book-ai-review">
+                <div className="studio-book-ai-profile">
+                  <span className="studio-section-eyebrow">BOOK INTELLIGENCE PROFILE · PREVIEW</span>
+                  <h4>{bookAiDraft.profile.title || project.title}</h4>
+                  <p>{bookAiDraft.profile.summary}</p>
+                  {bookAiDraft.profile.themes?.length > 0 && <p><strong>Core themes:</strong> {bookAiDraft.profile.themes.join(" · ")}</p>}
+                  {bookAiDraft.profile.readerProblems?.length > 0 && <p><strong>Reader questions:</strong> {bookAiDraft.profile.readerProblems.join(" · ")}</p>}
+                  {bookAiDraft.profile.readerOutcomes?.length > 0 && <p><strong>Reader outcomes:</strong> {bookAiDraft.profile.readerOutcomes.join(" · ")}</p>}
+                </div>
+                <div className="studio-book-ai-evidence">
+                  <span className="studio-section-eyebrow">WHY THE ASSISTANT SUGGESTS THIS</span>
+                  <p>Each evidence note points to a chapter and a short passage from your manuscript. Use these references to check whether the suggestions genuinely reflect your book.</p>
+                  {Object.entries(bookAiDraft.evidence || {}).slice(0, 6).map(([field, evidence]) => (
+                    <div className="studio-book-ai-evidence-item" key={field}>
+                      <strong>{field.replace(/[A-Z]/g, letter => " " + letter).replace(/^./, letter => letter.toUpperCase())}</strong>
+                      <span>{evidence.chapter || "Manuscript"}{evidence.quote ? " · “" + evidence.quote + "”" : ""}</span>
+                    </div>
+                  ))}
+                </div>
+                {bookAiDraft.needsAuthorInput?.length > 0 && (
+                  <div className="studio-book-ai-missing">
+                    <strong>Still needs your confirmation</strong>
+                    <ul>{bookAiDraft.needsAuthorInput.map(item => <li key={item}>{item}</li>)}</ul>
+                  </div>
+                )}
+                <label className="studio-book-ai-replace">
+                  <input type="checkbox" checked={replaceWithAiDraft} onChange={event => setReplaceWithAiDraft(event.target.checked)} />
+                  Replace existing text in the fields below with the AI draft. Leave this unchecked to fill empty fields only.
+                </label>
+                <div className="studio-book-ai-actions">
+                  <button type="button" className="studio-primary-button" onClick={applyBookAiDraft}>USE THESE SUGGESTIONS</button>
+                  <button type="button" className="studio-secondary-button" onClick={() => setBookAiDraft(null)}>DISCARD DRAFT</button>
+                  <button type="button" className="studio-secondary-button" onClick={prepareBookWithAI} disabled={bookAiBusy}>GENERATE AGAIN</button>
+                </div>
+              </div>
+            )}
+          </section>
           <details className="studio-book-planning" open>
             <summary>BOOK FOUNDATION <span>Define the heart of your book</span></summary>
             <div className="studio-book-foundation-grid">
