@@ -1,4 +1,4 @@
-import { supabaseConfig, getSupabaseConfigurationStatus } from "./supabaseConfig";
+import { supabaseConfig, getSupabaseConfigurationStatus } from "./supabaseConfig.js";
 
 const SESSION_STORAGE_KEY = "blinkita.supabase.session";
 const REFRESH_MARGIN_SECONDS = 60;
