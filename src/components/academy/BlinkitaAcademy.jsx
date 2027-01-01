@@ -52,6 +52,7 @@ const academyLessonLinks = {
   "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
   "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
   "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
+  "Building the next referenced catalogue: laws 16–30": "academy-article-spirit-105-laws-catalogue-16-30",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5726,6 +5727,166 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-01-15" />
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-01-15" lessonTitle="The first research catalogue: laws 1–15" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson academy-law-catalogue-lesson" id="academy-article-spirit-105-laws-catalogue-16-30" aria-labelledby="academy-spirit-105-laws-catalogue-16-30-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 05</span>
+          <h2 id="academy-spirit-105-laws-catalogue-16-30-title">The Research Catalogue: Laws 16–30</h2>
+          <p>Continue the source-critical reading of the circulating 105-law list, with attention to reincarnation, invocation, spiritual cosmology, personal agency and forgiveness.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE CATALOGUE</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">This second catalogue section follows entries 16–30 in the provisional working witness. The titles and sequence are retained for comparison; the explanations are original paraphrases. Some entries have shorter, simplified versions in later online presentations, so this catalogue records the underlying themes rather than treating one modern summary as the definitive text.</p>
+            <div className="academy-law-catalogue-note">
+              <span>CATALOGUE METHOD · VERSION 0.2</span>
+              <strong>Source claim → careful interpretation → evidence status → reflection</strong>
+              <p>The collection mixes ethical advice, psychological observations, metaphysical cosmology and religious beliefs. None becomes a scientific law merely because it is numbered or uses the word “law”.</p>
+            </div>
+            <h3>Entries 16–30</h3>
+            <div className="academy-law-entry-list">
+
+              <article className="academy-law-entry" id="blinkita-law-21">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 21 / 105</span><span className="academy-law-status">Metaphysical belief</span></div>
+                <h4>The Law of Divine Love and Oneness</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes the soul’s movement toward union with the divine while retaining individual identity.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A metaphysical account of unity, relationship and spiritual belonging. It can be explored as a tradition’s account of ultimate reality, not as a measurable destination.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical belief. The passage does not provide an independently testable account of a divine source or post-mortem union.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a sense of connection deepen care for others while respecting difference and individuality?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-22">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 22 / 105</span><span className="academy-law-status">Metaphysical cosmology</span></div>
+                <h4>The Law of Economy</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes the distribution and differentiation of matter through a symbolic cosmology.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A historical esoteric model for thinking about how unity becomes multiplicity. Its vocabulary belongs to a particular philosophical framework.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical cosmology. The entry should not be confused with economic science or a current physical theory.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify the framework in which this term is being used before comparing it with another discipline.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-23">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 23 / 105</span><span className="academy-law-status">Practical/philosophical principle</span></div>
+                <h4>The Law of Economy of Force</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents wise use of energy and effort as a principle of efficient action.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A practical principle of directing limited attention, time and effort toward what matters, while allowing for rest and changing circumstances.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Useful as guidance, not a universal physical law in this form.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where are you spending effort without a meaningful result, and what could be simplified?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-24">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 24 / 105</span><span className="academy-law-status">Mixed claim</span></div>
+                <h4>The Law of Equalities (or Analogy)</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source connects this entry with correspondence: patterns on one level are said to reflect patterns on another.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A metaphysical interpretation of correspondence. Analogies can generate questions, but similarities alone do not establish that two systems share a cause or mechanism.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Analogy is a recognised reasoning tool; universal correspondence between cosmic, earthly and personal levels is a metaphysical claim.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one comparison between two systems. What evidence would be needed to move from resemblance to a causal claim?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-25">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 25 / 105</span><span className="academy-law-status">Metaphysical and philosophical belief</span></div>
+                <h4>The Law of Expansion</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents life and awareness as developing toward wider consciousness.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A spiritual philosophy of growth and widening perspective. It may be used as a reflective metaphor without assuming that all beings follow one predetermined path.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical and philosophical belief. The text does not define a measurable universal direction of spiritual evolution.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What has genuinely expanded in your understanding, and what evidence shows that change?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-26">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 26 / 105</span><span className="academy-law-status">Mixed claim</span></div>
+                <h4>The Law of Expectation</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source says assumptions and beliefs influence what people notice and how they approach experience.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Expectations can shape attention, interpretation, motivation and behaviour. This grounded psychological possibility does not mean that thought alone controls external events.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Expectancy effects are studied in psychology, but the source’s broader energy-based claims are not established by this entry.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Separate an outcome you can influence through preparation from an outcome that depends on other people or circumstances.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-27">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 27 / 105</span><span className="academy-law-status">Spiritual/philosophical principle</span></div>
+                <h4>The Law of Faith</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source encourages trust in inner wisdom and listening to an internal sense of what is true.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Faith can describe trust, commitment or a religious orientation. Inner conviction can be meaningful, but it is not by itself proof that a factual belief is correct.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/philosophical principle. Personal conviction and factual verification answer different questions.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When is inner trust helpful, and when should an important claim also be checked against external evidence?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-28">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 28 / 105</span><span className="academy-law-status">Mixed claim</span></div>
+                <h4>The Law of Fixation</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes focused thought as shaping the form and direction of life.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Sustained attention can influence priorities and repeated choices. The catalogue’s stronger claim that thought determines life’s form should be treated as interpretation, not certainty.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Attention and behaviour can be studied; a universal mental force that shapes external reality is not established here.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What has your attention been reinforcing through repeated choices?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-29">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 29 / 105</span><span className="academy-law-status">Practical/philosophical principle</span></div>
+                <h4>The Law of Flexibility</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source encourages accepting the present while remaining willing to adapt the way one follows a chosen path.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A practical distinction between commitment to a meaningful direction and flexibility about methods. Acceptance does not require tolerating harm or abandoning boundaries.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Its value depends on context; flexibility is not a demand to remain in unsafe situations.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Name one goal worth keeping and one method you are willing to change.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-30">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 30 / 105</span><span className="academy-law-status">Ethical/spiritual principle</span></div>
+                <h4>The Law of Forgiveness</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents forgiveness as releasing retaliation while retaining the possibility of healthy boundaries.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Forgiveness can be a personal process of changing one’s relationship with hurt. It does not require reconciliation, forgetting, excusing harm or removing accountability.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/spiritual principle. Psychological responses to forgiveness vary; the source does not establish a universal obligation or guaranteed outcome.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would releasing retaliation mean here, and what boundary or accountability still needs to remain?</p></div>
+              </article>
+            </div>
+            <h3>Patterns across this group</h3>
+            <p>Several entries invite practical reflection: discipline, economy of effort, flexibility and forgiveness. Others make claims about reincarnation, divine invocation, the nature of matter or a universal spiritual destination. These deserve different kinds of questions. A practical principle can be assessed through consequences and lived experience; a historical claim needs sources; a metaphysical claim needs to be identified honestly as a belief or interpretation.</p>
+            <div className="academy-spirit-working-text">
+              <span>RESEARCH NOTE · IMPORTANT DISTINCTIONS</span>
+              <strong>Do not turn a useful reflection into a promise.</strong>
+              <p>Discipline does not guarantee a particular result. Forgiveness does not erase harm. Expectation can influence attention and behaviour without making a person responsible for every event that happens to them. Beliefs about reincarnation and divine intervention belong to spiritual traditions and cannot be presented as verified facts on the basis of this list.</p>
+            </div>
+            <h3>Practical research exercise</h3>
+            <ol>
+              <li>Choose one entry from 16–30 and record its exact title and number.</li>
+              <li>Write down the claim in your own words, then label it as practical, ethical, psychological, historical or metaphysical.</li>
+              <li>Ask what kind of evidence could support or challenge it. Do not use personal resonance as a substitute for historical or scientific evidence.</li>
+              <li>Write one grounded reflection or action that does not depend on accepting an unverified claim.</li>
+            </ol>
+            <div className="academy-lesson-sources">
+              <span>SOURCE REGISTER</span>
+              <p><a href="https://infusedlights.com/blogs/light-library/105-universal-laws" target="_blank" rel="noreferrer">Infused Lights · 105 Universal Laws · entries 16–30 ↗</a></p>
+              <p><a href="https://www.larinaslabyrinth.com/universal-laws-105-manifestation" target="_blank" rel="noreferrer">Larina’s Labyrinth · longer-form witness of the circulating list ↗</a></p>
+              <p><a href="https://resistance2010.com/forum/topics/105-universal-laws" target="_blank" rel="noreferrer">Resistance 2010 · dated repost of the list ↗</a></p>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>RESEARCH STATUS · UPDATED 31 DECEMBER 2026</span>
+              <p>These online witnesses document circulation and variation; they do not establish the original author or a definitive publication history. This is a working comparative catalogue, not an endorsement of every claim.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-16-30" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-16-30" lessonTitle="The research catalogue: laws 16–30" />
         </details>
       </section>
 
