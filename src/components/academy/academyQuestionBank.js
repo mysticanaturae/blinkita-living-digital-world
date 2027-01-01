@@ -2219,6 +2219,42 @@ const academyQuestionBank = {
       "explanation": "Anattā challenges the idea of a permanent self; it does not mean that lived experience or ethical responsibility is denied."
     }
   ]
+
+  "academy-article-spirit-open-questions-consciousness": [
+    {
+      "question": "What does the philosophical hard problem of consciousness ask?",
+      "options": [
+        "How to measure every neuron in a living brain.",
+        "Why physical or functional processes are accompanied by subjective experience.",
+        "Why people sometimes forget what they have experienced.",
+        "How to make every person respond verbally during an experiment."
+      ],
+      "correctIndex": 1,
+      "explanation": "The hard problem concerns why and how physical or functional processes are accompanied by a felt, first-person experience. It is distinct from the scientific task of explaining particular cognitive functions."
+    },
+    {
+      "question": "What can a neural correlate of consciousness establish most directly?",
+      "options": [
+        "A complete metaphysical explanation of why experience exists.",
+        "That every system with similar activity must be conscious.",
+        "A neural pattern associated with conscious experience under specified conditions.",
+        "That first-person reports are always accurate."
+      ],
+      "correctIndex": 2,
+      "explanation": "A neural correlate identifies activity associated with experience. It is important evidence, but correlation alone does not provide a complete explanation of subjective experience or settle every metaphysical question."
+    },
+    {
+      "question": "Why was the 2025 adversarial collaboration between IIT and GNWT important?",
+      "options": [
+        "It proved that one theory is universally correct.",
+        "It replaced all philosophical questions with brain imaging.",
+        "It showed that consciousness cannot be studied scientifically.",
+        "It tested preregistered, differing predictions from competing theories in a coordinated research effort."
+      ],
+      "correctIndex": 3,
+      "explanation": "The collaboration was designed to compare theories using predictions agreed in advance. Its findings challenged some predictions and informed the debate, but did not establish a final theory of consciousness."
+    }
+  ],
 };
 
 export default academyQuestionBank;
