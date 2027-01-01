@@ -63,13 +63,15 @@ export default function AcademyDomainAssessment({ domainId, domainTitle }) {
   const submit = () => {
     if (answeredCount !== questions.length || result) return;
     const passed = score >= passMark;
+    const attemptedAt = new Date().toISOString();
     const next = {
       attempts: saved.attempts + 1,
       bestScore: Math.max(saved.bestScore ?? 0, score),
       passed: saved.passed || passed,
+      passedAt: saved.passedAt || (passed ? attemptedAt : null),
       lastScore: score,
       lastPassed: passed,
-      lastAttemptAt: new Date().toISOString()
+      lastAttemptAt: attemptedAt
     };
     try {
       const all = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "{}");
