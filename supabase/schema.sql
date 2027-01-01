@@ -154,7 +154,7 @@ for select to authenticated using (learner_id = auth.uid() or public.academy_is_
 
 drop policy if exists "Learners create own submissions" on public.academy_capstone_submissions;
 create policy "Learners create own submissions" on public.academy_capstone_submissions
-for insert to authenticated with check (learner_id = auth.uid());
+for insert to authenticated with check (learner_id = auth.uid() and status = 'submitted');
 
 drop policy if exists "Learners update own unreviewed submissions" on public.academy_capstone_submissions;
 create policy "Learners update own unreviewed submissions" on public.academy_capstone_submissions
@@ -186,6 +186,69 @@ drop policy if exists "Admins manage certificates" on public.academy_certificate
 create policy "Admins manage certificates" on public.academy_certificates
 for all to authenticated using (public.academy_current_role() = 'admin')
 with check (public.academy_current_role() = 'admin');
+
+
+
+-- Keep reviewer permissions narrow: reviewers may change a submission's status,
+-- but must not rewrite the learner's identity, domain, title, evidence, or content.
+create or replace function public.academy_protect_submission_fields()
+returns trigger
+language plpgsql
+security invoker
+set search_path = public
+as $
+begin
+  if public.academy_current_role() = 'reviewer' then
+    if new.learner_id is distinct from old.learner_id
+      or new.domain_id is distinct from old.domain_id
+      or new.project_title is distinct from old.project_title
+      or new.presentation_format is distinct from old.presentation_format
+      or new.external_link is distinct from old.external_link
+      or new.project_content is distinct from old.project_content
+      or new.submitted_at is distinct from old.submitted_at then
+      raise exception 'Reviewers may update submission status only';
+    end if;
+  end if;
+  return new;
+end;
+$;
+
+drop trigger if exists academy_protect_submission_fields_trigger on public.academy_capstone_submissions;
+create trigger academy_protect_submission_fields_trigger
+before update on public.academy_capstone_submissions
+for each row execute function public.academy_protect_submission_fields();
+
+-- A domain certificate must refer to one of the Academy's nine domains.
+do $
+begin
+  if not exists (
+    select 1 from pg_constraint
+    where conname = 'academy_certificates_domain_id_check'
+      and conrelid = 'public.academy_certificates'::regclass
+  ) then
+    alter table public.academy_certificates
+      add constraint academy_certificates_domain_id_check
+      check (
+        domain_id is null or domain_id in
+        ('body','mind','soul','spirit','time','life','digital','business','circle')
+      );
+  end if;
+end;
+$;
+
+-- A review can only be created for a submission that is awaiting review
+-- or has been returned for revision.
+drop policy if exists "Reviewers create reviews" on public.academy_capstone_reviews;
+create policy "Reviewers create reviews" on public.academy_capstone_reviews
+for insert to authenticated with check (
+  reviewer_id = auth.uid()
+  and public.academy_is_reviewer()
+  and exists (
+    select 1 from public.academy_capstone_submissions s
+    where s.id = submission_id
+      and s.status in ('submitted','in_review','revision_requested')
+  )
+);
 
 -- Reviewer/admin roles must be assigned deliberately by a trusted administrator
 -- in the Supabase dashboard or through a secured administrative workflow.
