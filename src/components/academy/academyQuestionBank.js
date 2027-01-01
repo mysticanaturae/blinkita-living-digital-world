@@ -1898,6 +1898,41 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Source evaluation includes authorship, context, methods, evidence and independent corroboration. Repetition alone does not make a claim reliable."
     }
+  ],
+  "academy-article-spirit-responsibility-choice-ethics": [
+    {
+      "question": "What is the difference between responsibility and total control?",
+      "options": [
+        "A responsible person can guarantee every outcome.",
+        "A person can be responsible for their choices without controlling other people or every circumstance.",
+        "Responsibility means accepting blame for everything that happens.",
+        "If circumstances matter, personal choices do not matter."
+      ],
+      "correctIndex": 1,
+      "explanation": "Agency is real but limited. Responsible action recognises both what a person can influence and the conditions beyond their control."
+    },
+    {
+      "question": "What is a useful distinction between accountability and blame?",
+      "options": [
+        "Accountability examines behaviour, impact, responsibility and possible repair; blame can become a fixed judgement of worth.",
+        "Accountability always requires reconciliation.",
+        "Blame is the only way to acknowledge harm.",
+        "Compassion means harmful behaviour should not be named."
+      ],
+      "correctIndex": 0,
+      "explanation": "Accountability can name harm and seek change without reducing a person to one action or demanding forgiveness from those affected."
+    },
+    {
+      "question": "Which is the most ethically responsible response to a spiritual claim that someone must endure a harmful situation?",
+      "options": [
+        "Accept it because spiritual teachings should never be questioned.",
+        "Tell the person that suffering proves a lack of faith.",
+        "Prioritise safety, consent and practical support while allowing the person to make their own meaning.",
+        "Require immediate forgiveness and reconciliation."
+      ],
+      "correctIndex": 2,
+      "explanation": "Spiritual interpretations must not override autonomy, safety or accountability. Meaning-making is not a reason to excuse harm or pressure someone to remain in danger."
+    }
   ]
 };
 
