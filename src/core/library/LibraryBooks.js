@@ -73,6 +73,9 @@ export const LibraryBooks = {
       projectId: project.id,
       title: String(project.title || "Untitled book").trim(),
       subtitle: String(book.subtitle || "").trim(),
+      author: String(book.author || "").trim(),
+      language: String(book.language || "en").trim(),
+      copyright: String(book.copyright || "").trim(),
       description: String(project.brief || "").trim(),
       audience: String(book.audience || "").trim(),
       promise: String(book.promise || "").trim(),
@@ -117,6 +120,9 @@ export const LibraryBooks = {
       projectId: String(source.projectId || `imported-${source.id || Date.now()}`),
       title: String(source.title).trim().slice(0, 180),
       subtitle: String(source.subtitle || "").slice(0, 300),
+      author: String(source.author || "").slice(0, 180),
+      language: String(source.language || "en").slice(0, 20),
+      copyright: String(source.copyright || "").slice(0, 500),
       description: String(source.description || "").slice(0, 4000),
       audience: String(source.audience || "").slice(0, 500),
       promise: String(source.promise || "").slice(0, 2000),
@@ -150,8 +156,15 @@ export const LibraryBooks = {
     const title = escapeHtml(book.title);
     const subtitle = escapeHtml(book.subtitle);
     const description = escapeHtml(book.description);
-    const chapters = (book.chapters || []).map((chapter, index) => `
-      <section class="chapter">
+    const author = escapeHtml(book.author);
+    const copyright = escapeHtml(book.copyright);
+    const language = escapeHtml(book.language || "en");
+    const chapterList = book.chapters || [];
+    const tableOfContents = chapterList.map((chapter, index) =>
+      `<li><a href="#chapter-${index + 1}">${escapeHtml(chapter.title)}</a></li>`
+    ).join("");
+    const chapters = chapterList.map((chapter, index) => `
+      <section class="chapter" id="chapter-${index + 1}">
         <p class="chapter-number">CHAPTER ${String(index + 1).padStart(2, "0")}</p>
         <h2>${escapeHtml(chapter.title)}</h2>
         ${chapter.purpose ? `<p class="chapter-purpose">${escapeHtml(chapter.purpose)}</p>` : ""}
@@ -160,7 +173,7 @@ export const LibraryBooks = {
     `).join("");
 
     const html = `<!doctype html>
-<html lang="en">
+<html lang="${language}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -174,7 +187,7 @@ export const LibraryBooks = {
 .brand{font:700 11px/1.4 Arial,sans-serif;letter-spacing:.24em;color:var(--gold)}
 h1{margin:26px 0 12px;color:var(--ink);font-size:clamp(42px,8vw,72px);font-weight:400;line-height:1.05}
 .subtitle{max-width:620px;color:var(--muted);font-size:23px;font-style:italic}
-.description{max-width:650px;margin-top:42px;color:#60756a;font-size:15px}
+.description{max-width:650px;margin-top:42px;color:#60756a;font-size:15px}\n.author{margin-top:32px;color:var(--ink);font:700 12px/1.5 Arial,sans-serif;letter-spacing:.12em}\n.toc{margin:0 0 62px;padding:26px 30px;border:1px solid #e5e1d5;border-radius:12px}\n.toc h2{margin:0 0 15px;font-size:24px}\n.toc ol{margin:0;padding-left:22px}\n.toc a{color:var(--ink);text-decoration:none}\n.copyright{margin-top:20px;color:var(--muted);font:12px/1.6 Arial,sans-serif}
 .chapter{padding:0 0 52px;margin:0 0 52px;border-bottom:1px solid #e5e1d5;break-inside:avoid}
 .chapter-number{font:700 10px/1.5 Arial,sans-serif;letter-spacing:.2em;color:var(--gold)}
 h2{margin:12px 0 24px;color:var(--ink);font-size:34px;font-weight:400;line-height:1.2}
@@ -185,7 +198,8 @@ h2{margin:12px 0 24px;color:var(--ink);font-size:34px;font-weight:400;line-heigh
 </style>
 </head>
 <body><main class="book">
-<header class="cover"><span class="brand">BLINKITA · LIVING KNOWLEDGE</span><h1>${title}</h1>${subtitle ? `<p class="subtitle">${subtitle}</p>` : ""}${description ? `<p class="description">${description}</p>` : ""}</header>
+<header class="cover"><span class="brand">BLINKITA · LIVING KNOWLEDGE</span><h1>${title}</h1>${subtitle ? `<p class="subtitle">${subtitle}</p>` : ""}${author ? `<p class="author">${author}</p>` : ""}${description ? `<p class="description">${description}</p>` : ""}${copyright ? `<p class="copyright">${copyright}</p>` : ""}</header>
+<nav class="toc" aria-label="Table of contents"><h2>Contents</h2><ol>${tableOfContents}</ol></nav>
 ${chapters}
 <footer class="footer">CREATED WITH BLINKITA STUDIO · ${new Date(book.publishedAt || Date.now()).getFullYear()}</footer>
 </main></body></html>`;
