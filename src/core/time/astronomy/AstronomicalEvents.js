@@ -90,6 +90,46 @@ export function validateAstronomicalDataset(dataset) {
     if (typeof dataset.source !== "string" || !dataset.source) errors.push("Dataset source is missing.");
     if (typeof dataset.coordinateFrame !== "string" || !dataset.coordinateFrame) errors.push("Coordinate frame is missing.");
     if (!dataset.sampling || typeof dataset.sampling !== "object") errors.push("Sampling provenance is missing.");
+    if (dataset.generation !== undefined) {
+        const generation = dataset.generation;
+        const horizons = generation?.jplHorizons;
+        const boundary = generation?.boundaryDataset;
+        if (
+            typeof generation?.generatedAtUtc !== "string"
+            || !/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$/.test(generation.generatedAtUtc)
+            || Number.isNaN(Date.parse(generation.generatedAtUtc))
+        ) errors.push("Generation timestamp is invalid.");
+        if (
+            typeof generation?.generator?.name !== "string"
+            || !generation.generator.name
+            || typeof generation.generator.version !== "string"
+            || !generation.generator.version
+        ) errors.push("Generator identity and version are missing.");
+        if (
+            typeof horizons?.apiUrl !== "string"
+            || !horizons.apiUrl.startsWith("https://ssd.jpl.nasa.gov/api/horizons.api")
+            || horizons.observerCenter !== "500@399"
+            || horizons.ephemerisType !== "OBSERVER"
+            || horizons.quantities !== "45"
+            || horizons.referenceSystem !== "ICRF"
+            || horizons.angleFormat !== "DEG"
+            || horizons.apparent !== "AIRLESS"
+            || horizons.timeDigits !== "MINUTES"
+            || horizons.extraPrecision !== true
+            || typeof horizons.standardSampling !== "string"
+            || typeof horizons.moonSampling !== "string"
+            || typeof horizons.crossingRefinement !== "string"
+            || !UTC_PATTERN.test(horizons.startUtc)
+            || !UTC_PATTERN.test(horizons.stopUtc)
+        ) errors.push("JPL Horizons request provenance is incomplete or invalid.");
+        if (
+            typeof boundary?.file !== "string"
+            || !/^[a-f0-9]{64}$/i.test(boundary.sha256 || "")
+            || !Number.isInteger(boundary.featureCount)
+            || boundary.featureCount < 88
+            || boundary.distinctConstellationIds !== 88
+        ) errors.push("IAU boundary dataset provenance is incomplete or invalid.");
+    }
     if (!dataset.period || !isValidDateKey(dataset.period.start) || !isValidDateKey(dataset.period.end)) {
         errors.push("Dataset coverage period is invalid.");
     }

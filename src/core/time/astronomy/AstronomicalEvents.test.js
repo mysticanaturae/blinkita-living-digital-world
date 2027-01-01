@@ -107,6 +107,43 @@ test("the imported 2027 ephemeris snapshot validates all published events", () =
     }
 });
 
+test("optional generation provenance is validated when supplied", () => {
+    const provenance = {
+        generatedAtUtc: "2027-01-01T12:00:00Z",
+        generator: { name: "BLINKITA 13 generator", version: "1.1.0", revision: "abc123" },
+        jplHorizons: {
+            apiUrl: "https://ssd.jpl.nasa.gov/api/horizons.api",
+            observerCenter: "500@399",
+            ephemerisType: "OBSERVER",
+            quantities: "45",
+            referenceSystem: "ICRF",
+            angleFormat: "DEG",
+            apparent: "AIRLESS",
+            timeDigits: "MINUTES",
+            extraPrecision: true,
+            standardSampling: "1 h",
+            moonSampling: "15 min",
+            crossingRefinement: "1 m",
+            startUtc: "2026-12-18T06:00Z",
+            stopUtc: "2027-12-18T06:00Z"
+        },
+        boundaryDataset: {
+            file: "src/core/time/astronomy/data/iau-constellation-bounds.json",
+            sha256: "a".repeat(64),
+            featureCount: 89,
+            distinctConstellationIds: 88
+        }
+    };
+    assert.equal(validateAstronomicalDataset({ ...dataset, generation: provenance }).valid, true);
+    assert.equal(validateAstronomicalDataset({
+        ...dataset,
+        generation: {
+            ...provenance,
+            boundaryDataset: { ...provenance.boundaryDataset, sha256: "not-a-checksum" }
+        }
+    }).valid, false);
+});
+
 test("invalid astronomical records are not normalized", () => {
     assert.equal(normalizeAstronomicalEvent({ ...event, raDeg: 360 }), null);
     assert.equal(normalizeAstronomicalEvent({ ...event, utc: "2027-02-30T03:28Z" }), null);
