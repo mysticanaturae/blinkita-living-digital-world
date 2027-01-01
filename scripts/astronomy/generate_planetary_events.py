@@ -3,7 +3,7 @@
 
 Requirements: Python 3.10+ (standard library only).
 Run from the repository root:
-    python tools/generate_planetary_events.py
+    python scripts/astronomy/generate_planetary_events.py
 
 The script queries JPL Horizons for geocentric apparent RA/Dec, classifies each
 position against the bundled J2000 IAU/Delporte constellation polygons, then
@@ -264,6 +264,7 @@ def main() -> int:
         time.sleep(0.5)
 
     all_events.sort(key=lambda event: (event["date"], event["time"], event["body"]))
+    boundary_sha256 = hashlib.sha256(BOUNDARIES_FILE.read_bytes()).hexdigest()
     output = {
         "schemaVersion": 1,
         "period": {"start": "2026-12-18", "end": "2027-12-17"},
@@ -272,9 +273,41 @@ def main() -> int:
         "coordinateFrame": "ICRF inertial apparent RA/Dec (J2000 boundary frame)",
         "sampling": {"standard": SAMPLE_STEP, "moon": "15 min", "crossingRefinement": REFINE_STEP},
         "status": "generated_from_jpl_horizons",
+        "generation": {
+            "generatedAtUtc": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "generator": {
+                "name": "BLINKITA 13 planetary constellation ingress generator",
+                "version": GENERATOR_VERSION,
+                "revision": os.environ.get("GITHUB_SHA"),
+            },
+            "jplHorizons": {
+                "apiUrl": API_URL,
+                "commandIds": {body[0]: body[2] for body in BODIES},
+                "observerCenter": "500@399",
+                "ephemerisType": "OBSERVER",
+                "quantities": "45",
+                "referenceSystem": "ICRF",
+                "angleFormat": "DEG",
+                "apparent": "AIRLESS",
+                "timeDigits": "MINUTES",
+                "extraPrecision": True,
+                "standardSampling": SAMPLE_STEP,
+                "moonSampling": "15 min",
+                "crossingRefinement": REFINE_STEP,
+                "startUtc": START_UTC.strftime("%Y-%m-%dT%H:%MZ"),
+                "stopUtc": STOP_UTC.strftime("%Y-%m-%dT%H:%MZ"),
+            },
+            "boundaryDataset": {
+                "file": "src/core/time/astronomy/data/iau-constellation-bounds.json",
+                "sha256": boundary_sha256,
+                "featureCount": len(features),
+                "distinctConstellationIds": len({feature.get("id") for feature in features}),
+            },
+        },
         "events": all_events,
     }
-    OUTPUT_FILE.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_FILE.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     print(f"Wrote {len(all_events)} crossings to {OUTPUT_FILE}")
     return 0
 
