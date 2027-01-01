@@ -1649,6 +1649,41 @@ const academyQuestionBank = {
       "explanation": "Many natural cycles are observable, but the wider claim that everything that falls must rise again is not established by that observation."
     }
   ],
+  "academy-article-spirit-natural-philosophical-spiritual": [
+    {
+      "question": "What makes a scientific law different from a philosophical or spiritual principle?",
+      "options": [
+        "It is written in formal language.",
+        "It describes a regularity within a scientific framework and is assessed through scientific methods and evidence.",
+        "It is always impossible to revise.",
+        "It is automatically more important than every other kind of knowledge."
+      ],
+      "correctIndex": 1,
+      "explanation": "Scientific laws belong to evidence-based scientific frameworks. Philosophical principles and spiritual teachings have different purposes and ways of being examined."
+    },
+    {
+      "question": "A person describes a powerful spiritual experience and says it proves a universal explanation of reality. What is the most careful response?",
+      "options": [
+        "Dismiss the experience because it is personal.",
+        "Accept the universal explanation because the person is sincere.",
+        "Respect the experience while distinguishing it from the interpretation and wider claim made from it.",
+        "Treat the experience as a scientific experiment."
+      ],
+      "correctIndex": 2,
+      "explanation": "An experience can be meaningful and sincere while its interpretation and broader implications remain open to examination."
+    },
+    {
+      "question": "Which question is most useful when you encounter a statement called a universal principle?",
+      "options": [
+        "Does the statement sound inspiring?",
+        "How many websites repeat the same wording?",
+        "Can I identify its source, category, supporting reasons and limits?",
+        "Does the title say that it applies to everyone?"
+      ],
+      "correctIndex": 2,
+      "explanation": "A careful study identifies what kind of claim is being made, where it comes from, what supports it and what it does not establish."
+    }
+  ],
   "academy-article-spirit-universal-principles": [
     {
       "question": "What is the key difference between a scientific law and a spiritual teaching?",
