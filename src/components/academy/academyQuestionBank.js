@@ -2338,7 +2338,7 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Ethical service listens to the people affected, respects their agency, considers impact and recognises the helper's own limits."
     }
-  ],,
+  ],
 
   "academy-article-spirit-comparative-traditions": [
     {
@@ -2359,7 +2359,29 @@ const academyQuestionBank = {
       "correctIndex": 3,
       "explanation": "Indigenous knowledge can be collectively held or governed by community protocols. Public availability does not automatically grant permission to reproduce or commercialise it."
     }
+  ],,
+
+  "academy-article-spirit-contemplative-mystical-philosophical": [
+    {
+      "question": "Which statement best distinguishes contemplative practice from philosophical inquiry?",
+      "options": ["Contemplative practice trains attention or reflection, while philosophy examines questions through concepts and arguments.","Contemplation is always religious, while philosophy is always atheist.","Contemplation proves metaphysical claims, while philosophy rejects experience.","They are identical methods with different names."],
+      "correctIndex": 0,
+      "explanation": "The approaches can overlap, but contemplative practice emphasises disciplined forms of attention or reflection, while philosophical inquiry critically examines concepts, claims and arguments."
+    },
+    {
+      "question": "Why should a mystical experience be distinguished from its interpretation?",
+      "options": ["Because experiences never have personal meaning.","Because the same experience must mean the same thing in every culture.","Because the experience, the explanation given by a tradition, and the truth of a metaphysical claim are different questions.","Because mystical experiences are always imaginary."],
+      "correctIndex": 2,
+      "explanation": "A person may have a powerful experience, interpret it through a tradition or worldview, and make further claims about reality. Those are related but distinct levels."
+    },
+    {
+      "question": "What is a responsible way to approach contemplative practice?",
+      "options": ["Assume longer and more intense practice is always better.","Choose an appropriate practice, respect personal limits and seek support if persistent distress occurs.","Treat difficult symptoms as proof of spiritual progress.","Ignore the context and instructions of the tradition."],
+      "correctIndex": 1,
+      "explanation": "Practice should be proportionate, informed and attentive to wellbeing. Intensity is not a reliable measure of insight or maturity."
+    }
   ],
+
 
 
 
