@@ -5,6 +5,10 @@ import {
     calculateTzolkin
 } from "../../core/tzolkin/TzolkinCalculator.js";
 import { tzolkinTones } from "../../core/tzolkin/TzolkinData.js";
+import {
+    BLINKITA_13_CALENDAR,
+    getBlinkita13PeriodForDate
+} from "../../core/time/astronomy/Blinkita13Calendar.js";
 import "./BlinkitaLivingTime.css";
 
 function getBelizeDate() {
@@ -22,8 +26,32 @@ function getBelizeDate() {
     ));
 }
 
+function formatCalendarDate(dateKey) {
+    return new Intl.DateTimeFormat("en-US", {
+        timeZone: "UTC",
+        month: "short",
+        day: "numeric",
+        year: "numeric"
+    }).format(new Date(`${dateKey}T00:00:00Z`));
+}
+
+function formatIngress(utc) {
+    return new Intl.DateTimeFormat("en-US", {
+        timeZone: BLINKITA_13_CALENDAR.timeZone,
+        dateStyle: "long",
+        timeStyle: "short"
+    }).format(new Date(utc));
+}
+
 export default function BlinkitaLivingTime() {
     const today = useMemo(() => getBelizeDate(), []);
+    const currentPeriod = getBlinkita13PeriodForDate(today);
+    const currentPeriodIndex = BLINKITA_13_CALENDAR.periods.findIndex(
+        period => period.id === currentPeriod?.id
+    );
+    const nextPeriod = currentPeriodIndex >= 0
+        ? BLINKITA_13_CALENDAR.periods[currentPeriodIndex + 1] || null
+        : null;
     const todayTzolkin = useMemo(() => calculateTzolkin(today), [today]);
     const birthMatrix = getWorldState()?.creator?.identity?.birthMatrix || null;
     const personalTime = useMemo(
@@ -91,6 +119,74 @@ export default function BlinkitaLivingTime() {
                         )}
                     </article>
                 </div>
+            </section>
+
+            <section className="living-time-astronomy" aria-labelledby="living-time-astronomy-title">
+                <div className="living-time-section-heading">
+                    <span className="living-time-page-eyebrow">BLINKITA 13 · ACTUAL-SKY CALENDAR</span>
+                    <h2 id="living-time-astronomy-title">The Sun's current constellation</h2>
+                    <p>
+                        Calendar periods follow the Sun's passage through the 13 ecliptic
+                        constellations. Exact ingress instants are kept in UTC and displayed
+                        in Belize local time.
+                    </p>
+                </div>
+                <div className="living-time-astronomy-current">
+                    {currentPeriod ? (
+                        <>
+                            <div>
+                                <span className="living-time-card-label">SUN CURRENTLY IN</span>
+                                <strong>{currentPeriod.name}</strong>
+                                <small>
+                                    {formatCalendarDate(currentPeriod.startDate)}
+                                    {" – "}
+                                    {formatCalendarDate(currentPeriod.endDate)}
+                                </small>
+                            </div>
+                            {nextPeriod ? (
+                                <div className="living-time-next-ingress">
+                                    <span className="living-time-card-label">NEXT SOLAR TRANSITION</span>
+                                    <strong>{nextPeriod.name}</strong>
+                                    <small>{formatIngress(nextPeriod.sunIngressUtc)} · Belize</small>
+                                </div>
+                            ) : (
+                                <div className="living-time-next-ingress">
+                                    <span className="living-time-card-label">CALENDAR COVERAGE</span>
+                                    <strong>2026–2027</strong>
+                                    <small>The next annual cycle will be added as its ephemeris is verified.</small>
+                                </div>
+                            )}
+                        </>
+                    ) : (
+                        <div>
+                            <span className="living-time-card-label">2027 CALENDAR COVERAGE</span>
+                            <strong>December 18, 2026 – December 17, 2027</strong>
+                            <small>The current date is outside this published calendar edition.</small>
+                        </div>
+                    )}
+                </div>
+                <div className="living-time-period-grid">
+                    {BLINKITA_13_CALENDAR.periods.map(period => (
+                        <article
+                            className={period.id === currentPeriod?.id
+                                ? "living-time-period-card current"
+                                : "living-time-period-card"}
+                            key={period.id}
+                        >
+                            <span>{period.constellationId}</span>
+                            <strong>{period.name}</strong>
+                            <small>
+                                {formatCalendarDate(period.startDate)}
+                                {" – "}
+                                {formatCalendarDate(period.endDate)}
+                            </small>
+                        </article>
+                    ))}
+                </div>
+                <p className="living-time-data-note">
+                    Period dates are inclusive Belize calendar dates. The exact astronomical
+                    ingress can occur during that date and is preserved separately as a UTC instant.
+                </p>
             </section>
 
             <section className="living-time-systems" aria-labelledby="living-time-systems-title">
