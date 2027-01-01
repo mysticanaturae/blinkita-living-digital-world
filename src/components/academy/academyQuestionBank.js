@@ -2428,7 +2428,7 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Anattā challenges the idea of a permanent self; it does not mean that lived experience or ethical responsibility is denied."
     }
-  ]
+  ],
 
   "academy-article-spirit-open-questions-consciousness": [
     {
