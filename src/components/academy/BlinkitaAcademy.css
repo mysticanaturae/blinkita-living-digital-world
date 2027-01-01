@@ -10666,3 +10666,102 @@
   .academy-spirit-theory-columns,
   .academy-spirit-theory-cards { grid-template-columns: 1fr; }
 }
+
+
+/* SPIRIT · Lesson 04: open questions, evidence and limits of explanation */
+.blinkita-academy .academy-spirit-open-map {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(238,246,241,.9), rgba(250,247,238,.92));
+}
+.academy-spirit-open-map-heading {
+  color: #71877d;
+  font-size: .65rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+}
+.academy-spirit-open-map-steps {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: .65rem;
+  margin-top: .85rem;
+}
+.academy-spirit-open-map-steps > div {
+  min-width: 0;
+  padding: .9rem;
+  border: 1px solid rgba(53,111,91,.17);
+  border-radius: 12px;
+  background: rgba(255,255,255,.88);
+}
+.academy-spirit-open-map-steps span {
+  display: block;
+  color: #71877d;
+  font-size: .58rem;
+  font-weight: 750;
+  letter-spacing: .06em;
+  line-height: 1.4;
+}
+.academy-spirit-open-map-steps strong {
+  display: block;
+  margin: .45rem 0;
+  color: var(--academy-heading,#263b34);
+  font-size: .86rem;
+  line-height: 1.35;
+}
+.academy-spirit-open-map-steps p {
+  margin: 0;
+  color: var(--academy-muted,#64736d);
+  font-size: .74rem;
+  line-height: 1.5;
+}
+.academy-spirit-open-map-note {
+  margin: .85rem 0 0;
+  padding-top: .7rem;
+  border-top: 1px solid rgba(91,130,119,.16);
+  color: var(--academy-muted,#64736d);
+  font-size: .76rem;
+  line-height: 1.5;
+}
+.academy-spirit-open-ledger {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .7rem;
+  margin: 1.1rem 0 1.4rem;
+}
+.academy-spirit-open-ledger > div {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(91,130,119,.18);
+  border-radius: 12px;
+  background: rgba(255,255,255,.82);
+}
+.academy-spirit-open-ledger span {
+  display: inline-block;
+  margin-bottom: .45rem;
+  font-size: .59rem;
+  font-weight: 750;
+  letter-spacing: .07em;
+}
+.academy-spirit-open-ledger .is-established { color: #3d7562; }
+.academy-spirit-open-ledger .is-active { color: #8a7549; }
+.academy-spirit-open-ledger .is-debated { color: #71668d; }
+.academy-spirit-open-ledger .is-unsettled { color: #94685d; }
+.academy-spirit-open-ledger strong {
+  display: block;
+  margin-bottom: .4rem;
+  color: var(--academy-heading,#263b34);
+  font-size: .88rem;
+  line-height: 1.4;
+}
+.academy-spirit-open-ledger p {
+  margin: 0;
+  color: var(--academy-muted,#64736d);
+  font-size: .77rem;
+  line-height: 1.55;
+}
+@media (max-width: 760px) {
+  .academy-spirit-open-map-steps,
+  .academy-spirit-open-ledger { grid-template-columns: 1fr; }
+}
