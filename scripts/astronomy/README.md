@@ -19,3 +19,15 @@ Every candidate records:
 - SHA-256 checksum and feature/constellation counts for the exact boundary dataset used.
 
 The script uses only the Python standard library. It needs outbound network access to the JPL Horizons API when generating a new candidate. The CI regression tests are fully offline and never call JPL.
+
+## USNO Moon phase refresh
+
+Run:
+
+```bash
+python scripts/astronomy/sync_usno_moon_phases.py
+```
+
+The script queries the official USNO primary-phase API for 54 consecutive phases beginning 2026-12-18. It saves the exact raw response and a normalized candidate with canonical UTC instants, Belize local date/time, API version, retrieval timestamp and SHA-256 checksum. It writes only to `artifacts/astronomy/`; it never overwrites the runtime data snapshot automatically.
+
+The refresh uses the official API documented at https://aa.usno.navy.mil/data/api. The offline tests verify timezone conversion and exact parity with the current 54-event snapshot.
