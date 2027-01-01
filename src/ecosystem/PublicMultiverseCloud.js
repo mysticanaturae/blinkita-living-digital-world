@@ -82,7 +82,7 @@ export const PublicMultiverseCloud = {
         const rows = await request(IDENTITY_LINK_TABLE, {
             method: "POST",
             session,
-            query: "on_conflict=user_id,local_creator_id",
+            query: "on_conflict=local_creator_id",
             prefer: "resolution=merge-duplicates,return=representation",
             body: { user_id: userId, local_creator_id: localId }
         });
