@@ -80,6 +80,7 @@ const academyLessonLinks = {
   "Respectful dialogue across worldviews": "academy-article-spirit-respectful-dialogue",
   "Spirituality within ordinary embodied life": "academy-article-spirit-ordinary-embodied-life",
   "Nature, belonging and reverence across traditions": "academy-article-spirit-nature-belonging-reverence",
+  "Discernment, humility and spiritual authority": "academy-article-spirit-discernment-humility-authority",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -6011,6 +6012,148 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-nature-belonging-reverence" />
           <AcademyLessonProgress lessonId="academy-article-spirit-nature-belonging-reverence" lessonTitle="Nature, Belonging and Reverence Across Traditions" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-discernment-humility-authority" aria-labelledby="spirit-discernment-authority-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 05 · LESSON 03</span>
+          <h2 id="spirit-discernment-authority-title">Discernment, Humility and Spiritual Authority</h2>
+          <p>Learn to distinguish experience from interpretation, intuition from evidence, and responsible guidance from authority that demands unquestioning obedience.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">A powerful experience can change the way we see ourselves. A teacher may offer knowledge that takes years to develop. An intuitive impression may alert us to something we have not yet put into words. Each deserves thoughtful attention. None gives any person automatic authority over another person's choices, and none removes the need to examine what is being claimed. Discernment is the practice of staying open to meaning while remaining responsible for how we know, decide and act.</p>
+
+            <h3>1. The first discipline: name what you actually know</h3>
+            <p>When something happens, several layers can quickly become blended. We notice an event, interpret it, connect it with earlier experiences and form a conclusion. The conclusion may be reasonable, but it is not identical to the original observation.</p>
+            <p>For example: “I felt a sudden warmth in my hands” is a report of an experience. “The warmth felt comforting” describes its personal meaning. “A particular person sent healing energy to me” is a causal interpretation. “This proves that the person can heal illness” is a much broader factual claim that would require appropriate independent evidence. Keeping these layers separate protects both curiosity and accuracy.</p>
+
+            <div className="academy-spirit-discernment-flow" role="group" aria-label="A six-stage discernment process from experience to responsible action">
+              <div className="academy-spirit-discernment-flow-title">A PRACTICAL PATH FROM EXPERIENCE TO ACTION</div>
+              <div className="academy-spirit-discernment-step"><span>01 · NOTICE</span><strong>Experience</strong><small>What did I directly see, hear, feel or observe?</small></div>
+              <i aria-hidden="true">↓</i>
+              <div className="academy-spirit-discernment-step"><span>02 · DESCRIBE</span><strong>Record without embellishment</strong><small>What can I say without adding a cause or explanation?</small></div>
+              <i aria-hidden="true">↓</i>
+              <div className="academy-spirit-discernment-step"><span>03 · INTERPRET</span><strong>Meaning and possible explanations</strong><small>What story am I forming, and what else could explain it?</small></div>
+              <i aria-hidden="true">↓</i>
+              <div className="academy-spirit-discernment-step"><span>04 · CHECK</span><strong>Evidence and perspective</strong><small>What supports the claim? Who can assess it independently?</small></div>
+              <i aria-hidden="true">↓</i>
+              <div className="academy-spirit-discernment-step"><span>05 · CONCLUDE</span><strong>Provisional understanding</strong><small>What is justified now, and what remains uncertain?</small></div>
+              <i aria-hidden="true">↓</i>
+              <div className="academy-spirit-discernment-step"><span>06 · RESPOND</span><strong>Responsible action</strong><small>What is safe, ethical, proportionate and open to revision?</small></div>
+              <p className="academy-spirit-discernment-note">A meaningful experience does not have to be dismissed when its explanation remains uncertain. Meaning and proof answer different questions.</p>
+            </div>
+
+            <h3>2. Intuition: a signal worth listening to, not a verdict</h3>
+            <p>Intuition can be understood as a rapid judgement that may draw on learned patterns, memory, emotion, bodily cues and information processed outside deliberate awareness. In familiar environments with reliable feedback, experience can make intuitive recognition highly useful. In unfamiliar, ambiguous or emotionally charged situations, the same quick judgement can be shaped by expectation, fear, wishful thinking, stereotypes or incomplete information.</p>
+            <p>Research on judgement and decision-making, including the work of psychologist Daniel Kahneman, shows why fast impressions can be both useful and vulnerable to error. A good practice is to listen to intuition, ask what it may be noticing, and then check important conclusions against context and evidence. A gut feeling can be a reason to pause or gather more information. It is not, by itself, proof about another person's motives, a medical condition or a future event.</p>
+
+            <h3>3. Personal spiritual experience and shared factual claims</h3>
+            <p>A dream, prayer, meditation, ritual or unusual perception may carry profound personal significance. People can describe these experiences honestly and explore how they shape their values. Respect does not require outsiders to ridicule an experience or insiders to present one interpretation as universally established.</p>
+            <p>It helps to distinguish first-person meaning from claims about external causes. “I experienced this as a message” describes how an event was understood. “A supernatural being objectively instructed every person to do this” makes a claim that reaches beyond the person's own experience. The stronger and more consequential the claim, the more careful the assessment should be.</p>
+            <p>Spiritual language should never be used to override consent, diagnose another person, predict harm with certainty, or discourage someone from seeking appropriate medical, psychological or practical support.</p>
+
+            <h3>4. Intellectual humility is strength with room for correction</h3>
+            <p>Intellectual humility means recognising that our knowledge and beliefs have limits. It does not mean pretending to know nothing, weakening every conviction or allowing others to make our decisions. It means matching confidence to the quality of our reasons, being willing to hear relevant criticism and updating our view when better information appears.</p>
+            <p>Research reviews describe intellectual humility as an awareness of the limits and possible fallibility of one's beliefs. This quality can support more careful trust: rather than trusting everyone or distrusting everyone, we learn to ask which sources are credible for which questions. Humility is compatible with clear boundaries and firm ethical commitments.</p>
+
+            <h3>5. Different kinds of knowledge require different kinds of support</h3>
+            <p>Not every question is answered by the same method. Scientific claims are assessed through methods such as observation, measurement, comparison, replication and critical review. Historical claims are examined through sources, provenance, chronology and context. Philosophical arguments are evaluated through reasoning and conceptual clarity. Religious teachings are understood through their texts, communities, interpretive traditions and practices. Personal experiences are described through first-person accounts and reflection.</p>
+            <p>These forms of inquiry can inform one another, but they should not be confused. A personal testimony can establish that someone reports an experience; it cannot automatically establish a universal scientific mechanism. A laboratory result may answer a measurable question; it does not settle every question of meaning, value or spiritual interpretation.</p>
+            <p>BLINKITA interpretations belong in this landscape as a clearly identified interpretive framework. They can offer a way to explore meaning and experience. Their claims should still be labelled accurately, and they should not be presented as established scientific findings or as the consensus of a cultural community unless the relevant evidence supports that description.</p>
+
+            <h3>6. Authority has different sources and different limits</h3>
+            <p>People may reasonably turn to researchers, clinicians, historians, elders, teachers, lineage holders, community leaders, sacred texts or people with lived experience. Each may hold knowledge that others do not. Yet authority is always related to a particular subject, context and responsibility.</p>
+            <p>A respected elder may be an important source for community history, but may not be a medical specialist. A scientist may be qualified to explain a research field, but that expertise does not make the person an authority on every ethical or spiritual question. A lineage holder may transmit teachings within a particular tradition, but cannot automatically speak for every community or lineage. Lived experience deserves respect, while one person's experience does not necessarily represent everyone who shares a label or identity.</p>
+            <p>Ask what the person's authority is based on, what its scope is, how it is accountable, and whether other knowledgeable people can offer a different perspective.</p>
+
+            <h3>7. Spiritual authority should never require the surrender of agency</h3>
+            <p>A teacher can guide, demonstrate, challenge and share a practice. A healthy learning relationship still leaves room for questions, independent thought, informed consent and the right to stop or leave. No teacher should need to claim exclusive access to truth in order to offer something valuable.</p>
+            <p>Spiritual abuse can occur when religious or spiritual language, status or claimed divine authority is used to control, shame, threaten, isolate or exploit another person. Safeguarding guidance identifies patterns such as intimidation, pressure to obey, enforced secrecy, punishment for disagreement, misuse of mentoring relationships and threats of spiritual consequences. The issue is not simply that a person holds a strong belief. It is the use of power to remove another person's freedom and safety.</p>
+
+            <h3>8. Warning signs and healthy boundaries</h3>
+            <div className="academy-spirit-authority-checks">
+              <div>
+                <span>WARNING SIGNS</span>
+                <ul>
+                  <li>A leader presents themselves as unquestionable or uniquely chosen and beyond accountability.</li>
+                  <li>Questions are labelled betrayal, low vibration, disobedience or proof that a learner is spiritually deficient.</li>
+                  <li>People are pressured to keep secrets, cut off outside relationships or depend exclusively on the group.</li>
+                  <li>Fear, shame, threats or promises of special access are used to obtain money, labour, intimacy or obedience.</li>
+                  <li>Medical or mental-health care is discouraged in favour of a leader's unsupported treatment claims.</li>
+                  <li>Personal boundaries, privacy or consent are ignored and then justified through spiritual status.</li>
+                </ul>
+              </div>
+              <div>
+                <span>HEALTHY PRACTICE</span>
+                <ul>
+                  <li>Roles, qualifications, limitations, fees and expectations are explained clearly.</li>
+                  <li>Questions and respectful disagreement are welcomed; mistakes can be acknowledged.</li>
+                  <li>Consent is ongoing, boundaries are respected and participation is voluntary.</li>
+                  <li>Learners may seek outside advice, keep independent relationships and leave without threats.</li>
+                  <li>Claims are proportionate to evidence, and conflicts of interest are disclosed.</li>
+                  <li>Safeguarding concerns have a transparent route for independent review.</li>
+                </ul>
+              </div>
+            </div>
+            <p>A single disagreement or an unfamiliar teaching does not by itself establish abuse. Look at patterns of power, coercion, harm and the person's ability to make free choices. If someone is in immediate danger, prioritise safety and seek appropriate local support rather than trying to resolve the situation through debate.</p>
+
+            <h3>9. Cultural knowledge, lineage and the right to set limits</h3>
+            <p>When learning from Indigenous and other community-rooted traditions, ask who holds the knowledge, how it is transmitted, what the source represents and whether the material is intended for public sharing. A person may have genuine experience within one lineage or community without representing all members of a people. A public article, archaeological interpretation, community history, contemporary teaching and private ceremonial knowledge are not interchangeable sources.</p>
+            <p>For Maya knowledge in particular, identify the specific people, language, place, source or knowledge holder wherever possible. Maya communities are diverse and contemporary. Do not turn one person's teaching or one local practice into a universal Maya doctrine. UNESCO's ethical principles for intangible cultural heritage place communities and knowledge holders at the centre of safeguarding, emphasise transparent collaboration and free, prior and informed consent, and recognise customary limits on access. Respect sometimes means not recording, publishing or repeating what has been shared in confidence.</p>
+
+            <h3>10. Discernment in the digital world</h3>
+            <p>Online visibility is not the same as expertise. A confident speaker, polished website, large following, dramatic personal story or impressive list of certificates does not independently verify a claim. Digital platforms reward attention, and emotionally charged content can travel faster than careful corrections.</p>
+            <p>Before sharing a spiritual, historical, health or scientific claim, check the original source, date, author, relevant expertise and supporting evidence. Look for context rather than a cropped quotation. Ask whether the speaker distinguishes observation from interpretation, discloses commercial interests and corrects errors. Be especially cautious when a post uses urgency, fear, secret knowledge or a purchase deadline to discourage independent checking.</p>
+
+            <h3>11. A practical discernment checklist</h3>
+            <p>When you encounter an important claim, pause and work through these questions:</p>
+            <ol>
+              <li>What exactly happened, and what did I directly observe?</li>
+              <li>What part is my interpretation, memory, expectation or belief?</li>
+              <li>What evidence would be appropriate for this kind of claim?</li>
+              <li>What other explanations deserve consideration?</li>
+              <li>Who is making the claim, and what is their relevant knowledge or authority?</li>
+              <li>What are the possible consequences if I act on it?</li>
+              <li>Can an independent person or source check it?</li>
+              <li>What new information would lead me to revise my conclusion?</li>
+            </ol>
+            <p>The final question is particularly useful. If no possible evidence could ever change a belief, it may be functioning as an identity commitment or a protected doctrine rather than as an open factual conclusion. That does not automatically make the belief meaningless, but it changes how it should be described and used.</p>
+
+            <h3>12. A practical exercise: separate the layers</h3>
+            <p>Choose a low-stakes moment from the past week: an unexpected coincidence, a strong intuitive impression, a conversation that stayed with you or a dream that prompted reflection. Do not use an urgent medical, safety or safeguarding decision as an exercise.</p>
+            <p>Write five short notes: (1) what happened, described as neutrally as possible; (2) what you felt; (3) what meaning you gave it; (4) what evidence supports or limits that interpretation; and (5) what other explanations might fit. Then ask what action, if any, is proportionate and kind. You may keep the personal meaning while leaving the external explanation open.</p>
+            <p>Now apply the same questions to a teacher, book, online post or institution you trust. What makes the source credible? Where does its expertise end? Can you ask questions? Are boundaries and consent respected? Does the relationship strengthen your capacity to think and act, or make you increasingly dependent?</p>
+
+            <figure className="academy-article-figure">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Navigating_with_a_compass_%2830993915822%29.jpg" alt="A person using a compass while navigating outdoors, a visual metaphor for checking direction rather than following an impression blindly." loading="lazy" />
+              <figcaption>Compass navigation as a metaphor for orientation, checking and course correction. Photograph by Joshua Tree National Park / NPS, public domain. <a href="https://commons.wikimedia.org/wiki/File:Navigating_with_a_compass_(30993915822).jpg" target="_blank" rel="noreferrer">Image source and licence</a>.</figcaption>
+            </figure>
+
+            <h3>Further learning: watch and explore</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Intuition: The Marvels and the Flaws</strong><p>Psychologist Daniel Kahneman explores the strengths and limitations of intuitive judgement in a University of California lecture.</p><a href="https://www.uctv.tv/shows/Explorations-of-the-Mind-Intuition-The-Marvels-and-the-Flaws-with-Daniel-Kahneman-12301" target="_blank" rel="noreferrer">Watch the UCTV lecture ↗</a></div>
+              <div className="academy-video-resource"><strong>Intellectual Humility: Theory, Science and Practice</strong><p>The University of Edinburgh offers open teaching resources on intellectual humility, evidence, disagreement and the limits of belief.</p><a href="https://ppls.ed.ac.uk/philosophy/research/impact/online-courses/intellectual-humility" target="_blank" rel="noreferrer">Explore the University of Edinburgh course ↗</a></div>
+              <div className="academy-video-resource"><strong>The Psychology Behind Irrational Decisions</strong><p>Sara Garofalo's TED-Ed lesson explains heuristics and why quick mental shortcuts can sometimes lead us astray.</p><a href="https://www.ted.com/talks/sara_garofalo_the_psychology_behind_irrational_decisions" target="_blank" rel="noreferrer">Watch the TED-Ed lesson ↗</a></div>
+            </div>
+
+            <h3>Further reading and source notes</h3>
+            <div className="academy-article-reading-list">
+              <p><a href="https://www.nature.com/articles/s44159-022-00081-9" target="_blank" rel="noreferrer">Porter et al. (2022) · Predictors and consequences of intellectual humility</a> — a review of psychological research on recognising the limits of one's beliefs and knowledge.</p>
+              <p><a href="https://plato.stanford.edu/entries/modesty-humility/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Modesty and Humility</a> — philosophical discussion of humility, intellectual limits and open-mindedness.</p>
+              <p><a href="https://pubmed.ncbi.nlm.nih.gov/20658841/" target="_blank" rel="noreferrer">Inbar, Cone &amp; Gilovich (2010) · People's intuitions about intuitive insight and intuitive choice</a> — psychological research on how people decide when to rely on intuition or deliberate reasoning.</p>
+              <p><a href="https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church/spiritual-abuse" target="_blank" rel="noreferrer">Church of England · Spiritual Abuse: Safeguarding Guidance</a> — examples of coercion, intimidation, misuse of spiritual authority and failures of accountability. This is safeguarding guidance from one institution, not a claim that abuse is unique to or universal within any faith.</p>
+              <p><a href="https://www.thehotline.org/resources/what-is-spiritual-abuse/" target="_blank" rel="noreferrer">National Domestic Violence Hotline · What Is Spiritual Abuse?</a> — an accessible overview of how spiritual beliefs can be misused to control or harm people in different settings.</p>
+              <p><a href="https://ich.unesco.org/en/ethics-and-ich-00866" target="_blank" rel="noreferrer">UNESCO · Ethical Principles for Safeguarding Intangible Cultural Heritage</a> — community authority, consent, customary access and respectful collaboration.</p>
+              <p><a href="https://www.uctv.tv/shows/Explorations-of-the-Mind-Intuition-The-Marvels-and-the-Flaws-with-Daniel-Kahneman-12301" target="_blank" rel="noreferrer">University of California Television · Explorations of the Mind: Intuition</a> — a university lecture on intuitive judgement and its limitations.</p>
+            </div>
+            <p className="academy-article-editorial-note">Wisdom is not the absence of questions. It is the ability to remain curious without becoming gullible, to hold conviction without becoming uncorrectable, and to respect guidance without surrendering responsibility for one's own choices.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-discernment-humility-authority" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-discernment-humility-authority" lessonTitle="Discernment, Humility and Spiritual Authority" />
         </details>
       </section>
 
