@@ -1,4 +1,4 @@
-// Module-level assessment pools aligned with the nine curriculum modules.
+// Module-level assessment pools aligned with the ten curriculum modules.
 const academyModuleQuestionBank = {
   "start-here-0": [
     {
@@ -169,6 +169,63 @@ const academyModuleQuestionBank = {
       ],
       "correctIndex": 0,
       "explanation": "The distinction helps assess whether activity is producing meaningful progress."
+    }
+  ],
+  "start-here-3": [
+    {
+      "question": "How does BLINKITA Academy use the term 5D+?",
+      "options": [
+        "As a scientifically verified physical dimension.",
+        "As a contemporary spiritual and educational framework for expanded awareness and integration.",
+        "As a ranking of people's worth.",
+        "As a replacement for practical knowledge."
+      ],
+      "correctIndex": 1,
+      "explanation": "Within the Academy, 5D+ is a learning framework, not a measured physical dimension or a hierarchy of human value."
+    },
+    {
+      "question": "Why should spiritual dimensional language be distinguished from physics?",
+      "options": [
+        "The same words can have different meanings, and scientific dimensions have precise mathematical or physical definitions.",
+        "Physics has already answered every question about consciousness.",
+        "Spiritual experiences are always meaningless.",
+        "Every personal experience must be scientifically measurable."
+      ],
+      "correctIndex": 0,
+      "explanation": "Context matters. A spiritual metaphor should not be presented as a scientific measurement."
+    },
+    {
+      "question": "What does embodied integration mean in this learning path?",
+      "options": [
+        "Leaving ordinary responsibilities behind.",
+        "Connecting reflection and awareness with the body, relationships, choices and everyday life.",
+        "Focusing only on unusual experiences.",
+        "Following one identical routine."
+      ],
+      "correctIndex": 1,
+      "explanation": "Learning becomes meaningful when it can be considered and applied within real life, with attention to responsibility and context."
+    },
+    {
+      "question": "Why does the Academy connect thirteen learning domains?",
+      "options": [
+        "To keep every subject separate.",
+        "To connect time, body, mind, spirit, nature, humanity, technology and other dimensions of life.",
+        "To claim that every person must study in the same order.",
+        "To replace specialist knowledge."
+      ],
+      "correctIndex": 1,
+      "explanation": "The domains provide a broad map for connecting different areas of learning while respecting each field's methods and context."
+    },
+    {
+      "question": "What is a useful form of discernment when exploring new ideas?",
+      "options": [
+        "Accept every claim immediately.",
+        "Reject every idea that is unfamiliar.",
+        "Distinguish evidence, interpretation and personal experience, then consider practical consequences.",
+        "Treat confidence as proof."
+      ],
+      "correctIndex": 2,
+      "explanation": "Discernment combines openness with careful questions about sources, meaning, evidence and consequences."
     }
   ],
   "living-time-0": [
