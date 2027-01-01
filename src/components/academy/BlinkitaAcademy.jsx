@@ -56,6 +56,7 @@ const academyLessonLinks = {
   "Building the next referenced catalogue: laws 31–45": "academy-article-spirit-105-laws-catalogue-31-45",
   "Building the next referenced catalogue: laws 46–60": "academy-article-spirit-105-laws-catalogue-46-60",
   "Building the next referenced catalogue: laws 61–75": "academy-article-spirit-105-laws-catalogue-61-75",
+  "Building the next referenced catalogue: laws 76–90": "academy-article-spirit-105-laws-catalogue-76-90",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -6503,6 +6504,203 @@ export default function BlinkitaAcademy() {
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-61-75" lessonTitle="The research catalogue: laws 61–75" />
         </details>
       </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson academy-law-catalogue-lesson" id="academy-article-spirit-105-laws-catalogue-76-90" aria-labelledby="academy-spirit-105-laws-catalogue-76-90-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 09</span>
+          <h2 id="academy-spirit-105-laws-catalogue-76-90-title">The Research Catalogue: Laws 76–90</h2>
+          <p>Explore radiation, rebirth, resilience, responsibility, rhythm, relationships, service, sexuality, solar symbolism and sound through a careful source-critical lens.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE CATALOGUE</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">This lesson follows entries 76–90 in a contemporary online witness of the circulating 105-law compilation. The source combines Theosophical language, religious ideas, symbolic interpretations and claims phrased in scientific terms. Each entry below is paraphrased and assessed separately. The numbering does not establish a single ancient origin or scientific validity.</p>
+            <div className="academy-law-catalogue-note">
+              <span>CATALOGUE METHOD · VERSION 0.6</span>
+              <strong>Source claim → context → evidence status → responsible application</strong>
+              <p>When a spiritual teaching touches trauma, sexuality, death, health or personal boundaries, interpretation must protect human dignity. No spiritual idea should be used to blame someone for harm, demand self-erasure or replace appropriate care.</p>
+            </div>
+            <h3>Entries 76–90</h3>
+            <div className="academy-law-entry-list">
+
+              <article className="academy-law-entry" id="blinkita-law-76">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 76 / 105</span><span className="academy-law-status">Esoteric cosmology using scientific language</span></div>
+                <h4>The Law of Radiation</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes radiation as the release or emanation of an inner essence when a form reaches a particular stage of development.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>In physics, radiation has precise meanings, such as the emission and propagation of energy through particles or waves. In this entry, the term is used in a much broader spiritual sense for emanation and expansion of consciousness. The two meanings should not be treated as interchangeable.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed terminology. Physical radiation is scientifically studied; the proposed stages of spiritual liberation and higher vibration are metaphysical interpretations not demonstrated by the physical definition.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When a spiritual text uses a scientific term, what definition is it using, and what evidence would be needed to connect the two meanings?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-77">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 77 / 105</span><span className="academy-law-status">Religious and philosophical doctrine</span></div>
+                <h4>The Law of Rebirth</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source interprets each life as an opportunity to continue learning, repair relationships and resolve unfinished obligations from previous lives.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Rebirth is understood differently across Hindu, Buddhist, Jain and other traditions. Some traditions discuss continuity without an unchanging soul; others use different accounts of self and rebirth. It is not responsible to use the idea to explain or justify a person's illness, abuse, poverty or loss.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious and philosophical doctrine with varied interpretations. The compilation's particular account of old debts and relationships is not an established explanation for individual life circumstances.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can the idea of beginning again encourage ethical living without turning another person's suffering into a supposed debt from a previous life?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-78">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 78 / 105</span><span className="academy-law-status">Resilience metaphor</span></div>
+                <h4>The Law of Rebound</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents the possibility of emerging from difficult circumstances with greater strength, courage or insight.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Some people describe growth after adversity, but it is neither automatic nor required. Trauma can have lasting effects, and people do not need to find a lesson in what happened to them. Support, safety, time and choice matter more than pressure to appear stronger.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>A metaphor that can invite reflection on resilience. Post-traumatic growth is a reported experience for some people, not a guaranteed outcome or proof that trauma was sought or necessary.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What support would help someone recover at their own pace, without demanding that they turn pain into a success story?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-79">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 79 / 105</span><span className="academy-law-status">Theosophical and esoteric symbolism</span></div>
+                <h4>The Law of Repulse</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source uses the image of a guardian with a flaming sword who turns the seeker away from an entrance and redirects the search toward another path of initiation.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>As a metaphor, refusal or an obstacle can sometimes prompt reassessment. But rejection is not always a spiritual sign, and a closed door may reflect unfairness, harm, practical limits or another person's choice. The imagery belongs to a particular esoteric framework.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric symbolism involving initiation and ray language. It is not evidence that rejection is orchestrated by unseen guardians or that every obstacle has a hidden spiritual purpose.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When something is blocked, how can you distinguish a useful invitation to reconsider from a situation that calls for practical change, support or challenge?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-80">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 80 / 105</span><span className="academy-law-status">Ethical principle mixed with metaphysical cosmology</span></div>
+                <h4>The Law of Responsibility</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source links spiritual evolution with taking responsibility for one's own duties while recognising the limits of responsibility for other people.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The useful ethical distinction is between what is ours to choose and repair, and what belongs to another person or to wider conditions. Responsibility does not mean control over everything, self-blame for another person's behaviour, or compulsive caretaking. The source's claims about souls choosing material existence are metaphysical beliefs.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle combined with unverifiable cosmological claims. Boundaries, accountability and codependent patterns can be examined in relationships; pre-birth soul agreements cannot be inferred from this text.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What is genuinely yours to take responsibility for here, and what are you carrying that belongs to someone else?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-81">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 81 / 105</span><span className="academy-law-status">Hermetic philosophical principle and natural analogy</span></div>
+                <h4>The Law of Rhythm</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes recurring movements of rise and fall, activity and rest, and uses the pendulum as an image of compensating cycles.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Natural systems do show rhythms, from tides and seasons to biological cycles. But the claim that every emotional or social event must return in an equal opposite swing is not a general scientific law. Mood changes are not a moral debt or proof of cosmic compensation.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Natural cycles are observable; the universal pendulum rule is a philosophical and metaphysical extension. It should not be used to explain away mental-health difficulties or to promise that every high will be balanced by an equal low.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which rhythms can you observe directly in nature or your own routines, and which parts of the pendulum metaphor are interpretation rather than measurement?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-82">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 82 / 105</span><span className="academy-law-status">Ethical and relational principle</span></div>
+                <h4>The Law of Right Human Relations</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source warns against forcing guidance on others and encourages listening, example and respect for personal agency.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Good relationships require consent, listening and room for disagreement. Advice can be useful when invited, and professional or safeguarding intervention may be necessary in specific situations. Respecting autonomy does not mean withholding help when someone is in immediate danger.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle with practical relevance to communication and boundaries. The claim that every person already holds all the guidance they need is a spiritual ideal, not a universal fact; people can need information, care and expert support.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Before offering guidance, how can you check whether it is wanted, and how can you remain supportive if the other person chooses differently?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-83">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 83 / 105</span><span className="academy-law-status">Ethical principle concerning autonomy and boundaries</span></div>
+                <h4>The Law of Right to One's Own Space</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents each person's right to make choices about work, beliefs and the shape of their own life, while recognising that developing children need appropriate guidance.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Autonomy includes privacy, boundaries and meaningful choice. It exists alongside responsibilities to others and legal protections, and it develops with age and capacity. Parental guidance should protect and support a young person's development without becoming coercive control.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical and civic principle related to autonomy, consent and personal boundaries. The phrase 'birth vision' is the source's spiritual interpretation, not an externally verifiable assignment.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where do you need more space to make your own choices, and where do other people's rights and needs need to be considered too?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-84">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 84 / 105</span><span className="academy-law-status">Theosophical cosmology and religious symbolism</span></div>
+                <h4>The Law of Sacrifice and Death</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source places sacrifice among a set of esoteric systemic laws and interprets the ending of a form as a condition for the continuation or transformation of life.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The ending of forms is a widespread image in religious and philosophical thought. In everyday ethics, sacrifice may mean giving time or resources for something valued, but it should not be romanticised as self-erasure, coerced suffering or a duty to tolerate abuse. The language of death in this entry is symbolic and doctrinal, not an instruction for physical harm.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Specific Theosophical/esoteric classification and religious symbolism. The catalogue does not establish a universal cosmic law or justify harm to oneself or others.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What are you freely willing to give for something meaningful, and what would cross the line into coercion, self-neglect or harm?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-85">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 85 / 105</span><span className="academy-law-status">Theosophical initiation framework</span></div>
+                <h4>The Law of Schools (Love and Light)</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source uses 'schools' to describe a stage of spiritual development in which a learner is said to draw closer to a higher self, a teacher, knowledge, service and a group of fellow learners.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This is specialised esoteric language about initiation and spiritual instruction. In ordinary education, healthy learning communities can offer knowledge, mentorship and collaboration while encouraging independent thought. No teacher should demand unquestioning obedience or claim exclusive control over a learner's spiritual progress.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theosophical/esoteric framework with hierarchical terms such as initiate and Guru. Its metaphysical stages are not a universal educational or psychological model.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What makes a learning community genuinely supportive: access to knowledge, honest questions, clear boundaries and the freedom to disagree?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-86">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 86 / 105</span><span className="academy-law-status">Ethical and spiritual principle</span></div>
+                <h4>The Law of Service</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents service as an expression of spiritual development and describes it as work carried out with wisdom, dedication and reduced attachment to personal reward.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Service can be understood in practical terms as contributing skills, care or effort to the wellbeing of others and the wider community. Sustainable service also requires consent, competence, accountability, rest and fair boundaries. Self-forgetfulness should not become erasure of one's own needs.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical and spiritual principle. Prosocial behaviour and community contribution can be observed; claims about a governing cosmic law or karmic penalties belong to the source's metaphysical framework.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What form of service can you offer responsibly, without promising more than you can sustain or taking away another person's agency?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-87">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 87 / 105</span><span className="academy-law-status">Historical esoteric and biological language</span></div>
+                <h4>The Law of Sex</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes sexual union through a dual-pole framework and links it to reproduction, while predicting a future spiritual state beyond sexual duality.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This entry reflects an older binary and reproductive framing. Human sexuality includes diverse bodies, identities, orientations, relationships and choices; sex is not reducible to reproduction, and no one should be ranked as more spiritually evolved because of anatomy, celibacy or sexual behaviour.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Historical esoteric doctrine mixed with a limited biological account. Its binary spiritual hierarchy is not a scientific description of human diversity or a universal ethical standard.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a historical text about sex be studied in context while respecting bodily autonomy, consent and the diversity of human experience?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-88">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 88 / 105</span><span className="academy-law-status">Esoteric cosmology</span></div>
+                <h4>The Law of Solar Evolution</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source gives only a brief definition, describing solar evolution as the totality of lesser activities.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The wording is too brief to establish a precise doctrine without identifying the wider text it draws from. In astronomy, solar evolution has a specific scientific meaning concerning the Sun's formation, structure and long-term life cycle. That scientific account should be kept distinct from an esoteric use of the phrase.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ambiguous entry. The astronomical evolution of the Sun is a scientific subject; the compilation's spiritual meaning is not sufficiently explained to classify beyond its esoteric context.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What additional primary text would you need before claiming to know what this entry means by solar evolution?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-89">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 89 / 105</span><span className="academy-law-status">Theosophical and esoteric cosmology</span></div>
+                <h4>The Law of Solar Union</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source says the term concerns the interplay of Suns from material and consciousness perspectives, but provides no further explanation.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The phrase is explicitly left unexplained in the source. It should therefore remain an open research question rather than being filled with invented meanings. Astronomical interactions between stars can be studied, but they do not verify a hidden spiritual union.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unresolved esoteric terminology. The source itself says it cannot elaborate; any more detailed interpretation would require a traceable primary reference.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Can you leave a concept unresolved when the source does not explain it, rather than filling the gap with an attractive but unsupported interpretation?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-90">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 90 / 105</span><span className="academy-law-status">Contemplative practice and claims about physical effects</span></div>
+                <h4>The Law of Sound</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source claims that living things have a sound and that sound can change forms, restore harmony and support healing through chanting, music and other sound practices.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Sound is physical vibration that can be measured, and music or sound-based practices may support mood, attention or relaxation for some people. These effects depend on context and do not demonstrate that specific tones cure disease, restructure atoms on command or universally restore a hidden energetic pattern. Hearing safety and personal sensitivity matter.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Acoustics and some effects of music on experience are studied scientifically; broad claims of universal sound healing and vibration-based cures are not established by the source.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What effect can you actually observe from a sound practice, and what larger healing claim would require stronger independent evidence?</p></div>
+              </article>
+            </div>
+            <div className="academy-reflection">
+              <span>INTEGRATION · QUESTIONS FOR YOUR RESEARCH JOURNAL</span>
+              <ol>
+                <li>Where does this collection use scientific vocabulary in a spiritual or symbolic way?</li>
+                <li>How can resilience be honoured without suggesting that trauma was necessary or chosen?</li>
+                <li>What is the difference between responsibility for your own actions and responsibility for another person's choices?</li>
+                <li>How can service remain generous without becoming self-neglect or coercion?</li>
+                <li>Which entries need a fuller primary source before their meaning can be responsibly interpreted?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCE WITNESSES &amp; CONTEXT</span>
+              <p><a href="https://infusedlights.com/blogs/infused-lights-wisdom/105-universal-laws" target="_blank" rel="noreferrer">105 Universal Laws · Infused Lights · contemporary online witness, entries 76–90</a></p>
+              <p><a href="https://resistance2010.com/forum/topics/105-universal-laws" target="_blank" rel="noreferrer">105 Universal Laws · Resistance 2010 · an earlier circulated version</a></p>
+              <p><a href="https://www.deidremadsen.com/the-pulse-blog/awakening-ascension/item/laws-to-shift-from-3d-5d-universal-living" target="_blank" rel="noreferrer">3D–5D Universal Laws · Deidre Madsen · another published witness</a></p>
+              <p><a href="https://www.britannica.com/topic/reincarnation" target="_blank" rel="noreferrer">Reincarnation · Britannica · comparative religious context</a></p>
+              <p><a href="https://science.nasa.gov/solar-system/sun/" target="_blank" rel="noreferrer">NASA Solar System Exploration · the Sun as an astronomical object</a></p>
+              <p><a href="https://www.nidcd.nih.gov/health/noise-induced-hearing-loss" target="_blank" rel="noreferrer">National Institute on Deafness and Other Communication Disorders · hearing and sound safety</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Editorial note: The 105-law compilation has multiple versions and uncertain authorship. In this lesson, ambiguous entries such as Solar Evolution and Solar Union are deliberately left open where the available source does not provide enough context. This is more responsible than inventing a definition.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-76-90" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-76-90" lessonTitle="The research catalogue: laws 76–90" />
+        </details>
+      </section>
+
 
 
 
