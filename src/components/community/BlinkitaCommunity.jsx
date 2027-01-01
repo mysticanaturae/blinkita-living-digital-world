@@ -258,7 +258,7 @@ export default function BlinkitaCommunity() {
             <ExpandableSection
                 className="community-ambassadors-disclosure"
                 eyebrow="BLINKITA AMBASSADORS"
-                title="Let your light appear on the world map"
+                title="Add your light to the BLINKITA network"
                 description="Choose the place you want to represent. Your location is entered by you, never collected automatically."
             >
                 <section className="community-ambassadors">
@@ -266,7 +266,7 @@ export default function BlinkitaCommunity() {
                         <span className="community-ambassador-light" aria-hidden="true">✦</span>
                         <div>
                             <h2>THE BLINKITA LIGHT NETWORK</h2>
-                            <p>Each light represents a creator who has chosen to be visible in the community. Nearby lights can later open a profile and its public Market presence.</p>
+                            <p>Each light represents a creator who has chosen to be visible in the community. These consented regional records will provide the foundation for map lights, creator profiles and public Market connections when shared accounts are available.</p>
                         </div>
                     </div>
                     {ambassador?.status === "active" ? (
