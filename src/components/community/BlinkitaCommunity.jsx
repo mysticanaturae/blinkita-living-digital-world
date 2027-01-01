@@ -83,7 +83,7 @@ export default function BlinkitaCommunity() {
     const [directoryStatus, setDirectoryStatus] = React.useState("idle");
     const [directoryError, setDirectoryError] = React.useState("");
 
-    async function loadPublicDirectory(isActive = () => true) {
+    const loadPublicDirectory = React.useCallback(async (isActive = () => true) => {
         if (!PublicMultiverseCloud.getStatus().configured) return;
         setDirectoryStatus("loading");
         setDirectoryError("");
@@ -101,14 +101,14 @@ export default function BlinkitaCommunity() {
         } catch (error) {
             if (isActive()) { setDirectoryError(error.message || "The public Creator directory could not be loaded."); setDirectoryStatus("error"); }
         }
-    }
+    }, []);
 
     React.useEffect(() => {
         if (!["signed-in", "signed-out"].includes(cloudConnection)) return undefined;
         let active = true;
         loadPublicDirectory(() => active);
         return () => { active = false; };
-    }, [cloudConnection]);
+    }, [cloudConnection, loadPublicDirectory]);
 
     React.useEffect(() => {
         let active = true;
