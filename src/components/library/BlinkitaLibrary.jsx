@@ -166,12 +166,22 @@ export default function BlinkitaLibrary() {
               <span className="library-section-eyebrow">BLINKITA · DIGITAL READING EDITION</span>
               <h2 id="library-reader-title">{activeBook.title}</h2>
               {activeBook.subtitle && <p className="library-reader-subtitle">{activeBook.subtitle}</p>}
+              {activeBook.author && <p className="library-reader-author">BY {activeBook.author}</p>}
               {activeBook.description && <p className="library-reader-description">{activeBook.description}</p>}
+              {activeBook.copyright && <p className="library-reader-copyright">{activeBook.copyright}</p>}
               <small>{activeBook.chapters.length} {activeBook.chapters.length === 1 ? "CHAPTER" : "CHAPTERS"} · ADDED {new Date(activeBook.publishedAt).toLocaleDateString()}</small>
             </header>
+            <nav className="library-reader-toc" aria-label="Book contents">
+              <h3>Contents</h3>
+              <ol>
+                {activeBook.chapters.map((chapter, index) => (
+                  <li key={chapter.id || index}><a href={`#library-chapter-${index + 1}`}>{chapter.title}</a></li>
+                ))}
+              </ol>
+            </nav>
             <div className="library-reader-content">
               {activeBook.chapters.map((chapter, index) => (
-                <section className="library-reader-chapter" key={chapter.id || index}>
+                <section className="library-reader-chapter" id={`library-chapter-${index + 1}`} key={chapter.id || index}>
                   <span className="library-section-eyebrow">CHAPTER {String(index + 1).padStart(2, "0")}</span>
                   <h3>{chapter.title}</h3>
                   {chapter.purpose && <p className="library-reader-purpose">{chapter.purpose}</p>}
@@ -193,6 +203,7 @@ export default function BlinkitaLibrary() {
                 <span className="library-section-eyebrow">DIGITAL READING EDITION</span>
                 <h3>{book.title}</h3>
                 {book.subtitle && <p className="library-book-subtitle">{book.subtitle}</p>}
+                {book.author && <p className="library-book-author">BY {book.author}</p>}
                 <p className="library-book-meta">{book.chapters.length} {book.chapters.length === 1 ? "chapter" : "chapters"} · Updated {new Date(book.updatedAt).toLocaleDateString()}</p>
                 <div className="library-book-actions">
                   <button type="button" className="library-open-book" onClick={() => { setActiveBookId(book.id); setNotice(""); }}>READ BOOK →</button>
