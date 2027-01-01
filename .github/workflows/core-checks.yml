@@ -31,6 +31,14 @@ jobs:
       - name: Run core regression tests
         run: npm test
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run astronomy generator regression tests
+        run: python -m unittest discover -s scripts/astronomy -p "test_*.py"
+
       - name: Audit production dependencies
         run: npm audit --omit=dev --audit-level=high
         continue-on-error: true
