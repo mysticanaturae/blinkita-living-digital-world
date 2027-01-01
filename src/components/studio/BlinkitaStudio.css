@@ -1326,3 +1326,94 @@
 .studio-palette-ocean:before{background:linear-gradient(155deg,#145d70,#4a91a0)}.studio-palette-earth:before{background:linear-gradient(155deg,#8a4d38,#c58a62)}.studio-palette-midnight:before{background:linear-gradient(155deg,#171d39,#424c77)}.studio-palette-rose:before{background:linear-gradient(155deg,#74495d,#b77f91)}
 .studio-cover-help{grid-column:1/-1;margin:0;color:#71847a;font-size:.74rem;line-height:1.65}
 @media(max-width:760px){.studio-cover-designer{grid-template-columns:1fr}.studio-cover-live{width:min(100%,330px);margin:0 auto}.studio-cover-help{grid-column:auto}}
+
+
+/* GUIDED PDF-TO-BOOK IMPORT */
+.studio-pdf-import {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:22px;
+  width:min(1180px,100%);
+  margin:18px auto;
+  padding:clamp(18px,3vw,26px);
+  border:1px solid rgba(53,111,91,.17);
+  border-radius:16px;
+  background:linear-gradient(120deg,rgba(247,249,240,.98),rgba(232,242,233,.94));
+}
+.studio-pdf-import h3 {
+  margin:7px 0;
+  color:#19483f;
+  font:400 clamp(1.2rem,2.2vw,1.65rem)/1.2 Georgia,serif;
+}
+.studio-pdf-import p {
+  max-width:760px;
+  margin:0 0 14px;
+  color:#667d71;
+  font-size:.78rem;
+  line-height:1.65;
+}
+.studio-pdf-import small {
+  display:block;
+  max-width:760px;
+  margin-top:12px;
+  color:#849187;
+  font-size:.66rem;
+  line-height:1.6;
+}
+.studio-pdf-import-button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:43px;
+  padding:11px 16px;
+  border:1px solid #286c60;
+  border-radius:9px;
+  color:#fffef8;
+  background:#286c60;
+  font:800 .65rem/1.3 Arial,sans-serif;
+  letter-spacing:.075em;
+  cursor:pointer;
+}
+.studio-pdf-import-button:hover { background:#1d554b; }
+.studio-pdf-import-button.is-busy { opacity:.65; cursor:wait; }
+.studio-pdf-import-button input {
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+}
+.studio-pdf-import-status {
+  margin:12px 0 0 !important;
+  padding:10px 12px;
+  border-left:3px solid #b28e58;
+  border-radius:0 8px 8px 0;
+  color:#285b4e !important;
+  background:rgba(255,255,255,.7);
+}
+.studio-pdf-import-mark {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:#9a8056;
+}
+.studio-pdf-import-mark span {
+  display:grid;
+  place-items:center;
+  width:52px;
+  height:68px;
+  border:1px solid rgba(49,91,76,.2);
+  border-radius:5px;
+  color:#285b4e;
+  background:#fffef8;
+  font:800 .65rem Arial,sans-serif;
+  letter-spacing:.08em;
+  box-shadow:4px 5px 0 rgba(49,91,76,.1);
+}
+.studio-pdf-import-mark strong { font-size:1.2rem; }
+@media(max-width:620px) {
+  .studio-pdf-import { grid-template-columns:1fr; }
+  .studio-pdf-import-mark { display:none; }
+}
