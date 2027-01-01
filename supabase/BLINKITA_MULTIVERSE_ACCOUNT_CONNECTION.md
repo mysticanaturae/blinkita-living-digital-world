@@ -17,6 +17,7 @@ The Community account connection creates a private association between the Creat
 - Creates seven-day, single-use Circle invitations with cryptographically random bearer tokens; only SHA-256 token hashes are stored in Supabase.
 - Lets an authenticated invitee accept a pending invitation through an atomic database function; membership is tied to `auth.uid()`.
 - Lets Circle owners review membership and revoke pending invitations or remove members; members can view their joined Circle and leave it.
+- Adds private text-only Circle discussions. Owners and accepted members can read and post; authors can edit or delete their own messages, and owners can remove messages from their Circle.
 - Keeps existing browser-local Circles separate and unchanged; no automatic migration takes place.
 
 ## What it does not do
@@ -26,7 +27,8 @@ The Community account connection creates a private association between the Creat
 - It does not migrate local Circles, Circle members, invitations or Market drafts.
 - It does not send invitation emails automatically. The Circle owner copies and shares a private invitation link.
 - It does not expose invitation tokens or membership records publicly. Invite-only Circles remain absent from the public directory.
-- It does not yet provide Circle roles beyond owner/member, group messaging, or member-to-member permissions.
+- Discussions are currently text-only, with no attachments, reactions, real-time push updates, or notification delivery. Members can refresh the thread to load new messages.
+- It does not yet provide Circle roles beyond owner/member or member-to-member permission controls.
 - It does not collect GPS or precise location.
 - It does not create or share Market listing references yet. A trusted Market ownership lookup must be connected before that write path can be enabled.
 
@@ -38,6 +40,7 @@ Apply the migrations in this order after the existing base schema:
 2. `supabase/migrations/20270101_blinkita_public_multiverse.sql`.
 3. `supabase/migrations/20270102_blinkita_creator_identity_links.sql`.
 4. `supabase/migrations/20270103_blinkita_circle_invitations_memberships.sql`.
+5. `supabase/migrations/20270104_blinkita_circle_discussions.sql`.
 
 Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the application environment.
 
