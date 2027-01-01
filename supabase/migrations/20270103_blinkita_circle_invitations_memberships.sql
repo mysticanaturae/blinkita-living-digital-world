@@ -138,12 +138,12 @@ language sql
 stable
 security definer
 set search_path = public, pg_temp
-as $
+as $fn$
   select p_user_id = auth.uid() and exists (
     select 1 from public.blinkita_circle_memberships m
     where m.circle_id = p_circle_id and m.member_user_id = auth.uid()
   );
-$;
+$fn$;
 
 revoke all on function public.blinkita_is_circle_member(uuid, uuid) from public;
 grant execute on function public.blinkita_is_circle_member(uuid, uuid) to authenticated;
