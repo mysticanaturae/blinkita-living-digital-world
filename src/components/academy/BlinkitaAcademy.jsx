@@ -63,6 +63,7 @@ const academyLessonLinks = {
   "personal responsibility, choice and ethical action": "academy-article-spirit-responsibility-choice-ethics",
   "creating a personal philosophy without dogma": "academy-article-spirit-personal-philosophy",
   "how different traditions define spirit and soul": "academy-article-spirit-definitions-soul-spirit",
+  "body, mind, soul and spirit as philosophical models": "academy-article-spirit-four-models",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7453,6 +7454,88 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-definitions-soul-spirit" />
           <AcademyLessonProgress lessonId="academy-article-spirit-definitions-soul-spirit" lessonTitle="How different traditions define spirit and soul" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-four-models" aria-labelledby="spirit-four-models-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 01 · LESSON 02</span>
+          <h2 id="spirit-four-models-title">Body, Mind, Soul and Spirit as Philosophical Models</h2>
+          <p>Explore a four-part framework for reflecting on human experience, while recognising that traditions define the person in different ways.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">We often speak about the body, mind, soul and spirit as if everyone agrees what these words mean. They do not. The four-part model can be a useful learning map: it invites us to notice physical experience, thought, personal meaning and spiritual orientation. It is a contemporary pedagogical framework used here by BLINKITA, not a universal doctrine and not a scientifically established inventory of four separate substances.</p>
+
+            <h3>1. A map for reflection, not a final theory of the human being</h3>
+            <p>A model selects certain aspects of a complex reality so that we can examine them. It can help us ask better questions, but it can also mislead when we mistake its categories for separate objects or assume that every culture uses the same divisions.</p>
+            <p>Some philosophical and religious traditions distinguish body, mind, soul and spirit. Others use two-part or three-part accounts, understand life as an integrated whole, or reject the idea of a permanent self. Some do not use equivalents for these English terms at all.</p>
+
+            <h3>2. Four dimensions in the BLINKITA learning model</h3>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>BODY · embodied life</strong><p>The living organism: physiology, sensation, movement, sleep, nourishment, health and action. Bodily processes can be investigated through biology, medicine and other empirical sciences. The word body also carries cultural, personal and symbolic meanings.</p></div>
+              <div className="academy-law-entry"><strong>MIND · knowing and interpreting</strong><p>Perception, attention, memory, language, imagination, reasoning and decision-making. Psychology and neuroscience investigate many aspects of cognition. Whether the mind is a separate substance, an activity of the brain, an embodied process or something else remains a philosophical question with competing accounts.</p></div>
+              <div className="academy-law-entry"><strong>SOUL · identity and depth</strong><p>Depending on context, soul can refer to life, the self, personal identity, moral personhood, an enduring essence or a dimension believed to continue beyond bodily death. These meanings belong to particular philosophical and religious frameworks; there is no single definition shared by all traditions.</p></div>
+              <div className="academy-law-entry"><strong>SPIRIT · breath, sacred relation or orientation</strong><p>Spirit may refer to breath or vitality, relation to the sacred or transcendent, inspiration, communal practice, or a dimension of personhood. Its meaning changes across languages, texts and communities. It should not automatically be treated as a measurable energy or as a synonym for soul.</p></div>
+            </div>
+            <p>These categories overlap. A memory is a mental activity, is supported by a living body, can shape a person's sense of identity and may carry spiritual meaning. The model is most useful when it helps us see relationships rather than divide a person into four isolated compartments.</p>
+
+            <h3>3. How philosophical traditions organise the question</h3>
+            <ul className="academy-law-entry-list">
+              <li className="academy-law-entry"><strong>Materialist approaches:</strong> <span>generally seek to explain mental life through physical processes and do not require an immaterial soul or spirit as an additional substance. There are different forms of materialism, and they do not all answer consciousness questions in the same way.</span></li>
+              <li className="academy-law-entry"><strong>Dualist approaches:</strong> <span>distinguish mental reality from physical reality in some significant sense. Theories differ over how the two relate and whether the distinction concerns substances, properties or explanations.</span></li>
+              <li className="academy-law-entry"><strong>Aristotle's hylomorphic account:</strong> <span>understands soul as the form of a living body: the principle by which an organism is alive and has its characteristic capacities. This differs from picturing a complete person as a ghost temporarily housed in a body.</span></li>
+              <li className="academy-law-entry"><strong>Platonic accounts:</strong> <span>often treat the soul as distinguishable from the body and explore its relation to reason, virtue and knowledge. Plato's dialogues contain several arguments and images, not one simple diagram.</span></li>
+              <li className="academy-law-entry"><strong>Traditions that question a permanent self:</strong> <span>many Buddhist teachings on anattā challenge the idea of an eternal, independent self. This is not equivalent to saying that experience, ethical conduct or continuity do not matter.</span></li>
+            </ul>
+
+            <h3>4. What can be studied, and what remains philosophical or spiritual?</h3>
+            <p>Researchers can study physiology, brain activity, behaviour, attention, memory and reports of conscious experience using different methods. These findings inform debates about mind and embodiment, but they do not settle every metaphysical question.</p>
+            <p>Claims about an immaterial soul, survival after death, spiritual entities or a transcendent spirit are philosophical, theological or spiritual claims. People may hold them for meaningful reasons, but there is no scientific consensus establishing an immaterial soul or spirit as a separate measurable entity. Respectful study means naming the kind of claim being made instead of presenting belief as laboratory evidence or dismissing belief as if science had answered every existential question.</p>
+
+            <h3>5. A simple integration map</h3>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>Notice the body:</strong><p>What sensations, actions, rhythms or physical conditions are present?</p></div>
+              <div className="academy-law-entry"><strong>Notice the mind:</strong><p>What thoughts, memories, interpretations or expectations are active?</p></div>
+              <div className="academy-law-entry"><strong>Notice identity and meaning:</strong><p>What does this experience mean to me? Does it touch my values, sense of self or relationships?</p></div>
+              <div className="academy-law-entry"><strong>Notice spiritual language, if it fits:</strong><p>Does a particular tradition, sacred relationship, practice or sense of reverence help me describe this? I can also leave this dimension unnamed.</p></div>
+            </div>
+            <p>For example, during a stressful conversation you might notice a tense jaw and quickened breathing (body), thoughts about being misunderstood (mind), a question about dignity or belonging (identity and meaning), and perhaps a prayer or spiritual reflection (spirit). These are different ways of describing one lived event. The map does not prove that four separate entities caused it.</p>
+
+            <h3>6. Practice: map one real experience without forcing an answer</h3>
+            <ol>
+              <li>Choose an ordinary experience such as awe, grief, joy, uncertainty or stress. Do not choose anything that feels overwhelming or unsafe to revisit.</li>
+              <li>Write down what you directly observed before explaining it.</li>
+              <li>Describe bodily sensations and actions, then thoughts and interpretations.</li>
+              <li>Explore what the experience means to your identity, values or relationships.</li>
+              <li>If spiritual language is meaningful to you, describe the tradition or personal framework you are drawing from. If it is not meaningful, leave that question open.</li>
+              <li>Finish by noting what you know, what you interpret and what remains uncertain.</li>
+            </ol>
+            <p>This is a reflective exercise, not a diagnosis or a substitute for medical or psychological care. You do not need to use all four categories, and you do not need to adopt any particular spiritual belief.</p>
+
+            <h3>7. Reflection: does the model help you see more clearly?</h3>
+            <div className="academy-reflection">
+              <strong>Personal inquiry</strong>
+              <p>Which of the four words feels clearest to me, and which needs a more careful definition?</p>
+              <p>When I describe an experience, do I confuse what I observed with the meaning I gave it?</p>
+              <p>Does the four-part model help me notice connections, or does it make me divide something that feels whole?</p>
+              <p>Which tradition or philosophical position would I like to understand in its own terms?</p>
+              <p>What would I change in this map to make it more honest and useful?</p>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and source context</h3>
+              <p><a href="https://plato.stanford.edu/entries/dualism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Dualism</a> — a scholarly overview of mind–body dualism and related positions.</p>
+              <p><a href="https://plato.stanford.edu/entries/consciousness/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Consciousness</a> — an introduction to philosophical questions about conscious experience.</p>
+              <p><a href="https://plato.stanford.edu/entries/aristotle-psychology/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Aristotle's Psychology</a> — an account of Aristotle's understanding of soul and living capacities.</p>
+              <p><a href="https://plato.stanford.edu/entries/buddha/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · The Buddha</a> — philosophical context for Buddhist teachings, including non-self.</p>
+            </div>
+            <p className="academy-article-editorial-note">The four-part model is a lantern, not a cage. Keep what helps you observe human experience more carefully, question what does not fit, and leave room for traditions and people to describe themselves in their own language.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-four-models" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-four-models" lessonTitle="Body, mind, soul and spirit as philosophical models" />
         </details>
       </section>
 
