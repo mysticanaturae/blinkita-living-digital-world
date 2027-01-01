@@ -499,7 +499,7 @@ export default function BlinkitaAcademy() {
               <div className="academy-law-entry"><strong>DIGITAL</strong><p>Technology, artificial intelligence, digital literacy and responsible innovation.</p></div>
               <div className="academy-law-entry"><strong>BUSINESS</strong><p>Work, money, enterprise, economic understanding and creating value.</p></div>
               <div className="academy-law-entry"><strong>CIVILIZATION</strong><p>History, cultural memory, social change and possible futures.</p></div>
-              <div className="academy-law-entry"><strong>RESILIENCE</strong><p>Practical preparedness, adaptability and the capacity to respond to disruption.</p></div>
+              <div className="academy-law-entry"><strong>RESILIENCE</strong><p>Household and community readiness, essential needs, adaptation and responsible recovery through disruption.</p></div>
               <div className="academy-law-entry"><strong>CREATION</strong><p>Art, imagination, expression, design and bringing ideas into the world.</p></div>
               <div className="academy-law-entry"><strong>CIRCLE</strong><p>Integration, shared learning, responsible contribution and the connection between domains.</p></div>
             </div>
