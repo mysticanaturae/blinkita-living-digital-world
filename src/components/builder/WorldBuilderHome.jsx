@@ -87,8 +87,6 @@ const WORLD_BUILDER_QUESTIONS = [
 
     {
         id: "seed",
-        description: "Capture the central idea and the need or possibility that gives this world its beginning.",
-        placeholder: "Describe the seed of this world. What is it, and why does it matter?"
         number: "03",
         icon: "🌱",
         eyebrow: "WORLD SEED",
@@ -178,6 +176,8 @@ const BUILDING_LAYERS = [
 
     {
         id: "seed",
+        description: "Capture the central idea and the need or possibility that gives this world its beginning.",
+        placeholder: "Describe the seed of this world. What is it, and why does it matter?",
         number: "01",
         icon: "✦",
         title: "WORLD SEED",
@@ -187,7 +187,7 @@ const BUILDING_LAYERS = [
     {
         id: "identity",
         description: "Define the name, essence, values, people and distinct character of this world.",
-        placeholder: "Name, essence, guiding values, people and the qualities that make this world recognisable."
+        placeholder: "Name, essence, guiding values, people and the qualities that make this world recognisable.",
         number: "02",
         icon: "◈",
         title: "WORLD IDENTITY",
@@ -197,7 +197,7 @@ const BUILDING_LAYERS = [
     {
         id: "structure",
         description: "Map the spaces, pillars, pathways and relationships that organise the world.",
-        placeholder: "What spaces, sections, pathways or relationships will make up this world?"
+        placeholder: "What spaces, sections, pathways or relationships will make up this world?",
         number: "03",
         icon: "⌘",
         title: "WORLD STRUCTURE",
@@ -207,7 +207,7 @@ const BUILDING_LAYERS = [
     {
         id: "content",
         description: "List the knowledge, books, experiences, services, media and resources that belong inside it.",
-        placeholder: "What will people find, learn, use, experience or create inside this world?"
+        placeholder: "What will people find, learn, use, experience or create inside this world?",
         number: "04",
         icon: "◇",
         title: "WORLD CONTENT",
@@ -217,7 +217,7 @@ const BUILDING_LAYERS = [
     {
         id: "intelligence",
         description: "Describe the principles, decisions, patterns and connections that help the world work coherently.",
-        placeholder: "What principles, rules, processes or relationships help this world function?"
+        placeholder: "What principles, rules, processes or relationships help this world function?",
         number: "05",
         icon: "∞",
         title: "WORLD INTELLIGENCE",
@@ -227,7 +227,7 @@ const BUILDING_LAYERS = [
     {
         id: "memory",
         description: "Decide what the world should preserve: milestones, stories, learning, decisions and meaningful changes.",
-        placeholder: "What should this world remember and how will those memories remain useful?"
+        placeholder: "What should this world remember and how will those memories remain useful?",
         number: "06",
         icon: "◌",
         title: "WORLD MEMORY",
@@ -237,7 +237,7 @@ const BUILDING_LAYERS = [
     {
         id: "evolution",
         description: "Imagine how the world will be reviewed, adapted, expanded and cared for over time.",
-        placeholder: "How will this world grow, adapt, receive feedback and stay alive over time?"
+        placeholder: "How will this world grow, adapt, receive feedback and stay alive over time?",
         number: "07",
         icon: "↗",
         title: "WORLD EVOLUTION",
