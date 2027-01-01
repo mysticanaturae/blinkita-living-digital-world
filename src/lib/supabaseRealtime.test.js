@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildSupabaseRealtimeUrl } from "./supabaseRealtime.js";
+import { buildSupabaseRealtimeUrl, hasMatchingRealtimeSubscription } from "./supabaseRealtime.js";
 
 test("builds the Supabase Realtime WebSocket endpoint", () => {
     assert.equal(
@@ -19,4 +19,12 @@ test("preserves a Supabase project URL path prefix", () => {
 test("rejects non-HTTPS and non-Supabase project URLs", () => {
     assert.throws(() => buildSupabaseRealtimeUrl("http://example.supabase.co", "key"), /invalid/i);
     assert.throws(() => buildSupabaseRealtimeUrl("https://example.com", "key"), /invalid/i);
+});
+
+test("accepts only database events belonging to the joined subscription", () => {
+    const subscriptionIds = new Set([12, 24]);
+    assert.equal(hasMatchingRealtimeSubscription({ ids: [24], record: {} }, subscriptionIds), true);
+    assert.equal(hasMatchingRealtimeSubscription({ ids: [99], record: {} }, subscriptionIds), false);
+    assert.equal(hasMatchingRealtimeSubscription({ record: {} }, subscriptionIds), false);
+    assert.equal(hasMatchingRealtimeSubscription({ ids: [12] }, new Set()), false);
 });
