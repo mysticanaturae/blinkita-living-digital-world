@@ -245,11 +245,13 @@ export const academyDomains = [
       { title: "Body Intelligence", description: "Understand body awareness, everyday signals, movement and sustainable habits.", status: "coming-soon" },
       { title: "Nutrition & Conscious Eating", description: "Explore nourishment, food awareness and practical foundations for everyday eating.", status: "coming-soon" },
       { title: "Maya Abdominal Wisdom", description: "Explore the history, context and contemporary practice of Maya abdominal massage with cultural care.", status: "coming-soon" },
+      { title: "Energy Practices, Bodywork & Healing Traditions", description: "Study selected body-based and energy-oriented practices in their own cultural contexts, with attention to consent, practitioner scope and evidence.", status: "coming-soon" },
       { title: "Movement & Everyday Vitality", description: "Learn how movement, recovery and consistency support everyday vitality.", status: "coming-soon" }
     ],
     experience: [
       { title: "Čarovnija Vitkosti · Magickal Vitality", description: "A guided learning journey bringing together body awareness, nutrition, movement, habits and self-relationship.", status: "coming-soon" },
       { title: "Body Awareness Practices", description: "Guided practices for noticing, listening to and caring for the body.", status: "coming-soon" },
+      { title: "Jin Shin Jyutsu & Attentive Self-Help", description: "Explore gentle self-help practices with personal choice, comfort and clear boundaries.", status: "coming-soon" },
       { title: "Maya Abdominal Massage Practice", description: "Experiential learning and demonstrations, with clear scope, consent and cultural context.", status: "coming-soon" }
     ]
   },
@@ -400,6 +402,7 @@ export const academyDomains = [
     ],
     knowledge: [
       { title: "Universal Principles & Spiritual Philosophy", description: "Explore Hermetic, Theosophical and other philosophical teachings with historical context and careful source attribution.", status: "coming-soon" },
+      { title: "Maya Cosmovision & Living Traditions", description: "Explore Maya peoples, cultural diversity, calendar knowledge, community-held traditions and contemporary teachings with historical and cultural discernment.", status: "coming-soon" },
       { title: "The 105 Universal Laws · Source-Critical Catalogue", description: "Trace the circulating 105-law compilation, compare versions and attributions, and distinguish it from Alice Bailey’s separately structured teachings.", status: "coming-soon" },
       { title: "Consciousness, Spirit & Existence", description: "Compare philosophical and spiritual perspectives on consciousness, soul, spirit and embodied human life.", status: "coming-soon" },
       { title: "Meaning, Karma & Personal Responsibility", description: "Study how different traditions understand purpose, ethical action, karma and free will.", status: "coming-soon" }
@@ -407,7 +410,10 @@ export const academyDomains = [
     experience: [
       { title: "Presence & Contemplation", description: "Optional practices for stillness, attentive reflection and personal discernment.", status: "coming-soon" },
       { title: "Intention, Prayer & Personal Ritual", description: "A respectful collection of optional practices adaptable to different beliefs and worldviews.", status: "coming-soon" },
-      { title: "Nature, Gratitude & Spiritual Integration", description: "Bring reflection and personal meaning into ordinary embodied life and practical care.", status: "coming-soon" }
+      { title: "Nature, Gratitude & Spiritual Integration", description: "Bring reflection and personal meaning into ordinary embodied life and practical care.", status: "coming-soon" ,
+      { title: "Aqua Lemu Reiki Experience", description: "Explore the user's developed Reiki practice as a personal wellbeing and reflective experience, with transparent scope and consent.", status: "coming-soon" },
+      { title: "Tz'ite Divination & Reflective Dialogue", description: "Learn about the user's personal practice with tz'ite' seeds in cultural context, treating readings as reflection rather than fixed prediction.", status: "coming-soon" },
+      { title: "Light Language & Symbolic Expression", description: "Explore sound, gesture and personal symbolic expression as a contemporary creative practice.", status: "coming-soon" }}
     ]
   },
   {
@@ -797,7 +803,8 @@ export const academyDomains = [
       { title: "Learning Circle & Shared Inquiry", description: "Participate in voluntary group reflection, attentive listening and collaborative exploration.", status: "coming-soon" },
       { title: "Collective Creation Project", description: "Create a useful shared outcome through transparent decisions and distributed responsibility.", status: "coming-soon" },
       { title: "Thirteen-Domain Integration Project", description: "Connect insights from several Academy domains in a grounded personal or community project.", status: "coming-soon" },
-      { title: "BLINKITA Circle Capstone", description: "Present a final contribution that demonstrates research, integration, discernment and responsible action.", status: "coming-soon" }
+      { title: "BLINKITA Circle Capstone", description: "Present a final contribution that demonstrates research, integration, discernment and responsible action.", status: "coming-soon" ,
+      { title: "Integrated BLINKITA Retreat Experience", description: "Bring the Academy's domains together through guided learning, reflection, rest, nature and shared practice.", status: "coming-soon" }}
     ]
   };
 
