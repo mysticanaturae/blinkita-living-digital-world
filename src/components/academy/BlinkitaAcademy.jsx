@@ -51,6 +51,7 @@ const academyLessonLinks = {
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
   "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
+  "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5503,6 +5504,228 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-comparison" />
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-comparison" lessonTitle="Comparing the circulating copies and establishing a working text" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson academy-law-catalogue-lesson" id="academy-article-spirit-105-laws-catalogue-01-15" aria-labelledby="academy-spirit-105-laws-catalogue-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 04</span>
+          <h2 id="academy-spirit-105-laws-catalogue-title">The First Research Catalogue: Laws 1–15</h2>
+          <p>Read the first fifteen entries through their source wording, contemporary meaning and evidence status.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE CATALOGUE</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">This is the first working section of the BLINKITA 105-law research catalogue. The numbering and titles follow the provisional Free-Ebooks witness. The descriptions below are concise paraphrases, not replacement source text. Our purpose is to understand what each entry claims, identify the kind of claim being made and keep spiritual interpretation separate from scientific evidence.</p>
+            <div className="academy-law-catalogue-note">
+              <span>CATALOGUE METHOD · VERSION 0.1</span>
+              <strong>Source text → contemporary reading → evidence status → reflection</strong>
+              <p>“Verified” does not mean spiritually true or false. It means that a specific factual statement has independent support. “Metaphysical” identifies a worldview claim that is not established by the cited text as a scientific result.</p>
+            </div>
+            <h3>How to read these entries</h3>
+            <p>The list uses the word “law” for many different things: practical advice, ethical principles, spiritual beliefs, metaphysical cosmology and statements that borrow scientific vocabulary. They are not one category. In particular, the words attraction, chemical affinity, cohesion, colour and cycles also appear in scientific contexts. A shared word does not make the spiritual explanation scientifically established.</p>
+            <div className="academy-law-key">
+              <span><i className="is-grounded"></i> Observable or established concept appears, but the source may extend it beyond evidence</span>
+              <span><i className="is-philosophical"></i> Philosophical, ethical or practical interpretation</span>
+              <span><i className="is-metaphysical"></i> Spiritual or metaphysical claim not established as a scientific law</span>
+              <span><i className="is-mixed"></i> More than one kind of claim is combined</span>
+            </div>
+            <h3>Entries 1–15</h3>
+            <div className="academy-law-entry-list">
+              
+              <article className="academy-law-entry" id="blinkita-law-01">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 01 / 105</span><span className="academy-law-status">Personal-development proposition</span></div>
+                <h4>The Law of Abundance</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source links abundance with visualisation and with forms of success beyond money, including communication and relationships.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A reflective idea about noticing possibilities, defining what “enough” means and acting toward meaningful forms of wellbeing.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Personal-development proposition. Visualisation can support goal clarity for some people, but the text does not establish that thoughts directly attract wealth or external outcomes.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Ask: What does abundance mean in this area of my life, and what observable action would support it?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-02">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 02 / 105</span><span className="academy-law-status">Practical/philosophical principle</span></div>
+                <h4>The Law of Action</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source argues that values and abilities become real through action, and that doing develops understanding.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A practical reminder that intention, knowledge and skill need practice, feedback and follow-through.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. It is not a universal law of physics; the value of action depends on context, resources and consequences.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one small action that would turn a stated value into observable behaviour.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-03">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 03 / 105</span><span className="academy-law-status">Spiritual/metaphysical teaching</span></div>
+                <h4>The Law of Akasha</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes Akasha as a cosmic principle involving the intelligence of substance.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Akasha has different meanings across Indian philosophical and religious traditions and later esoteric writing. The catalogue records this text’s broad metaphysical use without treating it as one fixed definition.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical teaching. No scientific evidence is supplied here for a cosmic substance with the properties claimed.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Research how the term is used in a named tradition before assigning it one universal meaning.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-04">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 04 / 105</span><span className="academy-law-status">Philosophical and reasoning principle</span></div>
+                <h4>The Law of Analogy</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source says analogies can reveal broad correspondences but are never exact in every detail.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>An analogy can help explain an unfamiliar idea by comparing selected features of two things. Its limits matter as much as its similarities.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical and reasoning principle. Analogy is a tool for explanation, not proof that two systems share the same mechanism.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Write one useful analogy, then list two ways in which the comparison breaks down.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-05">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 05 / 105</span><span className="academy-law-status">Spiritual/metaphysical belief</span></div>
+                <h4>The Law of Ascension</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source frames ascension as a spiritual shift away from separation and toward loving conduct in everyday life.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Read as a spiritual model of inner development: a change in self-understanding expressed through conduct, care and responsibility.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical belief. “Vibration” and “ascension” are not operationally defined or measured in this passage as scientific variables.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Describe one observable behaviour that would show greater compassion or responsibility without claiming to measure another person’s spiritual level.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-06">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 06 / 105</span><span className="academy-law-status">Mixed claim</span></div>
+                <h4>The Law of Attraction</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents attraction as a major cosmic force and connects it with planetary, atomic and subtle-body systems.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The entry combines astronomical imagery, metaphysical cosmology and spiritual ideas of attraction. These claims need to be separated rather than treated as one scientific explanation.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Gravitational and electromagnetic interactions are scientific topics, but the passage’s Sirian and subtle-body account is not established by those sciences. It does not prove manifestation through thought.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify each distinct claim in the passage. Which belongs to astronomy or physics, and which is metaphysical interpretation?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-07">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 07 / 105</span><span className="academy-law-status">Ethical/philosophical principle</span></div>
+                <h4>The Law of Balance or Equipoise</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source associates balance with fair exchange, equality, self-respect and allowing different viewpoints.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>A practical ethical theme: seek proportion, reciprocity and respect without surrendering personal boundaries or treating every viewpoint as equally well-supported.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/philosophical principle. The text’s broad claim that balance governs all manifestation is metaphysical, not demonstrated as a natural law.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Review one relationship or decision: where is reciprocity present, and where is a boundary needed?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-08">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 08 / 105</span><span className="academy-law-status">Spiritual practice claim</span></div>
+                <h4>The Law of Challenge</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source recommends questioning the identity and intent of a disembodied communicator and repeats a specific three-question procedure.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The useful general theme is discernment: ask who is making a claim, what evidence supports it and whether the information can be independently checked.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual practice claim. Repeating a question three times is not evidence that a channelled answer is true; the procedure is not independently validated by this text.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Apply ordinary source checks to one extraordinary claim. Do not treat repetition or confidence as verification.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-09">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 09 / 105</span><span className="academy-law-status">Mixed claim</span></div>
+                <h4>The Law of Chemical Affinity</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes chemical affinity through poetic language about atoms and the mineral kingdom, then adds a metaphysical interpretation.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Chemistry does study interactions, bonding and the energetics of chemical reactions. The source’s “soul aspect” and Monad language are a separate spiritual overlay.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Chemical bonding and reaction affinity are scientific subjects; a soul governing minerals is a metaphysical claim and is not established by chemistry.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Separate the observable chemical process from the spiritual explanation added by the source.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-10">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 10 / 105</span><span className="academy-law-status">Mixed terminology</span></div>
+                <h4>The Law of Cohesion</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source places cohesion within a Theosophical-style hierarchy of planes and describes it as divine coherence.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>In ordinary scientific language, cohesion can describe forces or interactions that hold parts of a material together. The entry uses the same word in an esoteric cosmology.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed terminology. Scientific cohesion in materials is not evidence for the planes or Monad described in the passage.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Find one scientific use of “cohesion” and compare its definition with the source’s metaphysical use.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-11">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 11 / 105</span><span className="academy-law-status">Mixed claim</span></div>
+                <h4>The Law of Color</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source claims that colours attract or repel, affect several bodies and can produce change when directed toward a body area.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Colour and light can affect perception, mood and some biological processes, but effects depend on wavelength, intensity, exposure and context. The aura claims are a separate proposition.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Specific light-based treatments can be studied scientifically; this passage does not establish aura composition or broad healing effects from colour rays.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When evaluating a colour or light-health claim, ask what wavelength, dose, outcome and controlled evidence are specified.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-12">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 12 / 105</span><span className="academy-law-status">Mixed ethical/social and spiritual content</span></div>
+                <h4>The Law of Common Ground</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes people gathering to reconcile differences and adds a ritual of cleansing a place with loving energy and a golden net.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The social idea of creating shared ground for dialogue can be explored as a group practice. The energetic cleansing instructions are a spiritual ritual claim.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed ethical/social and spiritual content. Dialogue and cooperation can be studied through social research; the proposed energy field is not verified by the passage.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Design a respectful group conversation with shared purpose, turn-taking and clear consent. Label any cleansing ritual as optional spiritual practice.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-13">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 13 / 105</span><span className="academy-law-status">Philosophical/spiritual proposition</span></div>
+                <h4>The Law of Consciousness</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source suggests that expanded consciousness widens the range of possibilities and time perspectives a person can perceive.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This can be read as a reflective claim about attention, awareness and perspective changing what a person notices and considers.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical/spiritual proposition. The passage does not define consciousness or provide a testable measure for the proposed expansion of dimensions.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Notice how a change in attention or information changes the options you can see, without assuming literal extra dimensions.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-14">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 14 / 105</span><span className="academy-law-status">Spiritual/metaphysical synthesis</span></div>
+                <h4>The Law of Continuity of Consciousness</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes an ongoing universe, universal interconnectedness and a merging of individual with cosmic consciousness.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The entry combines metaphysical unity, the term “implicate order” and a spiritual path of awakening. These elements have distinct histories and should not be collapsed into one scientific theory.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical synthesis. The text does not establish universal consciousness or omniscience as scientific facts; using a scientific-sounding term does not prove the metaphysical claim.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Mark which phrases are spiritual beliefs, which are philosophical concepts and which borrow terminology from scientific discourse.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-15">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 15 / 105</span><span className="academy-law-status">Partly grounded in observation, then extended philosophically</span></div>
+                <h4>The Law of Cycles</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source points to day and night and seasonal change, then extends the idea into a broader pattern of rising and falling.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Natural systems do exhibit many cycles, including daily, seasonal, biological and astronomical rhythms. Not every process is periodic, and cycles do not guarantee that every personal circumstance will reverse.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Partly grounded in observation, then extended philosophically. Natural cycles are real; the universal claim that everything that falls must rise again is not a scientific law.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify a real cycle, its period and limits. Then distinguish it from a hopeful metaphor about personal change.</p></div>
+              </article>
+            </div>
+            <h3>What becomes visible in the first fifteen?</h3>
+            <p>The opening group is not a single coherent scientific system. It moves from practical ideas such as action and discipline-like behaviour to esoteric concepts such as Akasha, ascension and cosmic consciousness. It also blends ordinary scientific terms with spiritual interpretations. This is precisely why the catalogue needs a classification layer.</p>
+            <p>Several entries can still offer useful questions for reflection without being accepted literally. “Action” can invite a person to practise what they value. “Balance” can prompt reflection on reciprocity. “Cycles” can encourage observation of natural rhythms. Those practical uses do not prove the larger metaphysical claims attached to them.</p>
+            <div className="academy-reflection">
+              <span>YOUR RESEARCH ASSIGNMENT</span>
+              <p>Choose any three entries. For each one, write:</p>
+              <ol>
+                <li>What the source actually claims.</li>
+                <li>Which part is practical, ethical, philosophical, spiritual or scientific.</li>
+                <li>What evidence would be needed to support a factual claim.</li>
+                <li>One way to use the idea reflectively without presenting it as proven universal law.</li>
+              </ol>
+            </div>
+            <h3>Sources and textual notes</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://www.free-ebooks.net/self-improvement/105-Universal-Laws-You-Need/pdf?dl=&preview=" target="_blank" rel="noreferrer">Provisional base witness · 105 Universal Laws PDF preview ↗</a>
+              <a href="https://thehealingsphere.blogspot.com/2010/04/105-spiritual-laws.html" target="_blank" rel="noreferrer">The Healing Sphere · 105 Spiritual Laws, 7 April 2010 · entries 1–20 ↗</a>
+              <a href="https://www.studypool.com/documents/7268548/105-universal-laws" target="_blank" rel="noreferrer">Studypool · user-generated copy attributed to Dr Jeanine ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>EDITORIAL STATUS</span>
+              <p>Titles and sequence are transcribed from the provisional base witness. Descriptions in this catalogue are BLINKITA research paraphrases. Some source passages contain spelling, grammar or conceptual ambiguities; these have not been silently corrected in the source. The comparison log remains open to new dated witnesses and primary evidence.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-01-15" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-01-15" lessonTitle="The first research catalogue: laws 1–15" />
         </details>
       </section>
 
