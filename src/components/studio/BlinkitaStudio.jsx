@@ -8,6 +8,7 @@ import {
 } from "../../core/studio/StudioProjects";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
+import { importPdfAsChapters } from "../../core/studio/PdfBookImport";
 
 const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
@@ -20,6 +21,8 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   const [isPublished, setIsPublished] = useState(false);
   const [imageUrls, setImageUrls] = useState({});
   const [imageNotice, setImageNotice] = useState("");
+  const [pdfImportNotice, setPdfImportNotice] = useState("");
+  const [pdfImportBusy, setPdfImportBusy] = useState(false);
   useEffect(() => {
     let active = true;
     const refs = [book.coverImage, book.backCoverImage, ...book.chapters.map(chapter => chapter.image)].filter(Boolean);
@@ -64,6 +67,61 @@ function BookWorkspace({ project, onUpdate, onClose }) {
       )
     });
   }
+
+  async function importPdf(event) {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    if (book.chapters.some(chapter => chapter.draft?.trim()) && !window.confirm("Importing this PDF will replace the current chapter drafts in this book. Continue?")) {
+      event.target.value = "";
+      return;
+    }
+    setPdfImportBusy(true);
+    setPdfImportNotice("Reading the PDF and preparing editable chapters...");
+    try {
+      const parsed = await importPdfAsChapters(file);
+      let sourceArchive = project.sourceArchive;
+      if (!sourceArchive || sourceArchive.name !== file.name || !sourceArchive.assetId) {
+        const saved = await CreativeArchive.addFiles([file], {
+          tags: "book source PDF",
+          description: "Original PDF preserved as the source for this Book Creator project."
+        });
+        if (!saved[0]?.ok) throw new Error("The PDF text was extracted, but the original could not be preserved in your Creative Archive. Check available browser storage and try again.");
+        const asset = saved[0].asset;
+        sourceArchive = {
+          assetId: asset.id,
+          name: asset.name,
+          category: asset.category,
+          mimeType: asset.type,
+          importedAt: asset.createdAt
+        };
+      }
+      const nextBook = {
+        ...book,
+        chapters: parsed.chapters,
+        sourceImport: {
+          type: "pdf",
+          name: file.name,
+          pageCount: parsed.pageCount,
+          extractedCharacters: parsed.extractedCharacters,
+          importedAt: new Date().toISOString()
+        }
+      };
+      const updated = onUpdate({
+        title: project.title.startsWith("Develop: ") ? parsed.title : project.title,
+        sourceArchive,
+        book: nextBook
+      });
+      if (updated === false) throw new Error("The manuscript could not be saved in this browser. Export a backup and check available storage.");
+      setActiveChapterId(parsed.chapters[0]?.id || "");
+      setPdfImportNotice(`Imported ${parsed.pageCount} PDF page(s) into ${parsed.chapters.length} editable chapter(s). The original PDF is preserved in My Creative Archive.`);
+    } catch (error) {
+      setPdfImportNotice(error.message || "The PDF could not be imported. Please try another file.");
+    } finally {
+      setPdfImportBusy(false);
+      event.target.value = "";
+    }
+  }
+
 
   function addChapter() {
     const chapter = {
@@ -203,6 +261,21 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           <button type="button" className="studio-secondary-button" onClick={() => navigate("/world/library")}>RETURN TO MY CREATIVE ARCHIVE →</button>
         </div>
       )}
+
+      <section className="studio-pdf-import" aria-labelledby="studio-pdf-import-title">
+        <div>
+          <span className="studio-section-eyebrow">START WITH WORK YOU ALREADY HAVE</span>
+          <h3 id="studio-pdf-import-title">Turn an existing PDF into an editable book.</h3>
+          <p>Import a text-based PDF and BLINKITA Studio will extract its selectable text into editable manuscript chapters. Your original PDF stays safely preserved in My Creative Archive.</p>
+          <label className={`studio-pdf-import-button ${pdfImportBusy ? "is-busy" : ""}`}>
+            {pdfImportBusy ? "READING YOUR PDF..." : "↑ IMPORT PDF MANUSCRIPT"}
+            <input type="file" accept=".pdf,application/pdf" disabled={pdfImportBusy} onChange={importPdf} />
+          </label>
+          {pdfImportNotice && <p className="studio-pdf-import-status" role="status">{pdfImportNotice}</p>}
+          <small>Scanned PDFs that contain only page images need OCR before their text can be edited. OCR and complex original page-layout reconstruction are planned as a separate enhancement.</small>
+        </div>
+        <div className="studio-pdf-import-mark" aria-hidden="true"><span>PDF</span><strong>→</strong><span>BOOK</span></div>
+      </section>
       <div className="studio-book-layout">
         <aside className="studio-book-sidebar">
           <span className="studio-section-eyebrow">YOUR BOOK STRUCTURE</span>
