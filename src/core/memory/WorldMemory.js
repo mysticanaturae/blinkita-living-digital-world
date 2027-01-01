@@ -92,6 +92,26 @@ export const WorldMemory = {
         return this.storeMemory({ type: MemoryTypes.LIBRARY_BOOK_REMOVED, message: `A book was removed from Library: ${book.title}.`, data: book, importance: 2 });
     },
 
+    rememberCircleCreated(circle) {
+        return this.storeMemory({ type: MemoryTypes.CIRCLE_CREATED, message: `A Circle was created: ${circle.name}.`, data: circle, importance: 3 });
+    },
+
+    rememberCircleUpdated(circle) {
+        return this.storeMemory({ type: MemoryTypes.CIRCLE_UPDATED, message: `A Circle was updated: ${circle.name}.`, data: circle, importance: 2 });
+    },
+
+    rememberCircleMemberJoined(circle) {
+        return this.storeMemory({ type: MemoryTypes.CIRCLE_MEMBER_JOINED, message: `${circle.memberName} joined the Circle: ${circle.name}.`, data: circle, importance: 2 });
+    },
+
+    rememberCircleMemberLeft(circle) {
+        return this.storeMemory({ type: MemoryTypes.CIRCLE_MEMBER_LEFT, message: `${circle.memberName} left the Circle: ${circle.name}.`, data: circle, importance: 1 });
+    },
+
+    rememberCircleArchived(circle) {
+        return this.storeMemory({ type: MemoryTypes.CIRCLE_ARCHIVED, message: `The Circle was archived: ${circle.name}.`, data: circle, importance: 2 });
+    },
+
     rememberMarketDraftSaved(draft) {
         return this.storeMemory({
             type: MemoryTypes.MARKET_DRAFT_SAVED,

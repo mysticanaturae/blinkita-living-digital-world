@@ -44,5 +44,10 @@ export const EventTypes = {
     LIBRARY_BOOK_PUBLISHED: "library_book_published",
     LIBRARY_BOOK_IMPORTED: "library_book_imported",
     LIBRARY_BOOK_REMOVED: "library_book_removed",
-    MARKET_DRAFT_SAVED: "market_draft_saved"
+    MARKET_DRAFT_SAVED: "market_draft_saved",
+    CIRCLE_CREATED: "circle_created",
+    CIRCLE_UPDATED: "circle_updated",
+    CIRCLE_MEMBER_JOINED: "circle_member_joined",
+    CIRCLE_MEMBER_LEFT: "circle_member_left",
+    CIRCLE_ARCHIVED: "circle_archived"
 };

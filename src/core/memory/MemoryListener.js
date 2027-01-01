@@ -45,6 +45,11 @@ function handleLibraryBookPublished(event) { WorldMemory.rememberLibraryBookPubl
 function handleLibraryBookImported(event) { WorldMemory.rememberLibraryBookImported(event.payload); }
 function handleLibraryBookRemoved(event) { WorldMemory.rememberLibraryBookRemoved(event.payload); }
 function handleMarketDraftSaved(event) { WorldMemory.rememberMarketDraftSaved(event.payload); }
+function handleCircleCreated(event) { WorldMemory.rememberCircleCreated(event.payload); }
+function handleCircleUpdated(event) { WorldMemory.rememberCircleUpdated(event.payload); }
+function handleCircleMemberJoined(event) { WorldMemory.rememberCircleMemberJoined(event.payload); }
+function handleCircleMemberLeft(event) { WorldMemory.rememberCircleMemberLeft(event.payload); }
+function handleCircleArchived(event) { WorldMemory.rememberCircleArchived(event.payload); }
 
 let initialized = false;
 
@@ -63,6 +68,11 @@ export function initializeMemoryListener() {
     subscribe(EventTypes.LIBRARY_BOOK_IMPORTED, handleLibraryBookImported);
     subscribe(EventTypes.LIBRARY_BOOK_REMOVED, handleLibraryBookRemoved);
     subscribe(EventTypes.MARKET_DRAFT_SAVED, handleMarketDraftSaved);
+    subscribe(EventTypes.CIRCLE_CREATED, handleCircleCreated);
+    subscribe(EventTypes.CIRCLE_UPDATED, handleCircleUpdated);
+    subscribe(EventTypes.CIRCLE_MEMBER_JOINED, handleCircleMemberJoined);
+    subscribe(EventTypes.CIRCLE_MEMBER_LEFT, handleCircleMemberLeft);
+    subscribe(EventTypes.CIRCLE_ARCHIVED, handleCircleArchived);
     initialized = true;
     return true;
 }
