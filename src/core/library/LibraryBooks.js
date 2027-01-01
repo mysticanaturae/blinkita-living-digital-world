@@ -93,6 +93,58 @@ export const LibraryBooks = {
     return writeBooks(readBooks().filter(book => book.id !== id));
   },
 
+  exportBackup(book) {
+    if (!book) return null;
+    return {
+      filename: `${slugify(book.title)}-blinkita-library-backup.json`,
+      content: JSON.stringify({
+        format: "blinkita-library-book",
+        version: 1,
+        book
+      }, null, 2)
+    };
+  },
+
+  importBackup(payload) {
+    const source = payload?.format === "blinkita-library-book" ? payload.book : payload;
+    if (!source || typeof source !== "object" || !String(source.title || "").trim() || !Array.isArray(source.chapters)) {
+      return { ok: false, reason: "invalid-backup" };
+    }
+
+    const now = new Date().toISOString();
+    const imported = {
+      id: String(source.id || globalThis.crypto?.randomUUID?.() || `library-${Date.now()}`),
+      projectId: String(source.projectId || `imported-${source.id || Date.now()}`),
+      title: String(source.title).trim().slice(0, 180),
+      subtitle: String(source.subtitle || "").slice(0, 300),
+      description: String(source.description || "").slice(0, 4000),
+      audience: String(source.audience || "").slice(0, 500),
+      promise: String(source.promise || "").slice(0, 2000),
+      voice: String(source.voice || "").slice(0, 1000),
+      chapters: source.chapters.map((chapter, index) => ({
+        id: String(chapter?.id || `chapter-${index + 1}`),
+        title: String(chapter?.title || `Chapter ${index + 1}`).slice(0, 300),
+        purpose: String(chapter?.purpose || "").slice(0, 2000),
+        content: String(chapter?.content ?? chapter?.draft ?? "")
+      })).filter(chapter => chapter.title || chapter.content),
+      publishedAt: source.publishedAt || now,
+      updatedAt: now,
+      status: "published",
+      formatVersion: 1
+    };
+
+    if (!imported.chapters.some(chapter => chapter.content.trim())) {
+      return { ok: false, reason: "empty-manuscript" };
+    }
+
+    const existing = readBooks();
+    const previous = existing.find(item => item.projectId === imported.projectId || item.id === imported.id);
+    if (previous) imported.id = previous.id;
+    const next = [imported, ...existing.filter(item => item.id !== imported.id && item.projectId !== imported.projectId)];
+    if (!writeBooks(next)) return { ok: false, reason: "storage-unavailable" };
+    return { ok: true, book: imported, updated: Boolean(previous) };
+  },
+
   exportHtml(book) {
     if (!book) return null;
     const title = escapeHtml(book.title);
