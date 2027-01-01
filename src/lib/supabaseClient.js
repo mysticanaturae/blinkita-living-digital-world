@@ -41,7 +41,7 @@ function writeStoredSession(session) {
     if (session) storage.setItem(SESSION_STORAGE_KEY, JSON.stringify(session));
     else storage.removeItem(SESSION_STORAGE_KEY);
   } catch {
-    throw new Error("This browser cannot securely retain the sign-in session.");
+    throw new Error("This browser cannot retain the sign-in session.");
   }
 }
 
