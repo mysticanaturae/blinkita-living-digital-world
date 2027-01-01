@@ -464,16 +464,12 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
   );
 }
 export default function BlinkitaStudio() {
-  const [projects, setProjects] = useState([]);
+  const [projects, setProjects] = useState(() => StudioProjects.list());
   const [form, setForm] = useState(EMPTY_FORM);
   const [showCreator, setShowCreator] = useState(false);
   const [search, setSearch] = useState("");
   const [notice, setNotice] = useState("");
   const [openProjectId, setOpenProjectId] = useState(null);
-
-  useEffect(() => {
-    setProjects(StudioProjects.list());
-  }, []);
 
   const visibleProjects = useMemo(() => {
     const query = search.trim().toLowerCase();
