@@ -1551,3 +1551,14 @@
   .studio-book-ai-review { grid-template-columns:1fr; }
   .studio-book-ai-missing,.studio-book-ai-replace,.studio-book-ai-actions { grid-column:auto; }
 }
+
+.studio-ai-creation-plan{width:min(1180px,100%);box-sizing:border-box;margin:0 auto 20px;padding:24px 28px;border:1px solid rgba(53,111,91,.17);border-radius:18px;background:linear-gradient(145deg,#fffef8,#edf4eb);color:#19483f}
+.studio-ai-creation-plan h3{margin:8px 0 10px;font:400 clamp(1.35rem,3vw,1.9rem)/1.2 Georgia,serif}
+.studio-ai-creation-plan>p{margin:0 0 14px;color:#587268;font-size:.84rem;line-height:1.7}
+.studio-ai-creation-plan>div{margin-top:12px}
+.studio-ai-creation-plan strong{display:block;margin-bottom:4px;color:#a8752e;font-size:.62rem;letter-spacing:.1em}
+.studio-ai-creation-plan div p,.studio-ai-creation-plan ol,.studio-ai-creation-plan ul{margin:0;color:#687f74;font-size:.8rem;line-height:1.7}
+.studio-ai-creation-plan ol,.studio-ai-creation-plan ul{padding-left:20px}
+.studio-ai-creation-plan details{margin-top:14px;color:#547366;font-size:.78rem}
+.studio-ai-creation-plan summary{cursor:pointer;font-weight:700}
+.studio-ai-creation-plan .studio-ai-plan-note{margin:16px 0 0;padding-top:12px;border-top:1px solid rgba(53,111,91,.12);font-size:.72rem;color:#829187}

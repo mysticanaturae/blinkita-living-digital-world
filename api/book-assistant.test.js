@@ -79,6 +79,35 @@ test("POST uses the Vercel runtime OIDC header to authenticate to AI Gateway", a
 });
 
 
+test("POST discovers structured creation ideas and returns a bounded, reviewable result", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  let prompt = "";
+  globalThis.fetch = async (url, options) => {
+    assert.equal(url, "https://ai-gateway.vercel.sh/v1/chat/completions");
+    prompt = JSON.parse(options.body).messages[1].content;
+    return { ok: true, json: async () => ({ choices: [{ message: { content: JSON.stringify({
+      welcome: "You can begin with a small idea.",
+      ideas: [
+        { title: "A Gentle Guide", format: "book", formatLabel: "Book or ebook", concept: "A short guide built around practical reflections.", audience: "Curious beginners", readerNeed: "A clear starting point", promise: "Explore one idea at a time.", outline: ["Introduction", "Three guided chapters"], whyItFits: "An exploratory direction.", firstStep: "Write down one question.", creatorInput: ["Confirm the intended reader."] },
+        { title: "Guided Pause", format: "hypnosis", formatLabel: "Guided audio", concept: "A relaxation script for everyday use." }
+      ]
+    }) } }] }) };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    headers: {},
+    body: { action: "discover-ideas", discovery: { brief: "I enjoy writing and helping beginners.", preference: "open" } }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(response.body.discovery.ideas.length, 2);
+  assert.equal(response.body.discovery.ideas[0].format, "book");
+  assert.equal(response.body.discovery.ideas[0].outline[0], "Introduction");
+  assert.match(prompt, /Keep the creator in control/);
+  assert.match(prompt, /I enjoy writing and helping beginners/);
+  restoreEnvironment();
+});
+
 test("POST analyses oversized books in bounded batches and synthesises one complete strategy", async () => {
   process.env.AI_GATEWAY_API_KEY = "test-key";
   const calls = [];

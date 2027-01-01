@@ -975,6 +975,19 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
           <button type="button" className="studio-secondary-button" onClick={() => navigate("/world/library")}>RETURN TO MY CREATIVE ARCHIVE →</button>
         </div>
       )}
+      {project.creationPlan && (
+        <div className="studio-ai-creation-plan">
+          <span className="studio-section-eyebrow">YOUR AI-GENERATED CREATION BLUEPRINT · REVIEW AND MAKE IT YOURS</span>
+          <h3>{project.creationLabel || "Your creation"} · {project.creationPlan.title || project.title}</h3>
+          {project.creationPlan.concept && <p>{project.creationPlan.concept}</p>}
+          {project.creationPlan.audience && <div><strong>INTENDED AUDIENCE</strong><p>{project.creationPlan.audience}</p></div>}
+          {project.creationPlan.promise && <div><strong>WHAT THIS CREATION CAN OFFER</strong><p>{project.creationPlan.promise}</p></div>}
+          {project.creationPlan.outline?.length > 0 && <div><strong>PROPOSED STRUCTURE</strong><ol>{project.creationPlan.outline.map((item,index)=><li key={index}>{item}</li>)}</ol></div>}
+          {project.creationPlan.firstStep && <div><strong>FIRST SMALL STEP</strong><p>{project.creationPlan.firstStep}</p></div>}
+          {project.creationPlan.creatorInput?.length > 0 && <details><summary>Details to confirm as you develop it</summary><ul>{project.creationPlan.creatorInput.map((item,index)=><li key={index}>{item}</li>)}</ul></details>}
+          <p className="studio-ai-plan-note">This is a starting blueprint, not a finished product. You remain the author and final decision-maker.</p>
+        </div>
+      )}
       <div className="studio-specialist-layout">
         <aside className="studio-specialist-sidebar">
           <span className="studio-section-eyebrow">YOUR WORKSPACE</span>
@@ -1249,11 +1262,12 @@ export default function BlinkitaStudio() {
                 {visibleProjects.map(project => {
                   const stage = STUDIO_STAGES.find(item => item.id === project.stage) || STUDIO_STAGES[0];
                   const type = STUDIO_CREATION_TYPES.find(item => item.id === project.type);
+                  const displayType = project.creationLabel || type?.label || "CREATION";
                   const stageIndex = STUDIO_STAGES.findIndex(item => item.id === stage.id);
                   return (
                     <article className="studio-project-card" key={project.id}>
                       <div className="studio-project-card-top">
-                        <span className="studio-project-type">{type?.icon || "✧"} {type?.label || "CREATION"}</span>
+                        <span className="studio-project-type">{type?.icon || "✧"} {displayType}</span>
                         <span className="studio-project-stage">{stage.label}</span>
                       </div>
                       <h3>{project.title}</h3>

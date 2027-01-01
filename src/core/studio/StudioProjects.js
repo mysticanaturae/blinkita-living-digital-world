@@ -85,7 +85,7 @@ export const StudioProjects = {
       stage: "idea",
       createdAt: now,
       updatedAt: now,
-      ...(type === "book" ? { book: createBookWorkspace() } : { workspace: { purpose: "", audience: "", outcome: "", requirements: "", notes: "" } }),
+      ...(type === "book" ? { book: createBookWorkspace() } : { workspace: { purpose: creationPlan?.concept || "", audience: creationPlan?.audience || "", outcome: creationPlan?.promise || "", requirements: Array.isArray(creationPlan?.outline) ? creationPlan.outline.join("\n") : "", notes: [creationPlan?.readerNeed, creationPlan?.firstStep].filter(Boolean).join("\n\n") } }),
       history: [{ id: `event-${Date.now()}`, type: "project_created", title: "Project created", createdAt: now }]
     };
     if (!writeProjects([project, ...readProjects()])) return null;
