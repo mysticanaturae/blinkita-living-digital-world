@@ -3,6 +3,7 @@ import { CreativeArchive } from "../../core/library/CreativeArchive";
 import { useNavigate } from "react-router-dom";
 import "./BlinkitaMarket.css";
 import ExpandableSection from "../shared/ExpandableSection";
+import OfferCreator from "./OfferCreator";
 
 const marketPaths = [
   {
@@ -143,6 +144,8 @@ export default function BlinkitaMarket() {
         <h2>Explore what is available today. Prepare what comes next.</h2>
         <p>AI-prepared book listings can be drafted and saved privately. Public seller listings, checkout, payments and order management are still being developed. Nothing is published or sold from this page yet.</p>
       </section>
+
+      <OfferCreator />
 
       <section className="market-ai-drafts" aria-labelledby="market-ai-drafts-title">
         <div className="market-ai-drafts-heading">

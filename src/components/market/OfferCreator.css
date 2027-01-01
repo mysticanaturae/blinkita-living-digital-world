@@ -1,0 +1,108 @@
+.offer-creator {
+  width: min(1180px, 100%);
+  margin: 0 auto 18px;
+  padding: clamp(20px, 3vw, 30px);
+  box-sizing: border-box;
+  border: 1px solid rgba(53,111,91,.15);
+  border-radius: 20px;
+  background: rgba(255,255,250,.88);
+  box-shadow: 0 12px 34px rgba(37,82,66,.05);
+}
+.offer-creator-heading h2 {
+  margin: 8px 0;
+  color: #19483f;
+  font: 400 clamp(1.5rem,3vw,2.15rem)/1.2 Georgia,"Times New Roman",serif;
+}
+.offer-creator-heading p {
+  max-width: 800px;
+  margin: 0;
+  color: #687f74;
+  font-size: .84rem;
+  line-height: 1.75;
+}
+.offer-creator-layout {
+  display: grid;
+  grid-template-columns: minmax(220px,.78fr) minmax(0,1.7fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+.offer-source-panel,.offer-form-panel {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 15px;
+  background: linear-gradient(145deg,#fffef9,#f0f5ed);
+}
+.offer-source-panel h3 {
+  margin: 0 0 7px;
+  color: #a8752e;
+  font-size: .65rem;
+  letter-spacing: .12em;
+}
+.offer-source-panel > p,.offer-source-empty p {
+  color: #71847a;
+  font-size: .78rem;
+  line-height: 1.65;
+}
+.offer-source-list { display:grid; gap:8px; margin-top:16px; }
+.offer-source-item {
+  display:grid;
+  gap:5px;
+  width:100%;
+  padding:12px;
+  border:1px solid rgba(53,111,91,.15);
+  border-radius:10px;
+  color:#285b4e;
+  background:#fffef9;
+  text-align:left;
+  cursor:pointer;
+}
+.offer-source-item.is-selected { border-color:#348878; background:#eaf3e9; }
+.offer-source-kind,.offer-source-item > span:last-child {
+  color:#a8752e;
+  font-size:.58rem;
+  font-weight:800;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+.offer-source-item strong { overflow-wrap:anywhere; font-size:.8rem; }
+.offer-source-item > span:last-child { color:#6f887b; }
+.offer-source-empty { padding:14px 0; }
+.offer-form-empty { display:grid; place-content:center; min-height:260px; text-align:center; }
+.offer-form-empty > span { color:#b58a48; font-size:2rem; }
+.offer-form-empty h3 { color:#285b4e; font:400 1.45rem Georgia,serif; }
+.offer-form-empty p { max-width:430px; color:#71847a; font-size:.82rem; line-height:1.7; }
+.offer-form-source {
+  display:grid;
+  gap:5px;
+  margin-bottom:18px;
+  padding-bottom:14px;
+  border-bottom:1px solid rgba(53,111,91,.13);
+}
+.offer-form-source span { color:#a8752e; font-size:.6rem; font-weight:800; letter-spacing:.12em; }
+.offer-form-source strong { color:#285b4e; font-size:.86rem; overflow-wrap:anywhere; }
+.offer-form-source small { color:#71847a; font-size:.72rem; line-height:1.5; }
+.offer-form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+.offer-form-grid label,.offer-price-fields label {
+  display:grid; gap:6px; min-width:0;
+  color:#a8752e; font-size:.61rem; font-weight:800; letter-spacing:.1em;
+}
+.offer-form-grid input,.offer-form-grid textarea,.offer-form-grid select {
+  width:100%; min-width:0; box-sizing:border-box; padding:11px 12px;
+  border:1px solid rgba(53,111,91,.2); border-radius:9px;
+  color:#285b4e; background:#fffef9; font:400 .84rem/1.5 Arial,sans-serif; letter-spacing:normal;
+}
+.offer-form-grid textarea { resize:vertical; }
+.offer-form-wide { grid-column:1 / -1; }
+.offer-price-fields { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+.offer-feedback { margin:14px 0 0; padding:11px 13px; border-radius:9px; color:#285b4e; background:#eaf3e9; font-size:.78rem; line-height:1.6; }
+.offer-feedback.is-error { color:#873e32; background:#f8eae5; }
+.offer-form-footer { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-top:18px; padding-top:15px; border-top:1px solid rgba(53,111,91,.13); }
+.offer-form-footer p { max-width:480px; margin:0; color:#71847a; font-size:.72rem; line-height:1.6; }
+@media(max-width:760px) {
+ .offer-creator-layout { grid-template-columns:1fr; }
+ .offer-form-grid { grid-template-columns:1fr; }
+ .offer-form-wide { grid-column:auto; }
+ .offer-form-footer { align-items:stretch; flex-direction:column; }
+ .offer-form-footer .market-save-draft { width:100%; }
+}

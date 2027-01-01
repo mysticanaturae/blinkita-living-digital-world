@@ -103,6 +103,7 @@ export const CreativeArchive = {
       tags: patch.tags === undefined ? current.tags : String(patch.tags).split(",").map(tag => tag.trim()).filter(Boolean).slice(0, 20),
       bookIntelligence: patch.bookIntelligence === undefined ? current.bookIntelligence : patch.bookIntelligence,
       marketDraft: patch.marketDraft === undefined ? current.marketDraft : patch.marketDraft,
+      offerDraft: patch.offerDraft === undefined ? current.offerDraft : patch.offerDraft,
       updatedAt: new Date().toISOString()
     };
     return transactionRequest("readwrite", store => store.put(updated));
