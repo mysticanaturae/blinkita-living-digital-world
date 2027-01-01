@@ -71,6 +71,7 @@ const academyLessonLinks = {
   "Major philosophical approaches to consciousness": "academy-article-spirit-major-consciousness-theories",
   "Open questions and the limits of current knowledge": "academy-article-spirit-open-questions-consciousness",
   "How people create and discover meaning": "academy-article-spirit-meaning-discovery",
+  "Free will, agency and personal responsibility": "academy-article-spirit-free-will-agency",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -4889,6 +4890,117 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-body-awareness-interoception" />
           <AcademyLessonProgress lessonId="academy-article-body-awareness-interoception" lessonTitle="Body awareness and interoception" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-free-will-agency" aria-labelledby="spirit-free-will-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 03 · LESSON 02</span>
+          <h2 id="spirit-free-will-title">Free Will, Agency and Personal Responsibility</h2>
+          <p>Examine what it means to choose, how decisions are shaped by causes and brain processes, and why agency and responsibility remain complex philosophical, psychological and ethical questions.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">You decide to speak, pause, leave, stay, apologise or begin again. The experience of choosing is familiar. Explaining what makes a choice free is much harder. Does freedom require that you could have acted differently under exactly the same conditions? Is it enough that your action reflects your reasons and values rather than coercion? And how should responsibility be understood when choices are shaped by biology, upbringing, social conditions and circumstances?</p>
+            <h3>1. What do we mean by free will?</h3>
+            <p>Free will is commonly understood as a significant kind of control over one's choices and actions. Philosophers disagree about the kind of control required. Some emphasise the ability to do otherwise. Others emphasise sourcehood: whether an action genuinely comes from the agent, through their reasons, intentions and capacities, rather than being imposed or manipulated.</p>
+            <p>These are not merely abstract questions. They influence how people understand praise, blame, justice, forgiveness, education, rehabilitation and personal change. It is important to separate the question “Was this action free?” from “How should this person be treated?” They are connected, but they are not identical.</p>
+
+            <div className="academy-spirit-agency-map" role="group" aria-label="A map of the factors involved in human agency">
+              <div className="academy-spirit-agency-map-title">A DECISION EMERGES THROUGH INTERACTING LEVELS</div>
+              <div className="academy-spirit-agency-flow">
+                <div><span>01</span><strong>CONTEXT</strong><small>History, culture, resources, constraints</small></div>
+                <i aria-hidden="true">→</i>
+                <div><span>02</span><strong>PERSON</strong><small>Needs, habits, values, learning</small></div>
+                <i aria-hidden="true">→</i>
+                <div><span>03</span><strong>DELIBERATION</strong><small>Attention, reasons, alternatives, emotion</small></div>
+                <i aria-hidden="true">→</i>
+                <div><span>04</span><strong>ACTION</strong><small>Choice, behaviour, consequences, feedback</small></div>
+              </div>
+              <p>Real decisions are dynamic, recursive and embodied. This diagram is a learning model, not a claim that every decision follows a simple linear sequence.</p>
+            </div>
+
+            <h3>2. Determinism, indeterminism and chance</h3>
+            <p><strong>Causal determinism</strong> is the view that, given the complete state of the world at a time and the laws of nature, only one future is physically possible. If determinism is true, every choice has prior causes. This does not by itself tell us whether an action is free; that depends on what we mean by freedom.</p>
+            <p><strong>Indeterminism</strong> means that not every event is fixed by prior conditions in this way. But randomness alone does not create control. If a decision were simply a matter of chance, it would not obviously become more genuinely yours. This is one reason the philosophical debate is more subtle than “determined means unfree, random means free”.</p>
+            <p><strong>Fatalism</strong> is different again. Fatalism says that an outcome will happen regardless of what one does. Determinism does not imply that deliberation is useless: deliberation, learning and action can themselves be causes that help bring about different outcomes.</p>
+
+            <h3>3. Compatibilism: freedom within a causal world</h3>
+            <p>Compatibilists argue that free will can coexist with determinism. On many compatibilist accounts, an action is free when it flows from the person's own reasons, values and decision-making capacities, without coercion or the relevant forms of manipulation. Freedom is not necessarily the absence of causes; it may involve the right kind of control and responsiveness to reasons.</p>
+            <p>For example, choosing to help a neighbour because you understand their need and care about them can be an expression of agency even if your character, history and circumstances helped shape that choice. Compatibilists differ over exactly what conditions are required, and critics ask whether those conditions are enough for ultimate responsibility.</p>
+
+            <h3>4. Incompatibilism and libertarian free will</h3>
+            <p>Incompatibilists argue that free will, or the kind of freedom required for moral responsibility, cannot coexist with determinism. Some are hard determinists or skeptics: if determinism is true, the relevant freedom is absent. Others are libertarians about free will: they believe that genuine freedom exists and that determinism is therefore false.</p>
+            <p>Libertarian theories differ. Some emphasise agent causation, others event-causal accounts in which an agent's reasons and intentions help cause an action without the action being fully determined by prior events. A central challenge is to explain how an undetermined choice can still be controlled by the agent rather than merely lucky or random.</p>
+
+            <h3>5. Agency: acting for reasons</h3>
+            <p>Agency is the capacity to initiate, guide and regulate action in light of goals, reasons and an understanding of the situation. It can be strengthened by knowledge, skills, emotional regulation, supportive relationships and access to real options. It can be constrained by coercion, severe deprivation, illness, addiction, fear, manipulation, lack of information or limited opportunity.</p>
+            <p>Agency is not all-or-nothing. A person may have substantial control in one area and very limited control in another. A useful analysis asks what the person understood, what options were realistically available, what pressures were present and what capacities were functioning at the time.</p>
+
+            <h3>6. What neuroscience can tell us</h3>
+            <p>Neuroscience can investigate processes involved in intention, preparation, inhibition, attention, evaluation and movement. It can show that some neural activity related to an action occurs before a person reports becoming consciously aware of an intention. This is important evidence about how action unfolds, but it does not automatically settle the philosophical question of free will.</p>
+            <figure className="academy-lesson-visual">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/EEG_Experiment_(cropped).jpg" alt="A participant taking part in an electroencephalography experiment, illustrating how researchers record electrical activity associated with brain processes." loading="lazy" />
+              <figcaption>EEG research can record electrical activity associated with brain processes. Photograph: Flexagoon, Wikimedia Commons, CC0 1.0.</figcaption>
+            </figure>
+            <p>In the classic Libet-style experiments, participants made simple movements at a time of their choosing while researchers recorded brain activity and asked them to report when they first noticed the urge or intention to move. The reported readiness potential began before the reported conscious intention. Libet interpreted this as evidence that unconscious brain activity initiates movement before conscious will.</p>
+            <p>However, several questions remain. The task involves an arbitrary, simple movement rather than a complex decision involving values and long-term consequences. The timing of subjective intention is difficult to report precisely. Later models have interpreted the readiness potential as the accumulation of spontaneous neural fluctuations toward a threshold, rather than a completed unconscious decision. Researchers and philosophers therefore disagree about what the findings show.</p>
+            <p>The careful conclusion is that neural processes contributing to action can begin before conscious awareness of an intention. This does not by itself demonstrate that all decisions are predetermined, that conscious reflection has no causal influence, or that personal responsibility is impossible.</p>
+
+            <h3>7. Habits, emotion and unconscious influence</h3>
+            <p>Many actions are shaped by processes outside focal awareness: learned habits, emotional responses, expectations, social cues and automatic evaluations. These processes can make behaviour efficient, but they can also narrow attention or reinforce patterns a person would not endorse after reflection.</p>
+            <p>Awareness can create opportunities to pause, examine a pattern, seek new information and practise a different response. Yet awareness alone is not always enough. Changing a deeply learned habit may require repetition, environmental support, time, treatment or practical changes in circumstances.</p>
+
+            <h3>8. Responsibility without oversimplification</h3>
+            <p>Responsibility is often discussed as if it were a single verdict: fully responsible or not responsible. In real ethical and legal contexts, relevant considerations include knowledge, intention, capacity, coercion, foreseeability, available alternatives and the consequences of an action. Different contexts use different standards, and moral responsibility is not identical to legal liability.</p>
+            <p>Recognising causal influences does not require excusing every harmful action. It can help us understand how to prevent harm, support change and respond proportionately. Accountability can include boundaries, repair, restitution and protection, not only blame or punishment.</p>
+            <p>Likewise, recognising agency does not mean ignoring unequal circumstances. People do not choose their starting conditions, many constraints are outside their control, and opportunities are not distributed equally. A fair account of responsibility must take those realities seriously.</p>
+
+            <h3>9. Self-determination and the possibility of change</h3>
+            <p>Even when people cannot choose every influence on them, they can sometimes shape the conditions under which future choices become more likely. They can seek information, practise skills, change routines, ask for support, create boundaries and redesign parts of their environment. These actions do not prove a particular metaphysical theory of free will; they illustrate practical forms of agency.</p>
+            <p>Self-determination is therefore not the fantasy of being independent from every influence. It can be understood as developing the capacity to recognise influences, evaluate reasons and participate more deliberately in shaping one's actions and surroundings.</p>
+
+            <h3>10. A practical exercise: map one decision</h3>
+            <p>Choose a recent, low-stakes decision. Do not begin with a painful or highly charged event. Write brief notes under each heading:</p>
+            <ol>
+              <li><strong>Context:</strong> What circumstances, pressures or resources shaped the situation?</li>
+              <li><strong>Influences:</strong> Which habits, emotions, expectations or past experiences were active?</li>
+              <li><strong>Reasons:</strong> What mattered to you? What reasons supported each option?</li>
+              <li><strong>Options:</strong> Which alternatives were genuinely available, not merely imaginable?</li>
+              <li><strong>Action:</strong> What did you choose, and what happened next?</li>
+              <li><strong>Learning:</strong> What could help you make a more considered choice in a similar situation?</li>
+            </ol>
+            <p>Finish by distinguishing what was within your influence from what was not. Choose one realistic adjustment that could improve your options next time. The aim is clearer understanding and greater practical agency, not self-blame.</p>
+
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>What does being free mean to you: being able to do otherwise, acting from your own reasons, or something else?</p>
+              <p>Which influences on your choices are easiest to notice, and which tend to remain outside awareness?</p>
+              <p>How can accountability remain fair when people have unequal resources and constraints?</p>
+              <p>What is one condition you could change to make a future choice more deliberate?</p>
+            </div>
+
+            <h3>11. Video learning</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>World Science Festival · Mind Over Masters: The Question of Free Will</strong><p>A long-form discussion with neuroscientist Christof Koch, philosopher Alfred Mele and other researchers on decision-making, neuroscience, agency and responsibility.</p><a href="https://www.worldsciencefestival.com/videos/mind-over-masters-the-question-of-free-will/" target="_blank" rel="noreferrer">Watch the expert discussion</a></div>
+              <div className="academy-video-resource"><strong>World Science U · Free Will and Neuroscience, with Alfred Mele</strong><p>A structured course examining Libet-style experiments, bias, intention and the limits of scientific claims about free will.</p><a href="https://worldscienceu.com/courses/free-will-and-neuroscience-alfred-mele/" target="_blank" rel="noreferrer">Explore the course</a></div>
+              <div className="academy-video-resource"><strong>Neural Mechanisms Online · Libet's Challenge to Free Will</strong><p>A short research-informed explanation of why experiments on unconscious preparation do not straightforwardly settle the philosophical debate.</p><a href="https://www.neuralmechanisms.org/free-will-short.html" target="_blank" rel="noreferrer">Watch the short lecture</a></div>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://plato.stanford.edu/entries/freewill/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Free Will</a> — a detailed overview of compatibilism, incompatibilism, libertarian theories, agency and responsibility.</p>
+              <p><a href="https://plato.stanford.edu/entries/agency/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Agency</a> — examines action, intention and the Libet experiments.</p>
+              <p><a href="https://plato.stanford.edu/entries/incompatibilism-arguments/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Arguments for Incompatibilism</a> — explains arguments about determinism and freedom.</p>
+              <p><a href="https://www.sciencedirect.com/science/article/pii/S0149763419300739" target="_blank" rel="noreferrer">Brass, Furstenberg and Mele · Why Neuroscience Does Not Disprove Free Will (2019)</a> — reviews limits of conclusions drawn from Libet-type experiments.</p>
+              <p><a href="https://www.sciencedirect.com/science/article/pii/S0028393223001665" target="_blank" rel="noreferrer">Can Neuroscience Enlighten the Philosophical Debate About Free Will? (2023)</a> — discusses the relationship between neuroscientific findings and philosophical assumptions.</p>
+            </div>
+            <p className="academy-article-editorial-note">Understanding the causes that shape us can deepen responsibility rather than erase it. The more clearly we see our influences, capacities and constraints, the better we can work with the choices that are genuinely available.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-free-will-agency" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-free-will-agency" lessonTitle="Free Will, Agency and Personal Responsibility" />
         </details>
       </section>
 
