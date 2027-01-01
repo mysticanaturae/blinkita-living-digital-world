@@ -120,7 +120,7 @@ export default function BlinkitaLibrary() {
       if (record?.blob) urls[id] = URL.createObjectURL(record.blob);
     })).then(() => { if (active) setBookImageUrls(urls); else Object.values(urls).forEach(URL.revokeObjectURL); });
     return () => { active = false; Object.values(urls).forEach(URL.revokeObjectURL); };
-  }, [activeBookId, books]);
+  }, [activeBook]);
 
   function refreshBooks() {
     setBooks(LibraryBooks.list());
