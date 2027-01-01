@@ -185,6 +185,14 @@ export const LibraryBooks = {
     const copyright = escapeHtml(book.copyright);
     const coverImage = imageFor(book.coverImage);
     const backCoverImage = imageFor(book.backCoverImage);
+    const coverDesign = book.coverDesign || {};
+    const interiorDesign = book.interiorDesign || {};
+    const allowed = (value, choices, fallback) => choices.includes(value) ? value : fallback;
+    const coverTemplate = allowed(coverDesign.template, ["editorial", "minimal", "botanical", "celestial"], "editorial");
+    const coverPalette = allowed(coverDesign.palette, ["emerald", "ocean", "earth", "midnight", "rose"], "emerald");
+    const coverAlignment = allowed(coverDesign.alignment, ["center", "left"], "center");
+    const readingFont = allowed(interiorDesign.font, ["classic", "modern", "literary"], "classic");
+    const readingWidth = allowed(interiorDesign.width, ["comfortable", "narrow", "wide"], "comfortable");
     const language = escapeHtml(book.language || "en");
     const chapterList = book.chapters || [];
     const tableOfContents = chapterList.map((chapter, index) =>
@@ -209,6 +217,14 @@ export const LibraryBooks = {
 <title>${title} · BLINKITA</title>
 <style>
 :root{color-scheme:light;--ink:#234b40;--muted:#71847a;--gold:#b58a48;--paper:#fbfaf4}
+.palette-ocean{--ink:#145d70;--gold:#c6a66a;--paper:#f2f8f7}.palette-earth{--ink:#8a4d38;--gold:#bd8b58;--paper:#fbf2e9}.palette-midnight{--ink:#20294c;--gold:#d6b76d;--paper:#f4f3f8}.palette-rose{--ink:#74495d;--gold:#b98a91;--paper:#fbf3f5}
+.font-modern body{font-family:Arial,sans-serif}.font-literary body{font-family:"Palatino Linotype",Palatino,Georgia,serif}
+.width-narrow .book{width:min(680px,100% - 40px)}.width-wide .book{width:min(960px,100% - 40px)}
+.cover-editorial{border-bottom:2px solid var(--gold)}.cover-minimal{min-height:52vh;border:0;padding:9vh 7%;background:color-mix(in srgb,var(--ink) 5%,var(--paper))}.cover-botanical{padding:34px;border:1px solid var(--gold);border-radius:22px;background:color-mix(in srgb,var(--ink) 7%,var(--paper))}.cover-celestial{min-height:72vh;padding:8%;border-radius:8px;background:linear-gradient(145deg,color-mix(in srgb,var(--ink) 88%,#101827),var(--ink));color:#fff}
+.cover-celestial h1,.cover-celestial .subtitle,.cover-celestial .author,.cover-celestial .description{color:#fff}.cover-celestial .brand{color:#e4c783}
+.cover.align-left{align-items:flex-start;text-align:left}.cover.align-center{align-items:center;text-align:center}.cover.align-center .subtitle,.cover.align-center .description{margin-left:auto;margin-right:auto}
+.cover-minimal .cover-image,.cover-botanical .cover-image,.cover-celestial .cover-image{max-height:34vh;width:100%;object-fit:cover;border-radius:5px}
+.back-cover.palette-ocean{border-color:#145d70}.back-cover.palette-earth{border-color:#8a4d38}.back-cover.palette-midnight{border-color:#20294c}.back-cover.palette-rose{border-color:#74495d}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:#344c43;font:17px/1.85 Georgia,"Times New Roman",serif}
 .book{width:min(820px,100% - 40px);margin:0 auto;padding:clamp(48px,9vw,104px) 0 90px}
 .cover{min-height:62vh;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid #dedbcc;padding-bottom:54px;margin-bottom:64px}
@@ -225,11 +241,11 @@ h2{margin:12px 0 24px;color:var(--ink);font-size:34px;font-weight:400;line-heigh
 @media print{body{background:#fff}.book{width:100%;padding:0}.cover{min-height:85vh;page-break-after:always}.chapter{break-inside:avoid-page}a{color:inherit}}
 </style>
 </head>
-<body><main class="book">
-<header class="cover"><span class="brand">BLINKITA · LIVING KNOWLEDGE</span>${coverImage ? `<img class="cover-image" src="${coverImage}" alt="Book cover artwork">` : ""}<h1>${title}</h1>${subtitle ? `<p class="subtitle">${subtitle}</p>` : ""}${author ? `<p class="author">${author}</p>` : ""}${description ? `<p class="description">${description}</p>` : ""}${copyright ? `<p class="copyright">${copyright}</p>` : ""}</header>
+<body><main class="book palette-${coverPalette} font-${readingFont} width-${readingWidth}">
+<header class="cover cover-${coverTemplate} align-${coverAlignment}"><span class="brand">BLINKITA · LIVING KNOWLEDGE</span>${coverImage ? `<img class="cover-image" src="${coverImage}" alt="Book cover artwork">` : ""}<h1>${title}</h1>${subtitle ? `<p class="subtitle">${subtitle}</p>` : ""}${author ? `<p class="author">${author}</p>` : ""}${description ? `<p class="description">${description}</p>` : ""}${copyright ? `<p class="copyright">${copyright}</p>` : ""}</header>
 <nav class="toc" aria-label="Table of contents"><h2>Contents</h2><ol>${tableOfContents}</ol></nav>
 ${chapters}
-<section class="back-cover">${backCoverImage ? `<img src="${backCoverImage}" alt="Back cover artwork">` : ""}<p>${escapeHtml(book.backCoverText || "")}</p></section>
+<section class="back-cover palette-${coverPalette}">${backCoverImage ? `<img src="${backCoverImage}" alt="Back cover artwork">` : ""}<p>${escapeHtml(book.backCoverText || "")}</p></section>
 <footer class="footer">CREATED WITH BLINKITA STUDIO · ${new Date(book.publishedAt || Date.now()).getFullYear()}</footer>
 </main></body></html>`;
 
