@@ -2403,6 +2403,27 @@ const academyQuestionBank = {
     }
   ],
 
+  "academy-article-spirit-ordinary-embodied-life": [
+    {
+      "question": "What does it mean to approach spirituality as embodied and lived experience?",
+      "options": ["It means every bodily sensation is a supernatural message.", "It means values and meanings can be expressed through bodily life, relationships and ordinary practices.", "It means formal religious institutions are always unnecessary.", "It means ordinary responsibilities should be replaced by ritual."],
+      "correctIndex": 1,
+      "explanation": "Embodied spirituality considers how people live, act, relate and experience the world. It does not turn every sensation into proof of a supernatural cause."
+    },
+    {
+      "question": "Which statement best describes gratitude in a grounded spiritual practice?",
+      "options": ["A person should be grateful for every harmful event.", "Gratitude requires ignoring grief and injustice.", "Gratitude can acknowledge support and beauty while still recognising pain and the need for change.", "Gratitude is useful only when it produces positive emotions."],
+      "correctIndex": 2,
+      "explanation": "Gratitude need not deny difficult realities. It can coexist with grief, boundaries, accountability and practical action."
+    },
+    {
+      "question": "What is spiritual bypassing?",
+      "options": ["Using spiritual ideas or practices to avoid difficult emotions, accountability or practical problems.", "Learning about several spiritual traditions.", "Taking time to rest after a demanding day.", "Using a personal ritual with informed consent."],
+      "correctIndex": 0,
+      "explanation": "Spiritual bypassing occurs when spiritual language or practice is used to sidestep issues that need emotional attention, responsibility, support or concrete action."
+    }
+  ],
+
   "academy-article-spirit-sacred-texts-context": [
     {
       "question": "Why is it important to distinguish the date of a surviving manuscript from the date of the text it contains?",
