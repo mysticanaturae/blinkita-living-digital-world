@@ -1,6 +1,5 @@
 import React from "react";
 import { academyDomains } from "./academyCurriculum";
-import AcademyCapstoneReview from "./AcademyCapstoneReview";
 
 const ASSESSMENT_STORAGE_KEY = "blinkita_academy_domain_assessments_v1";
 const NAME_STORAGE_KEY = "blinkita_academy_certificate_name_v1";
@@ -82,11 +81,11 @@ export default function AcademyDomainCertificates() {
     const dates = academyDomains.map(domain => assessments[domain.id]?.passedAt || assessments[domain.id]?.lastAttemptAt).filter(Boolean).sort();
     printCertificate({
       learnerName,
-      title: "Nine-Domain Knowledge Certificate",
+      title: "Thirteen-Domain Knowledge Certificate",
       subtitle: "BLINKITA ACADEMY · INTEGRATED LEARNING",
-      description: "This certificate recognises successful completion of the knowledge assessments across all nine BLINKITA learning domains.",
+      description: "This certificate recognises successful completion of the knowledge assessments across all thirteen BLINKITA learning domains.",
       date: formatDate(dates[dates.length - 1]),
-      detail: "BODY · MIND · SOUL · SPIRIT · TIME · LIFE · DIGITAL · BUSINESS · CIRCLE"
+      detail: "TIME · BODY · MIND · SOUL · SPIRIT · LIFE · HUMANITY · DIGITAL · BUSINESS · CIVILIZATION · RESILIENCE · CREATION · CIRCLE"
     });
   };
 
@@ -95,7 +94,7 @@ export default function AcademyDomainCertificates() {
       <div className="academy-domain-certificates-heading">
         <span>YOUR BLINKITA ACADEMY CERTIFICATES</span>
         <h3 id="academy-domain-certificates-title">Knowledge milestones, recognised.</h3>
-        <p>Pass a domain knowledge assessment to unlock its certificate. Complete all nine assessments to earn the Nine-Domain Knowledge Certificate.</p>
+        <p>Pass a domain knowledge assessment to unlock its certificate. Complete all thirteen assessments to earn the Nine-Domain Knowledge Certificate.</p>
       </div>
       <label className="academy-domain-certificates-name" htmlFor="academy-domain-certificate-name">
         <strong>NAME ON YOUR CERTIFICATES</strong>
@@ -119,14 +118,13 @@ export default function AcademyDomainCertificates() {
       </div>
       <div className={`academy-domain-master-certificate${masterEarned ? " is-earned" : ""}`}>
         <div>
-          <span>THE COMPLETE NINE-DOMAIN MILESTONE</span>
+          <span>THE COMPLETE THIRTEEN-DOMAIN MILESTONE</span>
           <h4>Nine-Domain Knowledge Certificate</h4>
-          <p>{masterEarned ? "All nine domain knowledge assessments are recorded as passed." : `${academyDomains.length - earnedDomains.length} more domain assessment(s) to pass before this certificate is unlocked.`}</p>
+          <p>{masterEarned ? "All thirteen domain knowledge assessments are recorded as passed." : `${academyDomains.length - earnedDomains.length} more domain assessment(s) to pass before this certificate is unlocked.`}</p>
         </div>
-        <button type="button" disabled={!masterEarned} onClick={printMaster}>PRINT NINE-DOMAIN CERTIFICATE</button>
+        <button type="button" disabled={!masterEarned} onClick={printMaster}>PRINT THIRTEEN-DOMAIN CERTIFICATE</button>
       </div>
-      <AcademyCapstoneReview learnerName={learnerName} />
-      <p className="academy-domain-certificates-note">These certificates recognise knowledge assessment results only. The practical capstone is assessed separately by a human reviewer using the review workspace below. The reviewer must inspect the actual project and record the assessment. This local workflow does not provide secure online submission or central verification. Your learning and review records are stored on this device.</p>
+      <p className="academy-domain-certificates-note">These knowledge certificates recognise assessment results stored in this browser only. They are not accredited qualifications or independently verified competence records. Capstone preparation is available in the learning workspaces; secure online submission, authenticated human review and competence certificates are coming soon.</p>
     </section>
   );
 }
