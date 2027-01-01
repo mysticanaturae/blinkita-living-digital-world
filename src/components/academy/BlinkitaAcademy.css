@@ -10882,3 +10882,18 @@
 .academy-spirit-approach-card strong { display:block; margin:.7rem 0 .5rem; color:var(--academy-heading,#263b34); font-size:.9rem; line-height:1.4; }
 .academy-spirit-approach-card p { margin:0; color:var(--academy-muted,#64736d); font-size:.78rem; line-height:1.55; }
 @media (max-width:720px) { .academy-spirit-approach-map { grid-template-columns:1fr; } }
+
+
+/* SPIRIT · Module 04, Lesson 03: sacred texts and their histories */
+.academy-spirit-text-layers {
+  margin:1.5rem 0;
+  padding:clamp(1rem,2.5vw,1.5rem);
+  border:1px solid rgba(53,111,91,.2);
+  border-radius:18px;
+  background:linear-gradient(145deg,rgba(238,246,241,.92),rgba(250,247,238,.94));
+}
+.academy-spirit-text-layers-title { margin-bottom:1rem; color:#71877d; font-size:.65rem; font-weight:750; letter-spacing:.1em; }
+.academy-spirit-text-layer { display:grid; grid-template-columns:2.1rem minmax(0,1fr); column-gap:.75rem; align-items:start; padding:.8rem 0; border-top:1px solid rgba(53,111,91,.13); }
+.academy-spirit-text-layer > span { display:grid; place-items:center; width:1.8rem; height:1.8rem; border-radius:50%; background:rgba(53,111,91,.1); color:#557a68; font-size:.65rem; font-weight:750; }
+.academy-spirit-text-layer strong { display:block; color:var(--academy-heading,#263b34); font-size:.86rem; line-height:1.4; }
+.academy-spirit-text-layer small { grid-column:2; display:block; margin-top:.18rem; color:var(--academy-muted,#64736d); font-size:.75rem; line-height:1.5; }
