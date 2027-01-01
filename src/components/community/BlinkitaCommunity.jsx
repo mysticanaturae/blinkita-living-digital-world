@@ -6,6 +6,7 @@ import { Circles } from "../../ecosystem/Circles.js";
 import { Ambassadors } from "../../ecosystem/Ambassadors.js";
 import { getSession } from "../../lib/supabaseClient.js";
 import { PublicMultiverseCloud } from "../../ecosystem/PublicMultiverseCloud.js";
+import CircleAccessManager from "./CircleAccessManager.jsx";
 
 const communityPaths = [
     {
@@ -569,6 +570,13 @@ export default function BlinkitaCommunity() {
                         <strong>Storage and access:</strong> When your Creator identity is linked to a BLINKITA account, new Circles are saved in the cloud and can be edited or archived here. Existing browser Circles remain local and are not moved automatically. Discoverable Circles appear publicly only while your Creator profile is discoverable. Invite-only access and member invitations are the next stage. Private Market drafts are never shared.
                     </p>
                 </section>
+
+                <CircleAccessManager
+                    circles={allCircles}
+                    signedIn={cloudConnection === "signed-in"}
+                    linked={cloudAccountLinked}
+                    onRefresh={loadMyCloudCircles}
+                />
             </ExpandableSection>
 
             <ExpandableSection
