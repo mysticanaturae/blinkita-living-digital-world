@@ -141,6 +141,21 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     if (activeChapterId === chapterId) setActiveChapterId(remaining[0].id);
   }
 
+  async function importArchivedPdf() {
+    if (!project.sourceArchive?.assetId) return;
+    try {
+      const record = await CreativeArchive.get(project.sourceArchive.assetId);
+      if (!record?.blob) {
+        setPdfImportNotice("The archived PDF could not be found in this browser. Re-import the original PDF from your computer.");
+        return;
+      }
+      const file = new File([record.blob], record.name, { type: record.type || "application/pdf" });
+      await importPdf({ target: { files: [file], value: "" } });
+    } catch (error) {
+      setPdfImportNotice(error.message || "The archived PDF could not be opened.");
+    }
+  }
+
   function publishBook() {
     setIsPublished(false);
     const result = LibraryBooks.publish(project);
@@ -258,6 +273,11 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           <span className="studio-section-eyebrow">SOURCE FILE · ORIGINAL PRESERVED</span>
           <strong>{project.sourceArchive.name}</strong>
           <p>This project is a new working space linked to your archived original. Editing this project does not overwrite the source file.</p>
+          {project.sourceArchive.category === "document" && (project.sourceArchive.mimeType === "application/pdf" || project.sourceArchive.name?.toLowerCase().endsWith(".pdf")) && (
+            <button type="button" className="studio-primary-button" onClick={importArchivedPdf} disabled={pdfImportBusy}>
+              {pdfImportBusy ? "READING ARCHIVED PDF..." : "CONVERT THIS ARCHIVED PDF INTO MY MANUSCRIPT →"}
+            </button>
+          )}
           <button type="button" className="studio-secondary-button" onClick={() => navigate("/world/library")}>RETURN TO MY CREATIVE ARCHIVE →</button>
         </div>
       )}
