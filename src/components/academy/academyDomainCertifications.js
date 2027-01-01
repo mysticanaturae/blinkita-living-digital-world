@@ -178,18 +178,20 @@ const academyDomainCertifications = [
   },
   {
     domainId: "creation",
-    title: "CREATION · Original Creative Work & Process Portfolio",
-    purpose: "Demonstrate creative development from observation and idea through experimentation, refinement and thoughtful presentation.",
-    task: "Create an original work or a coherent small collection in a chosen medium. Document the initial idea, influences, experiments, decisions and revisions. Identify any sources or materials that require attribution or permission, and present the final work with a reflection on its meaning and development.",
+    title: "CREATION · Creative Intelligence & Original Work Portfolio",
+    purpose: "Demonstrate the ability to move from observation and a meaningful question through original ideation, experimentation, design, making, refinement and responsible presentation.",
+    task: "Create an original work, design response or coherent creative collection. Begin with a question, intention or need; document observation and relevant research; develop multiple ideas; select an approach; and produce a finished work or functional prototype. Record experiments, feedback and revisions. Explain the choices made, acknowledge influences and sources, address permissions and cultural context, and reflect on the work's meaning, limitations and possible next development.",
     evidence: [
-      "An initial concept, intention or creative question.",
-      "A record of references, inspiration and relevant attribution.",
-      "Evidence of experimentation, studies, drafts or prototypes.",
-      "A completed original work or coherent creative collection.",
-      "A presentation and reflection describing decisions, learning and next steps."
+      "A clearly described creative intention, question or context grounded in observation.",
+      "A concise record of relevant research, references, influences and attribution.",
+      "Evidence of divergent ideation and considered selection of a direction.",
+      "Studies, sketches, drafts, experiments or prototypes showing development.",
+      "A completed original work, design response or coherent creative collection.",
+      "Feedback or testing notes and a description of resulting revisions.",
+      "A final presentation with reflection on process, ethics, learning and next steps."
     ],
-    formats: ["Visual or performing artwork with process notes", "Writing or storytelling portfolio", "Audio or video creative work", "Design collection or multimedia presentation"],
-    criteria: ["Originality and clarity of intention", "Creative exploration and development", "Craft, coherence and communication", "Reflection and thoughtful revision", "Attribution, consent and respect for creative rights"]
+    formats: ["Visual, craft or performing artwork with process notes", "Writing, storytelling or multimedia portfolio", "Audio or video creative work", "Design concept and prototype with testing notes", "Interdisciplinary project combining more than one creative medium"],
+    criteria: ["Originality and clarity of intention", "Quality of observation, research and idea development", "Experimentation, design judgement and thoughtful revision", "Craft, coherence, accessibility and communication", "Reflection on feedback, limitations and learning", "Attribution, consent, cultural respect and responsible use of materials"]
   },
   {
     domainId: "circle",
