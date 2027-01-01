@@ -76,7 +76,7 @@ where pubname = 'supabase_realtime'
   and tablename = 'blinkita_circle_messages';
 ```
 
-This query should return one row. If it returns none, check that the Realtime publication exists and rerun migration 20270105.
+This query should return one row. Migration 20270105 creates the publication if it is missing and adds the messages table. If the query returns none, review the migration result and the Supabase database logs.
 
 Check the invitation update policy has been removed:
 
