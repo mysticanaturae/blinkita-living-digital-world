@@ -318,8 +318,8 @@ export default function BlinkitaLivingTime() {
                         </p>
                     )}
                     <p className="living-time-data-note">
-                        Phase times are preserved to the minute from the standalone BLINKITA 13
-                        calendar and cross-checked against the published USNO 2027 phase table.
+                        New/full phase times preserve the standalone BLINKITA 13 calendar values. All four
+                        primary phases are cross-checked against the official USNO 2027 table.
                     </p>
                 </div>
                 <div className="living-time-upcoming-events">
