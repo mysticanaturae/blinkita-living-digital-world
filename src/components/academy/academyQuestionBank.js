@@ -1684,6 +1684,41 @@ const academyQuestionBank = {
       "explanation": "A claim about age is not the same as verified historical evidence. Record the attribution and identify what remains unknown."
     }
   ],
+  "academy-article-spirit-extraordinary-claims": [
+    {
+      "question": "A person sincerely reports an unusual experience and gives it a far-reaching explanation. What should a careful learner do?",
+      "options": [
+        "Accept the explanation because the person is sincere.",
+        "Dismiss the experience because unusual events cannot happen.",
+        "Respect the report while examining the explanation as a separate claim.",
+        "Treat the explanation as scientifically established if it is widely shared."
+      ],
+      "correctIndex": 2,
+      "explanation": "A sincere report can be meaningful evidence of what someone experienced or remembers. The wider explanation needs to be assessed separately and according to the kind of claim it makes."
+    },
+    {
+      "question": "Several websites repeat the same historical claim, but all appear to copy one article. What does this establish?",
+      "options": [
+        "Several independent sources have confirmed the claim.",
+        "The claim is ancient because it appears in many places.",
+        "The repetition itself proves the original article is accurate.",
+        "The websites may share one source, so independent corroboration is still needed."
+      ],
+      "correctIndex": 3,
+      "explanation": "Repeated copies of one account are not independent confirmation. A researcher should trace the source chain and look for genuinely independent evidence."
+    },
+    {
+      "question": "Which conclusion best reflects careful evaluation when evidence supports only part of a claim?",
+      "options": [
+        "State exactly what the evidence supports and identify what remains uncertain.",
+        "Accept the entire claim because one detail is supported.",
+        "Reject every part of the claim automatically.",
+        "Avoid mentioning uncertainty because it weakens the conclusion."
+      ],
+      "correctIndex": 0,
+      "explanation": "A proportionate conclusion distinguishes supported details from interpretations or implications that the evidence does not establish."
+    }
+  ],
   "academy-article-spirit-natural-philosophical-spiritual": [
     {
       "question": "What makes a scientific law different from a philosophical or spiritual principle?",
