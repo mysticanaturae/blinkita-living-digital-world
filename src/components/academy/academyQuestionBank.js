@@ -1968,6 +1968,41 @@ const academyQuestionBank = {
       "correctIndex": 3,
       "explanation": "Dogmatism protects claims from examination and can use shame, authority or pressure to discourage independent judgement."
     }
+  ],
+  "academy-article-spirit-definitions-soul-spirit": [
+    {
+      "question": "Why should a comparative study avoid treating 'soul' and 'spirit' as universal equivalents?",
+      "options": [
+        "Because every tradition uses exactly the same definitions.",
+        "Because meanings depend on language, historical context and the particular tradition or school.",
+        "Because these words have no meaning in any religious tradition.",
+        "Because translation always produces a perfectly exact match."
+      ],
+      "correctIndex": 1,
+      "explanation": "Terms translated as soul or spirit can overlap, differ or have no exact equivalent. Context and original usage matter."
+    },
+    {
+      "question": "Which statement best describes a major difference between Plato's and Aristotle's accounts of the soul?",
+      "options": [
+        "Both taught that the soul is simply a modern scientific measurement.",
+        "Plato often treats the soul as distinct from the body, while Aristotle understands it as the form or organising principle of a living body.",
+        "Aristotle denied that living beings have any organising principle.",
+        "Plato and Aristotle both rejected all discussion of life after death."
+      ],
+      "correctIndex": 1,
+      "explanation": "Their accounts differ significantly: Plato often argues for a soul distinct from the body, while Aristotle's account connects soul closely to the living organism."
+    },
+    {
+      "question": "What is an important point about Buddhist teachings on anattā (non-self)?",
+      "options": [
+        "All Buddhist schools teach an eternal, unchanging soul.",
+        "Buddhism denies that people have experiences or ethical responsibilities.",
+        "Many Buddhist traditions reject a permanent, independent self while still addressing experience, continuity and ethical responsibility.",
+        "Anattā is simply another word for the Christian doctrine of the soul."
+      ],
+      "correctIndex": 2,
+      "explanation": "Anattā challenges the idea of a permanent self; it does not mean that lived experience or ethical responsibility is denied."
+    }
   ]
 };
 
