@@ -934,3 +934,10 @@
   .community-circle-access-heading { align-items: flex-start; }
   .community-circle-access-row { align-items: flex-start; }
 }
+
+.community-circle-access-paused {
+  margin: 8px 0 0;
+  color: #8a7860;
+  font-size: .72rem;
+  line-height: 1.5;
+}
