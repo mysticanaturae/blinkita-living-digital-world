@@ -2485,6 +2485,28 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Coercion is about patterns of control that undermine free choice and safety, not simply strong beliefs or disagreement."
     }
+
+  ],
+
+  "academy-article-spirit-integrating-meaning-everyday-choices": [
+    {
+      "question": "What does it mean to translate a value into behaviour?",
+      "options": ["Repeat the value as a personal motto.", "Describe a specific action that expresses the value in a real situation.", "Expect to act perfectly whenever the value matters.", "Judge other people by whether they use the same value words."],
+      "correctIndex": 1,
+      "explanation": "A value becomes actionable when it is connected to observable choices that fit the situation and our responsibilities."
+    },
+    {
+      "question": "Why can an if–then plan help someone act on an intention?",
+      "options": ["It guarantees success regardless of circumstances.", "It removes the need to reflect on consequences.", "It links a recognisable situation to a specific planned response, reducing the need to decide from scratch in the moment.", "It proves that motivation is irrelevant to all behaviour."],
+      "correctIndex": 2,
+      "explanation": "Implementation intentions make a goal more concrete by specifying when a particular response will happen. They support action but do not guarantee it."
+    },
+    {
+      "question": "What is a responsible response when two important values conflict?",
+      "options": ["Pretend one value is always more important in every situation.", "Choose the easiest option and avoid discussing its effects.", "Consider the facts, people affected, rights, responsibilities and likely consequences, then reflect on the outcome.", "Assume that a meaningful choice cannot cause any loss or discomfort."],
+      "correctIndex": 2,
+      "explanation": "Ethical choices often involve competing goods. Careful reflection makes the trade-offs visible and helps us act proportionately and learn afterward."
+    }
   ],
 };
 
