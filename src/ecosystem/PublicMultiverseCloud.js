@@ -335,6 +335,64 @@ export const PublicMultiverseCloud = {
         })).then(rows => rows.filter(Boolean));
     },
 
+
+    async listCircleMessages(circleId, { limit = 50 } = {}) {
+        const { session, userId } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        if (!id) throw new Error("A Circle reference is required.");
+        const safeLimit = Math.max(1, Math.min(Number(limit) || 50, 100));
+        const rows = await request("blinkita_circle_messages", {
+            session,
+            query: `select=id,circle_id,author_user_id,body,created_at,updated_at,edited_at&circle_id=eq.${encodeURIComponent(id)}&order=created_at.desc&limit=${safeLimit}`
+        });
+        return (Array.isArray(rows) ? rows : []).map(row => ({
+            ...row,
+            is_mine: row.author_user_id === userId
+        })).reverse();
+    },
+
+    async createCircleMessage(circleId, body) {
+        const { session, userId } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        const message = String(body ?? "").trim();
+        if (!id) throw new Error("A Circle reference is required.");
+        if (!message || message.length > 4000) throw new Error("Write a message of 1 to 4,000 characters.");
+        const rows = await request("blinkita_circle_messages", {
+            method: "POST",
+            session,
+            body: { circle_id: id, author_user_id: userId, body: message }
+        });
+        return rows?.[0] ? { ...rows[0], is_mine: true } : null;
+    },
+
+    async updateCircleMessage(messageId, body) {
+        const { session, userId } = await authenticatedContext();
+        const id = cleanText(messageId, 80);
+        const message = String(body ?? "").trim();
+        if (!id) throw new Error("A message reference is required.");
+        if (!message || message.length > 4000) throw new Error("Write a message of 1 to 4,000 characters.");
+        const rows = await request("blinkita_circle_messages", {
+            method: "PATCH",
+            session,
+            query: `id=eq.${encodeURIComponent(id)}&author_user_id=eq.${encodeURIComponent(userId)}`,
+            body: { body: message, updated_at: new Date().toISOString(), edited_at: new Date().toISOString() }
+        });
+        if (!rows?.[0]) throw new Error("This message could not be updated. You can edit only your own messages.");
+        return { ...rows[0], is_mine: true };
+    },
+
+    async deleteCircleMessage(messageId) {
+        const { session } = await authenticatedContext();
+        const id = cleanText(messageId, 80);
+        if (!id) throw new Error("A message reference is required.");
+        return request("blinkita_circle_messages", {
+            method: "DELETE",
+            session,
+            query: `id=eq.${encodeURIComponent(id)}`,
+            prefer: "return=minimal"
+        });
+    },
+
     async archiveMyCircle(circleId) {
         const { session } = await authenticatedContext();
         const id = cleanText(circleId, 80);
