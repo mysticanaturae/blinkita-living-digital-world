@@ -307,7 +307,7 @@ export default function BlinkitaAcademy() {
                     <section className="academy-domain-certification" key={certification.domainId}>
                       <div className="academy-domain-certification-heading">
                         <span>DOMAIN CERTIFICATION PATHWAY</span>
-                        <strong>CAPSTONE FRAMEWORK</strong>
+                        <strong>KNOWLEDGE TEST + CAPSTONE</strong>
                       </div>
                       <h4>{certification.title}</h4>
                       <p className="academy-domain-certification-purpose">{certification.purpose}</p>
