@@ -29,7 +29,9 @@ export default function OfferCreator() {
   const [assets, setAssets] = useState([]);
   const [selectedId, setSelectedId] = useState("");
   const [draft, setDraft] = useState(EMPTY);
-  const [sourceMaterial, setSourceMaterial] = useState("");\n  const [aiBusy, setAiBusy] = useState(false);\n  const [aiResult, setAiResult] = useState(null);
+  const [sourceMaterial, setSourceMaterial] = useState("");
+  const [aiBusy, setAiBusy] = useState(false);
+  const [aiResult, setAiResult] = useState(null);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
   const [error, setError] = useState("");
@@ -50,8 +52,10 @@ export default function OfferCreator() {
     setNotice("");
     setError("");
     const asset = assets.find(item => item.id === id);
-    if (!asset) { setDraft(EMPTY); return; }
+    if (!asset) { setDraft(EMPTY); setSourceMaterial(""); return; }
     const saved = asset.offerDraft;
+    const intelligence = asset.bookIntelligence;
+    setSourceMaterial([asset.description || "", (asset.tags || []).join(", "), intelligence?.profile?.summary || "", ...(intelligence?.profile?.chapterSummaries || []).map(chapter => [chapter.title, chapter.summary].filter(Boolean).join(": "))].filter(Boolean).join("\n\n"));
     setDraft(saved || {
       ...EMPTY,
       title: asset.bookIntelligence?.profile?.title || String(asset.name || "").replace(/\.[^.]+$/, ""),
