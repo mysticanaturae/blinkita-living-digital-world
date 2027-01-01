@@ -15,6 +15,7 @@ const spaces = [
   ["LIVING MEMORY™", "/world/living-memory"],
   ["MARKET™", "/world/market"],
   ["TIMELINE™", "/world/timeline"],
+  ["LIVING TIME™", "/world/living-time"],
   ["LIBRARY™", "/world/library"],
   ["COMMUNITY™", "/world/community"],
 ];
