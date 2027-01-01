@@ -161,7 +161,7 @@ async function requestGateway(prompt, credential, maxTokens) {
       messages: [
         {
           role: "system",
-          content: "You are BLINKITA AI Book Assistant, a careful literary analyst and publishing assistant. Respect the author's voice, distinguish evidence from interpretation, never invent facts, and return only valid JSON."
+          content: "You are BLINKITA AI, a careful creative-content analyst and publishing assistant. Respect the author's voice, distinguish evidence from interpretation, never invent facts, and return only valid JSON."
         },
         { role: "user", content: prompt }
       ],
@@ -390,7 +390,7 @@ export default async function bookAssistantHandler(req, res) {
     return send(res, 200, {
       available,
       status: available ? "ready" : "not_configured",
-      message: available ? "The AI Book Assistant is ready." : "Add AI_GATEWAY_API_KEY or enable Vercel OIDC for this project."
+      message: available ? "The BLINKITA AI Assistant is ready." : "Add AI_GATEWAY_API_KEY or enable Vercel OIDC for this project."
     });
   }
 
@@ -408,7 +408,7 @@ export default async function bookAssistantHandler(req, res) {
   if (!credential) {
     return send(res, 503, {
       code: "AI_PROVIDER_NOT_CONFIGURED",
-      error: "The AI Book Assistant is not connected yet. Your manuscript has not been sent."
+      error: "The BLINKITA AI Assistant is not connected yet. Your manuscript has not been sent."
     });
   }
 

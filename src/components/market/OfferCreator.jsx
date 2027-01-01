@@ -47,7 +47,7 @@ export default function OfferCreator() {
   const selected = useMemo(() => assets.find(item => item.id === selectedId), [assets, selectedId]);
   const sourceItems = assets.filter(item => item.category !== "archive");
 
-  function chooseSource(id) {
+  async function chooseSource(id) {
     setSelectedId(id);
     setNotice("");
     setError("");
@@ -142,7 +142,7 @@ export default function OfferCreator() {
         }
       });
       if (!saved) throw new Error("The source item could not be updated.");
-      setAssets(items => items.map(item => item.id === selected.id ? { ...item, offerDraft: { ...draft, status: "draft", sourceAssetId: selected.id, sourceFileName: selected.name } } : item));
+      setAssets(items => items.map(item => item.id === selected.id ? { ...item, offerDraft: { ...draft, aiPreparation: aiResult, status: "draft", sourceAssetId: selected.id, sourceFileName: selected.name } } : item));
       setNotice("Your private offer draft has been saved and linked to its original Archive item. It has not been published.");
     } catch (reason) {
       setError(reason.message || "The offer draft could not be saved.");
