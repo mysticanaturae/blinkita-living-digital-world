@@ -1153,3 +1153,35 @@
   .studio-specialist-footer > div { width:100%; }
   .studio-specialist-footer button { flex:1; }
 }
+
+
+/* Publish a finished manuscript into the local digital Library. */
+.studio-publish-button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:44px;
+  margin-top:8px;
+  padding:11px 13px;
+  border:1px solid #286c60;
+  border-radius:10px;
+  color:#fffef8;
+  background:#286c60;
+  font:800 .65rem/1.4 Arial,sans-serif;
+  letter-spacing:.075em;
+  text-align:center;
+  cursor:pointer;
+  transition:background .18s ease,transform .18s ease;
+}
+.studio-publish-button:hover { background:#1d554b; transform:translateY(-1px); }
+.studio-publish-button:focus-visible { outline:3px solid rgba(181,138,72,.4); outline-offset:3px; }
+.studio-publish-notice {
+  margin:4px 0 0;
+  padding:11px 12px;
+  border-radius:9px;
+  color:#285b4e;
+  background:#eaf3e9;
+  font-size:.72rem;
+  line-height:1.6;
+}
