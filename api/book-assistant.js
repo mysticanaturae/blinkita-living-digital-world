@@ -219,7 +219,7 @@ async function prepareCompleteBook(book, credential) {
       title: "Source analysis " + (index + 1),
       purpose: "Structured findings from one part of the complete manuscript.",
       content: JSON.stringify(analysis)
-    }))
+    }))]
   };
   const synthesisPrompt = buildPrompt(synthesisBook).replace(
     "Analyse the following book manuscript and prepare a complete, editable first draft for its author.",
