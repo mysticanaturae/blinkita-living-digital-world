@@ -79,6 +79,36 @@ export default function BlinkitaCommunity() {
     const [publicProfileDiscoverable, setPublicProfileDiscoverable] = React.useState(false);
     const [publicProfileConsent, setPublicProfileConsent] = React.useState(false);
     const [publicProfileBusy, setPublicProfileBusy] = React.useState(false);
+    const [directoryProfiles, setDirectoryProfiles] = React.useState([]);
+    const [directoryStatus, setDirectoryStatus] = React.useState("idle");
+    const [directoryError, setDirectoryError] = React.useState("");
+
+    async function loadPublicDirectory(isActive = () => true) {
+        if (!PublicMultiverseCloud.getStatus().configured) return;
+        setDirectoryStatus("loading");
+        setDirectoryError("");
+        try {
+            const profiles = await PublicMultiverseCloud.listDiscoverableProfiles();
+            const enriched = await Promise.all(profiles.map(async profile => {
+                const circles = await PublicMultiverseCloud.listDiscoverableCircles(profile.user_id);
+                const circlesWithListings = await Promise.all(circles.map(async circle => ({
+                    ...circle,
+                    listings: await PublicMultiverseCloud.listPublicCircleListings(circle.id)
+                })));
+                return { ...profile, circles: circlesWithListings };
+            }));
+            if (isActive()) { setDirectoryProfiles(enriched); setDirectoryStatus("ready"); }
+        } catch (error) {
+            if (isActive()) { setDirectoryError(error.message || "The public Creator directory could not be loaded."); setDirectoryStatus("error"); }
+        }
+    }
+
+    React.useEffect(() => {
+        if (!["signed-in", "signed-out"].includes(cloudConnection)) return undefined;
+        let active = true;
+        loadPublicDirectory(() => active);
+        return () => { active = false; };
+    }, [cloudConnection]);
 
     React.useEffect(() => {
         let active = true;
@@ -138,7 +168,32 @@ export default function BlinkitaCommunity() {
         }
     }
 
-    async function savePublicProfile(event) {\n        event.preventDefault();\n        setPublicProfileBusy(true);\n        try {\n            const saved = await PublicMultiverseCloud.saveMyPublicProfile({ displayName: publicProfileName, locality: publicProfileLocality, country: publicProfileCountry, bio: publicProfileBio, isDiscoverable: publicProfileDiscoverable }, { consent: publicProfileConsent });\n            setPublicProfile(saved);\n            setCloudNotice(publicProfileDiscoverable ? "Your curated Creator profile is now discoverable in the BLINKITA MULTIVERSE." : "Your Creator profile is saved privately. It is not discoverable.");\n        } catch (error) { setCloudNotice(error.message || "The public profile could not be saved."); }\n        finally { setPublicProfileBusy(false); }\n    }\n\n    async function turnOffPublicProfile() {\n        setPublicProfileBusy(true);\n        try {\n            const updated = await PublicMultiverseCloud.turnOffPublicProfile();\n            setPublicProfile(current => current ? { ...current, ...updated, is_discoverable: false } : current);\n            setPublicProfileDiscoverable(false);\n            setPublicProfileConsent(false);\n            setCloudNotice("Your public profile is no longer discoverable. Your saved profile details remain private in your account.");\n        } catch (error) { setCloudNotice(error.message || "Public visibility could not be switched off."); }\n        finally { setPublicProfileBusy(false); }\n    }\n\n    function refreshCircles() {
+    async function savePublicProfile(event) {
+        event.preventDefault();
+        setPublicProfileBusy(true);
+        try {
+            const saved = await PublicMultiverseCloud.saveMyPublicProfile({ displayName: publicProfileName, locality: publicProfileLocality, country: publicProfileCountry, bio: publicProfileBio, isDiscoverable: publicProfileDiscoverable }, { consent: publicProfileConsent });
+            setPublicProfile(saved);
+            setCloudNotice(publicProfileDiscoverable ? "Your curated Creator profile is now discoverable in the BLINKITA MULTIVERSE." : "Your Creator profile is saved privately. It is not discoverable.");
+            await loadPublicDirectory();
+        } catch (error) { setCloudNotice(error.message || "The public profile could not be saved."); }
+        finally { setPublicProfileBusy(false); }
+    }
+
+    async function turnOffPublicProfile() {
+        setPublicProfileBusy(true);
+        try {
+            const updated = await PublicMultiverseCloud.turnOffPublicProfile();
+            setPublicProfile(current => current ? { ...current, ...updated, is_discoverable: false } : current);
+            setPublicProfileDiscoverable(false);
+            setPublicProfileConsent(false);
+            setCloudNotice("Your public profile is no longer discoverable. Your saved profile details remain private in your account.");
+            await loadPublicDirectory();
+        } catch (error) { setCloudNotice(error.message || "Public visibility could not be switched off."); }
+        finally { setPublicProfileBusy(false); }
+    }
+
+    function refreshCircles() {
         setCircles(Circles.list());
     }
 
@@ -273,6 +328,54 @@ export default function BlinkitaCommunity() {
                     </form>
                 </section>
             )}
+
+            <section className="community-directory" aria-labelledby="community-directory-title">
+                <div className="community-directory-heading">
+                    <span className="community-circle-eyebrow">BLINKITA MULTIVERSE</span>
+                    <h2 id="community-directory-title">Discover Creators and shared worlds</h2>
+                    <p>Meet people who have chosen to make their Creator profile public. Explore their discoverable Circles and the public creations shared inside them.</p>
+                </div>
+                {cloudConnection === "not-configured" && <p className="community-directory-message">The public directory will become available when cloud accounts are configured.</p>}
+                {directoryStatus === "loading" && <p className="community-directory-message" role="status">Loading public Creators…</p>}
+                {directoryStatus === "error" && <p className="community-directory-message" role="status">{directoryError}</p>}
+                {directoryStatus === "ready" && directoryProfiles.length === 0 && (
+                    <div className="community-directory-empty">
+                        <span aria-hidden="true">✧</span>
+                        <h3>The Multiverse is waiting for its first public lights.</h3>
+                        <p>When Creators choose to make their profiles discoverable, they will appear here.</p>
+                    </div>
+                )}
+                {directoryStatus === "ready" && directoryProfiles.length > 0 && (
+                    <div className="community-directory-grid">
+                        {directoryProfiles.map(profile => (
+                            <article className="community-directory-card" key={profile.user_id}>
+                                <div className="community-directory-card-top">
+                                    <span className="community-directory-symbol" aria-hidden="true">✧</span>
+                                    <span className="community-directory-location">{profile.locality}, {profile.country}</span>
+                                </div>
+                                <h3>{profile.display_name}</h3>
+                                {profile.bio && <p className="community-directory-bio">{profile.bio}</p>}
+                                <div className="community-directory-circles">
+                                    <span className="community-directory-label">DISCOVERABLE CIRCLES</span>
+                                    {profile.circles.length === 0 ? <p className="community-directory-muted">No public Circles yet.</p> : profile.circles.map(circle => (
+                                        <div className="community-directory-circle" key={circle.id}>
+                                            <h4>{circle.name}</h4>
+                                            {circle.description && <p>{circle.description}</p>}
+                                            {circle.listings.length > 0 && <ul>{circle.listings.map(listing => (
+                                                <li key={listing.id}>
+                                                    {listing.public_url && listing.public_url.startsWith("https://") ? <a href={listing.public_url} target="_blank" rel="noopener noreferrer">{listing.title}</a> : <span>{listing.title}</span>}
+                                                    {listing.category && <small>{listing.category}</small>}
+                                                </li>
+                                            ))}</ul>}
+                                        </div>
+                                    ))}
+                                </div>
+                            </article>
+                        ))}
+                    </div>
+                )}
+                <p className="community-directory-privacy">Only opt-in Creator profiles, discoverable active Circles and published public listing references appear here. Private Circles, memberships, invitations, account emails and unpublished work remain private.</p>
+            </section>
 
             <ExpandableSection
                 className="community-circles-disclosure"
