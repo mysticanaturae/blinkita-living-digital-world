@@ -14,6 +14,7 @@ import {
 } from "../../core/time/astronomy/AstronomicalEvents.js";
 import planetaryEvents2027 from "../../core/time/astronomy/data/planetary-events-2027.json";
 import { getPlanetaryConstellationSnapshot } from "../../core/time/astronomy/AstronomicalTimeline.js";
+import { IAU_CONSTELLATION_NAMES } from "../../core/time/astronomy/ConstellationNames.js";
 import moonPhases2027 from "../../core/time/astronomy/data/moon-phases-2027.json";
 import {
     formatMoonPhaseTime,
@@ -86,22 +87,7 @@ const moonPhaseLabels = {
     last_quarter: "Last Quarter"
 };
 
-const constellationNames = {
-    Aqr: "Aquarius",
-    Ari: "Aries",
-    Cap: "Capricornus",
-    Cnc: "Cancer",
-    Gem: "Gemini",
-    Leo: "Leo",
-    Lib: "Libra",
-    Oph: "Ophiuchus",
-    Psc: "Pisces",
-    Sco: "Scorpius",
-    Sgr: "Sagittarius",
-    Tau: "Taurus",
-    Vir: "Virgo",
-    Sex: "Sextans"
-};
+
 
 export default function BlinkitaLivingTime() {
     const today = getBelizeDate();
@@ -276,7 +262,7 @@ export default function BlinkitaLivingTime() {
                                         {planetaryBodyLabels[position.body]}
                                     </span>
                                     <strong>
-                                        {constellationNames[position.constellation] || position.constellation}
+                                        {IAU_CONSTELLATION_NAMES[position.constellation] || position.constellation}
                                     </strong>
                                     <small>As of {formatIngress(position.asOfUtc)} · Belize</small>
                                 </article>
@@ -335,9 +321,9 @@ export default function BlinkitaLivingTime() {
                                     <div>
                                         <span>{event.bodyName}</span>
                                         <strong>
-                                            {constellationNames[event.from] || event.from}
+                                            {IAU_CONSTELLATION_NAMES[event.from] || event.from}
                                             {" → "}
-                                            {constellationNames[event.to] || event.to}
+                                            {IAU_CONSTELLATION_NAMES[event.to] || event.to}
                                         </strong>
                                     </div>
                                     <time dateTime={event.utc}>

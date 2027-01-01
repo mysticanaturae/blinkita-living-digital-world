@@ -151,6 +151,7 @@ The initial testable modules are:
 - `src/core/time/astronomy/MoonPhases.js` — Moon phase normalization, dataset validation, local-date lookup and timezone-aware formatting.
 - `src/core/time/astronomy/ConstellationBoundaries.js` — RA wrap, IAU polygon and MultiPolygon classification, boundary dataset validation, apparent ecliptic longitude and direct/retrograde direction.
 - `src/core/time/astronomy/AstronomicalTimeline.js` — UTC interval reconstruction, transition continuity validation and per-instant planetary constellation lookup.
+- `src/core/time/astronomy/ConstellationNames.js` — English display names for all 88 IAU constellation identifiers.
 - `src/core/time/astronomy/data/moon-phases-2027.json` — 54 primary Moon phase records from the USNO service, including all four phase types and the December 2026 / January 2028 boundary events.
 - `src/core/time/astronomy/data/iau-constellation-bounds.json` — unchanged 89-feature / 88-constellation IAU boundary snapshot from the standalone generator's development branch.
 - Corresponding Node regression tests verify all 13 periods cover exactly 365 contiguous dates, every exact solar-ingress instant maps to its declared Belize start date, invalid calendar dates are rejected, and UTC event instants map to the correct Belize date, including the Sun's Gemini ingress that occurs on 2027-06-22 UTC but 2027-06-21 in Belize.
