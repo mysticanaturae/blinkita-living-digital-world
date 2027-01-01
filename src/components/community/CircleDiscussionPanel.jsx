@@ -1,11 +1,19 @@
 import React from "react";
 import { PublicMultiverseCloud } from "../../ecosystem/PublicMultiverseCloud.js";
+import { subscribeToCircleMessages } from "../../lib/supabaseRealtime.js";
 
 function formatMessageDate(value) {
     const date = new Date(value);
     if (Number.isNaN(date.getTime())) return "";
     return date.toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
 }
+
+const realtimeLabels = {
+    connecting: "CONNECTING",
+    connected: "LIVE",
+    reconnecting: "RECONNECTING",
+    offline: "OFFLINE"
+};
 
 export default function CircleDiscussionPanel({ circles = [], signedIn = false }) {
     const [joinedCircles, setJoinedCircles] = React.useState([]);
@@ -17,6 +25,7 @@ export default function CircleDiscussionPanel({ circles = [], signedIn = false }
     const [notice, setNotice] = React.useState("");
     const [busy, setBusy] = React.useState(false);
     const [loading, setLoading] = React.useState(false);
+    const [realtimeStatus, setRealtimeStatus] = React.useState("offline");
 
     const ownerCircles = circles.filter(circle => circle.isCloud && circle.status === "active");
     const availableCircles = [...ownerCircles, ...joinedCircles]
@@ -76,13 +85,41 @@ export default function CircleDiscussionPanel({ circles = [], signedIn = false }
         }
     }, [selectedCircleId, signedIn]);
 
+    const refreshMessages = React.useCallback(async (circleId) => {
+        if (!circleId || !signedIn) return;
+        try {
+            const rows = await PublicMultiverseCloud.listCircleMessages(circleId, { limit: 75 });
+            setMessages(rows);
+            setNotice("");
+        } catch (error) {
+            setNotice(error.message || "Circle messages could not be refreshed.");
+        }
+    }, [signedIn]);
+
     React.useEffect(() => {
         let active = true;
+        let refreshTimer = null;
         if (!selectedCircleId || !signedIn) {
             setMessages([]);
+            setRealtimeStatus("offline");
             return undefined;
         }
+
         setLoading(true);
+        setRealtimeStatus("connecting");
+        const unsubscribe = subscribeToCircleMessages(selectedCircleId, {
+            onChange: () => {
+                if (refreshTimer) globalThis.clearTimeout(refreshTimer);
+                refreshTimer = globalThis.setTimeout(() => {
+                    refreshTimer = null;
+                    if (active) refreshMessages(selectedCircleId);
+                }, 180);
+            },
+            onStatus: status => {
+                if (active) setRealtimeStatus(status);
+            }
+        });
+
         PublicMultiverseCloud.listCircleMessages(selectedCircleId, { limit: 75 })
             .then(rows => {
                 if (active) {
@@ -97,8 +134,13 @@ export default function CircleDiscussionPanel({ circles = [], signedIn = false }
                 }
             })
             .finally(() => { if (active) setLoading(false); });
-        return () => { active = false; };
-    }, [selectedCircleId, signedIn]);
+
+        return () => {
+            active = false;
+            if (refreshTimer) globalThis.clearTimeout(refreshTimer);
+            unsubscribe();
+        };
+    }, [selectedCircleId, signedIn, refreshMessages]);
 
     async function sendMessage(event) {
         event.preventDefault();
@@ -153,7 +195,16 @@ export default function CircleDiscussionPanel({ circles = [], signedIn = false }
                     <h3>A shared space for conversation</h3>
                     <p>Share ideas and updates inside Circles you own or have joined. Only Circle owners and accepted members can read or post.</p>
                 </div>
-                {selectedCircleId && <button type="button" onClick={() => loadMessages()} disabled={loading || busy}>REFRESH</button>}
+                <div className="community-circle-discussions-tools">
+                    {selectedCircleId && (
+                        <>
+                            <span className={`community-circle-realtime-status is-${realtimeStatus}`} aria-live="polite">
+                                <span aria-hidden="true">●</span> {realtimeLabels[realtimeStatus] || "OFFLINE"}
+                            </span>
+                            <button type="button" onClick={() => loadMessages()} disabled={loading || busy}>REFRESH</button>
+                        </>
+                    )}
+                </div>
             </div>
 
             {!signedIn ? (
