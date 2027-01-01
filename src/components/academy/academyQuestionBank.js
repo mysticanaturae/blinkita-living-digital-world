@@ -2359,7 +2359,7 @@ const academyQuestionBank = {
       "correctIndex": 3,
       "explanation": "Indigenous knowledge can be collectively held or governed by community protocols. Public availability does not automatically grant permission to reproduce or commercialise it."
     }
-  ],,
+  ],
 
   "academy-article-spirit-contemplative-mystical-philosophical": [
     {
