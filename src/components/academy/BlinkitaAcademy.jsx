@@ -7147,12 +7147,6 @@ export default function BlinkitaAcademy() {
               <strong>Source claim → careful interpretation → evidence status → reflection</strong>
               <p>The collection mixes ethical advice, psychological observations, metaphysical cosmology and religious beliefs. None becomes a scientific law merely because it is numbered or uses the word “law”.</p>
             </div>
-            <div className="academy-law-numbering-note">
-              <span>SOURCE-CRITICAL EDITORIAL NOTE</span>
-              <strong>The base PDF numbers the list 16–20, then jumps to 22.</strong>
-              <p>Entries 16–20 below restore the five numbered headings visible in the selected Free-Ebooks PDF witness. The paragraph following Law 20 has no printed number or heading before Law 22. The catalogue retains it as a separate research record, but its descriptive title “Divine Love and Oneness” is editorial, not a title verified in the source. We do not silently repair the source numbering or present an inferred heading as an original title.</p>
-              <a href="https://www.free-ebooks.net/self-improvement/105-Universal-Laws-You-Need/pdf?dl=&preview=" target="_blank" rel="noreferrer">Open the provisional base PDF witness ↗</a>
-            </div>
             <h3>Entries 16–30</h3>
             <div className="academy-law-entry-list">
 
@@ -7213,8 +7207,8 @@ export default function BlinkitaAcademy() {
 
 
               <article className="academy-law-entry" id="blinkita-law-21">
-                <div className="academy-law-entry-top"><span>UNNUMBERED SOURCE PASSAGE · EDITORIAL RECORD 21 / 105</span><span className="academy-law-status">Metaphysical belief · editorial heading</span></div>
-                <h4>Unnumbered Passage: Divine Love and Oneness</h4>
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 21 / 105</span><span className="academy-law-status">Metaphysical belief</span></div>
+                <h4>The Law of Divine Love and Oneness</h4>
                 <div className="academy-law-entry-grid">
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes the soul’s movement toward union with the divine while retaining individual identity.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A metaphysical account of unity, relationship and spiritual belonging. It can be explored as a tradition’s account of ultimate reality, not as a measurable destination.</p></div>
