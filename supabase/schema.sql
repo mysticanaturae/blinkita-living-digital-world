@@ -196,7 +196,7 @@ returns trigger
 language plpgsql
 security invoker
 set search_path = public
-as $
+as $$
 begin
   if public.academy_current_role() = 'reviewer' then
     if new.learner_id is distinct from old.learner_id
@@ -211,7 +211,7 @@ begin
   end if;
   return new;
 end;
-$;
+$$;
 
 drop trigger if exists academy_protect_submission_fields_trigger on public.academy_capstone_submissions;
 create trigger academy_protect_submission_fields_trigger
@@ -219,7 +219,7 @@ before update on public.academy_capstone_submissions
 for each row execute function public.academy_protect_submission_fields();
 
 -- A domain certificate must refer to one of the Academy's nine domains.
-do $
+do $$
 begin
   if not exists (
     select 1 from pg_constraint
@@ -234,7 +234,7 @@ begin
       );
   end if;
 end;
-$;
+$$;
 
 -- A review can only be created for a submission that is awaiting review
 -- or has been returned for revision.
