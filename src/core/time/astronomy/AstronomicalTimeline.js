@@ -11,7 +11,7 @@ function parseInstant(value) {
 }
 
 function toUtcString(timestamp) {
-    return new Date(timestamp).toISOString().replace(".000Z", "Z");
+    return new Date(timestamp).toISOString().slice(0, 16) + "Z";
 }
 
 export function buildConstellationTimeline(dataset, body) {
