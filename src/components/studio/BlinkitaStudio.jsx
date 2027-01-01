@@ -271,7 +271,44 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           </details>
 
           <details className="studio-book-planning" open>
-            <summary>COVER & BOOK DESIGN <span>Front cover, back cover and visual identity</span></summary>
+            <summary>COVER DESIGNER <span>Choose a visual direction and see your cover take shape</span></summary>
+            <div className="studio-cover-designer">
+              <div className="studio-cover-controls">
+                <label className="studio-field"><span>COVER STYLE</span>
+                  <select value={book.coverDesign?.template || "editorial"} onChange={event => updateBook({ coverDesign: { ...(book.coverDesign || {}), template: event.target.value } })}>
+                    <option value="editorial">Editorial · timeless</option>
+                    <option value="minimal">Minimal · modern</option>
+                    <option value="botanical">Botanical · organic</option>
+                    <option value="celestial">Celestial · atmospheric</option>
+                  </select>
+                </label>
+                <label className="studio-field"><span>COLOUR PALETTE</span>
+                  <select value={book.coverDesign?.palette || "emerald"} onChange={event => updateBook({ coverDesign: { ...(book.coverDesign || {}), palette: event.target.value } })}>
+                    <option value="emerald">Emerald & champagne</option>
+                    <option value="ocean">Ocean & ivory</option>
+                    <option value="earth">Earth & terracotta</option>
+                    <option value="midnight">Midnight & gold</option>
+                    <option value="rose">Rose & plum</option>
+                  </select>
+                </label>
+                <label className="studio-field"><span>TITLE ALIGNMENT</span>
+                  <select value={book.coverDesign?.alignment || "center"} onChange={event => updateBook({ coverDesign: { ...(book.coverDesign || {}), alignment: event.target.value } })}>
+                    <option value="center">Centered</option>
+                    <option value="left">Left aligned</option>
+                  </select>
+                </label>
+              </div>
+              <div className={"studio-cover-live studio-cover-" + (book.coverDesign?.template || "editorial") + " studio-palette-" + (book.coverDesign?.palette || "emerald") + " studio-align-" + (book.coverDesign?.alignment || "center")}>
+                {book.coverImage?.assetId && imageUrls[book.coverImage.assetId] && <img className="studio-cover-live-image" src={imageUrls[book.coverImage.assetId]} alt="" />}
+                <div className="studio-cover-live-overlay">
+                  <span>BLINKITA · LIVING KNOWLEDGE</span>
+                  <h3>{project.title || "Your book title"}</h3>
+                  {book.subtitle && <p>{book.subtitle}</p>}
+                  {book.author && <small>{book.author}</small>}
+                </div>
+              </div>
+              <p className="studio-cover-help">This is a live design preview. Your selected style, palette and alignment are saved with the book and used in the exported digital edition.</p>
+            </div>
             <div className="studio-book-foundation-grid">
               <div className="studio-book-art-field">
                 <span className="studio-section-eyebrow">FRONT COVER ARTWORK</span>
@@ -306,6 +343,26 @@ function BookWorkspace({ project, onUpdate, onClose }) {
               </div>
               <p>Preview of the cover composition. A full drag-and-drop layout editor and downloadable 3D mockup templates are planned for a later design-tool layer.</p>
             </div>
+          </details>
+          <details className="studio-book-planning">
+            <summary>INTERIOR PAGE DESIGN <span>Choose the reading atmosphere of your ebook</span></summary>
+            <div className="studio-book-foundation-grid">
+              <label className="studio-field"><span>READING TYPEFACE</span>
+                <select value={book.interiorDesign?.font || "classic"} onChange={event => updateBook({ interiorDesign: { ...(book.interiorDesign || {}), font: event.target.value } })}>
+                  <option value="classic">Classic serif</option>
+                  <option value="modern">Modern sans serif</option>
+                  <option value="literary">Literary serif</option>
+                </select>
+              </label>
+              <label className="studio-field"><span>READING WIDTH</span>
+                <select value={book.interiorDesign?.width || "comfortable"} onChange={event => updateBook({ interiorDesign: { ...(book.interiorDesign || {}), width: event.target.value } })}>
+                  <option value="comfortable">Comfortable · 820 px</option>
+                  <option value="narrow">Focused · 680 px</option>
+                  <option value="wide">Wide · 960 px</option>
+                </select>
+              </label>
+            </div>
+            <p className="studio-cover-help">These settings affect the exported HTML reading edition. You can change them at any time without changing your manuscript.</p>
           </details>
           {imageNotice && <p className="studio-publish-notice" role="status">{imageNotice}</p>}
           {activeChapter ? (
