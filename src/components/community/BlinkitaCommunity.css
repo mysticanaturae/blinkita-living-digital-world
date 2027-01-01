@@ -941,3 +941,173 @@
   font-size: .72rem;
   line-height: 1.5;
 }
+
+
+/* CIRCLE DISCUSSIONS */
+.community-circle-discussions {
+  grid-column: 1 / -1;
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid rgba(53,111,91,.14);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(255,255,250,.98), rgba(234,243,234,.92));
+}
+.community-circle-discussions-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.community-circle-discussions-heading h3 {
+  margin: 4px 0 6px;
+  color: #19483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+.community-circle-discussions-heading p,
+.community-circle-discussions-empty {
+  margin: 0;
+  color: #687f74;
+  font-size: .8rem;
+  line-height: 1.65;
+}
+.community-circle-discussions-heading > button,
+.community-circle-message-composer-footer > button {
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: #1e6555;
+  color: #fff;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  cursor: pointer;
+}
+.community-circle-discussions-heading > button:disabled,
+.community-circle-message-composer-footer > button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+.community-circle-discussions-select-label,
+.community-circle-message-composer > label {
+  display: block;
+  margin: 18px 0 7px;
+  color: #a8752e;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+.community-circle-discussions select,
+.community-circle-message-composer textarea,
+.community-circle-message-edit textarea {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 9px;
+  padding: 11px 12px;
+  background: rgba(255,255,255,.9);
+  color: #31594d;
+  font: inherit;
+  font-size: .82rem;
+}
+.community-circle-discussion-thread {
+  display: grid;
+  gap: 12px;
+  max-height: 540px;
+  overflow-y: auto;
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid rgba(53,111,91,.12);
+  border-radius: 12px;
+  background: rgba(255,255,255,.55);
+}
+.community-circle-discussion-thread > .community-circle-discussions-empty {
+  padding: 12px 4px;
+}
+.community-circle-message {
+  max-width: 88%;
+  padding: 12px 14px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 12px 12px 12px 3px;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+.community-circle-message.is-mine {
+  justify-self: end;
+  border-color: rgba(45,125,99,.2);
+  border-radius: 12px 12px 3px 12px;
+  background: rgba(231,244,235,.85);
+}
+.community-circle-message-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+.community-circle-message-meta strong {
+  color: #1e6555;
+  font-size: .72rem;
+}
+.community-circle-message-meta time {
+  color: #87968d;
+  font-size: .62rem;
+}
+.community-circle-message-body {
+  margin: 0;
+  color: #405e52;
+  font-size: .82rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+.community-circle-message-actions,
+.community-circle-message-edit > div {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+.community-circle-message-actions button,
+.community-circle-message-edit button {
+  border: 0;
+  padding: 4px 7px;
+  background: transparent;
+  color: #668476;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  cursor: pointer;
+}
+.community-circle-message-edit textarea { resize: vertical; }
+.community-circle-message-composer {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid rgba(53,111,91,.13);
+  border-radius: 12px;
+  background: rgba(255,255,255,.7);
+}
+.community-circle-message-composer > label { margin-top: 0; }
+.community-circle-message-composer textarea {
+  min-height: 82px;
+  resize: vertical;
+  line-height: 1.55;
+}
+.community-circle-message-composer-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 9px;
+}
+.community-circle-message-composer-footer small {
+  color: #87968d;
+  font-size: .65rem;
+}
+@media (max-width: 700px) {
+  .community-circle-discussions { padding: 17px; }
+  .community-circle-discussions-heading { align-items: flex-start; }
+  .community-circle-message { max-width: 96%; }
+  .community-circle-message-composer-footer { align-items: flex-end; }
+}
