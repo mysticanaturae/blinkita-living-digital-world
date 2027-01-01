@@ -59,6 +59,7 @@ const academyLessonLinks = {
   "Building the next referenced catalogue: laws 76–90": "academy-article-spirit-105-laws-catalogue-76-90",
   "Building the final referenced catalogue: laws 91–105": "academy-article-spirit-105-laws-catalogue-91-105",
   "turning a philosophical principle into a reflective question": "academy-article-spirit-principle-reflective-question",
+  "testing beliefs against experience and reliable information": "academy-article-spirit-testing-beliefs",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7012,6 +7013,143 @@ export default function BlinkitaAcademy() {
 
 
 
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-testing-beliefs" aria-labelledby="academy-spirit-testing-beliefs-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 05 · LESSON 02</span>
+          <h2 id="academy-spirit-testing-beliefs-title">Testing Beliefs Against Experience and Reliable Information</h2>
+          <p>Learn how to honour lived experience, examine interpretations and check wider claims without surrendering curiosity or discernment.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>OPEN THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">A powerful experience can change the way we understand ourselves and the world. It deserves attention. Yet the meaning we give an experience, the explanation we attach to it and the wider conclusion we draw from it are three different things. Discernment allows all three to be examined without dismissing the person who experienced it.</p>
+
+            <h3>1. Begin by separating experience, interpretation and claim</h3>
+            <p>Imagine that you think of a friend and, a few minutes later, that friend calls. The experience is that the thought occurred and the call followed. An interpretation might be that you sensed the call before it happened. A wider claim might be that people can transmit thoughts over distance. These statements are related, but they are not interchangeable.</p>
+            <div className="academy-law-entry-list">
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>01 · EXPERIENCE</span><span className="academy-law-status">WHAT I NOTICED</span></div>
+                <h4>What happened from my point of view?</h4>
+                <p>Describe the event, sensation, thought or observation as specifically as you can. Include what you directly noticed and what you remember afterwards.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>02 · INTERPRETATION</span><span className="academy-law-status">WHAT I THINK IT MEANS</span></div>
+                <h4>What explanation am I giving it?</h4>
+                <p>Name the meaning you have attached to the event. It may be spiritual, psychological, cultural, symbolic or practical. Naming the framework makes it easier to examine.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>03 · GENERAL CLAIM</span><span className="academy-law-status">WHAT I AM CONCLUDING</span></div>
+                <h4>Am I saying this is true beyond my own experience?</h4>
+                <p>A claim about all people, a hidden mechanism or a reliable prediction needs evidence suited to that claim. One meaningful personal event rarely settles a universal question.</p>
+              </article>
+            </div>
+
+            <h3>2. Personal experience matters, but it has a particular scope</h3>
+            <p>First-person experience can reveal what a person felt, noticed, remembered or found meaningful. It can also help identify questions that deserve further study. In fields such as history, anthropology, health research and qualitative inquiry, carefully collected accounts can provide important knowledge about lived realities.</p>
+            <p>At the same time, memory is selective, observations are made from a particular position, and many events have more than one possible explanation. An account may be sincere and important while still being incomplete. A personal story can show that something happened to one person; it does not automatically establish how often it happens, why it happened or whether the same explanation applies to others.</p>
+            <div className="academy-law-catalogue-note">
+              <span>THE DISTINCTION TO REMEMBER</span>
+              <strong>VALID AS AN EXPERIENCE ≠ PROVEN AS A UNIVERSAL EXPLANATION</strong>
+              <p>You do not have to dismiss your experience to examine the conclusion you have drawn from it.</p>
+            </div>
+
+            <h3>3. Ask what kind of evidence the claim needs</h3>
+            <p>There is no single evidence ladder that works identically for every subject. The right evidence depends on the question. A historical claim may require primary documents and careful chronology. A medical claim needs appropriate clinical evidence and professional guidance. A claim about a person's feelings may require listening to that person rather than trying to measure it from the outside.</p>
+            <div className="academy-law-entry-list">
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>HISTORICAL CLAIM</span><span className="academy-law-status">DOCUMENTS &amp; CONTEXT</span></div>
+                <h4>Who recorded it, when and for what purpose?</h4>
+                <p>Trace the earliest available source, distinguish contemporary records from later retellings and compare independent accounts where possible.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>SCIENTIFIC OR HEALTH CLAIM</span><span className="academy-law-status">METHOD &amp; REPLICATION</span></div>
+                <h4>How was the claim tested?</h4>
+                <p>Look for appropriate study design, transparent methods, relevant expertise, limitations and findings from independent research. Do not use spiritual testimony as a substitute for medical assessment.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>PERSONAL OR CULTURAL MEANING</span><span className="academy-law-status">VOICE &amp; CONTEXT</span></div>
+                <h4>Whose meaning is being described?</h4>
+                <p>Listen to the people and communities concerned. Avoid treating one person's interpretation as the voice of an entire tradition or culture.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>METAPHYSICAL CLAIM</span><span className="academy-law-status">BELIEF &amp; OPEN QUESTIONS</span></div>
+                <h4>What is believed, and what can actually be checked?</h4>
+                <p>State clearly when a proposition belongs to a spiritual or philosophical worldview and when independent empirical support is unavailable or disputed.</p>
+              </article>
+            </div>
+
+            <h3>4. Use the source-checking sequence</h3>
+            <p>Before accepting or sharing an important claim, pause and investigate the source. A polished website, confident speaker, academic-sounding vocabulary or large number of followers is not proof of accuracy.</p>
+            <ol>
+              <li><strong>Identify the creator.</strong> Who wrote, recorded or published the material? Are qualifications relevant to this particular subject?</li>
+              <li><strong>Find the original context.</strong> Is this a primary source, a later summary, a quotation, an advertisement or a repost?</li>
+              <li><strong>Inspect the evidence.</strong> Are methods, references, dates and limitations visible? Can the key details be checked?</li>
+              <li><strong>Compare independent sources.</strong> Do reliable sources reach similar conclusions for independent reasons, or are they repeating one original claim?</li>
+              <li><strong>Look for disconfirming information.</strong> What would challenge the conclusion? Have credible alternatives been considered?</li>
+              <li><strong>Match confidence to evidence.</strong> Use careful language when the evidence is limited, mixed or incomplete.</li>
+            </ol>
+            <p>University of Bristol's source-evaluation guidance recommends checking authorship, evidence, purpose, context and other sources. The University of Wolverhampton also explains how confirmation bias can lead people to favour information that supports existing beliefs and overlook challenging evidence.</p>
+
+            <h3>5. Recognise confirmation bias without turning it into self-criticism</h3>
+            <p>Confirmation bias is a common human tendency: we notice, search for, interpret or remember information in ways that fit what we already believe. It can affect spiritual seekers, scientists, teachers, sceptics and experts. Nobody becomes immune simply by being intelligent or well-intentioned.</p>
+            <p>A useful practice is to ask two balanced questions: “What supports my current view?” and “What would count as a meaningful reason to revise it?” Then actively look for the strongest credible version of the alternative, rather than an easy argument to dismiss.</p>
+            <div className="academy-law-catalogue-note">
+              <span>THE BLINKITA TWO-SIDED TEST</span>
+              <strong>WHAT SUPPORTS THIS VIEW? · WHAT COULD CHALLENGE IT?</strong>
+              <p>Curiosity becomes stronger when it can welcome information from more than one direction.</p>
+            </div>
+
+            <h3>6. Example: a practice that seems to produce an effect</h3>
+            <p>Suppose someone begins a daily meditation practice and notices better sleep. The improvement is worth recording. But before concluding that meditation alone caused the change, consider other factors: bedtime, stress, caffeine, medication, illness, work demands, seasonal changes and ordinary variation.</p>
+            <p>A careful personal experiment could record the practice, sleep quality and relevant context over time. It could help the person understand their own pattern. It would still not prove that the practice produces the same result for everyone or that one particular spiritual explanation is correct.</p>
+            <p>This distinction protects both openness and honesty. We can appreciate a practice, continue it when it is safe and useful, and remain accurate about what our observations can establish.</p>
+
+            <h3>7. Practice: create an evidence and experience record</h3>
+            <ol>
+              <li>Choose a belief, teaching or claim that matters to you.</li>
+              <li>Write the experience or observation that first brought it to your attention.</li>
+              <li>Separate what you directly noticed from the interpretation you formed.</li>
+              <li>State the wider claim, if you are making one.</li>
+              <li>Identify what evidence would be appropriate for that type of claim.</li>
+              <li>Find at least two independent, credible sources and trace important statements to their original context.</li>
+              <li>Record information that supports your view and information that challenges it.</li>
+              <li>Write what you currently think, how confident you are and what could change your mind.</li>
+            </ol>
+            <div className="academy-reflection">
+              <span>YOUR REFLECTION JOURNAL</span>
+              <p>Complete these sentences in your own words:</p>
+              <ul>
+                <li>What I directly experienced or observed was…</li>
+                <li>The meaning I first gave it was…</li>
+                <li>The wider claim I am considering is…</li>
+                <li>The evidence that supports it is…</li>
+                <li>One alternative explanation or limitation is…</li>
+                <li>My current conclusion, with its level of confidence, is…</li>
+                <li>I would revise my view if…</li>
+              </ul>
+            </div>
+
+            <h3>8. A note on spiritual and cultural knowledge</h3>
+            <p>Not every form of knowledge is designed to answer the same question. A sacred story, ceremonial practice, oral history, personal vision, philosophical teaching and laboratory study each has its own context and purpose. Respectful study asks who holds the knowledge, how it is transmitted, what responsibilities accompany it and whether permission is needed to share it.</p>
+            <p>When learning from living Indigenous traditions, do not extract a teaching from its community and present it as a universal technique. Distinguish community-held knowledge, a practitioner's personal account, published scholarship and your own interpretation. Respect does not require abandoning careful questions; careful questions should be asked with humility and context.</p>
+
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCE EVALUATION &amp; CRITICAL THINKING</span>
+              <p><a href="https://www.bristol.ac.uk/library/subject-support/evaluating-sources/" target="_blank" rel="noreferrer">University of Bristol · Evaluating Sources · authorship, evidence, purpose and context</a></p>
+              <p><a href="https://reportandsupport.wlv.ac.uk/support/critical-thinking-evidence-and-challenging-our-own-assumptions" target="_blank" rel="noreferrer">University of Wolverhampton · Critical Thinking, Evidence and Challenging Our Own Assumptions</a></p>
+              <p><a href="https://guides.library.cmu.edu/fyw-research/evaluate" target="_blank" rel="noreferrer">Carnegie Mellon University Libraries · Evaluate Sources · lateral reading and source checking</a></p>
+              <p><a href="https://www.anu.edu.au/students/academic-skills/study-skills/finding-and-evaluating-sources" target="_blank" rel="noreferrer">Australian National University · Finding and Evaluating Sources</a></p>
+              <p><a href="https://www.massey.ac.nz/study/study-and-assignment-support-and-guides/study-skills/critical-thinking-and-reading/" target="_blank" rel="noreferrer">Massey University · Critical Thinking and Reading · evidence, experience and conclusions</a></p>
+            </div>
+            <p className="academy-article-editorial-note">The aim is not to replace intuition with cynicism or belief with automatic doubt. It is to let experience, meaning, evidence and humility occupy their proper places. A thoughtful person can remain open to mystery while being precise about what is known.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-testing-beliefs" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-testing-beliefs" lessonTitle="Testing beliefs against experience and reliable information" />
+        </details>
+      </section>
 
       <ExpandableSection
         className="academy-principle-disclosure"
