@@ -1755,6 +1755,42 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Specificity, timing, stated conditions and independent checking help distinguish a testable prediction from a flexible interpretation after the event."
     }
+  ],
+
+  "academy-article-spirit-105-laws-catalogue-76-90": [
+    {
+      "question": "What is the most responsible interpretation of the Law of Rebound?",
+      "options": [
+        "Trauma is always chosen by the soul to create growth.",
+        "Every person must become stronger because of adversity.",
+        "Some people experience growth after adversity, but it is not guaranteed or required, and support and safety matter.",
+        "A person who remains affected by trauma has failed spiritually."
+      ],
+      "correctIndex": 2,
+      "explanation": "Resilience and post-traumatic growth are possible experiences, not obligations. The lesson rejects blaming people or romanticising trauma."
+    },
+    {
+      "question": "What does a healthy understanding of responsibility include?",
+      "options": [
+        "Taking responsibility for everyone else's decisions.",
+        "Knowing what is yours to choose or repair while respecting the limits of your control.",
+        "Blaming yourself whenever another person is unhappy.",
+        "Avoiding accountability because everything is predetermined."
+      ],
+      "correctIndex": 1,
+      "explanation": "Responsible action includes boundaries. It does not mean controlling other people or carrying duties that belong to them."
+    },
+    {
+      "question": "How should the Law of Sound be evaluated?",
+      "options": [
+        "Any frequency is proven to cure every illness.",
+        "Sound is not a physical phenomenon.",
+        "Acoustics and some effects of music on experience can be studied, but broad claims of universal sound healing need independent evidence.",
+        "The source's claims about vibration prove that sound can restructure any atom."
+      ],
+      "correctIndex": 2,
+      "explanation": "Sound is measurable physical vibration, and music may influence experience. Those facts do not establish universal cures or all metaphysical claims in the compilation."
+    }
   ]
 };
 
