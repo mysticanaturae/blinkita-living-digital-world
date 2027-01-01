@@ -99,17 +99,21 @@ export default function AcademyAccountPanel() {
   return (
     <section className="academy-account-panel" aria-labelledby="academy-account-title">
       <div className="academy-account-intro">
-        <span className="academy-account-eyebrow">YOUR PERSONAL LEARNING SPACE</span>
-        <h2 id="academy-account-title">Your Academy account</h2>
-        <p>Sign in to keep your learning record, project submissions and certificates connected to your own account.</p>
+        <span className="academy-account-eyebrow">{configuration.configured ? "YOUR PERSONAL LEARNING SPACE" : "FREE FOUNDATION · OPEN ACCESS"}</span>
+        <h2 id="academy-account-title">{configuration.configured ? "Your Academy account" : "Start learning today."}</h2>
+        <p>{configuration.configured ? "Sign in to keep your learning record and available account features connected to your own profile." : "The FREE · BASIC foundation is open. Begin with START HERE; no account or payment is required. Your lesson notes and progress stay in this browser on this device."}</p>
       </div>
 
       {!configuration.configured ? (
         <div className="academy-account-not-ready" role="status">
-          <span className="academy-account-status-dot" />
+          <span className="academy-account-status-dot is-active" />
           <div>
-            <strong>Cloud accounts are being connected.</strong>
-            <p>{configuration.message} Account registration and cloud saving will become available after the Academy is connected to its Supabase project.</p>
+            <strong>FREE · BASIC access is open.</strong>
+            <p>Explore the published foundation lessons and knowledge checks at your own pace. Online accounts and cross-device synchronisation are not active yet, so keep your learning on this device for now.</p>
+            <a className="academy-account-start-link" href="#academy-program-start-here" onClick={() => {
+              const target = document.getElementById("academy-program-start-here");
+              if (target) target.open = true;
+            }}>START FREE LEARNING <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       ) : session ? (
@@ -181,7 +185,7 @@ export default function AcademyAccountPanel() {
 
       {error && <p className="academy-account-feedback is-error" role="alert">{error}</p>}
       {message && <p className="academy-account-feedback is-success" role="status">{message}</p>}
-      <p className="academy-account-privacy">Your account is personal. Project reviews and certificate records are handled through the Academy's protected database permissions.</p>
+      {configuration.configured ? <p className="academy-account-privacy">Your account is personal. Available account records are handled through the Academy's protected database permissions.</p> : <p className="academy-account-privacy">No registration is needed to explore the free foundation. Browser-stored progress is not a cloud backup and will not automatically move to another device.</p>}
     </section>
   );
 }
