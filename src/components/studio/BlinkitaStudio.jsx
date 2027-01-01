@@ -19,7 +19,12 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   const activeChapter = book.chapters.find(chapter => chapter.id === activeChapterId) || book.chapters[0];
 
   function updateBook(patch) {
-    onUpdate({ book: { ...book, ...patch } });
+    const saved = onUpdate({ book: { ...book, ...patch } });
+    if (saved === false) {
+      setPublishNotice("Your browser could not save this change. Export a manuscript backup before continuing.");
+    } else {
+      setPublishNotice("");
+    }
   }
 
   function updateChapter(chapterId, patch) {
@@ -480,14 +485,24 @@ export default function BlinkitaStudio() {
   }
 
   function updateProject(projectId, updates) {
-    StudioProjects.update(projectId, updates);
+    const updated = StudioProjects.update(projectId, updates);
+    if (!updated) {
+      setNotice("Your browser could not save this change. Check available storage and export a backup before continuing.");
+      return false;
+    }
     refreshProjects();
+    setNotice("");
+    return true;
   }
 
   function createProject(event) {
     event.preventDefault();
     if (!form.title.trim()) return;
     const project = StudioProjects.create(form);
+    if (!project) {
+      setNotice("Your browser could not save this project. Check available storage or browser privacy settings, then try again.");
+      return;
+    }
     refreshProjects();
     setForm(EMPTY_FORM);
     setShowCreator(false);
@@ -505,7 +520,11 @@ export default function BlinkitaStudio() {
 
   function removeProject(project) {
     if (!window.confirm(`Delete “${project.title}” from this browser?`)) return;
-    StudioProjects.remove(project.id);
+    const removed = StudioProjects.remove(project.id);
+    if (!removed) {
+      setNotice("The project could not be removed from this browser. No changes were made.");
+      return;
+    }
     if (openProjectId === project.id) setOpenProjectId(null);
     refreshProjects();
   }
