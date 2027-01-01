@@ -17,6 +17,7 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
     const [circleData, setCircleData] = React.useState({});
     const [joinedCircles, setJoinedCircles] = React.useState([]);
     const [generatedLink, setGeneratedLink] = React.useState("");
+    const inviteCircleIds = circles.filter(circle => circle.isCloud && circle.visibility === "invite-only" && circle.status === "active").map(circle => circle.id).join("|");
 
     React.useEffect(() => {
         let active = true;
@@ -71,7 +72,7 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
             }
         })();
         return () => { active = false; };
-    }, [circles, signedIn, linked]);
+    }, [inviteCircleIds, signedIn, linked]);
 
     async function createInvitation(circle) {
         setBusyId(circle.id);
