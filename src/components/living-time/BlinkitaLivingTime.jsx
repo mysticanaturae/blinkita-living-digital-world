@@ -32,7 +32,7 @@ export default function BlinkitaLivingTime() {
     );
     const tone = tzolkinTones.find(item => item.number === todayTzolkin.tone.number);
     const dateLabel = new Intl.DateTimeFormat("en-US", {
-        timeZone: "America/Belize",
+        timeZone: "UTC",
         weekday: "long",
         month: "long",
         day: "numeric",
