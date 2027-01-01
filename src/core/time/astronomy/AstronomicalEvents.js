@@ -132,6 +132,15 @@ export function validateAstronomicalDataset(dataset) {
     }
     if (!dataset.period || !isValidDateKey(dataset.period.start) || !isValidDateKey(dataset.period.end)) {
         errors.push("Dataset coverage period is invalid.");
+    } else if (
+        dataset.period.startUtc !== undefined
+        || dataset.period.endExclusiveUtc !== undefined
+    ) {
+        if (
+            !UTC_PATTERN.test(dataset.period.startUtc)
+            || !UTC_PATTERN.test(dataset.period.endExclusiveUtc)
+            || Date.parse(dataset.period.endExclusiveUtc) <= Date.parse(dataset.period.startUtc)
+        ) errors.push("Dataset UTC coverage boundaries are invalid.");
     }
     if (!Array.isArray(dataset.events)) {
         errors.push("Dataset events must be an array.");

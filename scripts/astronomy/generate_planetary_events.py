@@ -273,7 +273,12 @@ def main() -> int:
     boundary_sha256 = hashlib.sha256(BOUNDARIES_FILE.read_bytes()).hexdigest()
     output = {
         "schemaVersion": 1,
-        "period": {"start": "2026-12-18", "end": "2027-12-17"},
+        "period": {
+            "start": "2026-12-18",
+            "end": "2027-12-17",
+            "startUtc": START_UTC.strftime("%Y-%m-%dT%H:%MZ"),
+            "endExclusiveUtc": STOP_UTC.strftime("%Y-%m-%dT%H:%MZ"),
+        },
         "timeZone": "America/Belize",
         "source": "JPL Horizons geocentric apparent ephemerides + IAU Delporte constellation boundaries",
         "coordinateFrame": "ICRF inertial apparent RA/Dec (J2000 boundary frame)",

@@ -345,3 +345,59 @@
 .living-time-moon-phases .living-time-event-card span {
     color: #8573a5;
 }
+
+
+.living-time-current-planetary-positions {
+    margin-top: 28px;
+}
+.living-time-current-planetary-positions .living-time-section-heading h3 {
+    margin: 7px 0;
+    color: #31584f;
+    font-size: 1.2rem;
+}
+.living-time-planet-position-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+}
+.living-time-planet-position-card {
+    min-width: 0;
+    padding: 15px 13px;
+    border: 1px solid rgba(71, 126, 111, .14);
+    border-radius: 13px;
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(120, 142, 175, .1), transparent 42%),
+        #fffefa;
+}
+.living-time-planet-glyph {
+    display: block;
+    margin-bottom: 10px;
+    color: #a47738;
+    font-size: 1.25rem;
+}
+.living-time-planet-position-card .living-time-card-label {
+    font-size: .6rem;
+}
+.living-time-planet-position-card strong {
+    display: block;
+    margin-top: 7px;
+    color: #31584f;
+    font-size: .95rem;
+}
+.living-time-planet-position-card small {
+    display: block;
+    margin-top: 7px;
+    color: #78867f;
+    font-size: .68rem;
+    line-height: 1.5;
+}
+@media (max-width: 900px) {
+    .living-time-planet-position-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+@media (max-width: 600px) {
+    .living-time-planet-position-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

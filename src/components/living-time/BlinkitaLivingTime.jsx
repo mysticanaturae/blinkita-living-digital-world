@@ -13,6 +13,7 @@ import {
     getUpcomingAstronomicalEvents
 } from "../../core/time/astronomy/AstronomicalEvents.js";
 import planetaryEvents2027 from "../../core/time/astronomy/data/planetary-events-2027.json";
+import { getPlanetaryConstellationSnapshot } from "../../core/time/astronomy/AstronomicalTimeline.js";
 import moonPhases2027 from "../../core/time/astronomy/data/moon-phases-2027.json";
 import {
     formatMoonPhaseTime,
@@ -52,6 +53,32 @@ function formatIngress(utc) {
     }).format(new Date(utc));
 }
 
+const planetaryBodyLabels = {
+    sun: "Sun",
+    moon: "Moon",
+    mercury: "Mercury",
+    venus: "Venus",
+    mars: "Mars",
+    jupiter: "Jupiter",
+    saturn: "Saturn",
+    uranus: "Uranus",
+    neptune: "Neptune",
+    pluto: "Pluto"
+};
+
+const planetaryBodyGlyphs = {
+    sun: "☉",
+    moon: "☽",
+    mercury: "☿",
+    venus: "♀",
+    mars: "♂",
+    jupiter: "♃",
+    saturn: "♄",
+    uranus: "♅",
+    neptune: "♆",
+    pluto: "♇"
+};
+
 const moonPhaseLabels = {
     new: "New Moon",
     first_quarter: "First Quarter",
@@ -85,12 +112,17 @@ export default function BlinkitaLivingTime() {
     const nextPeriod = currentPeriodIndex >= 0
         ? BLINKITA_13_CALENDAR.periods[currentPeriodIndex + 1] || null
         : null;
+    const currentInstant = new Date();
+    const currentPlanetaryPositions = getPlanetaryConstellationSnapshot(
+        planetaryEvents2027,
+        currentInstant
+    );
     const upcomingEvents = getUpcomingAstronomicalEvents(
         planetaryEvents2027,
-        new Date(),
+        currentInstant,
         5
     );
-    const upcomingMoonPhases = getUpcomingMoonPhases(moonPhases2027, new Date(), 4);
+    const upcomingMoonPhases = getUpcomingMoonPhases(moonPhases2027, currentInstant, 4);
     const todayTzolkin = calculateTzolkin(today);
     const birthMatrix = getWorldState()?.creator?.identity?.birthMatrix || null;
     const personalTime = calculateLivingTime(birthMatrix, todayTzolkin);
@@ -223,6 +255,39 @@ export default function BlinkitaLivingTime() {
                     Period dates are inclusive Belize calendar dates. The exact astronomical
                     ingress can occur during that date and is preserved separately as a UTC instant.
                 </p>
+                <div className="living-time-current-planetary-positions">
+                    <div className="living-time-section-heading">
+                        <span className="living-time-page-eyebrow">JPL HORIZONS · IAU CONSTELLATION BOUNDARIES</span>
+                        <h3>Planetary constellations</h3>
+                        <p>
+                            Reconstructed from the initial JPL positions and verified constellation
+                            crossings in this calendar edition. This is a dated ephemeris snapshot,
+                            not a live telescope feed.
+                        </p>
+                    </div>
+                    {currentPlanetaryPositions.length ? (
+                        <div className="living-time-planet-position-grid">
+                            {currentPlanetaryPositions.map(position => (
+                                <article className="living-time-planet-position-card" key={position.body}>
+                                    <span className="living-time-planet-glyph" aria-hidden="true">
+                                        {planetaryBodyGlyphs[position.body]}
+                                    </span>
+                                    <span className="living-time-card-label">
+                                        {planetaryBodyLabels[position.body]}
+                                    </span>
+                                    <strong>
+                                        {constellationNames[position.constellation] || position.constellation}
+                                    </strong>
+                                    <small>As of {formatIngress(position.asOfUtc)} · Belize</small>
+                                </article>
+                            ))}
+                        </div>
+                    ) : (
+                        <p className="living-time-data-note">
+                            The selected date is outside the verified planetary ephemeris coverage.
+                        </p>
+                    )}
+                </div>
                 <div className="living-time-upcoming-events living-time-moon-phases">
                     <div className="living-time-section-heading">
                         <span className="living-time-page-eyebrow">USNO · ASTRONOMICAL APPLICATIONS DEPARTMENT</span>

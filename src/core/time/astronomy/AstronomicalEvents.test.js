@@ -107,6 +107,22 @@ test("the imported 2027 ephemeris snapshot validates all published events", () =
     }
 });
 
+test("dataset UTC coverage boundaries are validated when supplied", () => {
+    const covered = {
+        ...dataset,
+        period: {
+            ...dataset.period,
+            startUtc: "2026-12-18T06:00Z",
+            endExclusiveUtc: "2027-12-18T06:00Z"
+        }
+    };
+    assert.equal(validateAstronomicalDataset(covered).valid, true);
+    assert.equal(validateAstronomicalDataset({
+        ...covered,
+        period: { ...covered.period, endExclusiveUtc: "2026-12-18T06:00Z" }
+    }).valid, false);
+});
+
 test("optional generation provenance is validated when supplied", () => {
     const provenance = {
         generatedAtUtc: "2027-01-01T12:00:00Z",
