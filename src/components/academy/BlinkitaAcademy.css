@@ -12005,3 +12005,88 @@
 @media (max-width: 420px) {
   .academy-claim-path { grid-template-columns: 1fr; }
 }
+
+/* SPIRIT · Hermetic Philosophy · Module 02 · Lesson 01 */
+.academy-hermetic-source-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 1.25rem 0 1.5rem;
+}
+.academy-hermetic-source-grid > div {
+  padding: 1.15rem;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(238, 245, 239, 0.78), rgba(255, 255, 255, 0.86));
+}
+.academy-hermetic-source-grid strong {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: var(--academy-ink, #263d35);
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.academy-hermetic-source-grid p {
+  margin: 0 0 0.8rem;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.academy-hermetic-source-grid small {
+  display: block;
+  padding-top: 0.7rem;
+  border-top: 1px solid rgba(91, 130, 119, 0.16);
+  color: #71877d;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+.academy-hermetic-timeline {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 1.25rem 0 1.5rem;
+}
+.academy-hermetic-timeline > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.42rem;
+  min-height: 158px;
+  padding: 0.9rem;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 12px;
+  background: #fbfcf8;
+}
+.academy-hermetic-timeline > div > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: rgba(193, 160, 91, 0.17);
+  color: #80652f;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.academy-hermetic-timeline strong {
+  color: var(--academy-ink, #263d35);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+.academy-hermetic-timeline small {
+  color: var(--academy-muted, #64736d);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  .academy-hermetic-timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .academy-hermetic-source-grid { grid-template-columns: 1fr; }
+  .academy-hermetic-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .academy-hermetic-timeline > div { min-height: 135px; }
+}
+@media (max-width: 380px) {
+  .academy-hermetic-timeline { grid-template-columns: 1fr; }
+}
