@@ -10554,3 +10554,115 @@
   line-height: 1.5;
   text-align: center;
 }
+
+/* SPIRIT · Major philosophical approaches to consciousness */
+.blinkita-academy .academy-spirit-theory-map {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(238,246,241,.88), rgba(250,247,238,.9));
+}
+.academy-spirit-theory-map-heading,
+.academy-spirit-theory-columns > div > span {
+  display: block;
+  color: #71877d;
+  font-size: .65rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+  line-height: 1.5;
+}
+.academy-spirit-theory-columns {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .8rem;
+  margin-top: .85rem;
+}
+.academy-spirit-theory-columns > div,
+.academy-spirit-theory-cards > div {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(53,111,91,.17);
+  border-radius: 13px;
+  background: rgba(255,255,255,.88);
+}
+.academy-spirit-theory-columns strong,
+.academy-spirit-theory-cards strong {
+  display: block;
+  margin: .45rem 0;
+  color: var(--academy-heading,#263b34);
+  font-size: .94rem;
+  line-height: 1.4;
+}
+.academy-spirit-theory-columns p,
+.academy-spirit-theory-cards p {
+  margin: 0 0 .55rem;
+  color: var(--academy-muted,#64736d);
+  font-size: .8rem;
+  line-height: 1.55;
+}
+.academy-spirit-theory-columns small,
+.academy-spirit-theory-cards small {
+  display: block;
+  padding-top: .6rem;
+  border-top: 1px solid rgba(91,130,119,.15);
+  color: #71877d;
+  font-size: .7rem;
+  line-height: 1.5;
+}
+.academy-spirit-theory-map-note {
+  margin: .85rem 0 0;
+  padding-top: .75rem;
+  border-top: 1px solid rgba(91,130,119,.16);
+  color: var(--academy-muted,#64736d);
+  font-size: .77rem;
+  line-height: 1.5;
+}
+.academy-spirit-theory-cards {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .75rem;
+  margin: 1rem 0 1.5rem;
+}
+.academy-spirit-theory-cards > div > span {
+  display: block;
+  color: #71877d;
+  font-size: .6rem;
+  font-weight: 750;
+  letter-spacing: .07em;
+  line-height: 1.45;
+}
+.academy-spirit-theory-table-wrap {
+  overflow-x: auto;
+  margin: 1.2rem 0 1.5rem;
+  border: 1px solid rgba(91,130,119,.2);
+  border-radius: 12px;
+}
+.academy-spirit-theory-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: .76rem;
+  line-height: 1.5;
+}
+.academy-spirit-theory-table th,
+.academy-spirit-theory-table td {
+  padding: .72rem .8rem;
+  border-bottom: 1px solid rgba(91,130,119,.14);
+  text-align: left;
+  vertical-align: top;
+}
+.academy-spirit-theory-table th {
+  color: var(--academy-heading,#263b34);
+  background: rgba(231,242,237,.62);
+  font-size: .67rem;
+  letter-spacing: .04em;
+}
+.academy-spirit-theory-table td:first-child {
+  color: var(--academy-heading,#263b34);
+  font-weight: 700;
+}
+@media (max-width: 700px) {
+  .academy-spirit-theory-columns,
+  .academy-spirit-theory-cards { grid-template-columns: 1fr; }
+}
