@@ -10953,3 +10953,27 @@
 .academy-spirit-nature-map-note { margin:.9rem 0 0; padding-top:.75rem; border-top:1px solid rgba(91,130,119,.16); color:var(--academy-muted,#64736d); font-size:.76rem; line-height:1.5; }
 @media (max-width:900px) { .academy-spirit-nature-map-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:560px) { .academy-spirit-nature-map-grid { grid-template-columns:1fr; } }
+
+
+/* SPIRIT · Module 05, Lesson 03: discernment, humility and spiritual authority */
+.academy-spirit-discernment-flow {
+  margin:1.5rem 0;
+  padding:clamp(1rem,2.5vw,1.5rem);
+  border:1px solid rgba(53,111,91,.2);
+  border-radius:18px;
+  background:linear-gradient(145deg,rgba(238,246,241,.94),rgba(250,247,238,.96));
+}
+.academy-spirit-discernment-flow-title { margin-bottom:1rem; color:#71877d; font-size:.65rem; font-weight:750; letter-spacing:.1em; }
+.academy-spirit-discernment-flow { display:flex; flex-direction:column; align-items:center; gap:.38rem; }
+.academy-spirit-discernment-step { width:min(100%,680px); padding:.8rem 1rem; border:1px solid rgba(53,111,91,.17); border-radius:12px; background:rgba(255,255,255,.92); }
+.academy-spirit-discernment-step span { display:block; color:#71877d; font-size:.58rem; font-weight:750; letter-spacing:.07em; }
+.academy-spirit-discernment-step strong { display:block; margin:.28rem 0; color:var(--academy-heading,#263b34); font-size:.86rem; line-height:1.35; }
+.academy-spirit-discernment-step small { display:block; color:var(--academy-muted,#64736d); font-size:.74rem; line-height:1.5; }
+.academy-spirit-discernment-flow > i { color:#a58b50; font-style:normal; line-height:1; }
+.academy-spirit-discernment-note { max-width:680px; margin:.7rem 0 0; color:var(--academy-muted,#64736d); font-size:.76rem; line-height:1.55; text-align:center; }
+.academy-spirit-authority-checks { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; margin:1.25rem 0; }
+.academy-spirit-authority-checks > div { min-width:0; padding:1rem; border:1px solid rgba(53,111,91,.17); border-radius:14px; background:linear-gradient(150deg,rgba(238,246,241,.85),rgba(255,255,255,.96)); }
+.academy-spirit-authority-checks > div > span { display:block; margin-bottom:.6rem; color:#71877d; font-size:.64rem; font-weight:800; letter-spacing:.08em; }
+.academy-spirit-authority-checks ul { margin:0; padding-left:1.1rem; color:var(--academy-muted,#64736d); font-size:.78rem; line-height:1.55; }
+.academy-spirit-authority-checks li+li { margin-top:.42rem; }
+@media (max-width:700px) { .academy-spirit-authority-checks { grid-template-columns:1fr; } }
