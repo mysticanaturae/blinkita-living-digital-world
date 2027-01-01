@@ -2382,6 +2382,27 @@ const academyQuestionBank = {
     }
   ],
 
+  "academy-article-spirit-respectful-dialogue": [
+    {
+      "question": "What is the primary purpose of dialogue across different worldviews?",
+      "options": ["To make every participant adopt the same belief.", "To understand perspectives, communicate honestly and recognise real agreements or differences.", "To avoid discussing disagreement.", "To prove that all traditions teach identical ideas."],
+      "correctIndex": 1,
+      "explanation": "Dialogue seeks understanding and honest encounter. It does not require agreement, conversion or the erasure of meaningful differences."
+    },
+    {
+      "question": "Why should a learner avoid speaking as if one person represents an entire tradition?",
+      "options": ["Because traditions have no shared teachings.", "Because personal experience is never useful.", "Because communities contain internal diversity and authority depends on context.", "Because only outsiders can explain a tradition."],
+      "correctIndex": 2,
+      "explanation": "Living traditions include different communities, languages, interpretations and experiences. It is more accurate to identify whose perspective is being described."
+    },
+    {
+      "question": "What is a respectful response when knowledge is restricted or not yours to share?",
+      "options": ["Publish it if it seems interesting.", "Ask for permission and respect the relevant community's protocols, including a refusal.", "Assume public curiosity creates access.", "Present it as your own discovery."],
+      "correctIndex": 1,
+      "explanation": "Respectful knowledge sharing requires attention to ownership, custodianship, consent and community protocols. Some knowledge is not intended for unrestricted circulation."
+    }
+  ],
+
   "academy-article-spirit-sacred-texts-context": [
     {
       "question": "Why is it important to distinguish the date of a surviving manuscript from the date of the text it contains?",
