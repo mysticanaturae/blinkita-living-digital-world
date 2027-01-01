@@ -209,6 +209,21 @@ export default function BlinkitaCommunity() {
                 </p>
             </section>
 
+            <section className="community-account-link" aria-labelledby="community-account-link-title">
+                <div>
+                    <span className="community-circle-eyebrow">PRIVATE ACCOUNT CONNECTION</span>
+                    <h2 id="community-account-link-title">Connect your Creator identity</h2>
+                    <p>Link this browser-based Creator identity to your signed-in BLINKITA account. This private link does not publish your profile or transfer Circles, Ambassador details or Market content.</p>
+                    {cloudConnection === "not-configured" && <p className="community-account-status">Cloud accounts are not configured yet. Your local work remains available in this browser.</p>}
+                    {cloudConnection === "signed-out" && <p className="community-account-status">Sign in to your BLINKITA account to create a private identity link.</p>}
+                    {cloudConnection === "error" && <p className="community-account-status" role="status">{cloudNotice}</p>}
+                    {cloudConnection === "signed-in" && <p className="community-account-status">{cloudAccountLinked ? "This local Creator identity is privately linked to your account." : "Your account is signed in. This local Creator identity has not been linked yet."}</p>}
+                    {cloudNotice && cloudConnection !== "error" && <p className="community-account-status" role="status">{cloudNotice}</p>}
+                </div>
+                {cloudConnection === "signed-in" && !cloudAccountLinked && <button type="button" className="community-circle-submit" onClick={linkCreatorAccount}>LINK CREATOR IDENTITY</button>}
+                {cloudConnection === "checking" && <span className="community-account-status">Checking account connection…</span>}
+            </section>
+
             <ExpandableSection
                 className="community-circles-disclosure"
                 eyebrow="YOUR CIRCLES"
