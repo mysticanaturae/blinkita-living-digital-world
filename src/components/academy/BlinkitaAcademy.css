@@ -12142,3 +12142,11 @@
 @media (max-width: 380px) {
   .academy-hermetic-reading-map { grid-template-columns: 1fr; }
 }
+
+
+.academy-progress-note {
+  margin: -0.25rem 0 0.9rem;
+  color: #718078;
+  font-size: 0.76rem;
+  line-height: 1.55;
+}
