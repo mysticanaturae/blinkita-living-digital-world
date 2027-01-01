@@ -1,5 +1,6 @@
-const supabaseUrl = (import.meta.env.VITE_SUPABASE_URL || "").trim().replace(/\/$/, "");
-const supabaseAnonKey = (import.meta.env.VITE_SUPABASE_ANON_KEY || "").trim();
+const environment = import.meta.env || {};
+const supabaseUrl = (environment.VITE_SUPABASE_URL || "").trim().replace(/\/$/, "");
+const supabaseAnonKey = (environment.VITE_SUPABASE_ANON_KEY || "").trim();
 
 export const supabaseConfig = Object.freeze({
   url: supabaseUrl,
