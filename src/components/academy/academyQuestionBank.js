@@ -2276,7 +2276,6 @@ const academyQuestionBank = {
       "explanation": "Frankl's framework explores meaning and attitude in the face of unavoidable circumstances. It should never be used to romanticise suffering, excuse injustice or discourage safety, care and treatment."
     }
   ],
-,
 
   "academy-article-spirit-free-will-agency": [
     {
