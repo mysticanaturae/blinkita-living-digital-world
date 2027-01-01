@@ -657,7 +657,7 @@ export default function BlinkitaStudio() {
               </div>
             )}
           </section>
-          <p className="studio-foundation-note">Projects are currently saved in this browser. Secure account sync, AI-assisted creation, designed exports and publishing connections are still to come.</p>
+          <p className="studio-foundation-note">Projects are saved in this browser. Book projects can now publish a reading edition to your Library, download a standalone HTML edition and a JSON backup, or print / save as PDF. Cloud sync, rich-text book layout, cover design, EPUB export and connected checkout are still in development.</p>
         </>
       )}
     </main>
