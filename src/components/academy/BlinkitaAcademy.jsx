@@ -79,6 +79,7 @@ const academyLessonLinks = {
   "Sacred texts, interpretation and historical context": "academy-article-spirit-sacred-texts-context",
   "Respectful dialogue across worldviews": "academy-article-spirit-respectful-dialogue",
   "Spirituality within ordinary embodied life": "academy-article-spirit-ordinary-embodied-life",
+  "Nature, belonging and reverence across traditions": "academy-article-spirit-nature-belonging-reverence",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5903,7 +5904,113 @@ export default function BlinkitaAcademy() {
             <p className="academy-article-editorial-note">A meaningful life is not built only in exceptional moments. It is also shaped through ordinary choices: how we inhabit the body, care for relationships, respond to the world and take responsibility for what our values ask of us.</p>
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-ordinary-embodied-life" />
+
           <AcademyLessonProgress lessonId="academy-article-spirit-ordinary-embodied-life" lessonTitle="Spirituality Within Ordinary Embodied Life" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-nature-belonging-reverence" aria-labelledby="spirit-nature-belonging-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 05 · LESSON 02</span>
+          <h2 id="spirit-nature-belonging-title">Nature, Belonging and Reverence Across Traditions</h2>
+          <p>Explore how people and communities understand their relationships with land, water, animals and the wider living world, while respecting the differences between traditions.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">A forest can be a habitat, a source of food and livelihood, a place of memory, a sacred landscape, a scientific field site or all of these at once. A river can sustain a community materially and carry deep religious, historical or ancestral meaning. People do not relate to nature through one universal worldview. Their relationships are shaped by place, language, history, livelihood, law, belief and lived experience. This lesson explores some ways traditions have understood the more-than-human world without treating them as interchangeable or assuming that every member of a community thinks alike.</p>
+
+            <h3>1. Nature is not one single idea</h3>
+            <p>The word “nature” can suggest a world separate from human society: forests, rivers, mountains, animals and ecosystems beyond cities or farms. Other languages and knowledge traditions may organise relationships differently, without drawing the same boundary between humans and the rest of the living world. Neither vocabulary should be treated as universal.</p>
+            <p>In environmental humanities and the study of religion and ecology, researchers examine how worldviews, texts, rituals, ethics and everyday practices shape relationships with human and non-human life. This field brings together religious studies, history, anthropology, philosophy, ecology and environmental ethics. It does not replace ecological science; it asks additional questions about meaning, responsibility, value and belonging.</p>
+
+            <h3>2. Sacredness, reverence and ecological value</h3>
+            <p>For some people, a mountain, river, grove or animal is sacred in itself. For others, the natural world is understood as creation, a manifestation of divine generosity, a field of interdependence, a home entrusted to human care or a place where the sacred may be encountered. Some people feel reverence for the living world without holding religious beliefs.</p>
+            <p>These positions can overlap in practice, but they are not identical. Calling a landscape sacred may express a theological claim, a community's inherited relationship with place, a personal experience or a political demand for protection. A careful account identifies whose understanding is being described.</p>
+
+            <div className="academy-spirit-nature-map" role="group" aria-label="Four dimensions of relationship with a place: ecological, material, cultural and spiritual">
+              <div className="academy-spirit-nature-map-title">A PLACE CAN HOLD MANY RELATIONSHIPS</div>
+              <div className="academy-spirit-nature-map-grid">
+                <div><span>01 · ECOLOGICAL</span><strong>Living systems</strong><small>Habitats, biodiversity, water cycles and interdependence.</small></div>
+                <div><span>02 · MATERIAL</span><strong>Livelihood and care</strong><small>Food, shelter, medicine, work and shared resources.</small></div>
+                <div><span>03 · CULTURAL</span><strong>Memory and identity</strong><small>Language, history, stories, belonging and responsibility.</small></div>
+                <div><span>04 · SPIRITUAL</span><strong>Meaning and reverence</strong><small>Sacredness, ritual, prayer, gratitude and ancestral relations.</small></div>
+              </div>
+              <p className="academy-spirit-nature-map-note">These dimensions are a learning framework, not four separate compartments. A single place may carry several meanings at once, and communities may describe them differently.</p>
+            </div>
+
+            <h3>3. Hindu traditions: rivers, life and sacred presence</h3>
+            <p>Within diverse Hindu traditions, rivers, mountains, trees, animals and other features of the natural world may carry religious significance. The Ganga, for example, is revered by many Hindus and is connected with pilgrimage, ritual, purification, memory and daily life. Hindu traditions are internally diverse: philosophical schools, regional practices, devotional communities and individual interpretations do not produce one single environmental theology.</p>
+            <p>Reverence for a river also exists alongside complex realities such as pollution, infrastructure, public health, industry and unequal access to clean water. Religious meaning does not automatically solve environmental problems. It can motivate care, but practical protection also requires science, governance, community action and accountability.</p>
+
+            <h3>4. Buddhist traditions: interdependence, compassion and restraint</h3>
+            <p>Many Buddhist teachings examine impermanence, conditionality and the interdependence of phenomena. These ideas can support attention to how living beings and ecosystems depend on one another. Ethical commitments such as non-harming and compassion may also shape how practitioners think about animals, consumption and environmental responsibility.</p>
+            <p>Buddhist communities differ across regions, lineages and historical settings. It would be inaccurate to assume that every Buddhist interprets interdependence in the same way or that Buddhist identity guarantees environmentally sustainable behaviour. The relationship between teachings and actual social practice is a question for careful study.</p>
+
+            <h3>5. Jewish, Christian and Muslim traditions: creation, care and responsibility</h3>
+            <p>Jewish, Christian and Muslim traditions contain varied teachings about creation, human responsibility, limits, gratitude and the use of resources. Jewish discussions may draw on ideas such as stewardship and the prohibition against needless destruction. Christian approaches include creation care, gratitude, humility and debates about dominion and responsibility. Muslim environmental ethics may draw on concepts including trust, stewardship, balance and the prohibition of waste.</p>
+            <p>These are broad entry points, not complete summaries. Interpretations differ between denominations, legal and theological schools, regions and individuals. Within each tradition there are also active debates about consumption, land, climate justice, animal welfare and the responsibilities of institutions and governments.</p>
+
+            <h3>6. Daoist and Confucian perspectives: harmony, relationship and cultivated conduct</h3>
+            <p>Daoist texts and traditions often explore the Dao, natural processes, non-forcing and the limits of rigid human control. These themes have inspired reflections on living in responsive relationship with the world. Confucian traditions have developed ideas about moral cultivation, relational responsibility, social order and the wider patterns of Heaven and Earth.</p>
+            <p>Neither tradition should be reduced to the slogan “go with nature.” Their histories include different schools, texts, practices and debates. Contemporary environmental interpretations are also shaped by modern ecological and political concerns, which should be distinguished from historical teachings.</p>
+
+            <h3>7. Shinto and the significance of place</h3>
+            <p>In Shinto contexts, kami may be associated with particular places, natural features, ancestors and other forms of presence. Shrines, trees, mountains, waterfalls and other landscapes can be approached through specific forms of ritual respect and community practice. The relationship between a shrine and its surroundings is historically and locally situated.</p>
+            <p>Shinto is not simply “nature worship,” and kami should not be translated into a generic category of nature spirits without explanation. To understand a practice, look at the particular shrine, community, ritual and historical context rather than relying on a simplified description.</p>
+
+            <h3>8. Indigenous relationships with land and water are specific and living</h3>
+            <p>Many Indigenous peoples describe relationships with land, waters, plants, animals and ancestors in ways that connect ecological knowledge with identity, law, language, responsibilities and spiritual life. These relationships are not merely personal feelings about beautiful scenery. They may involve collective rights, governance, food systems, historical continuity and obligations to future generations.</p>
+            <p>There is no single Indigenous worldview. First Nations, Inuit, Métis, Maya and many other peoples are distinct, with different languages, territories, histories and knowledge protocols. Even within a named people, families, communities and knowledge holders may hold different perspectives. Identify the people and place being discussed, and listen to their own sources and voices.</p>
+
+            <h3>9. Maya lands and living knowledge: avoid one universal story</h3>
+            <p>Maya peoples are diverse and contemporary. Communities across Belize, Guatemala, Mexico, Honduras and elsewhere have distinct languages, local histories, religious lives and relationships with land and water. Archaeological evidence, hieroglyphic inscriptions, colonial documents, community histories, contemporary teachings and personal experiences are different kinds of sources. They can inform one another, but they should not be collapsed into a single timeless account.</p>
+            <p>When learning about a specific Maya community, name the community and language where possible, identify the knowledge holder or source, and distinguish documented evidence from a contemporary teaching or a personal interpretation. Do not present a private ceremony, local teaching or one Ajq'ij's explanation as a statement shared by all Maya peoples. Knowledge holders and communities determine what may be shared publicly.</p>
+
+            <h3>10. Reverence is not the same as romanticising nature</h3>
+            <p>Nature can inspire awe and belonging, but it can also involve danger, disease, drought, storms, crop failure, hunger and loss. Communities have always needed to make practical decisions about food, shelter, land and water. Romanticising nature as always gentle or harmonious can erase the real labour, risk and ecological knowledge involved in living with a place.</p>
+            <p>Likewise, describing Indigenous communities as naturally or universally “in harmony with nature” can turn living peoples into symbols and obscure political realities, land dispossession, conservation conflicts and differences within communities. Respect begins with specificity, not idealisation.</p>
+
+            <h3>11. Sacred landscapes, conservation and justice</h3>
+            <p>Conservation projects can protect habitats and species, but they can also create conflict when they exclude local or Indigenous communities from ancestral lands or restrict customary access without meaningful participation. A place may be described as protected while the people who have cared for it are denied their rights or livelihoods.</p>
+            <p>UNESCO's ethical principles for intangible cultural heritage emphasise the primary role of communities in safeguarding their heritage and the importance of transparent collaboration and free, prior, sustained and informed consent. In environmental decisions, ask who defines the problem, who benefits, who carries the costs, whose knowledge is recognised and who has authority to decide.</p>
+
+            <h3>12. From reverence to responsibility</h3>
+            <p>A feeling of connection can be a beginning, but it is not the same as responsible action. Care may involve reducing waste, learning local ecological realities, supporting community-led conservation, respecting access protocols, protecting water, restoring habitat or participating in collective decisions. The appropriate action depends on the place and the people affected.</p>
+            <p>Individual choices matter, but environmental responsibility cannot be placed only on individuals. Infrastructure, industry, public policy, land rights, economic systems and collective governance shape ecological outcomes. A mature ethic considers both personal conduct and structural conditions.</p>
+
+            <h3>13. A practical exercise: learn the story of one place</h3>
+            <p>Choose a place you can approach safely and respectfully: a riverbank, beach, garden, forest path or public green space. Do not enter restricted land or photograph people, ceremonies or cultural objects without permission. Spend a few minutes noticing what is present: water, soil, plants, animals, human activity, sounds and signs of change.</p>
+            <p>Then research the place using reliable local sources. Who lives nearby? Which community or authority has responsibilities there? What is its ecological significance? Is it connected to a cultural or sacred history? Are there access rules or conservation concerns? Record what you can verify, what remains unknown and whose permission or perspective would be needed before sharing more.</p>
+            <p>Finish with one practical action that respects the place and the people connected to it. The exercise is not to claim a spiritual connection on behalf of others. It is to deepen attention, knowledge and responsibility.</p>
+
+            <figure className="academy-article-figure">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mopan_River_in_Bullet_Tree_Falls.jpg" alt="The Mopan River flowing through Bullet Tree Falls in Belize, with green riverbanks and surrounding vegetation." loading="lazy" />
+              <figcaption>The Mopan River at Bullet Tree Falls, Belize. Photograph by Kaldari, Wikimedia Commons, CC0 1.0. The image is a geographical example, not an illustration of a single Maya belief or ceremony. <a href="https://commons.wikimedia.org/wiki/File:Mopan_River_in_Bullet_Tree_Falls.jpg" target="_blank" rel="noreferrer">Image source and licence</a>.</figcaption>
+            </figure>
+
+            <h3>Further learning: watch and explore</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Religion and a New Environmental Ethic</strong><p>Yale University scholars John Grim and Mary Evelyn Tucker discuss how religious worldviews can shape a renewed relationship with the natural world.</p><a href="https://www.youtube.com/watch?v=BG0bQ3SwDI8" target="_blank" rel="noreferrer">Watch the Yale discussion ↗</a></div>
+              <div className="academy-video-resource"><strong>Religion, Ecology, and Moral Imagination</strong><p>Christiana Zenner and Mary Evelyn Tucker explore the relationship between religious traditions, ecological responsibility and climate action.</p><a href="https://www.youtube.com/watch?v=4ur8sta8oRc" target="_blank" rel="noreferrer">Watch the Yale Forum conversation ↗</a></div>
+              <div className="academy-video-resource"><strong>Buddhism and the Climate Crisis</strong><p>Chris Ives discusses Buddhist ethics and environmental challenges through the Yale Forum on Religion and Ecology's multimedia resources.</p><a href="https://fore.yale.edu/World-Religions/Buddhism/Multimedia" target="_blank" rel="noreferrer">Explore the Yale video and podcast collection ↗</a></div>
+            </div>
+
+            <h3>Further reading and source notes</h3>
+            <div className="academy-article-reading-list">
+              <p><a href="https://link.springer.com/rwe/10.1007/978-3-662-70886-6_1-2" target="_blank" rel="noreferrer">Kearns &amp; Rigby · Eco-religious Studies (2026)</a> — an overview of the interdisciplinary study of religion, nature, culture and human relationships with non-human life.</p>
+              <p><a href="https://academic.oup.com/book/5829/chapter-abstract/149053947" target="_blank" rel="noreferrer">Gottlieb · Spirituality and Nature (2012)</a> — a discussion of sacred nature, Indigenous and ecofeminist spirituality, ecological change and social responsibility.</p>
+              <p><a href="https://www.amacad.org/publication/daedalus/introduction-emerging-alliance-world-religions-ecology" target="_blank" rel="noreferrer">American Academy of Arts and Sciences · The Emerging Alliance of World Religions and Ecology</a> — a comparative framework for studying relationships between religious traditions and the Earth.</p>
+              <p><a href="https://www.unep.org/en/who-we-are/about-us/faith-earth-initiative/religions-and-environmental-protection" target="_blank" rel="noreferrer">UN Environment Programme · Religions and Environmental Protection</a> — examples of environmental teachings and initiatives across traditions.</p>
+              <p><a href="https://www.unesco.org/en/biodiversity/culture" target="_blank" rel="noreferrer">UNESCO · Biodiversity: Culture and Values</a> — cultural diversity, Indigenous and local communities, and different relationships with biodiversity.</p>
+              <p><a href="https://ich.unesco.org/en/ethics-and-ich-00866" target="_blank" rel="noreferrer">UNESCO · Ethical Principles for Safeguarding Intangible Cultural Heritage</a> — community authority, participation, consent and respectful collaboration.</p>
+              <p><a href="https://www.uvm.edu/~skaza/publications/assets/worldreligions.pdf" target="_blank" rel="noreferrer">Comparative Perspectives of World Religions: Views of Nature and Implications for Land Management</a> — a comparative study that also notes the limits of broad generalisations about traditions.</p>
+            </div>
+            <p className="academy-article-editorial-note">Reverence becomes meaningful when it deepens understanding and responsibility. To belong to a place is not to possess it or speak for everyone connected to it. It is to learn its living realities, respect its histories and take care with the choices that shape its future.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-nature-belonging-reverence" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-nature-belonging-reverence" lessonTitle="Nature, Belonging and Reverence Across Traditions" />
         </details>
       </section>
 
