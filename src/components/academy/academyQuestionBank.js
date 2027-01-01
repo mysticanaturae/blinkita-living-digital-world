@@ -2380,7 +2380,29 @@ const academyQuestionBank = {
       "correctIndex": 1,
       "explanation": "Practice should be proportionate, informed and attentive to wellbeing. Intensity is not a reliable measure of insight or maturity."
     }
+  ],,
+
+  "academy-article-spirit-sacred-texts-context": [
+    {
+      "question": "Why is it important to distinguish the date of a surviving manuscript from the date of the text it contains?",
+      "options": ["They are always the same date.","A manuscript may be a later copy of a work composed or transmitted much earlier.","The manuscript date is irrelevant to historical research.","Only the oldest surviving manuscript can contain an accurate reading."],
+      "correctIndex": 1,
+      "explanation": "A surviving manuscript is a witness to a text at one point in its transmission. The work itself may have been composed, compiled or transmitted earlier."
+    },
+    {
+      "question": "What is a responsible way to approach a translated sacred passage?",
+      "options": ["Assume the translation reproduces every nuance exactly.","Use only a translation that agrees with your preferred interpretation.","Record the translator and edition, read the wider context, and compare versions when key wording matters.","Ignore genre and historical context."],
+      "correctIndex": 2,
+      "explanation": "Translation involves choices. Naming the edition and translator, reading the wider passage and comparing translations helps readers understand those choices."
+    },
+    {
+      "question": "Which statement best describes oral and written transmission?",
+      "options": ["Oral traditions are always unreliable and writing is always exact.","Oral and written forms can interact, overlap and support one another in different historical settings.","A tradition becomes authentic only after it is written down.","Oral transmission never uses disciplined methods."],
+      "correctIndex": 1,
+      "explanation": "Oral and written forms often develop together. Both have specific methods, strengths, limits and historical contexts."
+    }
   ],
+
 
 
 
