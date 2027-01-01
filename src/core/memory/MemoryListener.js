@@ -10,9 +10,9 @@ Version 1.2
 ==========================================
 */
 
-import { subscribe } from "../events/EventBus";
-import { WorldMemory } from "./WorldMemory";
-import { EventTypes } from "../events/EventTypes";
+import { subscribe } from "../events/EventBus.js";
+import { WorldMemory } from "./WorldMemory.js";
+import { EventTypes } from "../events/EventTypes.js";
 
 function handlePortalEntered(event) {
     WorldMemory.rememberPortalVisit(event.payload.portalId);

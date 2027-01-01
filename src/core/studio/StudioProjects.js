@@ -1,6 +1,6 @@
-import { createEvent } from "../events/EventFactory";
-import { emit } from "../events/EventBus";
-import { EventTypes } from "../events/EventTypes";
+import { createEvent } from "../events/EventFactory.js";
+import { emit } from "../events/EventBus.js";
+import { EventTypes } from "../events/EventTypes.js";
 
 const STORAGE_KEY = "blinkita_studio_projects_v1";
 

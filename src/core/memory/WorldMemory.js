@@ -11,9 +11,9 @@ Version 3.1
 ==========================================
 */
 
-import { addWorldMemory } from "../state/WorldState";
-import { createMemory } from "./MemoryFactory";
-import { MemoryTypes } from "./MemoryTypes";
+import { addWorldMemory } from "../state/WorldState.js";
+import { createMemory } from "./MemoryFactory.js";
+import { MemoryTypes } from "./MemoryTypes.js";
 
 export const WorldMemory = {
     rememberPortalVisit(portalId) {
