@@ -54,12 +54,13 @@ export default function AcademyProgressDashboard({ lessonLinks = {} }) {
       }))
     )
   );
+  const publishedLessons = allLessons.filter(lesson => lesson.articleId);
   const completedSet = new Set(data.completedLessons);
-  const totalLessons = allLessons.length;
-  const completedCount = allLessons.filter(lesson => lesson.articleId && completedSet.has(lesson.articleId)).length;
+  const totalLessons = publishedLessons.length;
+  const completedCount = publishedLessons.filter(lesson => completedSet.has(lesson.articleId)).length;
   const totalModules = academyCurriculum.reduce((sum, program) => sum + program.modules.length, 0);
   const passedModules = Object.values(data.moduleResults).filter(item => item && item.passed).length;
-  const nextLesson = allLessons.find(lesson => lesson.articleId && !completedSet.has(lesson.articleId));
+  const nextLesson = publishedLessons.find(lesson => !completedSet.has(lesson.articleId));
   const finalPassed = data.finalResult.quizPassed === true;
   const finalAssessmentStatus = finalPassed ? "PASSED" : data.finalResult.attempts > 0 ? "IN PROGRESS" : "NOT STARTED";
   const finalPortfolioItems = Array.isArray(data.finalResult.deliverables) ? data.finalResult.deliverables.length : 0;
@@ -88,13 +89,15 @@ export default function AcademyProgressDashboard({ lessonLinks = {} }) {
         <div><strong>{finalAssessmentStatus}</strong><span>FINAL KNOWLEDGE ASSESSMENT</span></div>
       </div>
 
+      <p className="academy-progress-note">Progress totals include only lessons with published articles. Planned chapters marked Coming Soon are not included.</p>
+
       <div className="academy-progress-bar" role="progressbar" aria-label="Academy lesson completion" aria-valuemin="0" aria-valuemax={totalLessons} aria-valuenow={completedCount}>
         <span style={{ width: percent + "%" }} />
       </div>
 
       <div className="academy-progress-programs">
         {academyCurriculum.map(program => {
-          const programLessons = allLessons.filter(lesson => lesson.programId === program.id);
+          const programLessons = publishedLessons.filter(lesson => lesson.programId === program.id);
           const programDone = programLessons.filter(lesson => lesson.articleId && completedSet.has(lesson.articleId)).length;
           const programPercent = programLessons.length ? Math.round(programDone / programLessons.length * 100) : 0;
           const programModules = program.modules.filter((module, index) => data.moduleResults[program.id + "-" + index]?.passed).length;
