@@ -106,3 +106,35 @@
  .offer-form-footer { align-items:stretch; flex-direction:column; }
  .offer-form-footer .market-save-draft { width:100%; }
 }
+\n
+.offer-ai-source {
+  display:grid;
+  gap:9px;
+  margin-bottom:20px;
+  padding:15px;
+  border:1px solid rgba(53,111,91,.15);
+  border-radius:12px;
+  background:rgba(234,243,233,.55);
+}
+.offer-ai-source label,.offer-ai-results h3 {
+  color:#a8752e;
+  font-size:.62rem;
+  font-weight:800;
+  letter-spacing:.12em;
+}
+.offer-ai-source p { margin:0; color:#71847a; font-size:.74rem; line-height:1.6; }
+.offer-ai-source textarea {
+  width:100%; min-width:0; box-sizing:border-box; padding:11px 12px;
+  border:1px solid rgba(53,111,91,.2); border-radius:9px;
+  color:#285b4e; background:#fffef9; font:400 .82rem/1.55 Arial,sans-serif;
+}
+.offer-ai-source button { justify-self:start; }
+.offer-ai-results {
+  display:grid; gap:8px; margin:0 0 20px; padding:16px;
+  border:1px solid rgba(53,111,91,.15); border-radius:12px; background:#fffef9;
+  color:#536f62; font-size:.78rem; line-height:1.65;
+}
+.offer-ai-results h3 { margin:0; }
+.offer-ai-results p { margin:5px 0; }
+.offer-ai-results ul { margin:5px 0; padding-left:20px; }
+@media(max-width:760px) { .offer-ai-source button { width:100%; } }

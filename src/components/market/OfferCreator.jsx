@@ -28,7 +28,7 @@ function suggestedType(asset) {
 export default function OfferCreator() {
   const [assets, setAssets] = useState([]);
   const [selectedId, setSelectedId] = useState("");
-  const [draft, setDraft] = useState(EMPTY);
+  const [draft, setDraft] = useState(EMPTY);\n  const [sourceMaterial, setSourceMaterial] = useState("");\n  const [aiBusy, setAiBusy] = useState(false);\n  const [aiResult, setAiResult] = useState(null);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
   const [error, setError] = useState("");
@@ -55,9 +55,9 @@ export default function OfferCreator() {
       ...EMPTY,
       title: asset.bookIntelligence?.profile?.title || String(asset.name || "").replace(/\.[^.]+$/, ""),
       type: suggestedType(asset),
-      summary: asset.bookIntelligence?.profile?.summary || asset.description || "",
-      audience: asset.bookIntelligence?.fields?.audience || "",
-      outcome: asset.bookIntelligence?.fields?.promise || "",
+      summary: intelligence?.profile?.summary || asset.description || "",
+      audience: intelligence?.fields?.audience || "",
+      outcome: intelligence?.fields?.promise || "",
       contents: asset.bookIntelligence?.profile?.chapterSummaries?.map(item => item.title ? item.title + ": " + item.summary : item.summary).join("\n") || "",
       delivery: asset.category === "audio" ? "Digital audio file" : asset.category === "document" ? "Digital document / PDF" : "",
       price: "",
@@ -69,7 +69,51 @@ export default function OfferCreator() {
     setDraft(current => ({ ...current, [field]: value }));
   }
 
-  async function save() {
+
+  async function prepareWithAI() {
+    if (!selected) return;
+    setAiBusy(true);
+    setError("");
+    setNotice("");
+    setAiResult(null);
+    try {
+      const response = await fetch("/api/book-assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          action: "prepare-offer",
+          offer: {
+            title: draft.title,
+            type: draft.type,
+            sourceName: selected.name,
+            description: selected.description || "",
+            tags: (selected.tags || []).join(", "),
+            material: sourceMaterial
+          }
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "AI could not prepare this offer.");
+      const prepared = result.draft;
+      setDraft(current => ({
+        ...current,
+        title: prepared.offer.title || current.title,
+        type: prepared.offer.type || current.type,
+        summary: prepared.offer.summary || current.summary,
+        audience: prepared.offer.audience || current.audience,
+        outcome: prepared.offer.outcome || current.outcome,
+        contents: prepared.offer.contents || current.contents,
+        delivery: prepared.offer.delivery || current.delivery
+      }));
+      setAiResult(prepared);
+      setNotice("AI has prepared an editable offer draft from the source material. Review all details before saving.");
+    } catch (reason) {
+      setError(reason.message || "AI offer preparation failed.");
+    } finally {
+      setAiBusy(false);
+    }
+  }
+\n  async function save() {
     if (!selected) {
       setError("Choose a source item from your Creative Archive first.");
       return;
@@ -148,7 +192,7 @@ export default function OfferCreator() {
                 <strong>{selected.name}</strong>
                 <small>Your source file remains in Creative Archive. This is a separate offer draft.</small>
               </div>
-              <div className="offer-form-grid">
+              <div className="offer-ai-source">\n                <label htmlFor="offer-source-material">SOURCE MATERIAL FOR AI</label>\n                <p>For audio and video, add a transcript or describe the actual content. For a book already analysed by BLINKITA AI, its summary and chapter notes are prefilled. The original file is not uploaded again by this action.</p>\n                <textarea id="offer-source-material" rows="6" value={sourceMaterial} onChange={event => setSourceMaterial(event.target.value)} placeholder="Paste a transcript, programme outline, session description, course lessons or a detailed explanation of what is included..." />\n                <button type="button" className="market-save-draft" onClick={prepareWithAI} disabled={aiBusy}>{aiBusy ? "PREPARING OFFER..." : "✧ PREPARE OFFER WITH AI"}</button>\n              </div>\n              {aiResult && <div className="offer-ai-results"><h3>AI MARKETING STARTER</h3>{aiResult.offer.positioning && <p><strong>Positioning:</strong> {aiResult.offer.positioning}</p>}{aiResult.offer.keyBenefits?.length > 0 && <div><strong>Key value points</strong><ul>{aiResult.offer.keyBenefits.map((item,index)=><li key={index}>{item}</li>)}</ul></div>}{aiResult.offer.questionsForCreator?.length > 0 && <div><strong>Needs your confirmation</strong><ul>{aiResult.offer.questionsForCreator.map((item,index)=><li key={index}>{item}</li>)}</ul></div>}{aiResult.marketing.shortDescription && <div><strong>Short listing description</strong><p>{aiResult.marketing.shortDescription}</p></div>}{aiResult.marketing.socialPost && <div><strong>Social post draft</strong><p>{aiResult.marketing.socialPost}</p></div>}{aiResult.marketing.emailSubject && <div><strong>Email idea</strong><p>{aiResult.marketing.emailSubject}</p><p>{aiResult.marketing.emailBody}</p></div>}</div>}\n              <div className="offer-form-grid">
                 <label>OFFER TITLE<input value={draft.title} onChange={event => update("title", event.target.value)} placeholder="Give your offer a clear name" /></label>
                 <label>OFFER TYPE<select value={draft.type} onChange={event => update("type", event.target.value)}>{OFFER_TYPES.map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></label>
                 <label className="offer-form-wide">WHAT IS THIS OFFER ABOUT?<textarea rows="4" value={draft.summary} onChange={event => update("summary", event.target.value)} placeholder="Describe what you are offering in your own words. You can refine this later." /></label>
