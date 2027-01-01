@@ -50,6 +50,10 @@ function handleCircleUpdated(event) { WorldMemory.rememberCircleUpdated(event.pa
 function handleCircleMemberJoined(event) { WorldMemory.rememberCircleMemberJoined(event.payload); }
 function handleCircleMemberLeft(event) { WorldMemory.rememberCircleMemberLeft(event.payload); }
 function handleCircleArchived(event) { WorldMemory.rememberCircleArchived(event.payload); }
+function handleCircleListingShared(event) { WorldMemory.rememberCircleListingShared(event.payload); }
+function handleAmbassadorJoined(event) { WorldMemory.rememberAmbassadorJoined(event.payload); }
+function handleAmbassadorUpdated(event) { WorldMemory.rememberAmbassadorUpdated(event.payload); }
+function handleAmbassadorLeft(event) { WorldMemory.rememberAmbassadorLeft(event.payload); }
 
 let initialized = false;
 
@@ -73,6 +77,10 @@ export function initializeMemoryListener() {
     subscribe(EventTypes.CIRCLE_MEMBER_JOINED, handleCircleMemberJoined);
     subscribe(EventTypes.CIRCLE_MEMBER_LEFT, handleCircleMemberLeft);
     subscribe(EventTypes.CIRCLE_ARCHIVED, handleCircleArchived);
+    subscribe(EventTypes.CIRCLE_LISTING_SHARED, handleCircleListingShared);
+    subscribe(EventTypes.AMBASSADOR_JOINED, handleAmbassadorJoined);
+    subscribe(EventTypes.AMBASSADOR_UPDATED, handleAmbassadorUpdated);
+    subscribe(EventTypes.AMBASSADOR_LEFT, handleAmbassadorLeft);
     initialized = true;
     return true;
 }

@@ -3,6 +3,7 @@ import "./BlinkitaCommunity.css";
 import ExpandableSection from "../shared/ExpandableSection";
 import { getWorldState } from "../../core/state/WorldState.js";
 import { Circles } from "../../ecosystem/Circles.js";
+import { Ambassadors } from "../../ecosystem/Ambassadors.js";
 
 const communityPaths = [
     {
@@ -55,6 +56,16 @@ export default function BlinkitaCommunity() {
     const [description, setDescription] = React.useState("");
     const [visibility, setVisibility] = React.useState("private");
     const [notice, setNotice] = React.useState("");
+    const [ambassador, setAmbassador] = React.useState(() => {
+        const creatorId = getWorldState()?.creator?.id;
+        return creatorId ? Ambassadors.getByCreator(creatorId) : null;
+    });
+    const [ambassadorName, setAmbassadorName] = React.useState(() => getWorldState()?.creator?.identity?.name || "");
+    const [ambassadorLocality, setAmbassadorLocality] = React.useState("");
+    const [ambassadorCountry, setAmbassadorCountry] = React.useState("");
+    const [ambassadorBio, setAmbassadorBio] = React.useState("");
+    const [ambassadorConsent, setAmbassadorConsent] = React.useState(false);
+    const [ambassadorNotice, setAmbassadorNotice] = React.useState("");
 
     function refreshCircles() {
         setCircles(Circles.list());
@@ -92,6 +103,41 @@ export default function BlinkitaCommunity() {
         setVisibility("private");
         setNotice("Your Circle has been created in this browser.");
         refreshCircles();
+    }
+
+    function joinAmbassadors(event) {
+        event.preventDefault();
+        const creatorId = getWorldState()?.creator?.id;
+        if (!creatorId) {
+            setAmbassadorNotice("Your Creator profile is not ready yet. Complete the initial setup first.");
+            return;
+        }
+        const result = Ambassadors.join({
+            creatorId,
+            displayName: ambassadorName,
+            locality: ambassadorLocality,
+            country: ambassadorCountry,
+            bio: ambassadorBio,
+            consent: ambassadorConsent
+        });
+        if (!result.ok) {
+            const messages = {
+                "consent-required": "Please confirm that you want your public name and chosen region to appear in the Ambassador network.",
+                "profile-fields-required": "Add your public name, locality and country before joining.",
+                "storage-unavailable": "This browser could not save your Ambassador profile."
+            };
+            setAmbassadorNotice(messages[result.reason] || "The Ambassador profile could not be saved.");
+            return;
+        }
+        setAmbassador(result.ambassador);
+        setAmbassadorNotice("Your Ambassador light is now part of the local network preview.");
+    }
+
+    function leaveAmbassadors() {
+        const creatorId = getWorldState()?.creator?.id;
+        const result = Ambassadors.leave(creatorId);
+        setAmbassador(result.ok ? result.ambassador : null);
+        setAmbassadorNotice(result.ok ? "Your public Ambassador light has been switched off." : "The Ambassador profile could not be updated.");
     }
 
     function archiveCircle(circleId) {
@@ -206,6 +252,67 @@ export default function BlinkitaCommunity() {
                         cross-account membership, shared Market listings and community discovery will be connected
                         when the platform backend is ready. Private Market drafts are never shared.
                     </p>
+                </section>
+            </ExpandableSection>
+
+            <ExpandableSection
+                className="community-ambassadors-disclosure"
+                eyebrow="BLINKITA AMBASSADORS"
+                title="Let your light appear on the world map"
+                description="Choose the place you want to represent. Your location is entered by you, never collected automatically."
+            >
+                <section className="community-ambassadors">
+                    <div className="community-ambassador-intro">
+                        <span className="community-ambassador-light" aria-hidden="true">✦</span>
+                        <div>
+                            <h2>THE BLINKITA LIGHT NETWORK</h2>
+                            <p>Each light represents a creator who has chosen to be visible in the community. Nearby lights can later open a profile and its public Market presence.</p>
+                        </div>
+                    </div>
+                    {ambassador?.status === "active" ? (
+                        <div className="community-ambassador-active">
+                            <div>
+                                <span className="community-circle-eyebrow">YOUR LIGHT IS ON</span>
+                                <h3>{ambassador.displayName}</h3>
+                                <p>{ambassador.locality}, {ambassador.country}</p>
+                                {ambassador.bio && <p>{ambassador.bio}</p>}
+                            </div>
+                            <button type="button" className="community-circle-archive" onClick={leaveAmbassadors}>TURN OFF MY LIGHT</button>
+                        </div>
+                    ) : (
+                        <form className="community-ambassador-form" onSubmit={joinAmbassadors}>
+                            <label>PUBLIC NAME<input value={ambassadorName} onChange={event => setAmbassadorName(event.target.value)} maxLength={80} required placeholder="The name people will see" /></label>
+                            <label>YOUR TOWN OR REGION<input value={ambassadorLocality} onChange={event => setAmbassadorLocality(event.target.value)} maxLength={100} required placeholder="For example, Hopkins" /></label>
+                            <label>COUNTRY<input value={ambassadorCountry} onChange={event => setAmbassadorCountry(event.target.value)} maxLength={100} required placeholder="For example, Belize" /></label>
+                            <label className="community-ambassador-bio">A SHORT INTRODUCTION <span>OPTIONAL</span><textarea value={ambassadorBio} onChange={event => setAmbassadorBio(event.target.value)} rows={3} maxLength={240} placeholder="What are you creating or connecting around?" /></label>
+                            <label className="community-ambassador-consent">
+                                <input type="checkbox" checked={ambassadorConsent} onChange={event => setAmbassadorConsent(event.target.checked)} />
+                                <span>I agree to show my public name and the town/region and country I entered in the BLINKITA Ambassador network. I can turn off my light at any time.</span>
+                            </label>
+                            <button type="submit" className="community-circle-submit">ADD MY LIGHT</button>
+                        </form>
+                    )}
+                    {ambassadorNotice && <p className="community-circle-notice" role="status">{ambassadorNotice}</p>}
+                    <div className="community-ambassador-regions">
+                        <div className="community-circle-list-heading">
+                            <div><span className="community-circle-eyebrow">PUBLIC COMMUNITY PRESENCE</span><h2>LIGHTS BY REGION</h2></div>
+                            <span className="community-circle-count">{Ambassadors.getPublicLights().reduce((sum, item) => sum + item.count, 0)}</span>
+                        </div>
+                        {Ambassadors.getPublicLights().length ? (
+                            <div className="community-ambassador-light-grid">
+                                {Ambassadors.getPublicLights().map(light => (
+                                    <article className="community-ambassador-region" key={light.id}>
+                                        <span className="community-ambassador-region-symbol" aria-hidden="true">✦</span>
+                                        <div><h3>{light.locality}</h3><p>{light.country}</p><span>{light.count} {light.count === 1 ? "light" : "lights"}</span></div>
+                                        <div className="community-ambassador-names">{light.ambassadors.map(person => <span key={person.id}>{person.displayName}</span>)}</div>
+                                    </article>
+                                ))}
+                            </div>
+                        ) : (
+                            <div className="community-circle-empty"><span aria-hidden="true">✧</span><h3>The first lights are waiting to appear.</h3><p>When creators opt in, their chosen regions will begin to illuminate the network.</p></div>
+                        )}
+                    </div>
+                    <p className="community-circle-foundation-note"><strong>Privacy by design:</strong> no GPS, street address or automatic location lookup is used. This is a local browser preview; a shared global map and cross-account profiles will require the platform backend and a real map layer.</p>
                 </section>
             </ExpandableSection>
 

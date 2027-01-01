@@ -67,3 +67,27 @@ test("only the owner can update or archive a Circle, and owners cannot leave it"
     assert.equal(Circles.list().some(circle => circle.id === created.circle.id), false);
     assert.equal(Circles.list({ includeArchived: true }).some(circle => circle.id === created.circle.id), true);
 });
+
+test("only public published Market listings can be shared with a Circle", () => {
+    const created = Circles.create({
+        name: "Public Creators",
+        visibility: "discoverable",
+        owner: { id: "owner-share", name: "Owner" }
+    });
+    const draft = Circles.sharePublishedListing(created.circle.id, "owner-share", {
+        id: "listing-draft", title: "Draft", status: "draft", visibility: "private"
+    });
+    assert.equal(draft.reason, "public-published-listing-required");
+
+    const shared = Circles.sharePublishedListing(created.circle.id, "owner-share", {
+        id: "listing-public", title: "Published Book", status: "published",
+        visibility: "public", category: "Book", publicUrl: "https://example.com/book"
+    });
+    assert.equal(shared.ok, true);
+    assert.equal(shared.circle.sharedListings.length, 1);
+    assert.equal(shared.circle.sharedListings[0].title, "Published Book");
+    assert.equal(Circles.sharePublishedListing(created.circle.id, "owner-share", {
+        id: "listing-public", title: "Published Book", status: "published", visibility: "public"
+    }).alreadyShared, true);
+    assert.equal(Circles.unshareListing(created.circle.id, "owner-share", "listing-public").ok, true);
+});

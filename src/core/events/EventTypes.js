@@ -49,5 +49,9 @@ export const EventTypes = {
     CIRCLE_UPDATED: "circle_updated",
     CIRCLE_MEMBER_JOINED: "circle_member_joined",
     CIRCLE_MEMBER_LEFT: "circle_member_left",
-    CIRCLE_ARCHIVED: "circle_archived"
+    CIRCLE_ARCHIVED: "circle_archived",
+    CIRCLE_LISTING_SHARED: "circle_listing_shared",
+    AMBASSADOR_JOINED: "ambassador_joined",
+    AMBASSADOR_UPDATED: "ambassador_updated",
+    AMBASSADOR_LEFT: "ambassador_left"
 };

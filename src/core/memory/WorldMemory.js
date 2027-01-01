@@ -121,6 +121,22 @@ export const WorldMemory = {
         });
     },
 
+    rememberCircleListingShared(data) {
+        return this.storeMemory({ type: MemoryTypes.CIRCLE_LISTING_SHARED, message: `A public Market listing was shared with Circle: ${data.name}.`, data, importance: 3 });
+    },
+
+    rememberAmbassadorJoined(data) {
+        return this.storeMemory({ type: MemoryTypes.AMBASSADOR_JOINED, message: `${data.displayName} joined the BLINKITA Ambassador network from ${data.locality}, ${data.country}.`, data, importance: 3 });
+    },
+
+    rememberAmbassadorUpdated(data) {
+        return this.storeMemory({ type: MemoryTypes.AMBASSADOR_UPDATED, message: `${data.displayName} updated their Ambassador presence.`, data, importance: 1 });
+    },
+
+    rememberAmbassadorLeft(data) {
+        return this.storeMemory({ type: MemoryTypes.AMBASSADOR_LEFT, message: `${data.displayName} withdrew from the Ambassador network.`, data, importance: 2 });
+    },
+
     rememberEvolution(data) {
         return this.storeMemory({
             type: MemoryTypes.WORLD_EVOLUTION,

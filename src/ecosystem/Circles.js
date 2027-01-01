@@ -200,6 +200,50 @@ export const Circles = {
         return { ok: true, circle: updated };
     },
 
+    sharePublishedListing(circleId, ownerId, listing) {
+        const circles = readCircles();
+        const index = circles.findIndex(circle => circle.id === circleId);
+        if (index < 0) return { ok: false, reason: "circle-not-found" };
+        const circle = circles[index];
+        if (circle.ownerId !== ownerId) return { ok: false, reason: "owner-permission-required" };
+        if (circle.status !== "active") return { ok: false, reason: "circle-not-active" };
+        if (circle.visibility === "private") return { ok: false, reason: "circle-not-shareable" };
+        if (!listing || listing.status !== "published" || listing.visibility !== "public") {
+            return { ok: false, reason: "public-published-listing-required" };
+        }
+        const listingId = String(listing.id || "").trim();
+        const title = String(listing.title || "").trim();
+        if (!listingId || !title) return { ok: false, reason: "listing-details-required" };
+        const shared = {
+            listingId,
+            title: title.slice(0, 120),
+            category: String(listing.category || "").slice(0, 60),
+            publicUrl: String(listing.publicUrl || "").slice(0, 500),
+            sharedAt: new Date().toISOString()
+        };
+        if (circle.sharedListings.some(item => item.listingId === listingId)) {
+            return { ok: true, alreadyShared: true, circle };
+        }
+        const updated = { ...circle, sharedListings: [...circle.sharedListings, shared], updatedAt: new Date().toISOString() };
+        circles[index] = updated;
+        if (!writeCircles(circles)) return { ok: false, reason: "storage-unavailable" };
+        emitCircleEvent(EventTypes.CIRCLE_LISTING_SHARED, updated, { listingId, listingTitle: shared.title });
+        return { ok: true, circle: updated };
+    },
+
+    unshareListing(circleId, ownerId, listingId) {
+        const circles = readCircles();
+        const index = circles.findIndex(circle => circle.id === circleId);
+        if (index < 0) return { ok: false, reason: "circle-not-found" };
+        const circle = circles[index];
+        if (circle.ownerId !== ownerId) return { ok: false, reason: "owner-permission-required" };
+        const updated = { ...circle, sharedListings: circle.sharedListings.filter(item => item.listingId !== listingId), updatedAt: new Date().toISOString() };
+        if (updated.sharedListings.length === circle.sharedListings.length) return { ok: false, reason: "listing-not-shared" };
+        circles[index] = updated;
+        if (!writeCircles(circles)) return { ok: false, reason: "storage-unavailable" };
+        return { ok: true, circle: updated };
+    },
+
     archive(circleId, ownerId) {
         const circles = readCircles();
         const index = circles.findIndex(circle => circle.id === circleId);
