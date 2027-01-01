@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./BlinkitaStudio.css";
 import {
@@ -359,11 +359,6 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
   const [activeSectionId, setActiveSectionId] = useState(config.sections[0].id);
   const [activeStage, setActiveStage] = useState(project.stage || "idea");
   const activeSection = config.sections.find(section => section.id === activeSectionId) || config.sections[0];
-
-  useEffect(() => {
-    setActiveSectionId(config.sections[0].id);
-    setActiveStage(project.stage || "idea");
-  }, [project.id, project.type]);
 
   function updateField(fieldId, value) {
     onUpdate({ workspace: { ...workspace, [fieldId]: value } });
