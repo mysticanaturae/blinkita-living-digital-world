@@ -30,6 +30,25 @@ export function isSafePublicUrl(value) {
     }
 }
 
+
+async function hashInvitationToken(token) {
+    const value = cleanText(token, 200);
+    if (!/^[a-f0-9]{64}$/i.test(value)) throw new Error("This Circle invitation link is invalid.");
+    const cryptoApi = globalThis.crypto;
+    if (!cryptoApi?.subtle) throw new Error("Secure invitation verification is not available in this browser.");
+    const bytes = new TextEncoder().encode(value.toLowerCase());
+    const digest = await cryptoApi.subtle.digest("SHA-256", bytes);
+    return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, "0")).join("");
+}
+
+function createSecureInvitationToken() {
+    const cryptoApi = globalThis.crypto;
+    if (!cryptoApi?.getRandomValues) throw new Error("Secure invitation generation is not available in this browser.");
+    const bytes = new Uint8Array(32);
+    cryptoApi.getRandomValues(bytes);
+    return Array.from(bytes, byte => byte.toString(16).padStart(2, "0")).join("");
+}
+
 async function authenticatedContext() {
     const status = getSupabaseConfigurationStatus();
     if (!status.configured) throw new Error(status.message);
@@ -207,6 +226,103 @@ export const PublicMultiverseCloud = {
             }
         });
         return rows?.[0] || null;
+    },
+
+
+    async createMyCircleInvitation(circleId) {
+        const { session, userId } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        if (!id) throw new Error("A Circle reference is required.");
+        const token = createSecureInvitationToken();
+        const tokenHash = await hashInvitationToken(token);
+        const expiresAt = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString();
+        const rows = await request("blinkita_circle_invitations", {
+            method: "POST",
+            session,
+            body: { circle_id: id, invited_by: userId, token_hash: tokenHash, expires_at: expiresAt }
+        });
+        if (!rows?.[0]?.id) throw new Error("The invitation could not be created.");
+        return { id: rows[0].id, token, expiresAt: rows[0].expires_at || expiresAt };
+    },
+
+    async listMyCircleInvitations(circleId) {
+        const { session } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        if (!id) throw new Error("A Circle reference is required.");
+        const rows = await request("blinkita_circle_invitations", {
+            session,
+            query: `select=id,created_at,expires_at,accepted_at,revoked_at&circle_id=eq.${encodeURIComponent(id)}&order=created_at.desc`
+        });
+        return Array.isArray(rows) ? rows : [];
+    },
+
+    async revokeMyCircleInvitation(invitationId) {
+        const { session } = await authenticatedContext();
+        const id = cleanText(invitationId, 80);
+        if (!id) throw new Error("An invitation reference is required.");
+        return request("blinkita_circle_invitations", {
+            method: "PATCH",
+            session,
+            query: `id=eq.${encodeURIComponent(id)}&accepted_at=is.null&revoked_at=is.null`,
+            body: { revoked_at: new Date().toISOString() }
+        });
+    },
+
+    async listMyCircleMembers(circleId) {
+        const { session } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        if (!id) throw new Error("A Circle reference is required.");
+        const rows = await request("blinkita_circle_memberships", {
+            session,
+            query: `select=member_user_id,joined_at&circle_id=eq.${encodeURIComponent(id)}&order=joined_at.asc`
+        });
+        return Array.isArray(rows) ? rows : [];
+    },
+
+    async removeMyCircleMember(circleId, memberUserId) {
+        const { session } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        const memberId = cleanText(memberUserId, 80);
+        if (!id || !memberId) throw new Error("A Circle and member reference are required.");
+        return request("blinkita_circle_memberships", {
+            method: "DELETE",
+            session,
+            query: `circle_id=eq.${encodeURIComponent(id)}&member_user_id=eq.${encodeURIComponent(memberId)}`,
+            prefer: "return=minimal"
+        });
+    },
+
+    async acceptCircleInvitation(token) {
+        const { session } = await authenticatedContext();
+        const tokenHash = await hashInvitationToken(token);
+        const response = await fetch(`${supabaseConfig.url}/rest/v1/rpc/blinkita_accept_circle_invitation`, {
+            method: "POST",
+            headers: {
+                apikey: supabaseConfig.anonKey,
+                Authorization: `Bearer ${session.access_token}`,
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ p_token_hash: tokenHash })
+        });
+        const payload = await response.json().catch(() => null);
+        if (!response.ok) throw new Error(payload?.message || payload?.hint || "This invitation is invalid, expired or no longer available.");
+        return Array.isArray(payload) ? payload[0] || null : payload;
+    },
+
+    async listMyCircleMemberships() {
+        const { session } = await authenticatedContext();
+        const memberships = await request("blinkita_circle_memberships", {
+            session,
+            query: "select=circle_id,joined_at&order=joined_at.desc"
+        });
+        if (!Array.isArray(memberships) || !memberships.length) return [];
+        return Promise.all(memberships.map(async membership => {
+            const rows = await request(CIRCLE_TABLE, {
+                session,
+                query: `select=id,name,description,visibility,status,owner_user_id& id=eq.${encodeURIComponent(membership.circle_id)}&status=eq.active&limit=1`.replace("& id=", "&id=")
+            });
+            return rows?.[0] ? { ...rows[0], joined_at: membership.joined_at } : null;
+        })).then(rows => rows.filter(Boolean));
     },
 
     async archiveMyCircle(circleId) {
