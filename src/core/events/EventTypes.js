@@ -37,5 +37,11 @@ export const EventTypes = {
     STAGE_CHANGED: "stage_changed",
     STUDIO_PROJECT_CREATED: "studio_project_created",
     STUDIO_PROJECT_UPDATED: "studio_project_updated",
-    STUDIO_PROJECT_REMOVED: "studio_project_removed"
+    STUDIO_PROJECT_REMOVED: "studio_project_removed",
+    ARCHIVE_ASSET_ADDED: "archive_asset_added",
+    ARCHIVE_ASSET_UPDATED: "archive_asset_updated",
+    ARCHIVE_ASSET_REMOVED: "archive_asset_removed",
+    LIBRARY_BOOK_PUBLISHED: "library_book_published",
+    LIBRARY_BOOK_IMPORTED: "library_book_imported",
+    LIBRARY_BOOK_REMOVED: "library_book_removed"
 };

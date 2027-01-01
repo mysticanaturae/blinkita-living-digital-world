@@ -68,6 +68,30 @@ export const WorldMemory = {
         });
     },
 
+    rememberArchiveAssetAdded(asset) {
+        return this.storeMemory({ type: MemoryTypes.ARCHIVE_ASSET_ADDED, message: `A file was added to Creative Archive: ${asset.name}.`, data: asset, importance: 2 });
+    },
+
+    rememberArchiveAssetUpdated(asset) {
+        return this.storeMemory({ type: MemoryTypes.ARCHIVE_ASSET_UPDATED, message: `Creative Archive metadata was updated: ${asset.name}.`, data: asset, importance: 1 });
+    },
+
+    rememberArchiveAssetRemoved(asset) {
+        return this.storeMemory({ type: MemoryTypes.ARCHIVE_ASSET_REMOVED, message: `A file was removed from Creative Archive: ${asset.name}.`, data: asset, importance: 2 });
+    },
+
+    rememberLibraryBookPublished(book) {
+        return this.storeMemory({ type: MemoryTypes.LIBRARY_BOOK_PUBLISHED, message: `A book was published to Library: ${book.title}.`, data: book, importance: 4 });
+    },
+
+    rememberLibraryBookImported(book) {
+        return this.storeMemory({ type: MemoryTypes.LIBRARY_BOOK_IMPORTED, message: `A book was restored to Library: ${book.title}.`, data: book, importance: 3 });
+    },
+
+    rememberLibraryBookRemoved(book) {
+        return this.storeMemory({ type: MemoryTypes.LIBRARY_BOOK_REMOVED, message: `A book was removed from Library: ${book.title}.`, data: book, importance: 2 });
+    },
+
     rememberEvolution(data) {
         return this.storeMemory({
             type: MemoryTypes.WORLD_EVOLUTION,

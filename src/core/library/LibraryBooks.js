@@ -1,4 +1,7 @@
-import { CreativeArchive } from "./CreativeArchive";
+import { CreativeArchive } from "./CreativeArchive.js";
+import { createEvent } from "../events/EventFactory.js";
+import { emit } from "../events/EventBus.js";
+import { EventTypes } from "../events/EventTypes.js";
 
 const STORAGE_KEY = "blinkita_library_books_v1";
 
@@ -40,6 +43,17 @@ function escapeHtml(value) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
+}
+
+function emitLibraryActivity(type, book) {
+  if (!book) return;
+  const payload = {
+    bookId: book.id, projectId: book.projectId || null, title: book.title,
+    author: book.author || "", language: book.language || "en",
+    status: book.status || "published",
+    publishedAt: book.publishedAt || null, updatedAt: book.updatedAt || null
+  };
+  emit(type, createEvent({ type, source: "LibraryBooks", payload }));
 }
 
 export const LibraryBooks = {
@@ -99,11 +113,15 @@ export const LibraryBooks = {
 
     const next = [published, ...existing.filter(item => item.projectId !== project.id)];
     if (!writeBooks(next)) return { ok: false, reason: "storage-unavailable" };
+    emitLibraryActivity(EventTypes.LIBRARY_BOOK_PUBLISHED, published);
     return { ok: true, book: published, updated: Boolean(previous) };
   },
 
   remove(id) {
-    return writeBooks(readBooks().filter(book => book.id !== id));
+    const existing = readBooks().find(book => book.id === id);
+    const saved = writeBooks(readBooks().filter(book => book.id !== id));
+    if (saved && existing) emitLibraryActivity(EventTypes.LIBRARY_BOOK_REMOVED, existing);
+    return saved;
   },
 
   async exportBackup(book) {
@@ -200,6 +218,7 @@ export const LibraryBooks = {
     if (previous) imported.id = previous.id;
     const next = [imported, ...existing.filter(item => item.id !== imported.id && item.projectId !== imported.projectId)];
     if (!writeBooks(next)) return { ok: false, reason: "storage-unavailable" };
+    emitLibraryActivity(EventTypes.LIBRARY_BOOK_IMPORTED, imported);
     return { ok: true, book: imported, updated: Boolean(previous), imagesRestored: Object.keys(restoredImages).length, imagesMissing };
   },
 

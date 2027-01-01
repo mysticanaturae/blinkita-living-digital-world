@@ -1,3 +1,7 @@
+import { createEvent } from "../events/EventFactory.js";
+import { emit } from "../events/EventBus.js";
+import { EventTypes } from "../events/EventTypes.js";
+
 const DB_NAME = "blinkita_creative_archive";
 const DB_VERSION = 1;
 const STORE_NAME = "assets";
@@ -54,6 +58,17 @@ function createId() {
   return globalThis.crypto?.randomUUID?.() || `archive-${Date.now()}-${Math.random().toString(36).slice(2)}`;
 }
 
+function emitArchiveActivity(type, record) {
+  if (!record) return;
+  const payload = {
+    assetId: record.id, name: record.name, category: record.category,
+    mimeType: record.type || "", size: Number(record.size || 0),
+    source: record.source || "imported",
+    createdAt: record.createdAt || null, updatedAt: record.updatedAt || null
+  };
+  emit(type, createEvent({ type, source: "CreativeArchive", payload }));
+}
+
 export const CreativeArchive = {
   maxFileSize: MAX_FILE_SIZE,
   async list() {
@@ -85,6 +100,7 @@ export const CreativeArchive = {
         await transactionRequest("readwrite", store => store.put(record));
         const { blob, ...metadata } = record;
         results.push({ ok: true, asset: metadata });
+        emitArchiveActivity(EventTypes.ARCHIVE_ASSET_ADDED, metadata);
       } catch (error) {
         results.push({ ok: false, name: file.name, reason: "storage-failed", message: error.message });
       }
@@ -106,9 +122,14 @@ export const CreativeArchive = {
       offerDraft: patch.offerDraft === undefined ? current.offerDraft : patch.offerDraft,
       updatedAt: new Date().toISOString()
     };
-    return transactionRequest("readwrite", store => store.put(updated));
+    const saved = await transactionRequest("readwrite", store => store.put(updated));
+    emitArchiveActivity(EventTypes.ARCHIVE_ASSET_UPDATED, updated);
+    return saved;
   },
   async remove(id) {
-    return transactionRequest("readwrite", store => store.delete(id));
+    const existing = await this.get(id);
+    const removed = await transactionRequest("readwrite", store => store.delete(id));
+    if (existing) emitArchiveActivity(EventTypes.ARCHIVE_ASSET_REMOVED, existing);
+    return removed;
   }
 };

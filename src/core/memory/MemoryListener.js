@@ -38,6 +38,13 @@ function handleStudioProjectRemoved(event) {
     WorldMemory.rememberStudioProjectRemoved(event.payload);
 }
 
+function handleArchiveAssetAdded(event) { WorldMemory.rememberArchiveAssetAdded(event.payload); }
+function handleArchiveAssetUpdated(event) { WorldMemory.rememberArchiveAssetUpdated(event.payload); }
+function handleArchiveAssetRemoved(event) { WorldMemory.rememberArchiveAssetRemoved(event.payload); }
+function handleLibraryBookPublished(event) { WorldMemory.rememberLibraryBookPublished(event.payload); }
+function handleLibraryBookImported(event) { WorldMemory.rememberLibraryBookImported(event.payload); }
+function handleLibraryBookRemoved(event) { WorldMemory.rememberLibraryBookRemoved(event.payload); }
+
 export function initializeMemoryListener() {
     subscribe(EventTypes.PORTAL_ENTERED, handlePortalEntered);
     subscribe(EventTypes.PORTAL_COMPLETED, handlePortalCompleted);
@@ -45,4 +52,10 @@ export function initializeMemoryListener() {
     subscribe(EventTypes.STUDIO_PROJECT_CREATED, handleStudioProjectCreated);
     subscribe(EventTypes.STUDIO_PROJECT_UPDATED, handleStudioProjectUpdated);
     subscribe(EventTypes.STUDIO_PROJECT_REMOVED, handleStudioProjectRemoved);
+    subscribe(EventTypes.ARCHIVE_ASSET_ADDED, handleArchiveAssetAdded);
+    subscribe(EventTypes.ARCHIVE_ASSET_UPDATED, handleArchiveAssetUpdated);
+    subscribe(EventTypes.ARCHIVE_ASSET_REMOVED, handleArchiveAssetRemoved);
+    subscribe(EventTypes.LIBRARY_BOOK_PUBLISHED, handleLibraryBookPublished);
+    subscribe(EventTypes.LIBRARY_BOOK_IMPORTED, handleLibraryBookImported);
+    subscribe(EventTypes.LIBRARY_BOOK_REMOVED, handleLibraryBookRemoved);
 }
