@@ -14,6 +14,9 @@ The Community account connection creates a private association between the Creat
 - Displays locality and country only as entered by the Creator; it does not infer coordinates or expose precise location.
 - Creates new Circles in the signed-in Creator account after the local Creator identity is linked.
 - Lists, edits and archives account-owned Circles through the authenticated session.
+- Creates seven-day, single-use Circle invitations with cryptographically random bearer tokens; only SHA-256 token hashes are stored in Supabase.
+- Lets an authenticated invitee accept a pending invitation through an atomic database function; membership is tied to `auth.uid()`.
+- Lets Circle owners review membership and revoke pending invitations or remove members; members can view their joined Circle and leave it.
 - Keeps existing browser-local Circles separate and unchanged; no automatic migration takes place.
 
 ## What it does not do
@@ -21,7 +24,9 @@ The Community account connection creates a private association between the Creat
 - It does not copy or delete local data.
 - It does not automatically publish an Ambassador profile.
 - It does not migrate local Circles, Circle members, invitations or Market drafts.
-- It does not yet implement Circle invitations, cross-account membership or member management.
+- It does not send invitation emails automatically. The Circle owner copies and shares a private invitation link.
+- It does not expose invitation tokens or membership records publicly. Invite-only Circles remain absent from the public directory.
+- It does not yet provide Circle roles beyond owner/member, group messaging, or member-to-member permissions.
 - It does not collect GPS or precise location.
 - It does not create or share Market listing references yet. A trusted Market ownership lookup must be connected before that write path can be enabled.
 
@@ -32,6 +37,7 @@ Apply the migrations in this order after the existing base schema:
 1. `supabase/schema.sql` (only if the base schema has not already been installed).
 2. `supabase/migrations/20270101_blinkita_public_multiverse.sql`.
 3. `supabase/migrations/20270102_blinkita_creator_identity_links.sql`.
+4. `supabase/migrations/20270103_blinkita_circle_invitations_memberships.sql`.
 
 Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the application environment.
 
@@ -43,4 +49,4 @@ All account-owned writes derive `user_id` or `owner_user_id` from the active Sup
 
 ## Current implementation boundary
 
-The Community panel exposes the private local Creator identity link and, after linking, a curated Creator profile editor. The editor saves the profile privately by default and requires a separate explicit consent checkbox before enabling public discovery. A creator can switch public visibility off while retaining their saved profile. The public directory reads only opted-in profiles, their active discoverable Circles and published public listing references. It does not display account emails or internal Creator IDs, and it uses creator-entered locality text rather than map coordinates. New Circles created after a local Creator identity is linked are stored in the signed-in account. Creators can list their own active cloud Circles, edit name, description and visibility, and archive them. Existing local Circles remain in browser storage and are shown separately; they are not migrated or duplicated. Private, invite-only and discoverable visibility values are persisted. Public directory visibility still requires the Creator profile itself to be discoverable. Invite-only invitations, cross-account membership and member management are not implemented yet. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
+The Community panel exposes the private local Creator identity link and, after linking, a curated Creator profile editor. The editor saves the profile privately by default and requires a separate explicit consent checkbox before enabling public discovery. A creator can switch public visibility off while retaining their saved profile. The public directory reads only opted-in profiles, their active discoverable Circles and published public listing references. It does not display account emails or internal Creator IDs, and it uses creator-entered locality text rather than map coordinates. New Circles created after a local Creator identity is linked are stored in the signed-in account. Creators can list their own active cloud Circles, edit name, description and visibility, and archive them. Existing local Circles remain in browser storage and are shown separately; they are not migrated or duplicated. Private, invite-only and discoverable visibility values are persisted. Public directory visibility still requires the Creator profile itself to be discoverable. Invite-only Circles now support private one-use invitations, authenticated acceptance, owner-managed membership and member self-removal. Invitations expire after seven days and can be revoked before acceptance. Invitation URLs are bearer links: anyone who receives a still-valid link can use it once, so owners should share them privately. The system does not send emails automatically. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
