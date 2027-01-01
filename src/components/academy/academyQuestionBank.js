@@ -1683,6 +1683,42 @@ const academyQuestionBank = {
       "correctIndex": 1,
       "explanation": "Bailey’s text names three cosmic laws and seven systemic laws in its introductory postulates. Other subsidiary laws are discussed elsewhere in the work."
     }
+  ],
+
+  "academy-article-spirit-105-laws-catalogue-46-60": [
+    {
+      "question": "What is the most responsible way to interpret the Law of Karma in this catalogue?",
+      "options": [
+        "Every person deserves whatever happens to them.",
+        "Karma has different meanings across traditions and should not be used to blame people for suffering or circumstances beyond their control.",
+        "It is a scientific explanation for illness and poverty.",
+        "It means every action produces an immediate and identical result."
+      ],
+      "correctIndex": 1,
+      "explanation": "Karma is a complex religious and philosophical concept. Reducing it to victim-blaming or a simple formula misrepresents diverse traditions and ignores the many conditions shaping human life."
+    },
+    {
+      "question": "Which statement best distinguishes practical manifestation from an unsupported guarantee?",
+      "options": [
+        "Thoughts alone guarantee that external events will happen.",
+        "If an outcome does not occur, the person did not believe strongly enough.",
+        "Intentions can guide attention, planning and action, but they cannot guarantee outcomes or control every circumstance.",
+        "External conditions never influence the result of a goal."
+      ],
+      "correctIndex": 2,
+      "explanation": "Intentions can influence choices and behaviour. They do not control chance, structural conditions, health, loss or other people's decisions."
+    },
+    {
+      "question": "What is a careful reading of the Law of No Judgments?",
+      "options": [
+        "Never identify harmful behaviour or hold anyone accountable.",
+        "Replace every boundary with unconditional acceptance.",
+        "Suspend premature assumptions while retaining discernment, boundaries and accountability.",
+        "Assume that all interpretations are equally accurate."
+      ],
+      "correctIndex": 2,
+      "explanation": "Compassion and curiosity can coexist with naming harm, protecting safety and taking responsibility for actions."
+    }
   ]
 };
 
