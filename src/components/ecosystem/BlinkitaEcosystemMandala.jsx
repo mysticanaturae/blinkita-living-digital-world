@@ -33,6 +33,12 @@ export default function BlinkitaEcosystemMandala() {
         <p>Every portal opens a different part of the experience. Choose where you want to begin.</p>
       </header>
 
+      <div className="ecosystem-academy-entry">
+        <span>NEW TO BLINKITA?</span>
+        <strong>Begin with the free Academy foundation.</strong>
+        <button type="button" onClick={() => navigate("/world/academy")}>START FREE LEARNING <span aria-hidden="true">↗</span></button>
+      </div>
+
       <ExpandableSection
         className="ecosystem-portals-disclosure"
         eyebrow="13 PORTALS · ONE ECOSYSTEM"
