@@ -8,7 +8,7 @@ Who You Are as Creator
 CREATOR DASHBOARD
 */
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 import {
