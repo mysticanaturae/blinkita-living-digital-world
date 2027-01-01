@@ -2276,6 +2276,28 @@ const academyQuestionBank = {
       "explanation": "Frankl's framework explores meaning and attitude in the face of unavoidable circumstances. It should never be used to romanticise suffering, excuse injustice or discourage safety, care and treatment."
     }
   ],
+,
+
+  "academy-article-spirit-free-will-agency": [
+    {
+      "question": "What is the central claim of compatibilism?",
+      "options": ["Free will can coexist with causal determinism.","All human actions are random.","Free will requires that actions have no causes.","Neuroscience has proved that no one is responsible."],
+      "correctIndex": 0,
+      "explanation": "Compatibilists argue that freedom can consist in an appropriate form of control, such as acting from one's reasons without coercion, even in a causally ordered world."
+    },
+    {
+      "question": "What do Libet-style experiments most directly suggest?",
+      "options": ["Every complex life decision is fully determined before birth.","Neural activity associated with a simple movement can begin before reported conscious awareness of the intention.","Conscious reflection never influences behaviour.","Randomness is the same as free will."],
+      "correctIndex": 1,
+      "explanation": "The experiments found preparatory brain activity before participants reported awareness of an urge to move. Their interpretation and relevance to complex decisions and free will remain debated."
+    },
+    {
+      "question": "Why does indeterminism alone not establish free will?",
+      "options": ["Because all decisions are consciously planned.","Because moral responsibility is identical to legal liability.","Because an undetermined event could still be random rather than controlled by the agent.","Because causes always remove every possibility of agency."],
+      "correctIndex": 2,
+      "explanation": "A random or undetermined event is not automatically an action controlled by an agent. Theories of freedom must explain how the person guides or owns the choice."
+    }
+  ],
 
 };
 
