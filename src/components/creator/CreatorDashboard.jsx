@@ -566,53 +566,31 @@ export default function CreatorDashboard() {
     ====================================================
     */
 
-    const livingTimeToday =
-        useMemo(
-            () =>
-                calculateCoreLivingTime(
-                    birthMatrix,
-                    todayTzolkin
-                ),
-            [
-                birthMatrix,
-                todayTzolkin
-            ]
-        );
+    const livingTimeToday = calculateCoreLivingTime(
+        birthMatrix,
+        todayTzolkin
+    );
 
 
-    const birthEnergyMessage =
-        useMemo(() => {
+    const birthEnergyMessage = (() => {
+        if (!birthMatrix) return "";
 
-            if (!birthMatrix) {
-                return "";
-            }
+        const birthSignIndex =
+            birthMatrix.signIndex != null
+                ? birthMatrix.signIndex
+                : TZOLKIN_SIGNS.findIndex(
+                    item => item.classic === birthMatrix.sign
+                );
 
-            const birthSignIndex =
-                birthMatrix.signIndex != null
-                    ? birthMatrix.signIndex
-                    : TZOLKIN_SIGNS.findIndex(
-                        item =>
-                            item.classic ===
-                            birthMatrix.sign
-                    );
+        const messageIndex = (
+            todayTzolkin.signIndex +
+            todayTzolkin.tone +
+            birthSignIndex +
+            birthMatrix.tone
+        ) % birthEnergyMessages.length;
 
-            const messageIndex =
-                (
-                    todayTzolkin.signIndex +
-                    todayTzolkin.tone +
-                    birthSignIndex +
-                    birthMatrix.tone
-                ) %
-                birthEnergyMessages.length;
-
-            return birthEnergyMessages[
-                messageIndex
-            ];
-
-        }, [
-            birthMatrix,
-            todayTzolkin
-        ]);
+        return birthEnergyMessages[messageIndex];
+    })();
 
 
     /*
