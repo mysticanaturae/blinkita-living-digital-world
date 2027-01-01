@@ -58,6 +58,7 @@ const academyLessonLinks = {
   "How spiritual teachings are transmitted and interpreted": "academy-article-spirit-teaching-transmission",
   "Studying extraordinary claims with discernment": "academy-article-spirit-extraordinary-claims",
   "The historical sources associated with Hermeticism": "academy-article-spirit-hermetic-sources",
+  "The Corpus Hermeticum and later Hermetic traditions": "academy-article-spirit-corpus-hermeticum",
   "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
   "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
   "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
@@ -7205,6 +7206,119 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-hermetic-sources" />
           <AcademyLessonProgress lessonId="academy-article-spirit-hermetic-sources" lessonTitle="The historical sources associated with Hermeticism" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-corpus-hermeticum" aria-labelledby="academy-spirit-corpus-hermeticum-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · HERMETIC PHILOSOPHY · MODULE 02 · LESSON 02</span>
+          <h2 id="academy-spirit-corpus-hermeticum-title">The Corpus Hermeticum and Later Hermetic Traditions</h2>
+          <p>Explore the major themes of the philosophical Hermetica, read its dialogues in historical context, and trace how later generations developed their own forms of Hermetic thought.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <div className="academy-article-intro">
+              <p>The Corpus Hermeticum is not a modern self-help manual, a single list of universal laws or a step-by-step system written by one author. It is a collection of late antique philosophical and religious dialogues attributed to Hermes Trismegistus. Its writings explore the divine, the cosmos, mind, human nature, knowledge and spiritual transformation.</p>
+              <p>To study it well, read each treatise as a text with its own voice and context. Then follow the ways later readers translated, interpreted and combined Hermetic ideas with other traditions.</p>
+            </div>
+
+            <h3>1. A collection of conversations, not one continuous book</h3>
+            <p>The Corpus Hermeticum contains seventeen Greek treatises in the familiar modern numbering: I–XIV and XVI–XVIII. The gap at XV reflects the editorial history of the collection. It is not evidence that a complete original book necessarily lost one chapter. The Latin Asclepius is closely related to the philosophical Hermetica, but it is a separate work, not one of the seventeen treatises.</p>
+            <p>The texts are presented through conversations, teachings, revelations and instructions. Hermes speaks with figures such as Asclepius and Tat; in some passages, Mind or Nous is the teacher. The dialogues do not all use the same structure or present every idea in exactly the same way.</p>
+            <p>This matters because a statement from one treatise should not automatically be treated as the final position of the entire collection. Read the passage, identify its speaker and question, and notice how the argument develops.</p>
+
+            <h3>2. Poimandres: revelation and the vision of the cosmos</h3>
+            <p>The first treatise, commonly called <em>Poimandres</em>, opens with Hermes describing a visionary encounter. A vast divine figure identifies itself as Poimandres, often understood in the text as the Mind of supreme sovereignty. Hermes asks to understand the nature of things and to know God.</p>
+            <p>The revelation unfolds through imagery of light, darkness, cosmic formation and the emergence of life. It describes a relationship between the divine Mind, the ordered cosmos and the human being. The human condition is presented as complex: humanity is connected with the divine yet also participates in embodied, material existence.</p>
+            <p>The text invites reflection on knowledge, identity and the human capacity to recognise its deeper origin. It should be read as an ancient religious-philosophical vision, not as a modern scientific account of the physical universe. Its cosmological language belongs to the intellectual and spiritual world in which it was written.</p>
+
+            <h3>3. God, the Good and the limits of ordinary perception</h3>
+            <p>Several treatises explore the relationship between God, goodness and what human beings can perceive. One recurring concern is that the divine cannot be understood simply as one visible object among others. The texts use paradox, analogy and contemplative argument to describe a reality that is said to exceed ordinary perception.</p>
+            <p>In this literature, the Good is closely associated with God. Ignorance is not merely a lack of information; it can describe a deeper failure to recognise the source and order of existence. The language is theological and philosophical. It is not a claim that every ordinary difficulty can be solved by adopting a positive thought.</p>
+            <p>When reading these passages, ask what the author means by “good”, “God”, “mind” and “knowledge”. Do not assume that a word has exactly the same meaning in every ancient school or in modern spiritual writing.</p>
+
+            <h3>4. Nous: mind, understanding and human possibility</h3>
+            <p><em>Nous</em> is commonly translated as Mind or Intellect. In the Hermetic treatises it can refer to divine intelligence, the source of order and a mode of understanding through which a human being may recognise more than sensory appearances alone.</p>
+            <p>The texts distinguish, in different ways, between sensory awareness and a deeper kind of understanding. This is not a simple rejection of the body or the senses. Rather, the writings ask whether human knowledge should be limited to what can be immediately seen, heard or touched.</p>
+            <p>Some treatises describe Mind as a gift or divine possibility that human beings must learn to recognise and use responsibly. The precise relationship between divine Mind, individual mind and the cosmos varies across the texts. Treat these as related philosophical questions, not as one universally agreed definition.</p>
+
+            <h3>5. The cosmos and the human being</h3>
+            <p>Hermetic writings often present the cosmos as an ordered and living whole in which human beings have a distinctive position. Humanity is portrayed as capable of contemplating the world and recognising its divine source, while also being vulnerable to bodily desire, ignorance and attachment.</p>
+            <p>This creates a central tension: human beings belong to the natural world and participate in embodied life, yet are invited to seek a more comprehensive understanding of existence. Some passages describe the human being as a meeting point between the mortal and the divine.</p>
+            <p>Later writers sometimes turned these ideas into broad statements about humanity being a “microcosm” of the universe. Such language has a long and varied history. When you encounter it, check the exact source and do not assume every modern formulation is a direct quotation from the Corpus Hermeticum.</p>
+
+            <h3>6. Rebirth in the thirteenth treatise</h3>
+            <p>The thirteenth treatise, commonly known as <em>On Rebirth</em> or <em>The Secret Sermon on the Mountain</em>, is one of the collection's best-known discussions of spiritual transformation. Hermes instructs his son Tat through a dialogue about a new birth that is not ordinary physical birth.</p>
+            <p>The teaching uses symbolic language about the overcoming of destructive conditions and the emergence of divine qualities. The text describes a transformation in understanding and orientation: a person learns to recognise a different order of life and to move beyond the rule of ignorance and harmful passions.</p>
+            <p>Read the imagery within the treatise itself. Later authors may use the word “rebirth” for many different practices or experiences, but those uses should not automatically be equated with the specific teaching in this ancient dialogue.</p>
+
+            <h3>7. Prayer, praise and the practice of understanding</h3>
+            <p>Some Hermetic writings include hymnic or prayer-like passages. These are not decorative additions only. They show that philosophical understanding, reverence and spiritual practice could be closely connected in the world of the texts.</p>
+            <p>The final sections of <em>Poimandres</em>, for example, include a commission to share the revelation and a hymn of praise. The thirteenth treatise also contains a prayerful conclusion. These passages reveal a literary and devotional dimension alongside the collection's arguments about God and the cosmos.</p>
+            <p>When comparing a modern practice with a Hermetic text, distinguish a direct historical continuation from a contemporary practice inspired by the text. Inspiration can be meaningful, but it is not the same as proof of an unchanged lineage.</p>
+
+            <h3>8. The Hermetic writings discovered at Nag Hammadi</h3>
+            <p>The discovery of the Nag Hammadi library in Egypt in the twentieth century brought additional Coptic writings into modern study. The collection contains mostly texts associated with early Christian and other late antique religious movements, alongside several works of Hermetic interest.</p>
+            <p>Among these are the <em>Discourse on the Eighth and Ninth</em>, the <em>Prayer of Thanksgiving</em> and a Coptic excerpt related to the <em>Asclepius</em>. Their presence shows that Hermetic ideas circulated in more than one literary and religious environment. It does not mean that every text in the Nag Hammadi library is Hermetic, or that all its writings belong to one school.</p>
+            <p>The Coptic texts are important witnesses to the transmission and reception of Hermetic material. They should be studied as texts with their own language, manuscript context and history, rather than treated as interchangeable copies of the Greek Corpus Hermeticum.</p>
+
+            <h3>9. From ancient Hermetica to later Hermetic traditions</h3>
+            <p>Later generations returned to Hermes Trismegistus and the Hermetic writings in different ways. Medieval Arabic authors preserved, translated and reworked material associated with Hermes. Renaissance scholars gave renewed attention to the Greek philosophical treatises and interpreted them within the intellectual and religious debates of their own period.</p>
+            <p>In early modern Europe, Hermetic ideas were connected with forms of natural philosophy, alchemy, astrology, Christian Platonism and learned magic. In later centuries, new esoteric movements selected and rearranged Hermetic themes, sometimes combining them with ideas that did not appear in the ancient texts in the same form.</p>
+            <p>There is no single, unchanged line of teaching that explains every use of the word “Hermetic”. The history is a series of encounters, translations, adaptations and reinterpretations. Similar language can point to a genuine historical relationship, a later influence, a loose resemblance or a modern attribution. The source must decide which description is justified.</p>
+
+            <h3>10. A guide to reading the collection</h3>
+            <div className="academy-hermetic-reading-map">
+              <div><span>01</span><strong>Poimandres</strong><small>Vision, divine Mind, cosmic order and the human condition.</small></div>
+              <div><span>02–09</span><strong>Dialogues and teachings</strong><small>God, the Good, creation, perception, understanding and change.</small></div>
+              <div><span>10–12</span><strong>Mind and knowledge</strong><small>Instruction, the common Mind and the relation between understanding and life.</small></div>
+              <div><span>13</span><strong>Rebirth</strong><small>Symbolic transformation and the overcoming of ignorance.</small></div>
+              <div><span>14, 16–18</span><strong>Letters and discourses</strong><small>Further teachings, definitions and shorter texts in the collection.</small></div>
+            </div>
+            <p>This is a thematic orientation, not a substitute for reading the treatises individually. Titles vary between translations, and the collection's numbering reflects its editorial history.</p>
+
+            <h3>11. A method for comparing ancient and modern teachings</h3>
+            <p>When a contemporary teacher attributes an idea to Hermes Trismegistus, use a simple comparison:</p>
+            <ul>
+              <li>Find the exact ancient treatise and passage, if one is cited.</li>
+              <li>Check the translation and whether the wording is a quotation or a paraphrase.</li>
+              <li>Read the surrounding passage to understand its speaker and argument.</li>
+              <li>Identify which parts of the modern teaching are present in the ancient source.</li>
+              <li>Mark any additions, changes in meaning or combinations with other traditions.</li>
+              <li>Describe the relationship accurately: direct quotation, interpretation, later influence, modern adaptation or unverified attribution.</li>
+            </ul>
+            <p>This method makes room for modern creativity while protecting the historical record. A contemporary practice can be valuable without needing to claim that it is identical to an ancient teaching.</p>
+
+            <div className="academy-lesson-practice">
+              <span className="academy-curriculum-eyebrow">PRACTICAL ASSIGNMENT</span>
+              <h3>Compare One Ancient Passage with a Modern Interpretation</h3>
+              <p>Choose one theme from the Corpus Hermeticum: divine Mind, the Good, the cosmos, the human being, knowledge or rebirth. Find a passage in a traceable translation and compare it with a modern explanation of the same theme.</p>
+              <ol>
+                <li>Record the treatise number, title, translator and passage or section.</li>
+                <li>Summarise what the ancient passage actually says in its own context.</li>
+                <li>Identify the key words and explain how the translator renders them.</li>
+                <li>Summarise the modern interpretation and record its source.</li>
+                <li>Mark what is shared, what has changed and what has been added.</li>
+                <li>Write a short conclusion explaining whether the modern teaching is a quotation, interpretation, later development or loose resemblance.</li>
+              </ol>
+              <p><strong>Final reflection:</strong> What did the original passage contribute that was missing from the modern summary? What did the modern interpretation add?</p>
+            </div>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-reading">
+              <a href="https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D" target="_blank" rel="noreferrer">Cambridge University Press · Hermetica, translated and edited by Brian P. Copenhaver ↗</a>
+              <a href="https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/hermetism-and-gnosticism/47102962FF3BFCEC05CF73ED3FA98930" target="_blank" rel="noreferrer">Cambridge University Press · Hermetism and Gnosticism ↗</a>
+              <a href="https://www.naghammadi.org/" target="_blank" rel="noreferrer">The Nag Hammadi Library · Texts and background ↗</a>
+              <a href="https://www.gnosis.org/library/hermet.htm" target="_blank" rel="noreferrer">The Gnostic Society Library · Corpus Hermeticum translations ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>HISTORICAL NOTE</span>
+              <p>The Corpus Hermeticum is a diverse collection whose treatises differ in form and emphasis. The Latin Asclepius and Coptic Hermetic witnesses are related sources, not chapters of the Greek collection. Later Hermetic traditions include adaptations and interpretations that should be distinguished from the late antique texts.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-corpus-hermeticum" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-corpus-hermeticum" lessonTitle="The Corpus Hermeticum and later Hermetic traditions" />
         </details>
       </section>
 
