@@ -418,7 +418,16 @@ export default async function bookAssistantHandler(req, res) {
     catch { return send(res, 400, { code: "INVALID_JSON", error: "The request could not be read." }); }
   }
 
-  if (payload?.action === "prepare-offer") {\n    try {\n      const result = await prepareOffer(payload.offer || {}, credential);\n      return send(res, 200, { draft: result, model: MODEL });\n    } catch (error) {\n      return send(res, error.status || 502, { code: error.code || "AI_OFFER_REQUEST_FAILED", error: error.message || "The AI offer assistant could not complete this request." });\n    }\n  }\n\n  if (payload?.action !== "prepare") {
+  if (payload?.action === "prepare-offer") {
+    try {
+      const result = await prepareOffer(payload.offer || {}, credential);
+      return send(res, 200, { draft: result, model: MODEL });
+    } catch (error) {
+      return send(res, error.status || 502, { code: error.code || "AI_OFFER_REQUEST_FAILED", error: error.message || "The AI offer assistant could not complete this request." });
+    }
+  }
+
+  if (payload?.action !== "prepare") {
     return send(res, 400, { code: "INVALID_ACTION", error: "Choose a supported book preparation action." });
   }
 
