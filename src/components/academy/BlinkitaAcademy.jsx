@@ -62,6 +62,7 @@ const academyLessonLinks = {
   "testing beliefs against experience and reliable information": "academy-article-spirit-testing-beliefs",
   "personal responsibility, choice and ethical action": "academy-article-spirit-responsibility-choice-ethics",
   "creating a personal philosophy without dogma": "academy-article-spirit-personal-philosophy",
+  "how different traditions define spirit and soul": "academy-article-spirit-definitions-soul-spirit",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7367,6 +7368,91 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-personal-philosophy" />
           <AcademyLessonProgress lessonId="academy-article-spirit-personal-philosophy" lessonTitle="Creating a personal philosophy without dogma" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-definitions-soul-spirit" aria-labelledby="spirit-definitions-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 01 · LESSON 01</span>
+          <h2 id="spirit-definitions-title">How Different Traditions Define Spirit and Soul</h2>
+          <p>Explore how different philosophical and spiritual traditions understand the human person, without forcing their distinct ideas into one universal definition.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">People have used words translated as soul, spirit, breath, life, self and consciousness to ask some of humanity's oldest questions: What makes a living person who they are? Is there something that continues beyond bodily life? How are awareness, identity and the body related? Different traditions have developed different answers. The first step is to resist the temptation to make them sound identical.</p>
+
+            <h3>1. Why the words do not have one universal meaning</h3>
+            <p>In everyday English, soul and spirit are sometimes used interchangeably. In particular traditions, however, they may name distinct aspects of a person, refer to the same reality, or have no exact equivalent in another language. Translation can hide these differences.</p>
+            <p>Even within one religion or philosophical tradition, interpretations can differ across periods, schools, communities and individual teachers. A careful comparison asks how a term is used in its own context before comparing it with another term.</p>
+
+            <h3>2. Ancient Greek philosophy: more than one account</h3>
+            <ul className="academy-law-entry-list">
+              <li className="academy-law-entry"><strong>Plato:</strong> <span>often presents the soul as distinct from the visible body and argues for its enduring nature. His dialogues connect the soul with reason, moral formation and knowledge.</span></li>
+              <li className="academy-law-entry"><strong>Aristotle:</strong> <span>understands the soul as the form or organising principle of a living body. This is not simply the idea of a ghost inhabiting a body; the soul describes what makes a living thing alive and the kind of capacities it has.</span></li>
+              <li className="academy-law-entry"><strong>Epicurean philosophy:</strong> <span>offers a materialist account in which the soul is bodily and does not survive as a conscious individual after death.</span></li>
+            </ul>
+            <p>These differences matter: even within classical Greek philosophy, there was no single agreed definition of soul.</p>
+
+            <h3>3. Indian philosophical traditions: ātman and diverse views</h3>
+            <p>Several Upanishadic and Vedānta traditions discuss ātman, often translated as self or soul, in relation to ultimate reality and liberation. Some understand the deepest self as enduring; schools disagree about its relation to the body, individual identity and ultimate reality.</p>
+            <p>Other Indian traditions offer different accounts. Classical Sāṃkhya distinguishes puruṣa, pure consciousness, from prakṛti, material nature. Jain philosophy understands living beings as possessing jīva. These concepts should not be collapsed into one generic idea of a soul.</p>
+            <p>Buddhist teachings are especially important in a comparative study because many Buddhist traditions reject an eternal, independent self (anattā / anātman). This does not mean that Buddhism denies lived experience, continuity or ethical responsibility. It means that these are explained without positing a permanent, unchanging soul in the way some other traditions do.</p>
+
+            <h3>4. Jewish and Christian traditions: body, soul and spirit</h3>
+            <p>In biblical Hebrew, <em>nephesh</em> can refer to a living being, life or person; it does not always mean a separate, invisible entity inside the body. <em>Ruach</em> can mean wind, breath or spirit, depending on context. Later Jewish thought includes a range of interpretations, so a single English translation cannot represent the whole tradition.</p>
+            <p>Christian traditions also differ. Some theological accounts distinguish body, soul and spirit; others treat soul and spirit as overlapping terms for the non-physical dimension of human life. Christian thinkers have debated whether the soul is separable from the body, how personal identity relates to resurrection and what human life means in relation to God.</p>
+            <p>It is therefore inaccurate to say that every Christian tradition teaches precisely the same three-part model.</p>
+
+            <h3>5. Chinese traditions: qi, shen and embodied life</h3>
+            <p>In several Chinese philosophical, medical and religious contexts, <em>qi</em> is discussed as vital breath, material force or the dynamic processes through which life unfolds. <em>Shen</em> can refer to spirit, spirit-like presence or aspects of consciousness, with meaning shaped by the specific text and tradition.</p>
+            <p>These terms do not map neatly onto the English pair soul and spirit. Their meanings vary across Confucian, Daoist, medical and religious contexts. Treating qi as simply an invisible substance or shen as a universal equivalent of the Western soul would erase important distinctions.</p>
+
+            <h3>6. Indigenous and ancestral traditions: begin with the community</h3>
+            <p>Many Indigenous peoples have rich understandings of personhood, life, ancestors, place and relationships between human and more-than-human worlds. There is no single Indigenous doctrine of soul or spirit. Concepts are grounded in particular languages, histories, lands, ceremonies and community responsibilities.</p>
+            <p>For Maya communities, as for other Indigenous peoples, it is essential to consult community-specific sources, living knowledge holders and scholarship that identifies its particular region, language and historical period. Archaeological interpretations, colonial-era descriptions and contemporary community teachings are not interchangeable. This lesson does not present one universal “Maya soul” definition.</p>
+
+            <h3>7. A philosophical comparison: what question is each tradition answering?</h3>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>Identity:</strong><p>What makes someone the same person through change?</p></div>
+              <div className="academy-law-entry"><strong>Life:</strong><p>What distinguishes a living organism from a non-living body?</p></div>
+              <div className="academy-law-entry"><strong>Awareness:</strong><p>What is consciousness, and how is it related to the body?</p></div>
+              <div className="academy-law-entry"><strong>Continuity:</strong><p>What, if anything, continues through sleep, death, rebirth or resurrection?</p></div>
+              <div className="academy-law-entry"><strong>Ethics:</strong><p>How do views of the self shape responsibility, compassion and the treatment of others?</p></div>
+            </div>
+            <p>Two traditions may use similar words while answering different questions. Conversely, they may use very different words while exploring a related human concern. Comparison requires both openness and precision.</p>
+
+            <h3>8. A responsible way to study these ideas</h3>
+            <ol>
+              <li>Record the original term and language where possible.</li>
+              <li>Identify the text, community, historical period or philosophical school using it.</li>
+              <li>Read how the term is explained in its own context before translating it.</li>
+              <li>Separate a tradition's teaching from your own interpretation or personal experience.</li>
+              <li>Note disagreements within the tradition rather than presenting one view as universal.</li>
+              <li>When learning from living communities, respect their authority, boundaries and cultural protocols.</li>
+            </ol>
+
+            <h3>9. Reflection: what do you mean when you use these words?</h3>
+            <div className="academy-reflection">
+              <strong>Personal inquiry</strong>
+              <p>When I say “soul”, what do I mean by that word?</p>
+              <p>When I say “spirit”, am I describing a tradition, a belief, a metaphor or a personal experience?</p>
+              <p>Do I assume that these words mean the same thing across cultures?</p>
+              <p>Which source or tradition would help me understand the meaning more accurately?</p>
+              <p>What remains an open question for me?</p>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and source context</h3>
+              <p><a href="https://plato.stanford.edu/entries/dualism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Dualism</a> — a scholarly overview of mind–body dualism and historical philosophical positions, including Indian and Greek traditions.</p>
+              <p><a href="https://plato.stanford.edu/entries/afterlife/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Afterlife</a> — philosophical arguments and distinctions concerning personal survival and the body.</p>
+              <p><a href="https://open.icm.edu.pl/bitstreams/3c901665-d985-45d8-8365-062da628d111/download" target="_blank" rel="noreferrer">Łukasz Byrski · Of Many Souls of Man: Comparative Studies on the Concepts of a Soul(s) in Different Cultures</a> — a comparative academic study that includes ancient and Indigenous cultural examples; use it as a starting point, not as a substitute for community-specific sources.</p>
+              <p><a href="https://www.ncbi.nlm.nih.gov/books/NBK591821/" target="_blank" rel="noreferrer">NCBI Bookshelf · Spirituality</a> — an introductory overview of religion and spiritual practices in a contemporary educational context.</p>
+            </div>
+            <p className="academy-article-editorial-note">The aim is not to decide that every tradition secretly teaches the same thing. The aim is to learn how people have understood life, identity and consciousness, and to approach each tradition with enough care that its own voice remains audible.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-definitions-soul-spirit" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-definitions-soul-spirit" lessonTitle="How different traditions define spirit and soul" />
         </details>
       </section>
 
