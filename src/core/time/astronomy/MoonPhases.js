@@ -28,7 +28,7 @@ function getLocalParts(utc, timeZone) {
 export function normalizeMoonPhase(event) {
     if (!event || typeof event !== "object") return null;
     if (
-        !["new", "full"].includes(event.phase)
+        !["new", "first_quarter", "full", "last_quarter"].includes(event.phase)
         || !isValidDateKey(event.date)
         || !TIME_PATTERN.test(event.time)
         || typeof event.utc !== "string"
