@@ -794,6 +794,8 @@ export default function BlinkitaStudio() {
   const [showCreator, setShowCreator] = useState(false);
   const [search, setSearch] = useState("");
   const [notice, setNotice] = useState("");
+  const [pdfStartBusy, setPdfStartBusy] = useState(false);
+  const [pdfStartNotice, setPdfStartNotice] = useState("");
   const [openProjectId, setOpenProjectId] = useState(() => location.state?.openProjectId || null);
 
   const visibleProjects = useMemo(() => {
@@ -834,6 +836,56 @@ export default function BlinkitaStudio() {
     setOpenProjectId(project.id);
     setNotice("Your project has been saved in this browser.");
     window.setTimeout(() => setNotice(""), 4200);
+  }
+
+  async function createBookFromPdf(event) {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    setPdfStartBusy(true);
+    setPdfStartNotice("Preparing your PDF and creating an editable book workspace...");
+    try {
+      const parsed = await importPdfAsChapters(file);
+      const saved = await CreativeArchive.addFiles([file], {
+        tags: "book source PDF",
+        description: "Original PDF preserved as the source for a new Book Creator project."
+      });
+      if (!saved[0]?.ok) throw new Error("The PDF could not be preserved in My Creative Archive. Check available browser storage and try again.");
+      const asset = saved[0].asset;
+      const project = StudioProjects.create({
+        title: parsed.title,
+        type: "book",
+        brief: "Imported from " + file.name + ". The original PDF is preserved in My Creative Archive.",
+        sourceArchiveAsset: asset
+      });
+      if (!project) throw new Error("The PDF is preserved, but the book workspace could not be created. Check available browser storage and try again.");
+      const updated = StudioProjects.update(project.id, {
+        book: {
+          ...project.book,
+          chapters: parsed.chapters,
+          sourceImport: {
+            type: "pdf",
+            name: file.name,
+            pageCount: parsed.pageCount,
+            extractedCharacters: parsed.extractedCharacters,
+            importedAt: new Date().toISOString()
+          }
+        }
+      });
+      if (!updated) {
+        StudioProjects.remove(project.id);
+        throw new Error("The book workspace could not save the extracted manuscript. Your original PDF remains in My Creative Archive.");
+      }
+      refreshProjects();
+      setShowCreator(false);
+      setOpenProjectId(project.id);
+      setNotice("");
+      setPdfStartNotice("");
+    } catch (error) {
+      setPdfStartNotice(error.message || "The PDF could not be converted into a book. Please try another file.");
+    } finally {
+      setPdfStartBusy(false);
+      event.target.value = "";
+    }
   }
 
   function advanceProject(project) {
@@ -888,9 +940,15 @@ export default function BlinkitaStudio() {
               <h2 id="studio-start-title">What would you like to bring to life?</h2>
               <p>You do not need to know the process yet. Start with what you have in mind. You can shape the details as your project grows.</p>
             </div>
-            <button type="button" className="studio-primary-button" onClick={() => setShowCreator(value => !value)}>
-              {showCreator ? "CLOSE PROJECT SETUP" : "＋ START A CREATION"}
-            </button>
+            <div className="studio-start-actions">
+              <button type="button" className="studio-primary-button" onClick={() => setShowCreator(value => !value)}>
+                {showCreator ? "CLOSE PROJECT SETUP" : "＋ CREATE FROM SCRATCH"}
+              </button>
+              <label className={`studio-pdf-import-button ${pdfStartBusy ? "is-busy" : ""}`}>
+                {pdfStartBusy ? "IMPORTING PDF..." : "↑ I HAVE A PDF · MAKE IT A BOOK"}
+                <input type="file" accept=".pdf,application/pdf" disabled={pdfStartBusy} onChange={createBookFromPdf} />
+              </label>
+            </div>
           </section>
 
           {showCreator && (
@@ -926,6 +984,8 @@ export default function BlinkitaStudio() {
               </div>
             </form>
           )}
+
+          {pdfStartNotice && <p className="studio-save-notice" role="status">{pdfStartNotice}</p>}
 
           <section className="studio-process" aria-labelledby="studio-process-title">
             <div className="studio-section-heading">
