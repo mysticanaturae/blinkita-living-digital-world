@@ -379,3 +379,43 @@
   background: rgba(255, 255, 250, .96);
   box-shadow: 0 10px 24px rgba(36, 117, 103, .12);
 }
+
+
+/* Final entry-page alignment: keep the complete welcome experience centred. */
+.blinkita-genesis .genesis-content,
+.blinkita-genesis .genesis-content > *,
+.blinkita-genesis .genesis-intro-disclosure,
+.blinkita-genesis .genesis-intro-disclosure * {
+  text-align: center !important;
+}
+.blinkita-genesis .genesis-intro-disclosure {
+  width: min(680px, 100%);
+  margin-inline: auto;
+}
+.blinkita-genesis .genesis-intro-disclosure .living-disclosure-summary {
+  display: flex;
+  justify-content: center;
+}
+.blinkita-genesis .genesis-intro-disclosure .living-disclosure-heading {
+  align-items: center;
+}
+.blinkita-genesis .genesis-intro-disclosure .living-disclosure-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.blinkita-genesis .genesis-intro-disclosure .living-disclosure-content > * {
+  margin-inline: auto;
+  text-align: center !important;
+}
+.blinkita-genesis .genesis-enter {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 18px auto 0;
+  white-space: normal;
+  text-align: center;
+}
+.blinkita-genesis .genesis-academy-enter {
+  margin-top: 12px;
+}

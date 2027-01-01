@@ -12150,3 +12150,28 @@
   font-size: 0.76rem;
   line-height: 1.55;
 }
+
+
+/* Keep the certification pathway readable as a balanced two-column layout. */
+.blinkita-academy .academy-domain-certification-columns {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: start;
+  gap: 22px;
+}
+.blinkita-academy .academy-domain-certification-columns > div {
+  min-width: 0;
+  padding: 16px 18px;
+  border: 1px solid rgba(75, 107, 91, .14);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .72);
+}
+.blinkita-academy .academy-domain-certification-columns ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+@media (max-width: 680px) {
+  .blinkita-academy .academy-domain-certification-columns {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

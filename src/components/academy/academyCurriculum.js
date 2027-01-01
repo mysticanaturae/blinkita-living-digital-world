@@ -216,7 +216,7 @@ export const academyDomains = [
       },
       {
         id: "magickal-vitality",
-        name: "ČAROVNIJA VITKOSTI · EXPERIENCE PROGRAM",
+        name: "THE MAGICKAL VITALITY · EXPERIENCE PROGRAM",
         description: "A guided identity-and-vitality journey integrating self-image, the future self, body awareness, nourishment, movement and everyday habits. It explores how an inner vision can become a lived way of being over time. It does not promise a particular weight or medical outcome.",
         modules: [
           { title: "The Beginning · Your Story & Emerging Identity", lessons: ["The identity you live from today and the story you tell about yourself", "The future self you are ready to imagine and embody", "How a new name, vision or intention can mark a new chapter", "Setting an intention that respects your body and your present reality"] },
@@ -249,7 +249,7 @@ export const academyDomains = [
       { title: "Movement & Everyday Vitality", description: "Learn how movement, recovery and consistency support everyday vitality.", status: "coming-soon" }
     ],
     experience: [
-      { title: "Čarovnija Vitkosti · Magickal Vitality", description: "A guided learning journey bringing together body awareness, nutrition, movement, habits and self-relationship.", status: "coming-soon" },
+      { title: "The Magickal Vitality", description: "A guided learning journey bringing together body awareness, nutrition, movement, habits and self-relationship.", status: "coming-soon" },
       { title: "Body Awareness Practices", description: "Guided practices for noticing, listening to and caring for the body.", status: "coming-soon" },
       { title: "Jin Shin Jyutsu & Attentive Self-Help", description: "Explore gentle self-help practices with personal choice, comfort and clear boundaries.", status: "coming-soon" },
       { title: "Maya Abdominal Massage Practice", description: "Experiential learning and demonstrations, with clear scope, consent and cultural context.", status: "coming-soon" }
