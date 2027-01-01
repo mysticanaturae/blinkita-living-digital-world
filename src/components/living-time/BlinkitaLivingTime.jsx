@@ -1,0 +1,156 @@
+import { useMemo } from "react";
+import { getWorldState } from "../../core/state/WorldState";
+import {
+    calculateLivingTime,
+    calculateTzolkin
+} from "../../core/tzolkin/TzolkinCalculator.js";
+import { tzolkinTones } from "../../core/tzolkin/TzolkinData.js";
+import "./BlinkitaLivingTime.css";
+
+function getBelizeDate() {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/Belize",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
+    }).formatToParts(new Date());
+    const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
+    return new Date(Date.UTC(
+        Number(values.year),
+        Number(values.month) - 1,
+        Number(values.day)
+    ));
+}
+
+export default function BlinkitaLivingTime() {
+    const today = useMemo(() => getBelizeDate(), []);
+    const todayTzolkin = useMemo(() => calculateTzolkin(today), [today]);
+    const birthMatrix = getWorldState()?.creator?.identity?.birthMatrix || null;
+    const personalTime = useMemo(
+        () => calculateLivingTime(birthMatrix, todayTzolkin),
+        [birthMatrix, todayTzolkin]
+    );
+    const tone = tzolkinTones.find(item => item.number === todayTzolkin.tone.number);
+    const dateLabel = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/Belize",
+        weekday: "long",
+        month: "long",
+        day: "numeric",
+        year: "numeric"
+    }).format(today);
+
+    return (
+        <main className="blinkita-living-time">
+            <header className="living-time-page-header">
+                <span className="living-time-page-eyebrow">BLINKITA OS™ · TIME</span>
+                <h1>LIVING TIME</h1>
+                <p>
+                    Explore time through independent systems of observation:
+                    the living sky above us and the traditional cycles that
+                    have been counted across generations.
+                </p>
+            </header>
+
+            <section className="living-time-today" aria-labelledby="living-time-today-title">
+                <div className="living-time-section-heading">
+                    <span className="living-time-page-eyebrow">TODAY IN THE TZOLK'IN</span>
+                    <h2 id="living-time-today-title">{dateLabel}</h2>
+                    <p>The traditional 260-day count, calculated independently from the astronomical calendar.</p>
+                </div>
+                <div className="living-time-day-grid">
+                    <article className="living-time-day-card">
+                        <span className="living-time-card-label">TODAY'S DAY SIGNATURE</span>
+                        <strong className="living-time-signature">
+                            {todayTzolkin.tone.number} {todayTzolkin.sign.classic}
+                        </strong>
+                        <span className="living-time-kin">KIN {todayTzolkin.kin}</span>
+                        <p>{tone?.meaning} · {todayTzolkin.sign.meaning}</p>
+                        <small>{tone?.purpose}</small>
+                    </article>
+                    <article className="living-time-day-card personal">
+                        <span className="living-time-card-label">MY LIVING TIME</span>
+                        {personalTime ? (
+                            <>
+                                <strong className="living-time-signature">
+                                    {personalTime.tone} {personalTime.sign.classic}
+                                </strong>
+                                <span className="living-time-kin">KIN {personalTime.kin}</span>
+                                <p>
+                                    {tzolkinTones.find(item => item.number === personalTime.tone)?.meaning}
+                                    {" · "}
+                                    {personalTime.sign.meaning}
+                                </p>
+                                <small>Your personal daily combination, based on your saved Birth Matrix.</small>
+                            </>
+                        ) : (
+                            <>
+                                <strong className="living-time-signature">Your Birth Matrix</strong>
+                                <p>Calculate or complete your Creator Birth Matrix to see your personal Living Time.</p>
+                                <a href="/world/creator">Open Creator Space <span aria-hidden="true">↗</span></a>
+                            </>
+                        )}
+                    </article>
+                </div>
+            </section>
+
+            <section className="living-time-systems" aria-labelledby="living-time-systems-title">
+                <div className="living-time-section-heading">
+                    <span className="living-time-page-eyebrow">TWO INDEPENDENT SYSTEMS</span>
+                    <h2 id="living-time-systems-title">One living sky. Distinct ways of reading time.</h2>
+                    <p>
+                        These systems can be explored side by side. Their calculations,
+                        reference points and traditions remain distinct.
+                    </p>
+                </div>
+                <div className="living-time-system-grid">
+                    <article className="living-time-system-card sky">
+                        <span className="living-time-system-symbol" aria-hidden="true">✧</span>
+                        <span className="living-time-card-label">ASTRONOMICAL SKY</span>
+                        <h3>BLINKITA 13 · Actual-Sky Calendar</h3>
+                        <p>
+                            Follow the Sun through the 13 constellations of the ecliptic,
+                            including Ophiuchus. Each constellation has its own actual
+                            boundaries and duration, rather than an equal 30-degree division.
+                        </p>
+                        <ul>
+                            <li>13 ecliptic constellations</li>
+                            <li>Sun's annual path and constellation periods</li>
+                            <li>Planetary transitions based on astronomical positions</li>
+                            <li>Moon phases, sky maps and personal day notes</li>
+                        </ul>
+                        <div className="living-time-system-status">
+                            Independent calendar project · integration planned
+                        </div>
+                    </article>
+                    <article className="living-time-system-card tzolkin">
+                        <span className="living-time-system-symbol" aria-hidden="true">◉</span>
+                        <span className="living-time-card-label">TRADITIONAL MAYA COUNT</span>
+                        <h3>Tzolk'in · 260-Day Cycle</h3>
+                        <p>
+                            Follow the traditional sequence created by the combination
+                            of 13 numbers and 20 day signs. Its cycle continues on its
+                            own rhythm, independently of the Sun's passage through constellations.
+                        </p>
+                        <ul>
+                            <li>13 numbers and 20 day signs</li>
+                            <li>260 unique day combinations</li>
+                            <li>Birth Matrix and personal Living Time</li>
+                            <li>Daily signatures and connected memories</li>
+                        </ul>
+                        <div className="living-time-system-status">
+                            Native BLINKITA OS calculation engine
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <p className="living-time-foundation-note">
+                <strong>Integration principle:</strong> BLINKITA OS will connect these
+                systems without blending their rules. The original BLINKITA 13 calendar
+                remains the source for its astronomical calendar experience and data;
+                the native Tzolk'in engine remains responsible for the traditional
+                260-day calculation.
+            </p>
+        </main>
+    );
+}
