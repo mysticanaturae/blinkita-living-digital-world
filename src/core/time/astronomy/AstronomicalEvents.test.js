@@ -1,6 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
+import planetaryEvents2027 from "./data/planetary-events-2027.json" with { type: "json" };
+import { BLINKITA_13_CALENDAR } from "./Blinkita13Calendar.js";
+
 import {
     formatAstronomicalEventTime,
     getAstronomicalEventsForDate,
@@ -62,6 +65,23 @@ test("event time can be formatted in another display timezone", () => {
         timeZone: "UTC",
         locale: "en-GB"
     }), /22 Jun 2027/);
+});
+
+test("the imported 2027 ephemeris snapshot validates all published events", () => {
+    const validation = validateAstronomicalDataset(planetaryEvents2027);
+
+    assert.deepEqual(validation, { valid: true, errors: [] });
+    assert.equal(planetaryEvents2027.events.length, 278);
+
+    const solarIngresses = planetaryEvents2027.events.filter(item => item.body === "sun");
+    assert.equal(solarIngresses.length, 13);
+
+    for (const period of BLINKITA_13_CALENDAR.periods) {
+        const ingress = solarIngresses.find(item => item.to === period.constellationId);
+        assert.ok(ingress, `Missing Sun ingress into ${period.constellationId}`);
+        assert.equal(ingress.utc, period.sunIngressUtc);
+        assert.equal(ingress.date, period.startDate);
+    }
 });
 
 test("invalid astronomical records are not normalized", () => {

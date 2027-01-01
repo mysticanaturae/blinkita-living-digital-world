@@ -127,7 +127,7 @@ The standalone calendar source was inspected directly in `mysticanaturae/blinkit
 
 ### Planetary and lunar events
 
-- `data/planetary-events-2027.json` contains 278 generated events for the period 2026-12-18 through 2027-12-17.
+- `data/planetary-events-2027.json` contains 278 generated events for the period 2026-12-18 through 2027-12-17. An unchanged snapshot is now included at `src/core/time/astronomy/data/planetary-events-2027.json` in BLINKITA OS.
 - Its current schema includes schema version, coverage period, `America/Belize` display timezone, JPL Horizons / IAU Delporte source description, coordinate frame, sampling settings, generation status, events and initial positions for outer planets.
 - Event records contain the body, localized name, Belize date and time, UTC instant, previous and next constellation, apparent direction, right ascension and declination.
 - The standalone calendar loads this dataset asynchronously and groups events by its precomputed Belize local date.
@@ -147,6 +147,7 @@ The initial testable modules are:
 
 - `src/core/time/astronomy/Blinkita13Calendar.js` — the 13 period definitions, inclusive date lookup, day counts and continuity validation.
 - `src/core/time/astronomy/AstronomicalEvents.js` — event normalization, dataset validation, timezone-aware date lookup and local display formatting.
+- `src/core/time/astronomy/data/planetary-events-2027.json` — the 278-event source snapshot, validated in tests against the dataset schema and all 13 solar-ingress records.
 - Corresponding Node regression tests verify all 13 periods cover exactly 365 contiguous dates, every exact solar-ingress instant maps to its declared Belize start date, invalid calendar dates are rejected, and UTC event instants map to the correct Belize date, including the Sun's Gemini ingress that occurs on 2027-06-22 UTC but 2027-06-21 in Belize.
 
 This is an extraction of the calendar's existing data contract and date handling, not yet a port of the JPL calculation generator, boundary geometry engine, Moon-phase source data, planetarium renderer or personal-note persistence. The Living Time page now displays the 13 period table, current constellation and next solar ingress from the extracted core. The current-date lookup uses the Belize calendar date, while the ingress display formats the stored UTC instant with the IANA `America/Belize` timezone. Planetary event data is not yet connected to the page. The standalone calendar remains unchanged.
