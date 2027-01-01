@@ -111,11 +111,14 @@ test("POST analyses oversized books in bounded batches and synthesises one compl
   await bookAssistantHandler({
     method: "POST",
     headers: {},
-    body: { action: "prepare", book: { title: "Long Book", chapters: [{ id: "chapter-1", title: "Long chapter", content: "A useful sentence.\\n\\n".repeat(6500) }] } }
+    body: { action: "prepare", book: { title: "Long Book", chapters: [{ id: "chapter-1", title: "Long chapter", content: "A useful sentence.\n\n".repeat(6500) }] } }
   }, response);
   assert.equal(response.statusCode, 200);
   assert.equal(response.body.analysisPasses, 2);
   assert.equal(calls.length, 3);
+  assert.ok(calls[0].messages[1].content.length < 110000);
+  assert.ok(calls[1].messages[1].content.length < 110000);
+  assert.match(calls[2].messages[1].content, /Original source chapter index/);
   assert.equal(response.body.draft.profile.title, "Long Book");
   assert.equal(response.body.draft.marketing.positioning, "A distinctive position.");
   restoreEnvironment();
