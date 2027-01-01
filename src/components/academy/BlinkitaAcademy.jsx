@@ -7182,6 +7182,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source connects cyclic return with reincarnation, describing a soul's return to embodied life and a process of spiritual development and karmic completion.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This is a reincarnation-based account of identity and moral or spiritual development across lives. Reincarnation is understood differently across religious and philosophical traditions; this particular description belongs to the source's own framework.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person who believes in reincarnation uses the idea of long-term moral growth to reflect on how they treat others today. The belief may shape their ethics, while the existence of successive lives remains a matter of religious or metaphysical conviction.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious/metaphysical belief. The entry does not provide independently testable evidence that personal identity or karma continues through successive lives.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How does the idea of long-term moral development influence the way a person treats others in this lifetime?</p></div>
               
@@ -7195,6 +7196,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes a form of spoken invocation or decree, repeated three times and framed as a request made under the Law of Grace.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This can be studied as a ritualised form of prayer, affirmation or petition within the source's esoteric worldview. Repetition may help a practitioner focus attention and express intention; that does not establish that a decree compels supernatural intervention or guarantees an external result.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Before an important meeting, someone speaks a prayer or affirmation three times to steady their attention. They use the ritual to clarify their intention, while recognising that words cannot override another person's consent or guarantee a result.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/ritual belief. The claimed intervention of ascended beings and karmic exemption is not established by the document as an independently verified effect.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When using prayer or spoken intention, how can you respect the freedom and consent of others and remain responsible for your own actions?</p></div>
               
@@ -7208,6 +7210,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents discipline and commitment as ways to develop skill, focus, independence and the capacity to pursue goals.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A practical principle about sustained effort, deliberate practice and creating conditions that support meaningful progress. Discipline is most useful when balanced with recovery, flexibility, resources and realistic expectations.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A learner practises a musical instrument for twenty minutes on most days, reviews mistakes and allows time for rest. Discipline supports progress because it creates a sustainable pattern of practice, not because effort guarantees mastery.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Self-regulation and deliberate practice are studied in psychology and education, but this does not make the source's wider spiritual framing a universal natural law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one skill or commitment and identify a sustainable practice rhythm that includes rest and feedback.</p></div>
               
@@ -7221,6 +7224,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes disintegration through an esoteric cosmology of planes, initiations, sheaths and a monadic vehicle.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>The language belongs to a specialised Theosophical and esoteric vocabulary. It can be interpreted as a symbolic account of transformation or the relinquishing of forms, but its technical terms should be traced to their own textual tradition rather than treated as established descriptions of physical or biological processes.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person studies a Theosophical text that describes layers or vehicles of being. They first identify how the text defines its terms, then consider whether the language is intended literally, symbolically or within that tradition's cosmology.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric/metaphysical cosmology. The passage does not provide an empirical model of matter, the body or a measurable process of spiritual initiation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When a spiritual text uses specialised vocabulary, which terms can you trace to a named author or tradition, and which remain unclear?</p></div>
               </article>
@@ -7232,6 +7236,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source associates divine flow with present-moment awareness, love, service to others and actions understood as aligned with a higher self.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A spiritual ideal of acting with care and less self-centred reactivity. In everyday terms, it can invite reflection on attention, values and service, while leaving metaphysical explanations open to interpretation.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A colleague notices that they are rushing and reacting defensively. They pause, listen to what is actually being asked and choose a helpful response. They may describe this as being in flow, without assuming that every event has been divinely arranged.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical teaching. Present-moment awareness and prosocial behaviour can be studied separately, but the source's claim of a literal divine flow is not established as a scientific law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would present-moment attention and service look like in one ordinary decision, without assuming that every outcome is divinely directed?</p></div>
               
@@ -7246,6 +7251,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes the soul’s movement toward union with the divine while retaining individual identity.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A metaphysical account of unity, relationship and spiritual belonging. It can be explored as a tradition’s account of ultimate reality, not as a measurable destination.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person experiences a deep sense of unity during prayer or contemplation. They allow the experience to deepen compassion while respecting that other people may understand ultimate reality differently.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical belief. The passage does not provide an independently testable account of a divine source or post-mortem union.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a sense of connection deepen care for others while respecting difference and individuality?</p></div>
               
@@ -7259,6 +7265,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes the distribution and differentiation of matter through a symbolic cosmology.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A historical esoteric model for thinking about how unity becomes multiplicity. Its vocabulary belongs to a particular philosophical framework.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A team uses a limited budget to distribute resources among several projects. This practical allocation can be discussed in economic terms, while the catalogue's metaphysical Law of Economy remains a separate idea about cosmic order.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical cosmology. The entry should not be confused with economic science or a current physical theory.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify the framework in which this term is being used before comparing it with another discipline.</p></div>
               </article>
@@ -7270,6 +7277,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents wise use of energy and effort as a principle of efficient action.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A practical principle of directing limited attention, time and effort toward what matters, while allowing for rest and changing circumstances.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Someone has many competing tasks and limited energy. They identify the one action with the greatest value, reduce unnecessary steps and protect time for rest instead of equating constant effort with effectiveness.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Useful as guidance, not a universal physical law in this form.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where are you spending effort without a meaningful result, and what could be simplified?</p></div>
               
@@ -7283,6 +7291,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source connects this entry with correspondence: patterns on one level are said to reflect patterns on another.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A metaphysical interpretation of correspondence. Analogies can generate questions, but similarities alone do not establish that two systems share a cause or mechanism.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A learner compares the branching pattern of a tree with the structure of a river network. The resemblance may inspire a useful question, but it does not prove that both systems are governed by the same cause.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Analogy is a recognised reasoning tool; universal correspondence between cosmic, earthly and personal levels is a metaphysical claim.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one comparison between two systems. What evidence would be needed to move from resemblance to a causal claim?</p></div>
               </article>
@@ -7294,6 +7303,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents life and awareness as developing toward wider consciousness.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A spiritual philosophy of growth and widening perspective. It may be used as a reflective metaphor without assuming that all beings follow one predetermined path.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>After hearing a viewpoint they once rejected, a person revises their understanding and can explain what changed their mind. This is observable intellectual growth; it does not require claiming that every being follows one universal path of spiritual evolution.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical and philosophical belief. The text does not define a measurable universal direction of spiritual evolution.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What has genuinely expanded in your understanding, and what evidence shows that change?</p></div>
               
@@ -7307,6 +7317,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source says assumptions and beliefs influence what people notice and how they approach experience.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Expectations can shape attention, interpretation, motivation and behaviour. This grounded psychological possibility does not mean that thought alone controls external events.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A student expects to do badly on an exam and avoids studying. They notice how that expectation affects motivation, replace it with a realistic plan and prepare. The expectation influences behaviour, but it does not control every factor in the outcome.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Expectancy effects are studied in psychology, but the source’s broader energy-based claims are not established by this entry.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Separate an outcome you can influence through preparation from an outcome that depends on other people or circumstances.</p></div>
               
@@ -7320,6 +7331,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source encourages trust in inner wisdom and listening to an internal sense of what is true.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Faith can describe trust, commitment or a religious orientation. Inner conviction can be meaningful, but it is not by itself proof that a factual belief is correct.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Someone has faith in a spiritual path and finds strength in its practices. When the path makes a factual claim about health, history or another person, they distinguish trust from evidence and seek reliable information.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/philosophical principle. Personal conviction and factual verification answer different questions.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When is inner trust helpful, and when should an important claim also be checked against external evidence?</p></div>
               </article>
@@ -7331,6 +7343,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes focused thought as shaping the form and direction of life.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Sustained attention can influence priorities and repeated choices. The catalogue’s stronger claim that thought determines life’s form should be treated as interpretation, not certainty.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person repeatedly focuses on a long-term goal, places reminders in their environment and takes small related actions. Attention helps guide behaviour, but it does not guarantee that external circumstances will obey their thoughts.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Attention and behaviour can be studied; a universal mental force that shapes external reality is not established here.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What has your attention been reinforcing through repeated choices?</p></div>
               
@@ -7344,6 +7357,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source encourages accepting the present while remaining willing to adapt the way one follows a chosen path.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A practical distinction between commitment to a meaningful direction and flexibility about methods. Acceptance does not require tolerating harm or abandoning boundaries.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A family plans an outdoor celebration. When the weather changes, they keep the purpose of gathering together but move the event indoors. Flexibility changes the method without abandoning the meaningful intention.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. Its value depends on context; flexibility is not a demand to remain in unsafe situations.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Name one goal worth keeping and one method you are willing to change.</p></div>
               </article>
@@ -7355,6 +7369,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents forgiveness as releasing retaliation while retaining the possibility of healthy boundaries.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Forgiveness can be a personal process of changing one’s relationship with hurt. It does not require reconciliation, forgetting, excusing harm or removing accountability.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>After being hurt, someone decides they no longer want to live in constant retaliation. They begin their own process of forgiveness while keeping distance, asking for accountability and refusing to pretend that the harm did not happen.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/spiritual principle. Psychological responses to forgiveness vary; the source does not establish a universal obligation or guaranteed outcome.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would releasing retaliation mean here, and what boundary or accountability still needs to remain?</p></div>
               
