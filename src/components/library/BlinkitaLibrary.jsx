@@ -49,8 +49,8 @@ const libraryPaths = [
   }
 ];
 
-function downloadBookBackup(book) {
-  const backup = LibraryBooks.exportBackup(book);
+async function downloadBookBackup(book) {
+  const backup = await LibraryBooks.exportBackup(book);
   if (!backup) return;
   const blob = new Blob([backup.content], { type: "application/json;charset=utf-8" });
   const url = URL.createObjectURL(blob);
@@ -131,7 +131,7 @@ export default function BlinkitaLibrary() {
     if (!file) return;
     try {
       const payload = JSON.parse(await file.text());
-      const result = LibraryBooks.importBackup(payload);
+      const result = await LibraryBooks.importBackup(payload);
       if (!result.ok) {
         const messages = {
           "invalid-backup": "This file is not a valid BLINKITA book backup.",
@@ -142,7 +142,7 @@ export default function BlinkitaLibrary() {
       } else {
         refreshBooks();
         setActiveBookId(result.book.id);
-        setNotice(result.updated ? "The existing Library edition has been updated from your backup." : "Your book backup has been restored to this Library.");
+        setNotice((result.updated ? "The existing Library edition has been updated from your backup." : "Your book backup has been restored to this Library.") + (result.imagesMissing ? ` ${result.imagesMissing} image(s) could not be restored.` : result.imagesRestored ? ` ${result.imagesRestored} image(s) restored.` : ""));
       }
     } catch {
       setNotice("The selected file could not be read as a valid book backup.");
