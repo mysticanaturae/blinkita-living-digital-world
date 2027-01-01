@@ -134,7 +134,10 @@ test("optional generation provenance is validated when supplied", () => {
             distinctConstellationIds: 88
         }
     };
-    assert.equal(validateAstronomicalDataset({ ...dataset, generation: provenance }).valid, true);
+    assert.deepEqual(
+        validateAstronomicalDataset({ ...dataset, generation: provenance }),
+        { valid: true, errors: [] }
+    );
     assert.equal(validateAstronomicalDataset({
         ...dataset,
         generation: {
