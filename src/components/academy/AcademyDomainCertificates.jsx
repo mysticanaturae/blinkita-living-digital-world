@@ -126,7 +126,7 @@ export default function AcademyDomainCertificates() {
         <button type="button" disabled={!masterEarned} onClick={printMaster}>PRINT NINE-DOMAIN CERTIFICATE</button>
       </div>
       <AcademyCapstoneReview learnerName={learnerName} />
-      <p className="academy-domain-certificates-note">These certificates recognise knowledge assessment results only. The practical capstone in each domain remains a separate project. A Certificate of Demonstrated Competence will require a submitted project and a documented review; drafts saved in this browser are not submissions and do not qualify for that certificate. Your assessment records are stored on this device.</p>
+      <p className="academy-domain-certificates-note">These certificates recognise knowledge assessment results only. The practical capstone is assessed separately by a human reviewer using the review workspace below. The reviewer must inspect the actual project and record the assessment. This local workflow does not provide secure online submission or central verification. Your learning and review records are stored on this device.</p>
     </section>
   );
 }
