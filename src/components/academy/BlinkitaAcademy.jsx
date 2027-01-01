@@ -53,6 +53,7 @@ const academyLessonLinks = {
   "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
   "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
   "Building the next referenced catalogue: laws 16–30": "academy-article-spirit-105-laws-catalogue-16-30",
+  "Building the next referenced catalogue: laws 31–45": "academy-article-spirit-105-laws-catalogue-31-45",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5887,6 +5888,227 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-16-30" />
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-16-30" lessonTitle="The research catalogue: laws 16–30" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson academy-law-catalogue-lesson" id="academy-article-spirit-105-laws-catalogue-31-45" aria-labelledby="academy-spirit-105-laws-catalogue-31-45-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 06</span>
+          <h2 id="academy-spirit-105-laws-catalogue-31-45-title">The Research Catalogue: Laws 31–45</h2>
+          <p>Explore choice, gender symbolism, goodwill, group life, healing, identity, intuition, breath and justice through a careful source-critical lens.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE CATALOGUE</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">This section follows entries 31–45 in the modern online witness used for the working catalogue. The list itself gathers ideas from different esoteric, Hermetic, yogic and contemporary spiritual sources. The explanations below are original paraphrases and critical readings, not claims that these entries form one ancient or universally accepted canon.</p>
+            <div className="academy-law-catalogue-note">
+              <span>CATALOGUE METHOD · VERSION 0.3</span>
+              <strong>Source claim → context → evidence status → responsible application</strong>
+              <p>When an entry touches health, identity, gender, justice or personal agency, interpretation needs particular care. Spiritual language should not override consent, evidence, lived complexity or practical accountability.</p>
+            </div>
+            <h3>Entries 31–45</h3>
+            <div className="academy-law-entry-list">
+
+              <article className="academy-law-entry" id="blinkita-law-31">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 31 / 105</span><span className="academy-law-status">Philosophical and spiritual claim</span></div>
+                <h4>The Law of Free Will, or Choice</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents choice as the capacity to direct one’s creative energy and to choose again after learning from consequences.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Free will is a major philosophical and theological question. In practical life, agency is real but constrained by biology, circumstances, social structures and other people’s choices.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical and spiritual claim. The entry does not settle debates about determinism, nor does it mean every person has equal freedom or control.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which part of this situation is genuinely within your influence, and which part is not?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-32">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 32 / 105</span><span className="academy-law-status">Historical/esoteric symbolism</span></div>
+                <h4>The Law of Gender</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source uses a Hermetic masculine–feminine polarity and interprets these qualities as present in all people and on multiple planes.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This is a symbolic framework found in some esoteric systems. Its terms should not be treated as a scientific description of gender, sex or personality, nor imposed as a binary on individuals.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Historical/esoteric symbolism. Contemporary understandings of sex, gender identity and expression are more complex; the source’s polarity model is a belief framework, not a universal fact.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Can you explore qualities such as receptivity, initiative, tenderness and strength without assigning them to a particular sex or gender?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-33">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 33 / 105</span><span className="academy-law-status">Ethical principle combined with metaphysical language</span></div>
+                <h4>The Law of Good Will</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source links intention, thought and action with the energy people contribute to collective life.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Goodwill can be understood in observable ethical terms: wishing others well and acting with care, fairness and responsibility. Claims that thoughts emit a measurable spiritual force require separate evidence.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical principle combined with metaphysical language. Kind actions have social consequences; a universal subtle energy mechanism is not demonstrated by this text.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What small action would turn goodwill from an intention into something another person can actually experience?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-34">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 34 / 105</span><span className="academy-law-status">Theological/metaphysical belief</span></div>
+                <h4>The Law of Grace</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes grace as help, mercy or healing that may be received beyond what a person has earned, sometimes in relation to karma.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Grace is an important theological idea in several traditions, but its meaning differs between them. It can invite humility and compassion without promising that a spiritual request will override consequences.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological/metaphysical belief. The claim that grace cancels karmic consequences is tradition-specific and not independently verifiable through this list.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where could you offer mercy without denying responsibility or the need to repair harm?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-35">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 35 / 105</span><span className="academy-law-status">Mixed claim</span></div>
+                <h4>The Law of Group Endeavor</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source says people joining in prayer, creation or service can amplify the effects of their shared purpose.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Collective action can increase capacity through cooperation, shared skills, mutual support and coordinated effort. The outcome still depends on purpose, power dynamics and how the group works.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Group coordination and social influence are observable; a multiplied supernatural effect is a spiritual interpretation.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What shared purpose would benefit from cooperation, and what agreements would keep the group respectful and accountable?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-36">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 36 / 105</span><span className="academy-law-status">Ethical/philosophical principle</span></div>
+                <h4>The Law of Group Life</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source calls for care and identification beyond family or nation, extending toward humanity as a whole.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This can be read as an ethic of solidarity and concern for people beyond one’s immediate group. It need not erase local identities, cultural difference or personal boundaries.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/philosophical principle. The metaphysical idea of one shared spiritual life belongs to particular worldviews.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How could you widen your circle of concern while remaining attentive to the real needs of your local community?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-37">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 37 / 105</span><span className="academy-law-status">Practical/philosophical principle with symbolic imagery</span></div>
+                <h4>The Law of Group Progress</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source uses the image of climbing a mountain together and associates progress with patience and collective effort.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Shared progress often depends on access, trust, learning, fair participation and sustained work. A group’s success is not guaranteed simply by having a common goal.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle with symbolic imagery. The mountain and elevation language should not be mistaken for a universal law of spiritual advancement.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would make progress more accessible to every member of a group, rather than only its most powerful voices?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-38">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 38 / 105</span><span className="academy-law-status">Mixed spiritual and health-related claim</span></div>
+                <h4>The Law of Healing</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes healing energy using terms such as prana, chi or spirit and presents compassionate intention as part of healing service.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Different traditions use distinct concepts such as prana and qi. Compassion, attention and supportive relationships can matter in care, but energy-healing claims require evidence and must not replace appropriate medical assessment or treatment.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed spiritual and health-related claim. The list does not establish that a practitioner channels a measurable energy that treats disease. Complementary practices must be presented transparently and safely.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you offer presence and care while respecting medical evidence, consent and the limits of your role?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-39">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 39 / 105</span><span className="academy-law-status">Spiritual/metaphysical belief</span></div>
+                <h4>The Law of Higher Will</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source invites a person to align personal preferences with a higher guidance associated with love and wisdom.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This can be explored as a spiritual practice of examining motives and values. It is important to distinguish a personally meaningful sense of guidance from an unquestionable command attributed to an external authority.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical belief. Inner certainty alone cannot verify the origin or authority of a perceived message.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When you feel guided, how do you test whether the direction is ethical, safe and consistent with your values?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-40">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 40 / 105</span><span className="academy-law-status">Ethical/practical principle</span></div>
+                <h4>The Law of Honesty</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source places self-honesty before honest communication and action with others.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Self-awareness and truthful communication support trust. Honesty also requires care, context and respect for privacy; it does not justify cruelty or disclosure that violates another person’s confidence.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/practical principle. Its application involves balancing truthfulness with safety, confidentiality and compassion.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What truth do you need to acknowledge privately before you can communicate clearly and respectfully?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-41">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 41 / 105</span><span className="academy-law-status">Philosophical and ethical principle</span></div>
+                <h4>The Law of Identity</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source affirms each person’s right to define their own being and to change over time.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Identity can be understood as an evolving sense of self shaped by memory, relationships, culture, choices and social context. Self-definition matters, while identity is also relational and may be constrained by external conditions.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical and ethical principle. The source offers an affirmation, not a complete psychological theory of identity.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which part of your identity feels chosen and alive, and which part may have been assigned to you by others?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-42">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 42 / 105</span><span className="academy-law-status">Practical/ethical principle</span></div>
+                <h4>The Law of Intention</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source warns that good intentions without action can create a misleading self-image and asks people to align aims with behaviour.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Intentions can guide decisions, but their ethical value is tested through actions, consequences and willingness to repair harm. A stated intention does not erase impact.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/ethical principle. A useful standard is to compare declared aims with observable conduct and outcomes.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one intention you often name. What behaviour would make it visible this week?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-43">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 43 / 105</span><span className="academy-law-status">Mixed psychological and spiritual claim</span></div>
+                <h4>The Law of Intuition</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source encourages people to listen inwardly rather than depend entirely on others for identity and worth.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Intuition can reflect rapid pattern recognition, learned experience and bodily signals. It can also be influenced by fear, expectation, bias and incomplete information. Important decisions benefit from reflection and external checks.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed psychological and spiritual claim. Intuitive judgment is a real experience, but the source does not establish that it provides infallible access to hidden truth.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What is your first impression, what might be influencing it, and what independent information could help you assess it?</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-44">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 44 / 105</span><span className="academy-law-status">Traditional yogic belief combined with a limited health-related claim</span></div>
+                <h4>The Law of Inverse Proportions (Longevity)</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents an old yogic belief that slower, gentler breathing conserves life force and is associated with longevity.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Slow, comfortable breathing may support relaxation and stress regulation for some people. That does not establish that a person has a fixed store of life force or that breathing slowly extends lifespan.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Traditional yogic belief combined with a limited health-related claim. Do not treat this entry as medical advice or a proven longevity law; avoid forced breath retention or uncomfortable practices.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Notice your natural breathing without forcing it. Does a comfortable, unhurried exhale help you feel calmer? Stop if you feel dizzy or uncomfortable.</p></div>
+              </article>
+
+              <article className="academy-law-entry" id="blinkita-law-45">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 45 / 105</span><span className="academy-law-status">Mixed ethical and metaphysical claim</span></div>
+                <h4>The Law of Justice</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes justice as a restoration of balance in the universe and encourages fair dealing and trust.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Justice can be examined through ethical reasoning, law, accountability and social institutions. The belief that cosmic balance always restores itself is a separate metaphysical claim and should not be used to dismiss real injustice.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed ethical and metaphysical claim. Human justice systems are imperfect; the list does not prove that every harm is automatically balanced by the universe.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would fairness require in this situation in practical terms, including accountability and repair?</p></div>
+              </article>
+            </div>
+            <h3>Five distinctions worth keeping</h3>
+            <ol>
+              <li><strong>Choice is not unlimited control.</strong> Personal agency matters, while circumstances and unequal access to options also matter.</li>
+              <li><strong>Symbolic polarity is not a universal gender theory.</strong> Masculine and feminine language in esoteric systems should not be imposed on people or confused with contemporary knowledge of sex and gender.</li>
+              <li><strong>Goodwill needs action.</strong> An intention becomes meaningful through conduct, cooperation and accountability.</li>
+              <li><strong>Spiritual healing claims need clear boundaries.</strong> Compassionate presence can complement care; it must never be presented as a replacement for evidence-based medical help.</li>
+              <li><strong>Intuition is worth listening to, not obeying blindly.</strong> It can offer a signal, while reflection and independent information help test it.</li>
+            </ol>
+            <div className="academy-spirit-working-text">
+              <span>RESEARCH NOTE · HEALTH, CONSENT &amp; RESPONSIBILITY</span>
+              <strong>A spiritual principle must never become pressure placed on another person.</strong>
+              <p>Do not use karma, grace, higher will or forgiveness to blame someone for illness, abuse, poverty or injustice. Do not use claims about intuition or divine guidance to bypass another person’s consent. Do not present breathing practices or energy work as a cure or a proven way to extend life.</p>
+            </div>
+            <h3>Practical research exercise</h3>
+            <ol>
+              <li>Select one entry and identify the tradition or worldview it appears to draw on.</li>
+              <li>Separate the source’s spiritual claim from any psychological, medical or social claim.</li>
+              <li>Ask what reliable evidence would be needed for the factual part, and what ethical question applies to the practical part.</li>
+              <li>Rewrite the entry as a grounded principle that preserves its reflective value without promising an outcome or overriding another person’s autonomy.</li>
+            </ol>
+            <div className="academy-lesson-sources">
+              <span>SOURCE REGISTER</span>
+              <p><a href="https://infusedlights.com/blogs/light-library/105-universal-laws" target="_blank" rel="noreferrer">Infused Lights · 105 Universal Laws · entries 31–45 ↗</a></p>
+              <p><a href="https://www.larinaslabyrinth.com/universal-laws-105-manifestation" target="_blank" rel="noreferrer">Larina’s Labyrinth · an earlier long-form witness and attribution note ↗</a></p>
+              <p><a href="https://resistance2010.com/forum/topics/105-universal-laws" target="_blank" rel="noreferrer">Resistance 2010 · dated repost of the circulating list ↗</a></p>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>RESEARCH STATUS · UPDATED 31 DECEMBER 2026</span>
+              <p>The 2024 Infused Lights page is a modern explanatory presentation, not evidence of original authorship. The older online copies show circulation and variation, not a verified canonical source. This lesson records a working sequence and keeps its interpretations open to revision.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-31-45" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-31-45" lessonTitle="The research catalogue: laws 31–45" />
         </details>
       </section>
 
