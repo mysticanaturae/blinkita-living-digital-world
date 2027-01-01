@@ -11,6 +11,7 @@ import AcademyModuleAssessment from "./AcademyModuleAssessment";
 import AcademyFinalAssessment from "./AcademyFinalAssessment";
 import AcademyLessonProgress from "./AcademyLessonProgress";
 import AcademyProgressDashboard from "./AcademyProgressDashboard";
+import AcademyAccountPanel from "./AcademyAccountPanel";
 
 const academyPaths = [
   {
@@ -159,6 +160,8 @@ export default function BlinkitaAcademy() {
         <p>Start with the world you want to bring into existence. Discover the knowledge and skills that can help you shape it.</p>
 
       </section>
+
+      <AcademyAccountPanel />
 
       <AcademyProgressDashboard lessonLinks={academyLessonLinks} />
 
