@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import "./BlinkitaStudio.css";
 import {
   STUDIO_CREATION_TYPES,
@@ -534,12 +534,13 @@ function ProjectWorkspace({ project, onUpdate, onClose }) {
   );
 }
 export default function BlinkitaStudio() {
+  const location = useLocation();
   const [projects, setProjects] = useState(() => StudioProjects.list());
   const [form, setForm] = useState(EMPTY_FORM);
   const [showCreator, setShowCreator] = useState(false);
   const [search, setSearch] = useState("");
   const [notice, setNotice] = useState("");
-  const [openProjectId, setOpenProjectId] = useState(null);
+  const [openProjectId, setOpenProjectId] = useState(() => location.state?.openProjectId || null);
 
   const visibleProjects = useMemo(() => {
     const query = search.trim().toLowerCase();
