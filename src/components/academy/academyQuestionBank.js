@@ -2298,6 +2298,28 @@ const academyQuestionBank = {
       "explanation": "A random or undetermined event is not automatically an action controlled by an agent. Theories of freedom must explain how the person guides or owns the choice."
     }
   ],
+,
+
+  "academy-article-spirit-karma-moral-causation": [
+    {
+      "question": "What is especially central to many Buddhist explanations of karma?",
+      "options": ["A permanent soul that remains unchanged across lives.","Intention or volitional action.","A guarantee that every event is deserved.","A divine reward and punishment system."],
+      "correctIndex": 1,
+      "explanation": "Buddhist teachings place strong emphasis on cetanā, or intention, while also considering actions through body, speech and mind and their ethical consequences."
+    },
+    {
+      "question": "What makes the Jain account of karma distinctive?",
+      "options": ["Karma is only a metaphor for social reputation.","All outcomes are fixed by fate.","Karmic matter is understood to bind to the jīva, or soul.","It rejects ethical discipline and nonviolence."],
+      "correctIndex": 2,
+      "explanation": "Jain philosophy describes karma as subtle matter that binds to the soul through activity and passions; nonviolence and disciplined conduct are central to liberation."
+    },
+    {
+      "question": "Which statement is the most responsible way to approach another person's suffering?",
+      "options": ["Assume the person must have earned it through past actions.","Treat karma as a scientific law that explains every event.","Avoid helping until the person's past is understood.","Respond with compassion and investigate real causes rather than assigning blame."],
+      "correctIndex": 3,
+      "explanation": "Karmic doctrines should not be used to blame people for illness, abuse, poverty or loss. Compassion and practical care are ethically important."
+    }
+  ],
 
 };
 
