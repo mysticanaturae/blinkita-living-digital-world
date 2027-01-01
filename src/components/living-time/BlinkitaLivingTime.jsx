@@ -52,6 +52,13 @@ function formatIngress(utc) {
     }).format(new Date(utc));
 }
 
+const moonPhaseLabels = {
+    new: "New Moon",
+    first_quarter: "First Quarter",
+    full: "Full Moon",
+    last_quarter: "Last Quarter"
+};
+
 const constellationNames = {
     Aqr: "Aquarius",
     Ari: "Aries",
@@ -227,8 +234,8 @@ export default function BlinkitaLivingTime() {
                             {upcomingMoonPhases.map(event => (
                                 <article className="living-time-event-card" key={event.id}>
                                     <div>
-                                        <span>{event.phase === "new" ? "NEW MOON" : "FULL MOON"}</span>
-                                        <strong>{event.phase === "new" ? "New Moon" : "Full Moon"}</strong>
+                                        <span>{moonPhaseLabels[event.phase].toUpperCase()}</span>
+                                        <strong>{moonPhaseLabels[event.phase]}</strong>
                                     </div>
                                     <time dateTime={event.utc}>
                                         {formatMoonPhaseTime(event, {
