@@ -13,7 +13,8 @@ function readProjects() {
 
 function writeProjects(projects) {
   try {
-    globalThis.localStorage?.setItem(STORAGE_KEY, JSON.stringify(projects));
+    if (!globalThis.localStorage) return false;
+    globalThis.localStorage.setItem(STORAGE_KEY, JSON.stringify(projects));
     return true;
   } catch (error) {
     console.warn("Studio projects could not be saved:", error);
@@ -74,7 +75,7 @@ export const StudioProjects = {
       ...(type === "book" ? { book: createBookWorkspace() } : { workspace: { purpose: "", audience: "", outcome: "", requirements: "", notes: "" } }),
       history: [{ id: `event-${Date.now()}`, type: "project_created", title: "Project created", createdAt: now }]
     };
-    writeProjects([project, ...readProjects()]);
+    if (!writeProjects([project, ...readProjects()])) return null;
     return project;
   },
 
@@ -84,11 +85,11 @@ export const StudioProjects = {
         ? { ...project, ...updates, updatedAt: new Date().toISOString() }
         : project
     );
-    writeProjects(projects);
+    if (!writeProjects(projects)) return null;
     return projects.find(project => project.id === id) || null;
   },
 
   remove(id) {
-    writeProjects(readProjects().filter(project => project.id !== id));
+    return writeProjects(readProjects().filter(project => project.id !== id));
   }
 };
