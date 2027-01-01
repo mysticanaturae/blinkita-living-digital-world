@@ -519,7 +519,8 @@ export const academyDomains = [
       { title: "Conflict Transformation Practice", description: "Use structured reflection and dialogue exercises to understand disagreement and identify constructive next steps.", status: "coming-soon" },
       { title: "Intergenerational Learning Project", description: "Create a respectful exchange of skills, stories and knowledge across generations.", status: "coming-soon" }
     ]
-  }  {
+  },
+  {
     id: "digital",
     number: "08",
     name: "BLINKITA DIGITAL",
@@ -860,10 +861,11 @@ export const academyDomains = [
       { title: "Learning Circle & Shared Inquiry", description: "Participate in voluntary group reflection, attentive listening and collaborative exploration.", status: "coming-soon" },
       { title: "Collective Creation Project", description: "Create a useful shared outcome through transparent decisions and distributed responsibility.", status: "coming-soon" },
       { title: "Thirteen-Domain Integration Project", description: "Connect insights from several Academy domains in a grounded personal or community project.", status: "coming-soon" },
-      { title: "BLINKITA Circle Capstone", description: "Present a final contribution that demonstrates research, integration, discernment and responsible action.", status: "coming-soon" ,
-      { title: "Integrated BLINKITA Retreat Experience", description: "Bring the Academy's domains together through guided learning, reflection, rest, nature and shared practice.", status: "coming-soon" }}
+      { title: "BLINKITA Circle Capstone", description: "Present a final contribution that demonstrates research, integration, discernment and responsible action.", status: "coming-soon" },
+      { title: "Integrated BLINKITA Retreat Experience", description: "Bring the Academy's domains together through guided learning, reflection, rest, nature and shared practice.", status: "coming-soon" }
     ]
-  };
+  }
+];
 
 export const academyMembershipLevels = [
   {
