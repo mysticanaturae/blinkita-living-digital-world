@@ -60,6 +60,7 @@ const academyLessonLinks = {
   "Building the final referenced catalogue: laws 91–105": "academy-article-spirit-105-laws-catalogue-91-105",
   "turning a philosophical principle into a reflective question": "academy-article-spirit-principle-reflective-question",
   "testing beliefs against experience and reliable information": "academy-article-spirit-testing-beliefs",
+  "personal responsibility, choice and ethical action": "academy-article-spirit-responsibility-choice-ethics",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7148,6 +7149,146 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-testing-beliefs" />
           <AcademyLessonProgress lessonId="academy-article-spirit-testing-beliefs" lessonTitle="Testing beliefs against experience and reliable information" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-responsibility-choice-ethics" aria-labelledby="academy-spirit-responsibility-choice-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 05 · LESSON 03</span>
+          <h2 id="academy-spirit-responsibility-choice-title">Personal Responsibility, Choice and Ethical Action</h2>
+          <p>Understand what belongs to your agency, what is shaped by circumstances and how to act with care toward yourself and others.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>OPEN THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">Personal responsibility is often presented as if every person has equal freedom, equal resources and complete control over what happens. Real life is more complex. We make choices, but we make them within bodies, relationships, histories, cultures, economic conditions and circumstances we did not choose. Ethical maturity begins when we recognise both our agency and its limits.</p>
+
+            <h3>1. Responsibility is not the same as total control</h3>
+            <p>You can be responsible for how you respond to a situation without being responsible for causing it. You can influence a conversation without controlling another person's reaction. You can make a careful plan without guaranteeing the outcome.</p>
+            <div className="academy-law-entry-list">
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>WITHIN MY AGENCY</span><span className="academy-law-status">POSSIBLE CHOICE</span></div>
+                <h4>What can I decide or influence?</h4>
+                <p>Your words, preparation, boundaries, requests, use of available information and some next steps may be within your influence.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>SHARED INFLUENCE</span><span className="academy-law-status">RELATIONAL</span></div>
+                <h4>What depends on more than one person?</h4>
+                <p>Agreements, collaboration, trust and conflict resolution involve other people's choices. You can contribute, listen and negotiate, but you cannot make another person participate honestly or respectfully.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>OUTSIDE MY CONTROL</span><span className="academy-law-status">CONTEXT &amp; CHANCE</span></div>
+                <h4>What conditions cannot be changed by will alone?</h4>
+                <p>Past events, other people's decisions, illness, discrimination, natural events, unequal access to resources and chance can constrain what is possible. Recognising these limits is not an excuse to avoid responsibility; it is part of seeing reality accurately.</p>
+              </article>
+            </div>
+
+            <h3>2. Choice takes place within circumstances</h3>
+            <p>Philosophers disagree about how free human choices are and what conditions make someone morally responsible. Some approaches emphasise freedom to do otherwise; others focus on whether an action expresses a person's reasons, values or capacity to respond to reasons. There is no need to settle the entire free-will debate to make a practical distinction: responsibility should take account of knowledge, intention, available alternatives, pressure, capacity and consequences.</p>
+            <p>Consider two people who miss an appointment. One had the time, information and transport but chose not to attend or communicate. The other faced an unexpected emergency and had no reasonable way to contact anyone. The outward result is similar, but the circumstances relevant to responsibility are different.</p>
+            <div className="academy-law-catalogue-note">
+              <span>A PRACTICAL ETHICAL QUESTION</span>
+              <strong>WHAT DID THIS PERSON KNOW, WHAT COULD THEY REASONABLY DO, AND WHAT CONSTRAINTS WERE PRESENT?</strong>
+              <p>Judgement becomes more accurate when it considers context instead of assuming that every outcome reflects character or intention.</p>
+            </div>
+
+            <h3>3. Separate accountability from blame</h3>
+            <p>Accountability asks what happened, what effect it had, what responsibility belongs to each person and what repair may be possible. Blame can become a fixed verdict about someone's worth. A person can acknowledge harmful behaviour without being reduced to that behaviour; equally, compassion does not require pretending that harm did not occur.</p>
+            <ol>
+              <li><strong>Name the behaviour.</strong> Describe what happened as specifically and fairly as possible.</li>
+              <li><strong>Identify the impact.</strong> Listen to the people affected, without deciding their feelings for them.</li>
+              <li><strong>Clarify responsibility.</strong> Distinguish your actions, another person's actions and wider conditions.</li>
+              <li><strong>Consider repair.</strong> Ask what can be corrected, restored or changed, while respecting the affected person's wishes and safety.</li>
+              <li><strong>Change the pattern.</strong> Make a realistic plan to reduce the chance of repeating the harm.</li>
+            </ol>
+            <p>Repair is not always possible, safe or welcomed. An apology does not create an entitlement to forgiveness, renewed contact or reconciliation. Accountability includes respecting that boundary.</p>
+
+            <h3>4. Ethical action includes other people's dignity and autonomy</h3>
+            <p>A choice may serve your immediate goal and still be ethically poor if it deceives, coerces, humiliates or endangers someone else. Ethical reflection asks not only “Can I do this?” but also “What does this do to others, what have they agreed to, and what obligations do I have?”</p>
+            <div className="academy-law-entry-list">
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>CONSENT</span><span className="academy-law-status">AUTONOMY</span></div>
+                <h4>Is participation freely chosen?</h4>
+                <p>Agreement should be informed and voluntary. Pressure, threats, manipulation or withholding essential information can undermine genuine consent.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>BOUNDARIES</span><span className="academy-law-status">SAFETY</span></div>
+                <h4>What limits must be respected?</h4>
+                <p>You can care about someone while declining a request, ending a harmful interaction or seeking support. Boundaries are not a punishment; they clarify what you can safely participate in.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>FAIRNESS</span><span className="academy-law-status">CONSEQUENCES</span></div>
+                <h4>Who benefits, who carries the cost?</h4>
+                <p>Consider whether a decision shifts risk, unpaid work, emotional labour or consequences onto people with less power or fewer choices.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>CARE</span><span className="academy-law-status">HUMAN IMPACT</span></div>
+                <h4>How can harm be reduced?</h4>
+                <p>Choose a proportionate response that takes vulnerability, dignity and likely effects seriously, without assuming you know what another person needs.</p>
+              </article>
+            </div>
+
+            <h3>5. A spiritual principle must not erase real-world responsibility</h3>
+            <p>Ideas such as karma, surrender, divine will, forgiveness or “everything happens for a reason” can carry deep meaning within particular traditions. They become harmful when used to tell someone that abuse, illness, poverty or injustice is their fault, that they must endure harm, or that questioning an authority shows spiritual failure.</p>
+            <p>A responsible spiritual approach does not use metaphysical certainty to silence a person's account or override consent and safety. It can make room for faith and meaning while still asking practical questions: What happened? What support is needed? Who has power here? What action can reduce harm? What is mine to do, and what is not mine to carry?</p>
+
+            <h3>6. A decision practice: the circle of responsibility</h3>
+            <p>Choose a real but manageable situation. Write each part in the appropriate circle before deciding what to do.</p>
+            <div className="academy-law-entry-list">
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>CIRCLE 01</span><span className="academy-law-status">MY RESPONSIBILITY</span></div>
+                <h4>What is mine to choose, communicate or repair?</h4>
+                <p>List actions that are genuinely available to you, including asking for help or setting a boundary.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>CIRCLE 02</span><span className="academy-law-status">SHARED RESPONSIBILITY</span></div>
+                <h4>What requires agreement or contribution from others?</h4>
+                <p>Name the people involved and what each person can freely choose. Do not assign yourself control over their decisions.</p>
+              </article>
+              <article className="academy-law-entry">
+                <div className="academy-law-entry-top"><span>CIRCLE 03</span><span className="academy-law-status">CONDITIONS TO ACKNOWLEDGE</span></div>
+                <h4>What is outside my control or needs wider support?</h4>
+                <p>Identify constraints, risks, resources and systems that may require help, time, advocacy or a different plan.</p>
+              </article>
+            </div>
+
+            <h3>7. Your ethical action plan</h3>
+            <ol>
+              <li>Describe the situation without exaggeration or self-accusation.</li>
+              <li>Identify the people affected and listen to their perspectives where it is safe and appropriate.</li>
+              <li>Separate what you control, what you can influence and what you cannot control.</li>
+              <li>Consider consent, dignity, fairness, safety and likely consequences.</li>
+              <li>Choose one proportionate action that is within your agency.</li>
+              <li>Decide how you will review its effects and what would make you change course.</li>
+            </ol>
+            <div className="academy-reflection">
+              <span>YOUR REFLECTION JOURNAL</span>
+              <p>Complete these sentences in your own words:</p>
+              <ul>
+                <li>The situation I am considering is…</li>
+                <li>What belongs to my responsibility is…</li>
+                <li>What belongs to another person is…</li>
+                <li>The circumstances or limits I need to acknowledge are…</li>
+                <li>The values I want my action to express are…</li>
+                <li>One respectful and realistic next step is…</li>
+                <li>I will review the outcome by noticing…</li>
+              </ul>
+            </div>
+
+            <h3>8. Further study</h3>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · MORAL RESPONSIBILITY &amp; HUMAN DIGNITY</span>
+              <p><a href="https://plato.stanford.edu/entries/moral-responsibility/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Moral Responsibility · agency, control and accountability</a></p>
+              <p><a href="https://plato.stanford.edu/entries/freewill/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Free Will · philosophical approaches to choice</a></p>
+              <p><a href="https://www.un.org/en/about-us/universal-declaration-of-human-rights" target="_blank" rel="noreferrer">United Nations · Universal Declaration of Human Rights · dignity and equal rights</a></p>
+              <p><a href="https://www.un.org/en/about-us/universal-declaration-of-human-rights" target="_blank" rel="noreferrer">United Nations · Human dignity, freedom and responsibility in a shared world</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Responsibility is not carrying the whole world on your shoulders. It is recognising your part clearly, respecting the agency of others and choosing the next ethical action that is genuinely available to you.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-responsibility-choice-ethics" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-responsibility-choice-ethics" lessonTitle="Personal responsibility, choice and ethical action" />
         </details>
       </section>
 
