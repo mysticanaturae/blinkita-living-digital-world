@@ -10897,3 +10897,21 @@
 .academy-spirit-text-layer > span { display:grid; place-items:center; width:1.8rem; height:1.8rem; border-radius:50%; background:rgba(53,111,91,.1); color:#557a68; font-size:.65rem; font-weight:750; }
 .academy-spirit-text-layer strong { display:block; color:var(--academy-heading,#263b34); font-size:.86rem; line-height:1.4; }
 .academy-spirit-text-layer small { grid-column:2; display:block; margin-top:.18rem; color:var(--academy-muted,#64736d); font-size:.75rem; line-height:1.5; }
+
+
+/* SPIRIT · Module 04, Lesson 04: respectful dialogue across worldviews */
+.academy-spirit-dialogue-map {
+  margin:1.5rem 0;
+  padding:clamp(1rem,2.5vw,1.5rem);
+  border:1px solid rgba(53,111,91,.2);
+  border-radius:18px;
+  background:linear-gradient(145deg,rgba(238,246,241,.92),rgba(250,247,238,.94));
+}
+.academy-spirit-dialogue-map-title { color:#71877d; font-size:.65rem; font-weight:750; letter-spacing:.1em; }
+.academy-spirit-dialogue-flow { display:grid; justify-items:center; gap:.4rem; margin-top:1rem; }
+.academy-spirit-dialogue-flow > div { width:min(100%,620px); padding:.85rem 1rem; border:1px solid rgba(53,111,91,.17); border-radius:12px; background:rgba(255,255,255,.9); }
+.academy-spirit-dialogue-flow span { display:block; color:#71877d; font-size:.59rem; font-weight:750; letter-spacing:.07em; }
+.academy-spirit-dialogue-flow strong { display:block; margin:.35rem 0; color:var(--academy-heading,#263b34); font-size:.86rem; line-height:1.35; }
+.academy-spirit-dialogue-flow small { display:block; color:var(--academy-muted,#64736d); font-size:.75rem; line-height:1.5; }
+.academy-spirit-dialogue-flow > i { color:#a58b50; font-style:normal; line-height:1; }
+.academy-spirit-dialogue-map-note { margin:.85rem 0 0; padding-top:.7rem; border-top:1px solid rgba(91,130,119,.16); color:var(--academy-muted,#64736d); font-size:.77rem; line-height:1.5; text-align:center; }
