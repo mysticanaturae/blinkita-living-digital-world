@@ -656,6 +656,155 @@ export const academyDomains = [
       { title: "Integrated BLINKITA Retreat Experiences", description: "Bring the five pillars together through guided reflection, learning and lived practice.", status: "coming-soon" },
       { title: "Collective Awareness & Shared Practice", description: "Participate in voluntary group reflection, shared meditation, attentive listening and collaborative intention, with clear consent and no unsupported claims of external effects.", status: "coming-soon" }
     ]
+  },
+  {
+    id: "humanity",
+    number: "10",
+    name: "BLINKITA HUMANITY",
+    essence: "Human relationships, family, communication, cooperation and the development of conscious communities.",
+    programOutlines: [
+      {
+        id: "humanity-foundations",
+        name: "HUMAN RELATIONSHIPS & COMMUNITY · KNOWLEDGE PROGRAM",
+        description: "Understand human development, relationships, communication, cooperation and the foundations of resilient communities.",
+        modules: [
+          { title: "Understanding Human Relationships", lessons: ["Human needs, belonging and connection", "Attachment, trust and personal boundaries", "Communication, listening and mutual understanding", "Conflict, repair and reconciliation"] },
+          { title: "Family and Intergenerational Life", lessons: ["Family systems and changing family structures", "Parenting, childhood and adolescent development", "Learning across generations", "Care, responsibility and healthy boundaries"] },
+          { title: "Community and Cooperation", lessons: ["What makes a community resilient", "Cooperation, reciprocity and shared responsibility", "Leadership, participation and transparent decisions", "Inclusion, diversity and cultural respect"] }
+        ]
+      },
+      {
+        id: "humanity-community-practice",
+        name: "CONSCIOUS COMMUNITY · EXPERIENCE PROGRAM",
+        description: "Practise communication, collaborative problem-solving and community contribution through guided individual and group projects.",
+        modules: [
+          { title: "Communication in Practice", lessons: ["Practising attentive listening", "Expressing needs and boundaries clearly", "Working through disagreement respectfully"] },
+          { title: "Collaborative Action", lessons: ["Mapping community strengths and needs", "Designing a small shared project", "Sharing roles and responsibilities", "Reviewing outcomes and learning together"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "Human Relationships & Communication", description: "Explore connection, listening, boundaries, conflict resolution and mutual understanding.", status: "coming-soon" },
+      { title: "Family, Parenting & Generational Wisdom", description: "Study human development, family systems, care and learning across generations.", status: "coming-soon" },
+      { title: "Community, Cooperation & Leadership", description: "Understand how communities organise, make decisions and share responsibility.", status: "coming-soon" },
+      { title: "Ethics, Diversity & Human Dignity", description: "Explore ethical choices, cultural respect, inclusion and the dignity of every person.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Conscious Communication Practices", description: "Practise listening, clear expression, boundaries and constructive dialogue.", status: "coming-soon" },
+      { title: "Family & Intergenerational Projects", description: "Create practical learning and connection projects across generations.", status: "coming-soon" },
+      { title: "Community Collaboration Lab", description: "Develop and review a small, useful project with others.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "civilization",
+    number: "11",
+    name: "BLINKITA CIVILIZATION",
+    essence: "Human history, cultural memory, civilizational change and the ways societies adapt and transform.",
+    programOutlines: [
+      {
+        id: "civilization-foundations",
+        name: "CIVILIZATIONS & HISTORICAL CHANGE · KNOWLEDGE PROGRAM",
+        description: "Study civilizations through history, archaeology, anthropology, ecology and social change, distinguishing evidence from speculation.",
+        modules: [
+          { title: "How Civilizations Develop", lessons: ["What historians mean by civilization", "Cities, agriculture, trade and institutions", "Culture, knowledge and technological change", "Different ways of organising human societies"] },
+          { title: "Civilizational Change and Collapse", lessons: ["How historians study societal transformation", "Environmental, economic and political pressures", "Resilience, adaptation and institutional change", "Why complex historical events rarely have one cause"] },
+          { title: "Ancient Knowledge and Living Heritage", lessons: ["Archaeology, anthropology and historical sources", "Ancient astronomy, mathematics and calendars", "Indigenous knowledge and living cultural traditions", "Preservation, interpretation and responsible cultural exchange"] }
+        ]
+      },
+      {
+        id: "civilization-futures",
+        name: "FUTURES & CIVILIZATIONAL TRANSITIONS · EXPERIENCE PROGRAM",
+        description: "Use historical case studies and scenario thinking to explore possible futures without treating predictions as certainties.",
+        modules: [
+          { title: "Learning from Historical Transitions", lessons: ["Compare different historical transitions", "Identify pressures, responses and consequences", "Separate documented history from popular myths"] },
+          { title: "Imagining Responsible Futures", lessons: ["Build more than one plausible future scenario", "Identify risks, opportunities and uncertainties", "Design a practical contribution to a preferred future"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "History of Human Civilizations", description: "Explore the development of societies, institutions, cities, trade and cultural exchange.", status: "coming-soon" },
+      { title: "Archaeology, Anthropology & Ancient Knowledge", description: "Learn how material evidence, texts and living traditions contribute to historical understanding.", status: "coming-soon" },
+      { title: "Civilizational Change, Resilience & Collapse", description: "Examine the interacting environmental, social, economic and political factors behind major transitions.", status: "coming-soon" },
+      { title: "Future Studies & Scenario Thinking", description: "Explore possible futures through evidence, uncertainty and multiple scenarios rather than fixed predictions.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Civilization Case-Study Lab", description: "Investigate a historical society and present its sources, context, achievements and challenges.", status: "coming-soon" },
+      { title: "Future Scenarios Workshop", description: "Create and compare plausible future scenarios for a place, community or field of life.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "resilience",
+    number: "12",
+    name: "BLINKITA RESILIENCE",
+    essence: "Practical preparedness, adaptability, self-reliance and the capacity to respond wisely to disruption.",
+    programOutlines: [
+      {
+        id: "resilience-foundations",
+        name: "LIFE SKILLS & PRACTICAL RESILIENCE · KNOWLEDGE PROGRAM",
+        description: "Build practical knowledge for everyday security, emergency readiness, household resilience and responsible adaptation.",
+        modules: [
+          { title: "Personal and Household Preparedness", lessons: ["Assessing everyday risks without fear", "Creating a practical household preparedness plan", "Essential supplies, documents and communication plans", "Planning for children, older people and access needs"] },
+          { title: "Water, Food, Shelter and Energy", lessons: ["Safe water storage and basic treatment principles", "Food planning, storage and household growing", "Shelter, sanitation and household safety", "Understanding backup energy and essential services"] },
+          { title: "Responding to Emergencies", lessons: ["Recognising hazards and reliable alerts", "Basic first aid and when to seek emergency care", "Evacuation, sheltering and family communication", "Community response, recovery and mutual support"] }
+        ]
+      },
+      {
+        id: "resilience-practice",
+        name: "PRACTICAL READINESS · EXPERIENCE PROGRAM",
+        description: "Translate learning into a realistic household and community readiness plan, with skills practice appropriate to local conditions.",
+        modules: [
+          { title: "Build Your Readiness Plan", lessons: ["Map local risks and available resources", "Prepare a household communication plan", "Review water, food, health and energy needs", "Identify trusted local services and support networks"] },
+          { title: "Practise and Improve", lessons: ["Run a simple family communication exercise", "Review and rotate essential supplies", "Practise safe responses within your training", "Update the plan after feedback and changing conditions"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "Personal & Household Preparedness", description: "Learn practical planning for disruptions, emergencies and changing circumstances.", status: "coming-soon" },
+      { title: "Water, Food & Household Resilience", description: "Explore safe water, food storage, household growing, sanitation and essential resources.", status: "coming-soon" },
+      { title: "First Aid & Emergency Awareness", description: "Understand basic first-aid principles, emergency communication and when to seek professional help.", status: "coming-soon" },
+      { title: "Community Resilience & Recovery", description: "Study mutual aid, local resources, preparedness networks and recovery after disruption.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "My Household Readiness Plan", description: "Create and periodically review a realistic plan suited to your household and location.", status: "coming-soon" },
+      { title: "Practical Skills & Preparedness Exercises", description: "Practise appropriate everyday readiness skills and identify where certified training is needed.", status: "coming-soon" }
+    ]
+  },
+  {
+    id: "creation",
+    number: "13",
+    name: "BLINKITA CREATION",
+    essence: "Creativity, art, imagination, communication and the ability to bring meaningful ideas into the world.",
+    programOutlines: [
+      {
+        id: "creation-foundations",
+        name: "CREATIVE INTELLIGENCE & EXPRESSION · KNOWLEDGE PROGRAM",
+        description: "Explore creative thinking, artistic expression, storytelling, design and the process of developing ideas into meaningful work.",
+        modules: [
+          { title: "Understanding Creativity", lessons: ["Creativity as a human capacity", "Curiosity, observation and imagination", "Divergent and convergent thinking", "Working with uncertainty and creative blocks"] },
+          { title: "Forms of Creative Expression", lessons: ["Visual art, colour and composition", "Music, sound, rhythm and movement", "Writing, storytelling and oral traditions", "Digital media and contemporary creative forms"] },
+          { title: "From Inspiration to Creation", lessons: ["Developing an idea through experimentation", "Choosing materials, tools and formats", "Reviewing and refining creative work", "Sharing work with context, consent and attribution"] }
+        ]
+      },
+      {
+        id: "creation-studio",
+        name: "CREATIVE STUDIO · EXPERIENCE PROGRAM",
+        description: "Develop an original creative work through guided experimentation, making, reflection and presentation.",
+        modules: [
+          { title: "Discover and Experiment", lessons: ["Create an observation and inspiration journal", "Explore materials and creative techniques", "Make small studies and prototypes"] },
+          { title: "Develop and Share", lessons: ["Choose and develop one original work", "Document the creative process", "Prepare a thoughtful presentation", "Reflect on learning and next steps"] }
+        ]
+      }
+    ],
+    knowledge: [
+      { title: "Creative Thinking & Imagination", description: "Understand creative processes, curiosity, experimentation and original problem-solving.", status: "coming-soon" },
+      { title: "Art, Music, Movement & Storytelling", description: "Explore creative expression across visual, auditory, physical and narrative forms.", status: "coming-soon" },
+      { title: "Design, Communication & Visual Literacy", description: "Learn how form, image, sound and language communicate meaning.", status: "coming-soon" },
+      { title: "Creative Process & Responsible Publishing", description: "Understand development, attribution, consent, revision and sharing creative work.", status: "coming-soon" }
+    ],
+    experience: [
+      { title: "Creative Expression Journal", description: "Develop a regular practice of observation, experimentation and personal expression.", status: "coming-soon" },
+      { title: "BLINKITA Creative Studio Projects", description: "Create an original piece or small collection and document its development.", status: "coming-soon" }
+    ]
   }
 ];
 
