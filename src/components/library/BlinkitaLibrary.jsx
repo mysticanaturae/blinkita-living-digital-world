@@ -47,6 +47,20 @@ const libraryPaths = [
   }
 ];
 
+function downloadBookBackup(book) {
+  const backup = LibraryBooks.exportBackup(book);
+  if (!backup) return;
+  const blob = new Blob([backup.content], { type: "application/json;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = backup.filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
 function downloadReadingEdition(book) {
   const edition = LibraryBooks.exportHtml(book);
   if (!edition) return;
@@ -77,6 +91,31 @@ export default function BlinkitaLibrary() {
     setBooks(LibraryBooks.list());
   }
 
+  async function importBookBackup(event) {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    try {
+      const payload = JSON.parse(await file.text());
+      const result = LibraryBooks.importBackup(payload);
+      if (!result.ok) {
+        const messages = {
+          "invalid-backup": "This file is not a valid BLINKITA book backup.",
+          "empty-manuscript": "The backup does not contain any chapter text.",
+          "storage-unavailable": "The browser could not save this book. Check available storage and try again."
+        };
+        setNotice(messages[result.reason] || "The book could not be imported.");
+      } else {
+        refreshBooks();
+        setActiveBookId(result.book.id);
+        setNotice(result.updated ? "The existing Library edition has been updated from your backup." : "Your book backup has been restored to this Library.");
+      }
+    } catch {
+      setNotice("The selected file could not be read as a valid book backup.");
+    } finally {
+      event.target.value = "";
+    }
+  }
+
   function removeBook(book) {
     if (!window.confirm(`Remove “${book.title}” from this browser's Library?`)) return;
     const saved = LibraryBooks.remove(book.id);
@@ -104,7 +143,11 @@ export default function BlinkitaLibrary() {
             <h2 id="library-bookshelf-title">My books & reading editions</h2>
             <p>Books published from BLINKITA Studio appear here, ready to read or export as a standalone digital edition.</p>
           </div>
-          <button type="button" className="library-studio-link" onClick={() => navigate("/world/studio")}>＋ CREATE A BOOK IN STUDIO</button>
+          <div className="library-bookshelf-actions">
+            <input id="library-book-backup-input" className="library-import-input" type="file" accept=".json,application/json" onChange={importBookBackup} />
+            <label className="library-import-button" htmlFor="library-book-backup-input">↑ IMPORT BOOK BACKUP</label>
+            <button type="button" className="library-studio-link" onClick={() => navigate("/world/studio")}>＋ CREATE A BOOK IN STUDIO</button>
+          </div>
         </div>
 
         {notice && <p className="library-notice" role="status">{notice}</p>}
@@ -115,6 +158,7 @@ export default function BlinkitaLibrary() {
               <button type="button" className="library-back-button" onClick={() => setActiveBookId(null)}>← BACK TO MY LIBRARY</button>
               <div className="library-reader-actions">
                 <button type="button" className="library-export-button" onClick={() => downloadReadingEdition(activeBook)}>↓ DOWNLOAD HTML EDITION</button>
+                <button type="button" className="library-export-button" onClick={() => downloadBookBackup(activeBook)}>↓ BACK UP BOOK (.JSON)</button>
                 <button type="button" className="library-print-button" onClick={() => window.print()}>PRINT / SAVE AS PDF</button>
               </div>
             </div>
@@ -153,6 +197,7 @@ export default function BlinkitaLibrary() {
                 <div className="library-book-actions">
                   <button type="button" className="library-open-book" onClick={() => { setActiveBookId(book.id); setNotice(""); }}>READ BOOK →</button>
                   <button type="button" className="library-export-button" onClick={() => downloadReadingEdition(book)}>DOWNLOAD HTML</button>
+                  <button type="button" className="library-export-button" onClick={() => downloadBookBackup(book)}>BACKUP JSON</button>
                 </div>
               </article>
             ))}
