@@ -42,6 +42,9 @@ export const STUDIO_CREATION_TYPES = [
 function createBookWorkspace() {
   return {
     subtitle: "",
+    author: "",
+    language: "en",
+    copyright: "",
     audience: "",
     promise: "",
     voice: "",
