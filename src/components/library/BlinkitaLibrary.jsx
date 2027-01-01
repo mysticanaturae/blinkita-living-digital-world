@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./BlinkitaLibrary.css";
 import ExpandableSection from "../shared/ExpandableSection";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
+import { CreativeArchive } from "../../core/library/CreativeArchive";
 
 const libraryPaths = [
   {
@@ -80,6 +81,30 @@ export default function BlinkitaLibrary() {
   const [books, setBooks] = useState(() => LibraryBooks.list());
   const [activeBookId, setActiveBookId] = useState(null);
   const [notice, setNotice] = useState("");
+  const [archiveItems, setArchiveItems] = useState([]);
+  const [archiveNotice, setArchiveNotice] = useState("");
+  const [activeAsset, setActiveAsset] = useState(null);
+  const [assetUrl, setAssetUrl] = useState("");
+  const [archiveFilter, setArchiveFilter] = useState("all");
+
+  useEffect(() => {
+    let active = true;
+    CreativeArchive.list().then(items => { if (active) setArchiveItems(items); })
+      .catch(error => { if (active) setArchiveNotice(error.message || "The archive could not be opened in this browser."); });
+    return () => { active = false; };
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+    let url = "";
+    if (!activeAsset) { setAssetUrl(""); return undefined; }
+    CreativeArchive.get(activeAsset.id).then(record => {
+      if (!active || !record?.blob) return;
+      url = URL.createObjectURL(record.blob);
+      setAssetUrl(url);
+    }).catch(error => setArchiveNotice(error.message || "This file could not be opened."));
+    return () => { active = false; if (url) URL.revokeObjectURL(url); };
+  }, [activeAsset]);
 
   const activeBook = books.find(book => book.id === activeBookId) || null;
 
@@ -112,6 +137,52 @@ export default function BlinkitaLibrary() {
     }
   }
 
+  async function importArchiveFiles(event) {
+    const files = Array.from(event.target.files || []);
+    if (!files.length) return;
+    setArchiveNotice(`Importing ${files.length} file(s)...`);
+    const results = await CreativeArchive.addFiles(files);
+    const succeeded = results.filter(item => item.ok).length;
+    const failed = results.filter(item => !item.ok);
+    setArchiveItems(await CreativeArchive.list());
+    setArchiveNotice(failed.length
+      ? `${succeeded} file(s) imported. ${failed.length} could not be stored. Files over 250 MB are not accepted; check browser storage for other failures.`
+      : `${succeeded} file(s) added to your Creative Archive on this device.`);
+    event.target.value = "";
+  }
+
+  async function removeArchiveAsset(asset) {
+    if (!window.confirm(`Remove “${asset.name}” from your Creative Archive on this device?`)) return;
+    try {
+      await CreativeArchive.remove(asset.id);
+      setArchiveItems(await CreativeArchive.list());
+      if (activeAsset?.id === asset.id) setActiveAsset(null);
+      setArchiveNotice("The file has been removed from this browser's archive. Your original file elsewhere is unchanged.");
+    } catch (error) {
+      setArchiveNotice(error.message || "The file could not be removed.");
+    }
+  }
+
+  async function downloadArchiveAsset(asset) {
+    const record = await CreativeArchive.get(asset.id);
+    if (!record?.blob) {
+      setArchiveNotice("The original file could not be found in this browser.");
+      return;
+    }
+    const url = URL.createObjectURL(record.blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = record.name;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  const visibleArchiveItems = archiveFilter === "all"
+    ? archiveItems
+    : archiveItems.filter(item => item.category === archiveFilter);
+
   function removeBook(book) {
     if (!window.confirm(`Remove “${book.title}” from this browser's Library?`)) return;
     const saved = LibraryBooks.remove(book.id);
@@ -130,6 +201,76 @@ export default function BlinkitaLibrary() {
         <div className="library-kicker">BLINKITA LIBRARY™</div>
         <h1>A LIVING LIBRARY</h1>
         <p>A place to revisit knowledge, read digital editions and discover the creations emerging across the BLINKITA ecosystem.</p>
+      </section>
+
+      <section className="library-archive" aria-labelledby="library-archive-title">
+        <div className="library-bookshelf-heading">
+          <div>
+            <span className="library-section-eyebrow">MY CREATIVE ARCHIVE</span>
+            <h2 id="library-archive-title">Bring your creative history together</h2>
+            <p>Import the work you have already created: PDFs, documents, images, audio, music, video, presentations, spreadsheets, project files and more. Keep the original files together in one personal collection.</p>
+          </div>
+          <div className="library-bookshelf-actions">
+            <input id="library-archive-input" className="library-import-input" type="file" multiple accept="*/*" onChange={importArchiveFiles} />
+            <label className="library-import-button" htmlFor="library-archive-input">↑ IMPORT MY FILES</label>
+          </div>
+        </div>
+        <div className="library-archive-guidance">
+          <span>PDF & DOCUMENTS</span><span>AUDIO & MUSIC</span><span>VIDEO</span><span>IMAGES</span><span>PRESENTATIONS</span><span>SPREADSHEETS</span><span>PROJECT FILES</span>
+        </div>
+        {archiveNotice && <p className="library-notice" role="status">{archiveNotice}</p>}
+        <div className="library-archive-toolbar">
+          <span>{archiveItems.length} {archiveItems.length === 1 ? "FILE" : "FILES"} IN YOUR ARCHIVE</span>
+          <select aria-label="Filter archive files" value={archiveFilter} onChange={event => setArchiveFilter(event.target.value)}>
+            <option value="all">All files</option>
+            <option value="document">Documents & PDF</option>
+            <option value="audio">Audio & music</option>
+            <option value="video">Video</option>
+            <option value="image">Images</option>
+            <option value="presentation">Presentations</option>
+            <option value="spreadsheet">Spreadsheets</option>
+            <option value="archive">Compressed archives</option>
+            <option value="other">Other files</option>
+          </select>
+        </div>
+        {visibleArchiveItems.length ? (
+          <div className="library-archive-grid">
+            {visibleArchiveItems.map(asset => (
+              <article className="library-archive-card" key={asset.id}>
+                <span className="library-archive-icon" aria-hidden="true">{asset.category === "audio" ? "♫" : asset.category === "video" ? "▶" : asset.category === "image" ? "▧" : asset.category === "document" ? "▤" : "◇"}</span>
+                <span className="library-section-eyebrow">{asset.category.toUpperCase()} · {(asset.size / 1048576).toFixed(2)} MB</span>
+                <h3 title={asset.name}>{asset.name}</h3>
+                <p>{new Date(asset.createdAt).toLocaleDateString()} · {asset.type || "File type not identified"}</p>
+                <div className="library-archive-actions">
+                  <button type="button" onClick={() => setActiveAsset(asset)}>OPEN / PREVIEW</button>
+                  <button type="button" onClick={() => downloadArchiveAsset(asset)}>DOWNLOAD</button>
+                  <button type="button" onClick={() => removeArchiveAsset(asset)}>REMOVE</button>
+                </div>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <div className="library-empty-state library-archive-empty">
+            <span aria-hidden="true">✧</span>
+            <h3>Your creative history belongs here.</h3>
+            <p>Bring in work from your computer, old projects and other platforms. Your files stay in their original formats.</p>
+          </div>
+        )}
+        {activeAsset && (
+          <div className="library-asset-viewer" role="dialog" aria-modal="true" aria-labelledby="library-asset-title">
+            <div className="library-asset-viewer-top">
+              <div><span className="library-section-eyebrow">MY CREATIVE ARCHIVE</span><h3 id="library-asset-title">{activeAsset.name}</h3></div>
+              <button type="button" onClick={() => setActiveAsset(null)}>CLOSE ×</button>
+            </div>
+            {assetUrl && activeAsset.category === "audio" && <audio controls preload="metadata" src={assetUrl}>Audio playback is not supported by this browser.</audio>}
+            {assetUrl && activeAsset.category === "video" && <video controls playsInline preload="metadata" src={assetUrl}>Video playback is not supported by this browser.</video>}
+            {assetUrl && activeAsset.category === "document" && (activeAsset.type === "application/pdf" || activeAsset.name.toLowerCase().endsWith(".pdf")) && <iframe title={activeAsset.name} src={assetUrl} />}
+            {assetUrl && activeAsset.category === "image" && <img src={assetUrl} alt={activeAsset.name} />}
+            {assetUrl && !["audio", "video", "image"].includes(activeAsset.category) && !(activeAsset.type === "application/pdf" || activeAsset.name.toLowerCase().endsWith(".pdf")) && <p>This file is safely stored in its original format. Use Download to open it in a compatible application.</p>}
+            <button type="button" className="library-export-button" onClick={() => downloadArchiveAsset(activeAsset)}>↓ DOWNLOAD ORIGINAL FILE</button>
+          </div>
+        )}
+        <p className="library-storage-note">Archive files are currently stored privately in this browser on this device using local database storage. They are not uploaded to BLINKITA servers or synchronised between devices. Keep your original files and independent backups. Files up to 250 MB each are accepted, subject to available browser storage.</p>
       </section>
 
       <section className="library-bookshelf" id="library-bookshelf" aria-labelledby="library-bookshelf-title">
