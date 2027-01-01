@@ -7611,7 +7611,7 @@ export default function BlinkitaAcademy() {
               <h3>Further reading and source context</h3>
               <p><a href="https://plato.stanford.edu/entries/phenomenology/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Phenomenology</a> — a scholarly introduction to the study of lived experience and its structures.</p>
               <p><a href="https://plato.stanford.edu/entries/embodied-cognition/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Embodied Cognition</a> — an overview of approaches that examine the role of bodily capacities and environmental interaction in cognition.</p>
-              <p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC436417${""}/" target="_blank" rel="noreferrer">Interoception and the body</a> — use current review literature to explore how internal bodily signals are sensed and represented; research terminology and models continue to develop.</p>
+              <p><a href="https://pubmed.ncbi.nlm.nih.gov/?term=interoception+review" target="_blank" rel="noreferrer">PubMed · Interoception review literature</a> — a searchable collection of research reviews on internal bodily signals and their representation.</p>
             </div>
             <p className="academy-article-editorial-note">Embodied awareness is not about controlling every sensation or finding a hidden message in every bodily change. It begins with a simpler discipline: noticing what is happening, respecting the limits of what you can know, and meeting your lived experience with curiosity and care.</p>
           </article>
