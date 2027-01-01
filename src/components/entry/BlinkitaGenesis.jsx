@@ -11,6 +11,10 @@ export default function BlinkitaGenesis() {
         navigate("/ecosystem");
     }
 
+    function enterAcademy() {
+        navigate("/world/academy");
+    }
+
     return (
 
         <main className="blinkita-genesis">
@@ -55,6 +59,14 @@ export default function BlinkitaGenesis() {
                     onClick={enterEcosystem}
                 >
                     ENTER THE ECOSYSTEM
+                </button>
+
+                <button
+                    type="button"
+                    className="genesis-enter genesis-academy-enter"
+                    onClick={enterAcademy}
+                >
+                    START WITH THE FREE ACADEMY
                 </button>
 
             </section>
