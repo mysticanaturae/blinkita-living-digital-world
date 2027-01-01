@@ -4,6 +4,7 @@ import "./BlinkitaLibrary.css";
 import ExpandableSection from "../shared/ExpandableSection";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
+import { StudioProjects } from "../../core/studio/StudioProjects";
 
 const libraryPaths = [
   {
@@ -156,6 +157,23 @@ export default function BlinkitaLibrary() {
     }
   }
 
+  function createStudioProjectFromAsset(asset) {
+    const baseTitle = asset.name.replace(/\\.[^.]+$/, "");
+    const type = asset.category === "audio" || asset.category === "video" ? "media"
+      : asset.category === "image" ? "design"
+      : asset.category === "document" ? "book" : "other";
+    const project = StudioProjects.create({
+      title: `Develop: ${baseTitle}`,
+      type,
+      brief: `Created from Creative Archive source: ${asset.name}. Original file remains in My Creative Archive. Source archive ID: ${asset.id}.\\n\\nNext step: review the source, define the intended outcome, and create a new version while preserving the original.`
+    });
+    if (!project) {
+      setArchiveNotice("The Studio project could not be created. Check browser storage and try again.");
+      return;
+    }
+    navigate("/world/studio", { state: { openProjectId: project.id, sourceArchiveAssetId: asset.id } });
+  }
+
   async function removeArchiveAsset(asset) {
     if (!window.confirm(`Remove “${asset.name}” from your Creative Archive on this device?`)) return;
     try {
@@ -248,6 +266,7 @@ export default function BlinkitaLibrary() {
                 <p>{new Date(asset.createdAt).toLocaleDateString()} · {asset.type || "File type not identified"}</p>
                 <div className="library-archive-actions">
                   <button type="button" onClick={() => setActiveAsset(asset)}>OPEN / PREVIEW</button>
+                  <button type="button" onClick={() => createStudioProjectFromAsset(asset)}>CREATE STUDIO PROJECT</button>
                   <button type="button" onClick={() => downloadArchiveAsset(asset)}>DOWNLOAD</button>
                   <button type="button" onClick={() => removeArchiveAsset(asset)}>REMOVE</button>
                 </div>
