@@ -1,3 +1,7 @@
+import { createEvent } from "../events/EventFactory";
+import { emit } from "../events/EventBus";
+import { EventTypes } from "../events/EventTypes";
+
 const STORAGE_KEY = "blinkita_studio_projects_v1";
 
 function readProjects() {
@@ -20,6 +24,26 @@ function writeProjects(projects) {
     console.warn("Studio projects could not be saved:", error);
     return false;
   }
+}
+
+function emitProjectActivity(type, project) {
+  // Only non-sensitive project metadata enters Living Memory.
+  // Manuscript text, briefs and workspace contents remain in Studio storage.
+  const event = createEvent({
+    type,
+    source: "StudioProjects",
+    payload: {
+      projectId: project.id,
+      title: project.title,
+      projectType: project.creationType || project.type || "other",
+      stage: project.stage || "idea",
+      createdAt: project.createdAt,
+      updatedAt: project.updatedAt,
+      sourceArchiveAssetId: project.sourceArchive?.assetId || null
+    }
+  });
+
+  emit(type, event);
 }
 
 export const STUDIO_STAGES = [
@@ -77,12 +101,12 @@ export const StudioProjects = {
     const now = new Date().toISOString();
     const project = {
       id: globalThis.crypto?.randomUUID?.() || `studio-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-      title: title.trim(),
-      type,
+      title: String(title || "Untitled creation").trim(),
+      type: type || creationType || "other",
       creationType,
       creationLabel,
       creationPlan,
-      brief: brief.trim(),
+      brief: String(brief || "").trim(),
       sourceArchive: sourceArchiveAsset ? {
         assetId: sourceArchiveAsset.id,
         name: sourceArchiveAsset.name,
@@ -97,20 +121,32 @@ export const StudioProjects = {
       history: [{ id: `event-${Date.now()}`, type: "project_created", title: "Project created", createdAt: now }]
     };
     if (!writeProjects([project, ...readProjects()])) return null;
+    emitProjectActivity(EventTypes.STUDIO_PROJECT_CREATED, project);
     return project;
   },
 
   update(id, updates) {
-    const projects = readProjects().map(project =>
-      project.id === id
-        ? { ...project, ...updates, updatedAt: new Date().toISOString() }
-        : project
-    );
+    const currentProjects = readProjects();
+    const existing = currentProjects.find(project => project.id === id);
+    if (!existing) return null;
+
+    const updated = { ...existing, ...updates, updatedAt: new Date().toISOString() };
+    const projects = currentProjects.map(project => project.id === id ? updated : project);
     if (!writeProjects(projects)) return null;
-    return projects.find(project => project.id === id) || null;
+
+    emitProjectActivity(EventTypes.STUDIO_PROJECT_UPDATED, updated);
+    return updated;
   },
 
   remove(id) {
-    return writeProjects(readProjects().filter(project => project.id !== id));
+    const currentProjects = readProjects();
+    const existing = currentProjects.find(project => project.id === id);
+    const projects = currentProjects.filter(project => project.id !== id);
+    if (!writeProjects(projects)) return false;
+
+    if (existing) {
+      emitProjectActivity(EventTypes.STUDIO_PROJECT_REMOVED, existing);
+    }
+    return true;
   }
 };

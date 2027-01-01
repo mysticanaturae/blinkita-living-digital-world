@@ -6,226 +6,43 @@ MEMORY LISTENER™
 
 Automatic world memory response
 
-Version 1.1
+Version 1.2
 ==========================================
 */
 
+import { subscribe } from "../events/EventBus";
+import { WorldMemory } from "./WorldMemory";
+import { EventTypes } from "../events/EventTypes";
 
-import {
-
-    subscribe
-
+function handlePortalEntered(event) {
+    WorldMemory.rememberPortalVisit(event.payload.portalId);
 }
 
-from "../events/EventBus";
-
-
-
-import {
-
-    WorldMemory
-
+function handlePortalCompleted(event) {
+    WorldMemory.rememberPortalCompletion(event.payload.portalId);
 }
 
-from "./WorldMemory";
-
-
-
-import {
-
-    EventTypes
-
+function handleWorldCreated(event) {
+    WorldMemory.rememberWorldCreation(event.payload.world);
 }
 
-from "../events/EventTypes";
-
-
-
-
-
-
-
-
-
-function handlePortalEntered(
-
-    event
-
-){
-
-
-
-    WorldMemory.rememberPortalVisit(
-
-
-        event.payload.portalId
-
-
-    );
-
-
-
-
-
-    console.log(
-
-
-        "🧠 Memory: Portal Visit Recorded",
-
-
-        event.payload.portalId
-
-
-    );
-
-
-
+function handleStudioProjectCreated(event) {
+    WorldMemory.rememberStudioProjectCreated(event.payload);
 }
 
-
-
-
-
-
-
-
-
-function handlePortalCompleted(
-
-    event
-
-){
-
-
-
-    WorldMemory.rememberPortalCompletion(
-
-
-        event.payload.portalId
-
-
-    );
-
-
-
-
-
-    console.log(
-
-
-        "🧠 Memory: Portal Completion Recorded",
-
-
-        event.payload.portalId
-
-
-    );
-
-
-
+function handleStudioProjectUpdated(event) {
+    WorldMemory.rememberStudioProjectUpdated(event.payload);
 }
 
-
-
-
-
-
-
-
-
-function handleWorldCreated(
-
-    event
-
-){
-
-
-
-    WorldMemory.rememberWorldCreation(
-
-
-        event.payload.world
-
-
-    );
-
-
-
-
-
-    console.log(
-
-
-        "🧠 Memory: World Creation Recorded"
-
-
-    );
-
-
-
+function handleStudioProjectRemoved(event) {
+    WorldMemory.rememberStudioProjectRemoved(event.payload);
 }
 
-
-
-
-
-
-
-
-
-export function initializeMemoryListener(){
-
-
-
-
-
-    subscribe(
-
-
-        EventTypes.PORTAL_ENTERED,
-
-
-        handlePortalEntered
-
-
-    );
-
-
-
-
-
-
-
-    subscribe(
-
-
-        EventTypes.PORTAL_COMPLETED,
-
-
-        handlePortalCompleted
-
-
-    );
-
-
-
-
-
-
-
-    subscribe(
-
-
-        EventTypes.WORLD_CREATED,
-
-
-        handleWorldCreated
-
-
-    );
-
-
-
-
-
+export function initializeMemoryListener() {
+    subscribe(EventTypes.PORTAL_ENTERED, handlePortalEntered);
+    subscribe(EventTypes.PORTAL_COMPLETED, handlePortalCompleted);
+    subscribe(EventTypes.WORLD_CREATED, handleWorldCreated);
+    subscribe(EventTypes.STUDIO_PROJECT_CREATED, handleStudioProjectCreated);
+    subscribe(EventTypes.STUDIO_PROJECT_UPDATED, handleStudioProjectUpdated);
+    subscribe(EventTypes.STUDIO_PROJECT_REMOVED, handleStudioProjectRemoved);
 }

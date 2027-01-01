@@ -1,4 +1,4 @@
-﻿/*
+/*
 ==========================================
 
 BLINKITA METHOD™
@@ -8,175 +8,34 @@ LIVING EVENT TYPES™
 The canonical language
 of a Living World™
 
-Version 1.2
+Version 1.3
 
 ==========================================
 */
 
-
 export const EventTypes = {
-
-
-    /*
-    ======================================
-    PORTAL EVENTS
-    ======================================
-    */
-
-
-    PORTAL_ENTERED:
-        "portal_entered",
-
-
-    PORTAL_COMPLETED:
-        "portal_completed",
-
-
-
-
-    /*
-    ======================================
-    WORLD EVENTS
-    ======================================
-    */
-
-
-    WORLD_CREATED:
-        "world_created",
-
-
-    WORLD_UPDATED:
-        "world_updated",
-
-
-    WORLD_EVOLVED:
-        "world_evolved",
-
-
-
-
-    /*
-    ======================================
-    CREATOR EVENTS
-    ======================================
-    */
-
-
-    CREATOR_JOINED:
-        "creator_joined",
-
-
-    CREATOR_CREATED:
-        "creator_created",
-
-
-    CREATOR_TRANSFORMED:
-        "creator_transformed",
-
-
-
-
-    /*
-    ======================================
-    RELATIONSHIP EVENTS
-    ======================================
-    */
-
-
-    CONNECTION_CREATED:
-        "connection_created",
-
-
-    RELATIONSHIP_CREATED:
-        "relationship_created",
-
-
-    COLLABORATION_STARTED:
-        "collaboration_started",
-
-
-
-
-    /*
-    ======================================
-    DISCOVERY EVENTS
-    ======================================
-    */
-
-
-    DISCOVERY_CREATED:
-        "discovery_created",
-
-
-    INSIGHT_FOUND:
-        "insight_found",
-
-
-    KNOWLEDGE_DISCOVERED:
-        "knowledge_discovered",
-
-
-    REVELATION_RECEIVED:
-        "revelation_received",
-
-
-
-
-    /*
-    ======================================
-    MEMORY EVENTS
-    ======================================
-    */
-
-
-    MEMORY_CREATED:
-        "memory_created",
-
-
-
-
-    /*
-    ======================================
-    DECISION EVENTS
-    ======================================
-    */
-
-
-    DECISION_CREATED:
-        "decision_created",
-
-
-
-
-    /*
-    ======================================
-    GOVERNANCE EVENTS
-    ======================================
-    */
-
-
-    GOVERNANCE_APPROVED:
-        "governance_approved",
-
-
-    GOVERNANCE_REVIEW_REQUIRED:
-        "governance_review_required",
-
-
-
-
-    /*
-    ======================================
-    EVOLUTION EVENTS
-    ======================================
-    */
-
-
-    EVOLUTION_STARTED:
-        "evolution_started",
-
-
-    STAGE_CHANGED:
-        "stage_changed"
-
+    PORTAL_ENTERED: "portal_entered",
+    PORTAL_COMPLETED: "portal_completed",
+    WORLD_CREATED: "world_created",
+    WORLD_UPDATED: "world_updated",
+    WORLD_EVOLVED: "world_evolved",
+    CREATOR_JOINED: "creator_joined",
+    CREATOR_CREATED: "creator_created",
+    CREATOR_TRANSFORMED: "creator_transformed",
+    CONNECTION_CREATED: "connection_created",
+    RELATIONSHIP_CREATED: "relationship_created",
+    COLLABORATION_STARTED: "collaboration_started",
+    DISCOVERY_CREATED: "discovery_created",
+    INSIGHT_FOUND: "insight_found",
+    KNOWLEDGE_DISCOVERED: "knowledge_discovered",
+    REVELATION_RECEIVED: "revelation_received",
+    MEMORY_CREATED: "memory_created",
+    DECISION_CREATED: "decision_created",
+    GOVERNANCE_APPROVED: "governance_approved",
+    GOVERNANCE_REVIEW_REQUIRED: "governance_review_required",
+    EVOLUTION_STARTED: "evolution_started",
+    STAGE_CHANGED: "stage_changed",
+    STUDIO_PROJECT_CREATED: "studio_project_created",
+    STUDIO_PROJECT_UPDATED: "studio_project_updated",
+    STUDIO_PROJECT_REMOVED: "studio_project_removed"
 };
