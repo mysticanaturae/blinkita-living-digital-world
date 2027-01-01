@@ -1185,3 +1185,10 @@
   font-size:.72rem;
   line-height:1.6;
 }
+
+
+.studio-open-library-button {
+  width:100%;
+  margin-top:7px;
+  justify-content:center;
+}
