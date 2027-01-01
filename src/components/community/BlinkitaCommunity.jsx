@@ -501,11 +501,11 @@ export default function BlinkitaCommunity() {
                             VISIBILITY
                             <select value={visibility} onChange={event => setVisibility(event.target.value)}>
                                 <option value="private">Private · only the owner for now</option>
-                                <option value="invite-only">Invite-only · not publicly listed; invitations coming next</option>
+                                <option value="invite-only">Invite-only · not publicly listed; invite people privately</option>
                                 <option value="discoverable">Discoverable · public directory when your profile is public</option>
                             </select>
                         </label>
-                        <p className="community-circle-form-help">Discoverable Circles appear in the public directory only when your Creator profile is also public. Invite-only visibility is stored now; member invitations will be added in a later step.</p>
+                        <p className="community-circle-form-help">Discoverable Circles appear in the public directory only when your Creator profile is also public. Invite-only Circles can use private, single-use invitation links that expire after 7 days.</p>
 
                         <button type="submit" className="community-circle-submit" disabled={circleBusy}>{circleBusy ? "SAVING…" : "CREATE MY CIRCLE"}</button>
                         {notice && <p className="community-circle-notice" role="status">{notice}</p>}
@@ -567,7 +567,7 @@ export default function BlinkitaCommunity() {
                     </div>
 
                     <p className="community-circle-foundation-note">
-                        <strong>Storage and access:</strong> When your Creator identity is linked to a BLINKITA account, new Circles are saved in the cloud and can be edited or archived here. Existing browser Circles remain local and are not moved automatically. Discoverable Circles appear publicly only while your Creator profile is discoverable. Invite-only access and member invitations are the next stage. Private Market drafts are never shared.
+                        <strong>Storage and access:</strong> When your Creator identity is linked to a BLINKITA account, new Circles are saved in the cloud and can be edited or archived here. Existing browser Circles remain local and are not moved automatically. Discoverable Circles appear publicly only while your Creator profile is discoverable. Invite-only access uses private, one-use links. Owners can revoke pending invitations or remove members; members can leave at any time. Private Market drafts are never shared.
                     </p>
                 </section>
 
