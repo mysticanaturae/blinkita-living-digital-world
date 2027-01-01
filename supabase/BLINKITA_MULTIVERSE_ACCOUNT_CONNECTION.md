@@ -12,12 +12,16 @@ The Community account connection creates a private association between the Creat
 - Provides a public Creator directory for visitors, including discoverable active Circles and published public listing references beneath each opted-in profile.
 - Refreshes the directory after a Creator changes their public visibility.
 - Displays locality and country only as entered by the Creator; it does not infer coordinates or expose precise location.
+- Creates new Circles in the signed-in Creator account after the local Creator identity is linked.
+- Lists, edits and archives account-owned Circles through the authenticated session.
+- Keeps existing browser-local Circles separate and unchanged; no automatic migration takes place.
 
 ## What it does not do
 
 - It does not copy or delete local data.
 - It does not automatically publish an Ambassador profile.
 - It does not migrate local Circles, Circle members, invitations or Market drafts.
+- It does not yet implement Circle invitations, cross-account membership or member management.
 - It does not collect GPS or precise location.
 - It does not create or share Market listing references yet. A trusted Market ownership lookup must be connected before that write path can be enabled.
 
@@ -39,4 +43,4 @@ All account-owned writes derive `user_id` or `owner_user_id` from the active Sup
 
 ## Current implementation boundary
 
-The Community panel exposes the private local Creator identity link and, after linking, a curated Creator profile editor. The editor saves the profile privately by default and requires a separate explicit consent checkbox before enabling public discovery. A creator can switch public visibility off while retaining their saved profile. The public directory reads only opted-in profiles, their active discoverable Circles and published public listing references. It does not display account emails or internal Creator IDs, and it uses creator-entered locality text rather than map coordinates. Circle cloud service methods are available, but local Ambassador and Circle records are not silently synchronized. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
+The Community panel exposes the private local Creator identity link and, after linking, a curated Creator profile editor. The editor saves the profile privately by default and requires a separate explicit consent checkbox before enabling public discovery. A creator can switch public visibility off while retaining their saved profile. The public directory reads only opted-in profiles, their active discoverable Circles and published public listing references. It does not display account emails or internal Creator IDs, and it uses creator-entered locality text rather than map coordinates. New Circles created after a local Creator identity is linked are stored in the signed-in account. Creators can list their own active cloud Circles, edit name, description and visibility, and archive them. Existing local Circles remain in browser storage and are shown separately; they are not migrated or duplicated. Private, invite-only and discoverable visibility values are persisted. Public directory visibility still requires the Creator profile itself to be discoverable. Invite-only invitations, cross-account membership and member management are not implemented yet. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
