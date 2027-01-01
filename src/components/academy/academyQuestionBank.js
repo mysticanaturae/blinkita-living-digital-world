@@ -1544,6 +1544,41 @@ const academyQuestionBank = {
   ],
 
 
+  "academy-article-spirit-105-laws-catalogue-31-45": [
+  {
+    "question": "How should the catalogue’s Law of Gender be handled responsibly?",
+    "options": [
+      "As scientific proof that every person fits a masculine–feminine binary.",
+      "As an esoteric symbolic framework that should not be imposed as a universal account of sex, gender or personality.",
+      "As a biological rule that determines character.",
+      "As a modern consensus across all spiritual traditions."
+    ],
+    "correctIndex": 1,
+    "explanation": "The entry uses a symbolic polarity model. It is important to distinguish that model from contemporary understandings of sex and gender and to avoid imposing it on individuals."
+  },
+  {
+    "question": "What is the responsible way to discuss the Law of Healing?",
+    "options": [
+      "Claim that energy work cures illness when intention is strong.",
+      "Suggest spiritual practices instead of medical assessment.",
+      "Describe supportive or spiritual practices transparently, without presenting unverified energy claims as cures or replacing medical care.",
+      "Assume all traditions mean the same thing by prana and qi."
+    ],
+    "correctIndex": 2,
+    "explanation": "Different traditions use distinct concepts. Spiritual or complementary practices must not be misrepresented as proven treatments or substitutes for appropriate healthcare."
+  },
+  {
+    "question": "What is a balanced approach to intuition?",
+    "options": [
+      "Treat every intuitive feeling as infallible.",
+      "Ignore all internal signals.",
+      "Use intuition as one possible signal, then consider context, bias and independent information.",
+      "Assume intuition always predicts future events."
+    ],
+    "correctIndex": 2,
+    "explanation": "Intuition can reflect experience and pattern recognition, but it can also be influenced by fear or bias. Reflection and external checks are useful."
+  }
+],
   "academy-article-spirit-105-laws-catalogue-16-30": [
   {
     "question": "What is the most careful way to understand the Law of Cyclic Return in this catalogue?",
