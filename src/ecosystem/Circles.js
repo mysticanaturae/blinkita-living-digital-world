@@ -207,9 +207,12 @@ export const Circles = {
         const circle = circles[index];
         if (circle.ownerId !== ownerId) return { ok: false, reason: "owner-permission-required" };
         if (circle.status !== "active") return { ok: false, reason: "circle-not-active" };
-        if (circle.visibility === "private") return { ok: false, reason: "circle-not-shareable" };
+        if (circle.visibility !== "discoverable") return { ok: false, reason: "circle-not-shareable" };
         if (!listing || listing.status !== "published" || listing.visibility !== "public") {
             return { ok: false, reason: "public-published-listing-required" };
+        }
+        if (String(listing.ownerId || listing.creatorId || "") !== String(ownerId)) {
+            return { ok: false, reason: "listing-owner-mismatch" };
         }
         const listingId = String(listing.id || "").trim();
         const title = String(listing.title || "").trim();
@@ -221,10 +224,11 @@ export const Circles = {
             publicUrl: String(listing.publicUrl || "").slice(0, 500),
             sharedAt: new Date().toISOString()
         };
-        if (circle.sharedListings.some(item => item.listingId === listingId)) {
+        const existingShares = Array.isArray(circle.sharedListings) ? circle.sharedListings : [];
+        if (existingShares.some(item => item.listingId === listingId)) {
             return { ok: true, alreadyShared: true, circle };
         }
-        const updated = { ...circle, sharedListings: [...circle.sharedListings, shared], updatedAt: new Date().toISOString() };
+        const updated = { ...circle, sharedListings: [...existingShares, shared], updatedAt: new Date().toISOString() };
         circles[index] = updated;
         if (!writeCircles(circles)) return { ok: false, reason: "storage-unavailable" };
         emitCircleEvent(EventTypes.CIRCLE_LISTING_SHARED, updated, { listingId, listingTitle: shared.title });
@@ -237,8 +241,9 @@ export const Circles = {
         if (index < 0) return { ok: false, reason: "circle-not-found" };
         const circle = circles[index];
         if (circle.ownerId !== ownerId) return { ok: false, reason: "owner-permission-required" };
-        const updated = { ...circle, sharedListings: circle.sharedListings.filter(item => item.listingId !== listingId), updatedAt: new Date().toISOString() };
-        if (updated.sharedListings.length === circle.sharedListings.length) return { ok: false, reason: "listing-not-shared" };
+        const existingShares = Array.isArray(circle.sharedListings) ? circle.sharedListings : [];
+        const updated = { ...circle, sharedListings: existingShares.filter(item => item.listingId !== listingId), updatedAt: new Date().toISOString() };
+        if (updated.sharedListings.length === existingShares.length) return { ok: false, reason: "listing-not-shared" };
         circles[index] = updated;
         if (!writeCircles(circles)) return { ok: false, reason: "storage-unavailable" };
         return { ok: true, circle: updated };
