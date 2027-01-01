@@ -17,7 +17,7 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
     const [circleData, setCircleData] = React.useState({});
     const [joinedCircles, setJoinedCircles] = React.useState([]);
     const [generatedLink, setGeneratedLink] = React.useState("");
-    const inviteCircleIds = circles.filter(circle => circle.isCloud && circle.visibility === "invite-only" && circle.status === "active").map(circle => circle.id).join("|");
+    const inviteCircleIds = circles.filter(circle => circle.isCloud && circle.status === "active").map(circle => circle.id).join("|");
 
     React.useEffect(() => {
         let active = true;
@@ -56,7 +56,7 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
             try {
                 const [memberships, details] = await Promise.all([
                     PublicMultiverseCloud.listMyCircleMemberships(),
-                    linked ? Promise.all(circles.filter(circle => circle.isCloud && circle.visibility === "invite-only").map(async circle => {
+                    linked ? Promise.all(circles.filter(circle => circle.isCloud && circle.status === "active").map(async circle => {
                         const [invitations, members] = await Promise.all([
                             PublicMultiverseCloud.listMyCircleInvitations(circle.id),
                             PublicMultiverseCloud.listMyCircleMembers(circle.id)
@@ -182,9 +182,9 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
             )}
 
             {!linked && <p>Joined Circles belong to your BLINKITA account. Link a Creator identity only if you also want to create and manage Circles as an owner.</p>}
-            {linked && circles.filter(circle => circle.isCloud && circle.visibility === "invite-only" && circle.status === "active").length > 0 && (
+            {linked && circles.filter(circle => circle.isCloud && circle.status === "active").length > 0 && (
                 <div className="community-circle-access-grid">
-                    {circles.filter(circle => circle.isCloud && circle.visibility === "invite-only" && circle.status === "active").map(circle => {
+                    {circles.filter(circle => circle.isCloud && circle.status === "active").map(circle => {
                         const data = circleData[circle.id] || { invitations: [], members: [] };
                         return (
                             <article className="community-circle-access-card" key={circle.id}>
@@ -192,9 +192,11 @@ export default function CircleAccessManager({ circles = [], signedIn = false, li
                                     <h4>{circle.name}</h4>
                                     <span>{data.members.length} {data.members.length === 1 ? "member" : "members"}</span>
                                 </div>
-                                <button type="button" className="community-circle-submit" onClick={() => createInvitation(circle)} disabled={!!busyId}>
-                                    {busyId === circle.id ? "CREATING…" : "CREATE INVITATION"}
-                                </button>
+                                {circle.visibility === "invite-only" ? (
+                                    <button type="button" className="community-circle-submit" onClick={() => createInvitation(circle)} disabled={!!busyId}>
+                                        {busyId === circle.id ? "CREATING…" : "CREATE INVITATION"}
+                                    </button>
+                                ) : <p className="community-circle-access-paused">New invitations are paused while this Circle is not set to invite-only. Existing links cannot be accepted in this visibility mode.</p>}
                                 {data.invitations.length > 0 && (
                                     <div className="community-circle-access-list">
                                         <strong>INVITATIONS</strong>
