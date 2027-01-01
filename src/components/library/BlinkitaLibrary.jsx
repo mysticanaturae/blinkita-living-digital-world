@@ -5,6 +5,7 @@ import ExpandableSection from "../shared/ExpandableSection";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
 import { StudioProjects } from "../../core/studio/StudioProjects";
+import { importPdfAsChapters } from "../../core/studio/PdfBookImport";
 
 const libraryPaths = [
   {
@@ -88,6 +89,7 @@ export default function BlinkitaLibrary() {
   const [assetUrl, setAssetUrl] = useState("");
   const [archiveFilter, setArchiveFilter] = useState("all");
   const [bookImageUrls, setBookImageUrls] = useState({});
+  const [aiBusyAssetId, setAiBusyAssetId] = useState(null);
 
   useEffect(() => {
     let active = true;
@@ -167,6 +169,56 @@ export default function BlinkitaLibrary() {
       setArchiveNotice(error.message || "The Creative Archive could not access browser storage.");
     } finally {
       event.target.value = "";
+    }
+  }
+
+  async function analyseArchiveBook(asset) {
+    if (aiBusyAssetId) return;
+    setAiBusyAssetId(asset.id);
+    setArchiveNotice(`Reading “${asset.name}” and preparing its Book Intelligence Profile...`);
+    try {
+      const record = await CreativeArchive.get(asset.id);
+      if (!record?.blob) throw new Error("The original PDF could not be found in this browser.");
+      const pdfFile = new File([record.blob], record.name, { type: record.type || "application/pdf" });
+      const extracted = await importPdfAsChapters(pdfFile);
+      const response = await fetch("/api/book-assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          action: "prepare",
+          book: {
+            title: extracted.title,
+            author: "",
+            language: "Detect the language from the manuscript and preserve it in all outputs.",
+            chapters: extracted.chapters.map((chapter, index) => ({
+              id: chapter.id || `archive-chapter-${index + 1}`,
+              title: chapter.title || `Section ${index + 1}`,
+              content: chapter.draft || ""
+            }))
+          }
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "The AI Book Assistant could not analyse this PDF.");
+      const bookIntelligence = {
+        profile: result.draft.profile,
+        fields: result.draft.fields,
+        marketing: result.draft.marketing,
+        chapterPurposes: result.draft.chapterPurposes,
+        evidence: result.draft.evidence,
+        needsAuthorInput: result.draft.needsAuthorInput,
+        source: { pageCount: extracted.pageCount, extractedCharacters: extracted.extractedCharacters, analysisPasses: result.analysisPasses || 1 },
+        preparedAt: new Date().toISOString()
+      };
+      await CreativeArchive.update(asset.id, { bookIntelligence });
+      const refreshed = await CreativeArchive.list();
+      setArchiveItems(refreshed);
+      setActiveAsset(refreshed.find(item => item.id === asset.id) || asset);
+      setArchiveNotice(`AI analysis completed for “${asset.name}”. The original PDF remains unchanged in your Creative Archive.`);
+    } catch (error) {
+      setArchiveNotice(error.message || "The book could not be analysed. Your original PDF remains unchanged.");
+    } finally {
+      setAiBusyAssetId(null);
     }
   }
 
@@ -280,6 +332,7 @@ export default function BlinkitaLibrary() {
                 <p>{new Date(asset.createdAt).toLocaleDateString()} · {asset.type || "File type not identified"}</p>
                 <div className="library-archive-actions">
                   <button type="button" onClick={() => setActiveAsset(asset)}>OPEN / PREVIEW</button>
+                  {(asset.type === "application/pdf" || asset.name.toLowerCase().endsWith(".pdf")) && <button type="button" onClick={() => analyseArchiveBook(asset)} disabled={Boolean(aiBusyAssetId)}>{aiBusyAssetId === asset.id ? "ANALYSING BOOK..." : asset.bookIntelligence ? "REGENERATE AI PROFILE" : "ANALYSE BOOK WITH AI"}</button>}
                   <button type="button" onClick={() => createStudioProjectFromAsset(asset)}>CREATE STUDIO PROJECT</button>
                   <button type="button" onClick={() => downloadArchiveAsset(asset)}>DOWNLOAD</button>
                   <button type="button" onClick={() => removeArchiveAsset(asset)}>REMOVE</button>
@@ -305,10 +358,27 @@ export default function BlinkitaLibrary() {
             {assetUrl && activeAsset.category === "document" && (activeAsset.type === "application/pdf" || activeAsset.name.toLowerCase().endsWith(".pdf")) && <iframe title={activeAsset.name} src={assetUrl} />}
             {assetUrl && activeAsset.category === "image" && <img src={assetUrl} alt={activeAsset.name} />}
             {assetUrl && !["audio", "video", "image"].includes(activeAsset.category) && !(activeAsset.type === "application/pdf" || activeAsset.name.toLowerCase().endsWith(".pdf")) && <p>This file is safely stored in its original format. Use Download to open it in a compatible application.</p>}
+            {activeAsset.bookIntelligence && (
+              <section className="library-book-intelligence" aria-label="AI Book Intelligence Profile">
+                <span className="library-section-eyebrow">BLINKITA AI BOOK INTELLIGENCE</span>
+                <h4>{activeAsset.bookIntelligence.profile?.title || activeAsset.name}</h4>
+                <p>{activeAsset.bookIntelligence.profile?.summary || "A source-grounded understanding of this book."}</p>
+                {activeAsset.bookIntelligence.marketing?.positioning && <p><strong>Positioning</strong><br />{activeAsset.bookIntelligence.marketing.positioning}</p>}
+                {activeAsset.bookIntelligence.profile?.themes?.length > 0 && <div><strong>Core themes</strong><ul>{activeAsset.bookIntelligence.profile.themes.map((item, index) => <li key={index}>{item}</li>)}</ul></div>}
+                {activeAsset.bookIntelligence.marketing?.audienceSegments?.length > 0 && <div><strong>Reader groups</strong><ul>{activeAsset.bookIntelligence.marketing.audienceSegments.map((item, index) => <li key={index}><b>{item.name}</b>: {item.need}</li>)}</ul></div>}
+                {activeAsset.bookIntelligence.marketing?.seoKeywords?.length > 0 && <div><strong>Search phrases</strong><p>{activeAsset.bookIntelligence.marketing.seoKeywords.join(" · ")}</p></div>}
+                {activeAsset.bookIntelligence.marketing?.campaignAngles?.length > 0 && <div><strong>Campaign ideas</strong><ul>{activeAsset.bookIntelligence.marketing.campaignAngles.map((item, index) => <li key={index}><b>{item.angle}</b>: {item.hook}</li>)}</ul></div>}
+                {activeAsset.bookIntelligence.marketing?.socialPosts?.length > 0 && <div><strong>Social content drafts</strong>{activeAsset.bookIntelligence.marketing.socialPosts.map((item, index) => <p key={index}><b>{item.platform}</b><br />{item.copy}</p>)}</div>}
+                {activeAsset.bookIntelligence.marketing?.emailCampaign?.body && <div><strong>Email campaign draft</strong><p><b>{activeAsset.bookIntelligence.marketing.emailCampaign.subject}</b></p><p>{activeAsset.bookIntelligence.marketing.emailCampaign.body}</p></div>}
+                {activeAsset.bookIntelligence.needsAuthorInput?.length > 0 && <div><strong>Needs your confirmation</strong><ul>{activeAsset.bookIntelligence.needsAuthorInput.map((item, index) => <li key={index}>{item}</li>)}</ul></div>}
+                <p className="library-ai-source-note">Analysed {activeAsset.bookIntelligence.source?.pageCount || "—"} pages · {activeAsset.bookIntelligence.source?.extractedCharacters?.toLocaleString?.() || "—"} extracted characters · {new Date(activeAsset.bookIntelligence.preparedAt).toLocaleString()}</p>
+                <button type="button" onClick={() => analyseArchiveBook(activeAsset)} disabled={Boolean(aiBusyAssetId)}>{aiBusyAssetId === activeAsset.id ? "ANALYSING..." : "REGENERATE PROFILE"}</button>
+              </section>
+            )}
             <button type="button" className="library-export-button" onClick={() => downloadArchiveAsset(activeAsset)}>↓ DOWNLOAD ORIGINAL FILE</button>
           </div>
         )}
-        <p className="library-storage-note">Archive files are currently stored privately in this browser on this device using local database storage. They are not uploaded to BLINKITA servers or synchronised between devices. Keep your original files and independent backups. Files up to 250 MB each are accepted, subject to available browser storage.</p>
+        <p className="library-storage-note">Archive files are stored privately in this browser on this device using local database storage and are not synchronised between devices. When you choose AI book analysis, extracted manuscript text is sent to the configured AI provider to prepare the profile and marketing drafts; the original PDF remains stored unchanged in your Archive. Keep your original files and independent backups. Files up to 250 MB each are accepted, subject to available browser storage.</p>
       </section>
 
       <section className="library-bookshelf" id="library-bookshelf" aria-labelledby="library-bookshelf-title">

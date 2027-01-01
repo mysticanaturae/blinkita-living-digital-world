@@ -810,3 +810,36 @@
 .library-reader-chapter-image figcaption{margin-top:8px;color:#71847a;font-size:.75rem;line-height:1.5}
 .library-reader-back-image{display:block;max-width:100%;max-height:420px;object-fit:contain;margin:50px auto 20px}
 .library-reader-backcopy{max-width:680px;margin:0 auto 35px;white-space:pre-wrap;color:#587268;line-height:1.8}
+
+
+/* Archive-only AI Book Intelligence */
+.library-archive-actions button:disabled,
+.library-book-intelligence button:disabled { opacity: .55; cursor: wait; }
+.library-book-intelligence {
+  margin: 22px 0 18px;
+  padding: 20px;
+  border: 1px solid rgba(168,117,46,.2);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fffdf4, #edf5ed);
+  color: #285b4e;
+}
+.library-book-intelligence h4 {
+  margin: 8px 0 10px;
+  color: #19483f;
+  font: 400 1.45rem/1.25 Georgia, "Times New Roman", serif;
+}
+.library-book-intelligence p,
+.library-book-intelligence li {
+  color: #60766b;
+  font-size: .8rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.library-book-intelligence strong,
+.library-book-intelligence b { color: #285b4e; }
+.library-book-intelligence ul { margin: 7px 0 14px; padding-left: 20px; }
+.library-ai-source-note {
+  padding-top: 12px;
+  border-top: 1px solid rgba(53,111,91,.12);
+  font-size: .68rem !important;
+}

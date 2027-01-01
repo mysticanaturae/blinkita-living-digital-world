@@ -101,6 +101,7 @@ export const CreativeArchive = {
       ...current,
       description: patch.description === undefined ? current.description : String(patch.description).slice(0, 2000),
       tags: patch.tags === undefined ? current.tags : String(patch.tags).split(",").map(tag => tag.trim()).filter(Boolean).slice(0, 20),
+      bookIntelligence: patch.bookIntelligence === undefined ? current.bookIntelligence : patch.bookIntelligence,
       updatedAt: new Date().toISOString()
     };
     return transactionRequest("readwrite", store => store.put(updated));
