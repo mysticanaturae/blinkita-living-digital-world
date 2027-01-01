@@ -10,6 +10,13 @@ function readReviews() {
   try { return JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "{}"); }
   catch { return {}; }
 }
+function printMasterCompetenceCertificate(learnerName) {
+  const popup = window.open("", "_blank");
+  if (!popup) { window.alert("Please allow pop-ups to print your certificate."); return; }
+  const html = '<!doctype html><html><head><meta charset="utf-8"><title>BLINKITA Academy · Nine-Domain Certificate</title><style>*{box-sizing:border-box}body{margin:0;padding:30px;background:#f3f0e8;color:#29483e;font-family:Georgia,serif}.certificate{display:flex;min-height:690px;max-width:1000px;margin:auto;padding:60px;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fffefa;border:1px solid #b99559;outline:8px solid #e8e1d2;outline-offset:-20px}.brand{color:#9a773f;font:800 13px Arial;letter-spacing:6px}.eyebrow{margin-top:48px;color:#6c8277;font:800 10px Arial;letter-spacing:3px}h1{margin:18px 0;color:#285a4b;font-size:34px;font-weight:400}.name{margin:20px 0;color:#a77a36;font-size:38px}.detail{max-width:760px;color:#315b4d;font-size:18px;line-height:1.7}.meta{margin-top:26px;color:#718078;font:12px Arial}.note{max-width:720px;margin-top:28px;color:#7b877f;font:10px/1.6 Arial}@media print{body{padding:0;background:#fff}.certificate{min-height:96vh}@page{size:landscape;margin:10mm}}</style></head><body><main class="certificate"><div class="brand">BLINKITA ACADEMY</div><div class="eyebrow">NINE-DOMAIN CAPSTONE PORTFOLIO · REVIEWED</div><h1>Nine-Domain Demonstrated Competence</h1><p>This certificate recognises capstone projects reviewed against the BLINKITA Academy criteria in all nine learning domains.</p><div class="name">' + escapeHtml(learnerName || "Learner") + '</div><p class="detail">BODY · MIND · SOUL · SPIRIT · TIME · LIFE · DIGITAL · BUSINESS · CIRCLE</p><p class="meta">All nine local review records meet the competence threshold · ' + escapeHtml(dateLabel(new Date().toISOString())) + '</p><p class="note">This certificate is based on nine human review records stored locally on this device. Reviewer identities and project evidence are not centrally authenticated. It is not an accredited academic qualification or professional licence.</p></main><script>window.onload=function(){window.print();};</script></body></html>';
+  popup.document.open(); popup.document.write(html); popup.document.close();
+}
+
 function freshDraft(domainId) {
   const blueprint = academyDomainCertifications.find(item => item.domainId === domainId);
   return {
@@ -123,6 +130,6 @@ export default function AcademyCapstoneReview({ learnerName = "" }) {
         </details>;
       })}
     </div>
-    <div className={"academy-domain-master-certificate" + (allPassed ? " is-earned" : "")}><div><span>THE COMPLETE NINE-DOMAIN CAPSTONE MILESTONE</span><h4>Nine-Domain Demonstrated Competence</h4><p>{allPassed ? "All nine capstone reviews are recorded as meeting the competence threshold." : (9 - passedCount) + " more capstone review(s) must meet the competence threshold before this certificate is unlocked."}</p></div><button type="button" disabled={!allPassed} onClick={() => window.alert("The nine-domain certificate can be printed after the central certificate design is completed.")}>NINE-DOMAIN COMPETENCE MILESTONE</button></div>
+    <div className={"academy-domain-master-certificate" + (allPassed ? " is-earned" : "")}><div><span>THE COMPLETE NINE-DOMAIN CAPSTONE MILESTONE</span><h4>Nine-Domain Demonstrated Competence</h4><p>{allPassed ? "All nine capstone reviews are recorded as meeting the competence threshold." : (9 - passedCount) + " more capstone review(s) must meet the competence threshold before this certificate is unlocked."}</p></div><button type="button" disabled={!allPassed} onClick={() => printMasterCompetenceCertificate(learnerName)}>NINE-DOMAIN COMPETENCE MILESTONE</button></div>
   </section>;
 }
