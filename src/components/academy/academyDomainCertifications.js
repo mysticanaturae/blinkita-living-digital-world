@@ -1,4 +1,4 @@
-// Domain-level capstone blueprints for the nine BLINKITA learning domains.
+// Domain-level capstone blueprints for the thirteen BLINKITA learning domains.
 // These define the intended assessment; submission, review and certificate issuance
 // are implemented separately and must not be presented as active until connected.
 const sharedAssessmentCriteria = [
@@ -129,6 +129,66 @@ const academyDomainCertifications = [
     ],
     formats: ["Business plan or model canvas with explanation", "Pitch presentation with supporting notes", "Recorded founder presentation", "Business prototype or pilot report"],
     criteria: ["Customer and value clarity", "Coherence of business model", "Operational and financial realism", "Evidence, validation and risk awareness", "Ethical and legal responsibility"]
+  },
+  {
+    domainId: "humanity",
+    title: "HUMANITY · Conscious Relationships & Community Project",
+    purpose: "Demonstrate the ability to apply learning about communication, relationships, cooperation and community responsibility in a respectful, practical project.",
+    task: "Develop a small relationship, family-learning or community collaboration project. Define its purpose and participants, identify whose perspectives need to be heard, establish consent and boundaries, and document the process and learning. Protect privacy and do not present the project as therapy or professional mediation.",
+    evidence: [
+      "A clear purpose, context and description of intended participants.",
+      "A communication, participation or collaboration plan.",
+      "Agreements addressing consent, privacy, accessibility and boundaries.",
+      "A documented activity, resource or practical project outcome.",
+      "A reflection incorporating feedback, different perspectives and next steps."
+    ],
+    formats: ["Written project portfolio", "Recorded presentation with consent", "Facilitation plan and reflection", "Community-created resource"],
+    criteria: ["Understanding of relationships and context", "Respectful communication and perspective-taking", "Inclusion and meaningful participation", "Practical application and reflection", "Privacy, consent and ethical responsibility"]
+  },
+  {
+    domainId: "civilization",
+    title: "CIVILIZATION · Historical Inquiry & Future Scenarios Project",
+    purpose: "Demonstrate the ability to investigate a historical or civilizational question through reliable sources and use that understanding to consider possible futures responsibly.",
+    task: "Choose a civilization, historical transition or societal challenge. Develop a sourced case study that distinguishes evidence, interpretation and uncertainty. Then create more than one plausible future scenario connected to the topic, explaining assumptions, risks and possible responses without presenting a prediction as certainty.",
+    evidence: [
+      "A focused research question and a clearly defined historical or contemporary context.",
+      "A source portfolio with attribution and notes on reliability and perspective.",
+      "A case study distinguishing documented evidence, interpretation and open questions.",
+      "At least two plausible future scenarios with stated assumptions and uncertainties.",
+      "A reflection identifying responsible lessons, limits and practical implications."
+    ],
+    formats: ["Research paper or illustrated case study", "Recorded presentation with source notes", "Comparative timeline and scenario map", "Digital or visual learning resource"],
+    criteria: ["Historical and contextual accuracy", "Quality and diversity of sources", "Distinction between evidence and speculation", "Coherence of scenario reasoning", "Cultural respect and intellectual humility"]
+  },
+  {
+    domainId: "resilience",
+    title: "RESILIENCE · Personal & Household Readiness Portfolio",
+    purpose: "Demonstrate practical preparedness and the ability to create a realistic, locally appropriate plan for household and community resilience.",
+    task: "Prepare a household or small-community readiness portfolio. Assess relevant local risks, identify trusted information and services, document communication arrangements, and plan for essential needs such as water, food, health, shelter and energy. Adapt the work to local conditions and identify where qualified training or emergency services are necessary.",
+    evidence: [
+      "A proportionate local risk and resource assessment.",
+      "A household or group communication and contact plan.",
+      "A practical outline for essential supplies and continuity needs.",
+      "A response plan for relevant scenarios, including accessibility and dependants.",
+      "A review schedule and clear identification of training or professional support still needed."
+    ],
+    formats: ["Written readiness portfolio", "Household plan and checklists", "Recorded walkthrough with supporting documents", "Visual resource and communication map"],
+    criteria: ["Realism and suitability to local conditions", "Accuracy and use of reliable guidance", "Clarity and practicality of the plan", "Consideration of different needs and vulnerabilities", "Safety, adaptability and responsible limits"]
+  },
+  {
+    domainId: "creation",
+    title: "CREATION · Original Creative Work & Process Portfolio",
+    purpose: "Demonstrate creative development from observation and idea through experimentation, refinement and thoughtful presentation.",
+    task: "Create an original work or a coherent small collection in a chosen medium. Document the initial idea, influences, experiments, decisions and revisions. Identify any sources or materials that require attribution or permission, and present the final work with a reflection on its meaning and development.",
+    evidence: [
+      "An initial concept, intention or creative question.",
+      "A record of references, inspiration and relevant attribution.",
+      "Evidence of experimentation, studies, drafts or prototypes.",
+      "A completed original work or coherent creative collection.",
+      "A presentation and reflection describing decisions, learning and next steps."
+    ],
+    formats: ["Visual or performing artwork with process notes", "Writing or storytelling portfolio", "Audio or video creative work", "Design collection or multimedia presentation"],
+    criteria: ["Originality and clarity of intention", "Creative exploration and development", "Craft, coherence and communication", "Reflection and thoughtful revision", "Attribution, consent and respect for creative rights"]
   },
   {
     domainId: "circle",
