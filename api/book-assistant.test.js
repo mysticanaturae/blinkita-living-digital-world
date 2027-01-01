@@ -46,6 +46,38 @@ test("POST refuses to send manuscript text when no credential is configured", as
   restoreEnvironment();
 });
 
+test("GET recognises the Vercel runtime OIDC request header", () => {
+  delete process.env.AI_GATEWAY_API_KEY;
+  delete process.env.VERCEL_OIDC_TOKEN;
+  const response = createResponse();
+  bookAssistantHandler({ method: "GET", headers: { "x-vercel-oidc-token": "runtime-oidc-token" } }, response);
+  assert.equal(response.body.available, true);
+  restoreEnvironment();
+});
+
+test("POST uses the Vercel runtime OIDC header to authenticate to AI Gateway", async () => {
+  delete process.env.AI_GATEWAY_API_KEY;
+  delete process.env.VERCEL_OIDC_TOKEN;
+  let authorization;
+  globalThis.fetch = async (url, options) => {
+    authorization = options.headers.Authorization;
+    return { ok: true, json: async () => ({ choices: [{ message: { content: JSON.stringify({
+      profile: { title: "OIDC Book", summary: "Summary" },
+      fields: {},
+      chapterPurposes: []
+    }) } }] }) };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    headers: { "x-vercel-oidc-token": "runtime-oidc-token" },
+    body: { action: "prepare", book: { chapters: [{ id: "c1", title: "Chapter 1", content: "A manuscript." }] } }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(authorization, "Bearer runtime-oidc-token");
+  restoreEnvironment();
+});
+
 test("POST rejects empty manuscripts before calling the provider", async () => {
   process.env.AI_GATEWAY_API_KEY = "test-key";
   globalThis.fetch = async () => { throw new Error("Provider should not be called"); };

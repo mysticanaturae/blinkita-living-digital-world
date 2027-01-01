@@ -6,8 +6,12 @@ const MAX_CHAPTERS = 200;
 const MODEL = process.env.BLINKITA_BOOK_AI_MODEL || "openai/gpt-6-astra";
 const GATEWAY_URL = "https://ai-gateway.vercel.sh/v1/chat/completions";
 
-function getCredential() {
-  return process.env.AI_GATEWAY_API_KEY || process.env.VERCEL_OIDC_TOKEN || "";
+function getCredential(req) {
+  const requestToken = req?.headers?.["x-vercel-oidc-token"];
+  return (typeof requestToken === "string" && requestToken)
+    || process.env.AI_GATEWAY_API_KEY
+    || process.env.VERCEL_OIDC_TOKEN
+    || "";
 }
 
 function send(res, status, body) {
@@ -118,7 +122,7 @@ export default async function bookAssistantHandler(req, res) {
   res.setHeader("Content-Type", "application/json");
 
   if (req.method === "GET") {
-    const available = Boolean(getCredential());
+    const available = Boolean(getCredential(req));
     return send(res, 200, {
       available,
       status: available ? "ready" : "not_configured",
@@ -136,7 +140,8 @@ export default async function bookAssistantHandler(req, res) {
     return send(res, guard.status, { code: guard.status === 429 ? "RATE_LIMITED" : "ORIGIN_REJECTED", error: guard.error });
   }
 
-  if (!getCredential()) {
+  const credential = getCredential(req);
+  if (!credential) {
     return send(res, 503, {
       code: "AI_PROVIDER_NOT_CONFIGURED",
       error: "The AI Book Assistant is not connected yet. Your manuscript has not been sent."
@@ -169,7 +174,7 @@ export default async function bookAssistantHandler(req, res) {
     const response = await fetch(GATEWAY_URL, {
       method: "POST",
       headers: {
-        Authorization: "Bearer " + getCredential(),
+        Authorization: "Bearer " + credential,
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
