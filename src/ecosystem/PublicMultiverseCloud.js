@@ -161,6 +161,15 @@ export const PublicMultiverseCloud = {
         return Array.isArray(rows) ? rows : [];
     },
 
+    async listMyCircles() {
+        const { session, userId } = await authenticatedContext();
+        const rows = await request(CIRCLE_TABLE, {
+            session,
+            query: `select=id,owner_user_id,name,description,visibility,status,created_at,updated_at&owner_user_id=eq.${encodeURIComponent(userId)}&status=eq.active&order=updated_at.desc`
+        });
+        return Array.isArray(rows) ? rows : [];
+    },
+
     async createMyCircle({ name, description = "", visibility = "private" } = {}) {
         const { session, userId } = await authenticatedContext();
         const cleanName = cleanText(name, 80);
@@ -175,6 +184,26 @@ export const PublicMultiverseCloud = {
                 description: cleanText(description, 500),
                 visibility,
                 status: "active"
+            }
+        });
+        return rows?.[0] || null;
+    },
+
+    async updateMyCircle(circleId, { name, description = "", visibility = "private" } = {}) {
+        const { session } = await authenticatedContext();
+        const id = cleanText(circleId, 80);
+        const cleanName = cleanText(name, 80);
+        if (!id) throw new Error("A Circle reference is required.");
+        if (!cleanName) throw new Error("Add a Circle name before saving.");
+        if (!["private", "invite-only", "discoverable"].includes(visibility)) throw new Error("Choose a valid Circle visibility.");
+        const rows = await request(CIRCLE_TABLE, {
+            method: "PATCH",
+            session,
+            query: `id=eq.${encodeURIComponent(id)}`,
+            body: {
+                name: cleanName,
+                description: cleanText(description, 500),
+                visibility
             }
         });
         return rows?.[0] || null;
