@@ -115,11 +115,6 @@ function calculateTzolkin(year, month, day) {
     };
 }
 
-function getReadableTzolkinSign(sign) {
-    const akbal = "Ak" + String.fromCharCode(39) + "b" + String.fromCharCode(39) + "al";
-    return sign?.classic || "";
-}
-
 function getTzolkinKeywords(sign) {
     const keywords = {
         2: ["Inner world", "Renewal", "Emergence"],
@@ -545,11 +540,8 @@ export default function CreatorDashboard() {
     const [selectedCard, setSelectedCard] =
         useState(null);
 
-    const [readingPurpose, setReadingPurpose] =
-        useState("today");
-
-    const [question, setQuestion] =
-        useState("");
+    const readingPurpose = "today";
+    const question = "";
 
 
     /*
@@ -561,20 +553,11 @@ export default function CreatorDashboard() {
     const today =
         new Date();
 
-    const todayTzolkin =
-        useMemo(
-            () =>
-                calculateTzolkin(
-                    today.getUTCFullYear(),
-                    today.getUTCMonth() + 1,
-                    today.getUTCDate()
-                ),
-            [
-                today.getUTCFullYear(),
-                today.getUTCMonth(),
-                today.getUTCDate()
-            ]
-        );
+    const todayTzolkin = calculateTzolkin(
+        today.getUTCFullYear(),
+        today.getUTCMonth() + 1,
+        today.getUTCDate()
+    );
 
 
     /*
@@ -739,7 +722,7 @@ export default function CreatorDashboard() {
                 events: [
                     ...currentEvents,
                     {
-                        id: `creator-${Date.now()}-${source.toLowerCase()}`,
+                        id: `creator-${date.replace(/[^0-9]/g, "")}-${source.toLowerCase()}`,
                         type: "CREATOR_JOURNAL_ENTRY",
                         source,
                         title,
@@ -1261,14 +1244,15 @@ export default function CreatorDashboard() {
 
     function drawCard() {
 
-        const seed =
+        const previousIndex = livingCards.findIndex(
+            card => card.id === selectedCard?.id
+        );
+        const index = (
             todayTzolkin.kin +
             todayTzolkin.signIndex +
-            Date.now();
-
-        const index =
-            Math.abs(seed) %
-            livingCards.length;
+            previousIndex +
+            1
+        ) % livingCards.length;
 
         const card =
             livingCards[index];
