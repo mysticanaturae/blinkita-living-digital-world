@@ -154,6 +154,16 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
                     return;
                 }
 
+                if (frame.event === "system" && frame.payload?.extension === "postgres_changes") {
+                    const message = String(frame.payload.message || "").toLowerCase();
+                    if (frame.payload.status === "ok" || message.includes("subscribed to postgresql")) {
+                        setStatus("connected");
+                    } else {
+                        setStatus("offline");
+                    }
+                    return;
+                }
+
                 if (frame.event === "postgres_changes" && joined) {
                     if (typeof onChange === "function") onChange(frame.payload);
                     return;
