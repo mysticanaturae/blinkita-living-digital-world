@@ -193,39 +193,7 @@ export const PublicMultiverseCloud = {
         return rows?.[0] || null;
     },
 
-    async sharePublicListing(circleId, listing) {
-        const { session, userId } = await authenticatedContext();
-        const id = cleanText(circleId, 80);
-        const listingId = cleanText(listing?.id, 160);
-        const title = cleanText(listing?.title, 120);
-        const category = cleanText(listing?.category, 60);
-        const publicUrl = cleanText(listing?.publicUrl ?? listing?.public_url, 500);
-        if (!id || !listingId || !title) throw new Error("A Circle and a published listing are required.");
-        if (listing?.status !== "published" || listing?.visibility !== "public") {
-            throw new Error("Only listings already published with public visibility can be shared.");
-        }
-        if (String(listing?.ownerId ?? listing?.creatorId ?? "") !== userId) {
-            throw new Error("Only the authenticated listing owner can share this listing.");
-        }
-        if (!isSafePublicUrl(publicUrl)) throw new Error("Public listing links must use HTTPS.");
-        const rows = await request(LISTING_TABLE, {
-            method: "POST",
-            session,
-            query: "on_conflict=circle_id,listing_id",
-            prefer: "resolution=merge-duplicates,return=representation",
-            body: {
-                circle_id: id,
-                owner_user_id: userId,
-                listing_id: listingId,
-                title,
-                category,
-                public_url: publicUrl,
-                status: "published",
-                visibility: "public"
-            }
-        });
-        return rows?.[0] || null;
-    }
+
 };
 
 export { IDENTITY_LINK_TABLE };
