@@ -14,6 +14,28 @@ create table if not exists public.blinkita_circle_messages (
 create index if not exists blinkita_circle_messages_timeline_idx
   on public.blinkita_circle_messages(circle_id, created_at desc);
 
+create or replace function public.blinkita_guard_circle_message_update()
+returns trigger
+language plpgsql
+set search_path = public, pg_temp
+as $$
+begin
+  if new.circle_id <> old.circle_id
+    or new.author_user_id <> old.author_user_id
+    or new.created_at <> old.created_at then
+    raise exception 'Circle message ownership and location cannot be changed.';
+  end if;
+  new.updated_at := now();
+  new.edited_at := now();
+  return new;
+end;
+$$;
+
+drop trigger if exists blinkita_circle_message_update_guard on public.blinkita_circle_messages;
+create trigger blinkita_circle_message_update_guard
+before update on public.blinkita_circle_messages
+for each row execute function public.blinkita_guard_circle_message_update();
+
 alter table public.blinkita_circle_messages enable row level security;
 
 drop policy if exists "Circle owners and members read messages" on public.blinkita_circle_messages;
