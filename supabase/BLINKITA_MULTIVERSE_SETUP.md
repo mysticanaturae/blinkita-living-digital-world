@@ -94,6 +94,10 @@ order by policyname;
 
 Expected invitation policies are owner read, create and delete. There should be no UPDATE policy. Revocation is performed through `blinkita_revoke_circle_invitation(uuid)`.
 
+## End-to-end acceptance test
+
+After the schema verification passes, follow `supabase/BLINKITA_MULTIVERSE_ACCEPTANCE_TEST.md` with three dedicated test accounts (Circle owner, invited member and unrelated account) in separate browser profiles. It covers Creator consent, Circle visibility, invitation lifecycle, membership, bidirectional Realtime INSERT/UPDATE/DELETE delivery, reconnect behavior and direct RLS denial for non-members and anonymous visitors. This is a manual test protocol; do not treat the project as acceptance-tested until the scenarios have actually been run and recorded.
+
 ## Application configuration
 
 Set these environment variables in the hosting environment used by the app:
