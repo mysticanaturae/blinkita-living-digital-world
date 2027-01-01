@@ -25,7 +25,7 @@
       "phase": "full",
       "date": "2026-12-23",
       "time": "19:28",
-      "utc": "2026-12-24T01:28:00Z",
+      "utc": "2026-12-24T01:28Z",
       "timeZone": "America/Belize"
     },
     {
@@ -33,7 +33,7 @@
       "phase": "new",
       "date": "2027-01-07",
       "time": "14:24",
-      "utc": "2027-01-07T20:24:00Z",
+      "utc": "2027-01-07T20:24Z",
       "timeZone": "America/Belize"
     },
     {
@@ -41,7 +41,7 @@
       "phase": "full",
       "date": "2027-01-22",
       "time": "06:17",
-      "utc": "2027-01-22T12:17:00Z",
+      "utc": "2027-01-22T12:17Z",
       "timeZone": "America/Belize"
     },
     {
@@ -49,7 +49,7 @@
       "phase": "new",
       "date": "2027-02-06",
       "time": "09:56",
-      "utc": "2027-02-06T15:56:00Z",
+      "utc": "2027-02-06T15:56Z",
       "timeZone": "America/Belize"
     },
     {
@@ -57,7 +57,7 @@
       "phase": "full",
       "date": "2027-02-20",
       "time": "17:23",
-      "utc": "2027-02-20T23:23:00Z",
+      "utc": "2027-02-20T23:23Z",
       "timeZone": "America/Belize"
     },
     {
@@ -65,7 +65,7 @@
       "phase": "new",
       "date": "2027-03-08",
       "time": "03:29",
-      "utc": "2027-03-08T09:29:00Z",
+      "utc": "2027-03-08T09:29Z",
       "timeZone": "America/Belize"
     },
     {
@@ -73,7 +73,7 @@
       "phase": "full",
       "date": "2027-03-22",
       "time": "04:44",
-      "utc": "2027-03-22T10:44:00Z",
+      "utc": "2027-03-22T10:44Z",
       "timeZone": "America/Belize"
     },
     {
@@ -81,7 +81,7 @@
       "phase": "new",
       "date": "2027-04-06",
       "time": "17:51",
-      "utc": "2027-04-06T23:51:00Z",
+      "utc": "2027-04-06T23:51Z",
       "timeZone": "America/Belize"
     },
     {
@@ -89,7 +89,7 @@
       "phase": "full",
       "date": "2027-04-20",
       "time": "16:27",
-      "utc": "2027-04-20T22:27:00Z",
+      "utc": "2027-04-20T22:27Z",
       "timeZone": "America/Belize"
     },
     {
@@ -97,7 +97,7 @@
       "phase": "new",
       "date": "2027-05-06",
       "time": "04:58",
-      "utc": "2027-05-06T10:58:00Z",
+      "utc": "2027-05-06T10:58Z",
       "timeZone": "America/Belize"
     },
     {
@@ -105,7 +105,7 @@
       "phase": "full",
       "date": "2027-05-20",
       "time": "04:59",
-      "utc": "2027-05-20T10:59:00Z",
+      "utc": "2027-05-20T10:59Z",
       "timeZone": "America/Belize"
     },
     {
@@ -113,7 +113,7 @@
       "phase": "new",
       "date": "2027-06-04",
       "time": "13:40",
-      "utc": "2027-06-04T19:40:00Z",
+      "utc": "2027-06-04T19:40Z",
       "timeZone": "America/Belize"
     },
     {
@@ -121,7 +121,7 @@
       "phase": "full",
       "date": "2027-06-18",
       "time": "18:44",
-      "utc": "2027-06-19T00:44:00Z",
+      "utc": "2027-06-19T00:44Z",
       "timeZone": "America/Belize"
     },
     {
@@ -129,7 +129,7 @@
       "phase": "new",
       "date": "2027-07-03",
       "time": "21:02",
-      "utc": "2027-07-04T03:02:00Z",
+      "utc": "2027-07-04T03:02Z",
       "timeZone": "America/Belize"
     },
     {
@@ -137,7 +137,7 @@
       "phase": "full",
       "date": "2027-07-18",
       "time": "09:45",
-      "utc": "2027-07-18T15:45:00Z",
+      "utc": "2027-07-18T15:45Z",
       "timeZone": "America/Belize"
     },
     {
@@ -145,7 +145,7 @@
       "phase": "new",
       "date": "2027-08-02",
       "time": "04:05",
-      "utc": "2027-08-02T10:05:00Z",
+      "utc": "2027-08-02T10:05Z",
       "timeZone": "America/Belize"
     },
     {
@@ -153,7 +153,7 @@
       "phase": "full",
       "date": "2027-08-17",
       "time": "01:29",
-      "utc": "2027-08-17T07:29:00Z",
+      "utc": "2027-08-17T07:29Z",
       "timeZone": "America/Belize"
     },
     {
@@ -161,7 +161,7 @@
       "phase": "new",
       "date": "2027-08-31",
       "time": "11:41",
-      "utc": "2027-08-31T17:41:00Z",
+      "utc": "2027-08-31T17:41Z",
       "timeZone": "America/Belize"
     },
     {
@@ -169,7 +169,7 @@
       "phase": "full",
       "date": "2027-09-15",
       "time": "17:03",
-      "utc": "2027-09-15T23:03:00Z",
+      "utc": "2027-09-15T23:03Z",
       "timeZone": "America/Belize"
     },
     {
@@ -177,7 +177,7 @@
       "phase": "new",
       "date": "2027-09-29",
       "time": "20:36",
-      "utc": "2027-09-30T02:36:00Z",
+      "utc": "2027-09-30T02:36Z",
       "timeZone": "America/Belize"
     },
     {
@@ -185,7 +185,7 @@
       "phase": "full",
       "date": "2027-10-15",
       "time": "07:47",
-      "utc": "2027-10-15T13:47:00Z",
+      "utc": "2027-10-15T13:47Z",
       "timeZone": "America/Belize"
     },
     {
@@ -193,7 +193,7 @@
       "phase": "new",
       "date": "2027-10-29",
       "time": "07:36",
-      "utc": "2027-10-29T13:36:00Z",
+      "utc": "2027-10-29T13:36Z",
       "timeZone": "America/Belize"
     },
     {
@@ -201,7 +201,7 @@
       "phase": "full",
       "date": "2027-11-13",
       "time": "21:26",
-      "utc": "2027-11-14T03:26:00Z",
+      "utc": "2027-11-14T03:26Z",
       "timeZone": "America/Belize"
     },
     {
@@ -209,7 +209,7 @@
       "phase": "new",
       "date": "2027-11-27",
       "time": "21:24",
-      "utc": "2027-11-28T03:24:00Z",
+      "utc": "2027-11-28T03:24Z",
       "timeZone": "America/Belize"
     },
     {
@@ -217,7 +217,7 @@
       "phase": "full",
       "date": "2027-12-13",
       "time": "10:09",
-      "utc": "2027-12-13T16:09:00Z",
+      "utc": "2027-12-13T16:09Z",
       "timeZone": "America/Belize"
     },
     {
@@ -225,7 +225,7 @@
       "phase": "new",
       "date": "2027-12-27",
       "time": "14:12",
-      "utc": "2027-12-27T20:12:00Z",
+      "utc": "2027-12-27T20:12Z",
       "timeZone": "America/Belize"
     }
   ]
