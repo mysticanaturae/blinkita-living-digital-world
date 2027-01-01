@@ -388,104 +388,105 @@ export const academyDomains = [
     id: "life",
     number: "06",
     name: "BLINKITA LIFE",
-    essence: "Creation, purpose, meaningful work, relationships and lived experiences. Business strategy and digital implementation have their own dedicated learning domains.",
+    essence: "Nature, ecology, living systems and the practical relationship between human life and the Earth.",
     programOutlines: [
       {
         id: "life-creative-intelligence",
-        name: "CREATIVE INTELLIGENCE & MEANINGFUL WORK · KNOWLEDGE PROGRAM",
-        description: "A foundation for creative thinking, storytelling, purposeful work and life direction. Learners develop ideas with a clear purpose and understand how to bring meaningful creative work into everyday life. Business models, finance, marketing and business operations are studied separately in BLINKITA BUSINESS.",
+        name: "LIVING SYSTEMS & ECOLOGICAL LITERACY · KNOWLEDGE PROGRAM",
+        description: "Understand the living systems that sustain life, from soil, water and plants to biodiversity, climate and human communities. Learners connect ecological principles with everyday choices while distinguishing scientific knowledge, local experience and cultural perspectives.",
         modules: [
-          { title: "Creative Intelligence & the Idea Process", lessons: ["Creative intelligence as a learnable process", "Observation, curiosity and connecting ideas", "Working with constraints and creative uncertainty", "Choosing an idea worth developing"] },
-          { title: "Storytelling, Writing & Communication", lessons: ["Finding the central message of a project", "Story structure and audience understanding", "Writing with clarity, voice and intention", "Communicating ideas across words and media"] },
-          { title: "From Knowledge to a Meaningful Contribution", lessons: ["Recognising where your knowledge and curiosity meet", "Understanding the people or communities you hope to serve", "Choosing a meaningful form of contribution", "Learning through feedback, reflection and small experiments"] },
-          { title: "Purposeful Work & Creative Direction", lessons: ["Connecting values with meaningful work", "Developing a clear creative identity and direction", "Communicating ideas with honesty and care", "Building a sustainable personal rhythm for creative work"] },
-          { title: "Responsible Creation & Digital Presence", lessons: ["Intellectual property, permissions and attribution", "Privacy, accessibility and responsible use of AI", "Choosing channels and building a coherent digital presence", "Reviewing impact, quality and long-term responsibilities"] },
-          { title: "Life Direction & Meaningful Work", lessons: ["Clarifying values, strengths and priorities", "Connecting meaningful work with everyday life", "Making decisions under uncertainty", "Creating a realistic direction and review rhythm"] }
+          { title: "Earth as a Living System", lessons: ["What makes a system living?", "Interactions between organisms and their environments", "Ecosystems, habitats and ecological relationships", "Interdependence, feedback and balance in nature"] },
+          { title: "Soil, Water & the Foundations of Life", lessons: ["Soil as a living community", "The water cycle and local watersheds", "Freshwater, groundwater and coastal systems", "How land use affects soil and water health"] },
+          { title: "Plants, Food & Biodiversity", lessons: ["Plant life, pollination and seed cycles", "Biodiversity and the resilience of ecosystems", "Food webs and the relationships behind nourishment", "Traditional, local and scientific plant knowledge"] },
+          { title: "Climate, Weather & Environmental Change", lessons: ["Weather and climate: understanding the difference", "The greenhouse effect and observed climate change", "Coastal, tropical and regional environmental pressures", "Reading environmental data and uncertainty"] },
+          { title: "Human Ecology & Everyday Impact", lessons: ["How settlements depend on natural systems", "Consumption, waste and material cycles", "Energy, transport and ecological footprints", "Environmental justice and unequal exposure to harm"] },
+          { title: "Regeneration & Care for Place", lessons: ["Conservation, restoration and regeneration", "Agroecology, permaculture and their different approaches", "Community stewardship and local ecological knowledge", "Evaluating the outcomes of environmental projects"] }
         ]
       },
       {
         id: "life-creation-practice",
-        name: "CREATION & LIFE DESIGN · EXPERIENCE PROGRAM",
-        description: "A guided application path for turning a meaningful idea into a tangible project, publication, brand or business direction. Learners work through practical drafts and decisions; publishing, external integrations and individual mentoring will be identified clearly when available.",
+        name: "REGENERATIVE LIVING · EXPERIENCE PROGRAM",
+        description: "Apply ecological learning through observation and practical projects suited to the learner's home, climate and community. Activities may include growing food, caring for water, reducing waste and supporting local biodiversity. The program encourages safe, locally appropriate practice rather than one universal lifestyle prescription.",
         modules: [
-          { title: "Your Creative Direction", lessons: ["Choose the project you want to bring into the world", "Write a clear creative brief and intended outcome", "Identify your audience and the value you want to offer", "Create a realistic first-version plan"] },
-          { title: "Book & Publishing Studio", lessons: ["Shape a book concept and reader promise", "Build a chapter structure and manuscript plan", "Draft, edit and review your manuscript", "Prepare a publication-ready file and publishing checklist"] },
-          { title: "Brand & Visual Identity", lessons: ["Define the essence and positioning of your brand", "Develop a coherent visual direction", "Create core brand messages and content themes", "Review consistency across key brand touchpoints"] },
-          { title: "Meaningful Work & Project Direction", lessons: ["Clarify the contribution you want your project to make", "Choose a format that fits your intention and capacity", "Map the creative process and practical resources", "Create a realistic plan for developing and sharing the work"] },
-          { title: "Digital Creation & Project Delivery", lessons: ["Choose the right digital format for your goal", "Map the user or customer journey", "Plan, prototype and review a digital experience", "Prepare documentation, testing and a responsible release"] },
-          { title: "Life Design, Integration & Next Steps", lessons: ["Translate values into practical priorities", "Design supportive rhythms for meaningful work", "Review progress, capacity and changing circumstances", "Create your next 90-day action and learning plan"] }
+          { title: "Observe Your Place", lessons: ["Create a simple map of your home and surroundings", "Notice sunlight, shade, wind, water and soil", "Identify common plants and signs of local wildlife", "Record one ecological question to investigate"] },
+          { title: "Grow and Nourish", lessons: ["Choose plants suited to your climate and space", "Understand basic soil care and composting", "Plan a small edible or useful garden", "Harvest, store and share produce responsibly"] },
+          { title: "Care for Water and Materials", lessons: ["Review household water use and safe storage", "Reduce avoidable waste through practical choices", "Understand sorting, reuse, repair and recycling limits", "Create a realistic water and materials improvement plan"] },
+          { title: "Support Biodiversity", lessons: ["Create habitat for locally appropriate species", "Choose plants with attention to local ecology", "Avoid introducing invasive species", "Observe and document changes over time"] },
+          { title: "Community and Place-Based Action", lessons: ["Learn about a local environmental concern", "Listen to residents and relevant knowledge holders", "Design a small collaborative care project", "Share learning and recognise local contributions"] },
+          { title: "Your Regenerative Living Plan", lessons: ["Review what is practical for your circumstances", "Set one measurable environmental goal", "Plan seasonal maintenance and adaptation", "Document outcomes, limits and next steps"] }
         ]
       },
       {
         id: "life-retreats-travel",
-        name: "RETREATS, TRAVEL & LIVING EXPERIENCES · EXPERIENCE PROGRAM",
-        description: "A practical path for designing and hosting meaningful journeys, wellness stays and transformational retreats. It brings together destination knowledge, guest experience, cultural respect, itinerary design and responsible facilitation. The program distinguishes BLINKITA's own offerings from local community-led experiences and third-party services.",
+        name: "NATURE CONNECTION & PLACE-BASED LEARNING · EXPERIENCE PROGRAM",
+        description: "Explore nature through attentive observation, place-based learning and responsible journeys. Learners practise connecting ecological understanding with cultural respect, accessibility, safety and low-impact choices. Travel and retreat business operations are addressed in BLINKITA BUSINESS.",
         modules: [
-          { title: "Designing a Meaningful Journey", lessons: ["The intention and transformation behind an experience", "Understanding guests, needs and accessibility", "Choosing a destination, rhythm and suitable format", "Building an itinerary with space for rest and discovery"] },
-          { title: "Caribbean Signature Experiences & Hosted Stays", lessons: ["Combining body, mind, time and nature experiences", "Designing one-day and multi-day guest journeys", "Coordinating activities, timing and guest communication", "Creating clear inclusions, exclusions and booking expectations"] },
-          { title: "Transformational Retreat Design", lessons: ["Defining a retreat theme, audience and learning arc", "Sequencing practices, workshops and integration time", "Group care, consent, boundaries and participant choice", "Planning facilitators, venues, resources and contingencies"] },
-          { title: "Living Time Expeditions & Cultural Journeys", lessons: ["Designing journeys around calendar cycles and place", "Researching historical sites and living cultural contexts", "Working respectfully with local knowledge holders and guides", "Balancing learning, ceremony, excursions and reflection"] },
-          { title: "Responsible Travel & Place-Based Practice", lessons: ["Respectful engagement with local communities and heritage", "Environmental care and low-impact travel choices", "Safety planning, transparent logistics and participant information", "Fair collaboration, attribution and local benefit"] },
-          { title: "Hosting, Integration & Sustainable Operations", lessons: ["Welcoming participants and setting shared agreements", "Facilitating reflection without imposing interpretation", "Gathering feedback and evaluating the guest experience", "Building a sustainable offer and improving future journeys"] }
+          { title: "Learning Through Direct Observation", lessons: ["Practise attentive observation in a natural place", "Use a field journal to record without rushing to interpret", "Notice seasonal and daily patterns", "Distinguish observation, identification and assumption"] },
+          { title: "Coasts, Forests & Freshwater Places", lessons: ["Understand the ecology of coastal and marine environments", "Explore forest structure and habitat relationships", "Learn about rivers, wetlands and freshwater habitats", "Recognise local environmental pressures and protection needs"] },
+          { title: "Cultural Knowledge and the Land", lessons: ["Understand that place-based knowledge has cultural context", "Learn how to seek permission and acknowledge knowledge holders", "Distinguish public information from restricted or sacred knowledge", "Avoid treating diverse communities as one source of knowledge"] },
+          { title: "Responsible Nature Journeys", lessons: ["Plan a journey around place, season and participant needs", "Reduce disturbance to wildlife and habitats", "Prepare for weather, terrain and local conditions", "Choose responsible guides and locally beneficial services"] },
+          { title: "Reflection and Ecological Citizenship", lessons: ["Reflect on the relationship between people and place", "Connect personal choices with wider ecological systems", "Identify a realistic form of local stewardship", "Share observations without exaggerating their meaning"] }
         ]
       }
     ],
     knowledge: [
-      { title: "From Idea to Creation", description: "Define an idea, audience and purpose; choose a format; structure, prototype and review a project.", status: "available", programId: "idea-to-creation" },
-      { title: "Creative Intelligence & Storytelling", description: "Explore writing, books, visual communication, media and creative process.", status: "coming-soon" },
-      { title: "Meaningful Work & Creative Projects", description: "Explore purpose, creative direction, meaningful contribution and the development of personal projects.", status: "coming-soon" },
-      { title: "Life Direction & Personal Mastery", description: "Explore purpose, values, decisions and the design of a meaningful everyday life.", status: "coming-soon" }
+      { title: "Living Systems & Ecological Literacy", description: "Explore ecosystems, biodiversity, soil, water, climate and the interdependence of life.", status: "coming-soon" },
+      { title: "Food Systems, Plants & Regenerative Growing", description: "Understand food webs, plant life, soil health, gardening and responsible food systems.", status: "coming-soon" },
+      { title: "Climate, Environment & Human Ecology", description: "Study environmental change, human impact, ecological justice and evidence-based responses.", status: "coming-soon" },
+      { title: "Nature Connection & Place-Based Learning", description: "Learn to observe natural places and engage with local ecological and cultural knowledge respectfully.", status: "coming-soon" }
     ],
     experience: [
-      { title: "Creation Portfolio", description: "Build and review a practical project through the Academy's existing portfolio framework.", status: "available", programId: "idea-to-creation" },
-      { title: "Book & Publishing Studio Practice", description: "Develop a manuscript, refine it and prepare it for publication.", status: "coming-soon" },
-      { title: "Creative Project Development", description: "Apply learning to a meaningful project, creative direction or personal body of work.", status: "coming-soon" },
-      { title: "Life Design & Mentoring", description: "Turn reflection into practical decisions and supported action.", status: "coming-soon" },
-      { title: "Caribbean Signature Experiences & Hosted Stays", description: "Explore curated one-day and multi-day experiences in Belize, combining wellness, nature, culture and personal guidance.", status: "coming-soon" },
-      { title: "Transformational Retreats", description: "Experience and learn from structured multi-day retreats with a clear theme, learning arc and integration.", status: "coming-soon" },
-      { title: "Living Time Expeditions & Maya Journeys", description: "Explore guided journeys inspired by the Tzolk'in, Maya places, cultural context and reflective practice.", status: "coming-soon" },
-      { title: "Retreat & Experience Design", description: "Learn to shape, plan and host meaningful journeys with clear logistics, cultural respect and responsible guest care.", status: "coming-soon" }
+      { title: "Regenerative Living Project", description: "Create a practical project for growing, water care, waste reduction or local biodiversity.", status: "coming-soon" },
+      { title: "Nature Observation Journal", description: "Build a record of local habitats, seasonal patterns and direct observations.", status: "coming-soon" },
+      { title: "Place-Based Nature Learning", description: "Explore local ecosystems through guided observation and responsible outdoor learning.", status: "coming-soon" }
     ]
-  },
-  {
+  }  {
     id: "humanity",
     number: "07",
     name: "BLINKITA HUMANITY",
-    essence: "Human relationships, family, communication, cooperation and the development of conscious communities.",
+    essence: "Human development, relationships, family, ethics, cooperation and the organisation of shared life.",
     programOutlines: [
       {
         id: "humanity-foundations",
-        name: "HUMAN RELATIONSHIPS & COMMUNITY · KNOWLEDGE PROGRAM",
-        description: "Understand human development, relationships, communication, cooperation and the foundations of resilient communities.",
+        name: "HUMAN RELATIONSHIPS & SOCIAL LIFE · KNOWLEDGE PROGRAM",
+        description: "Study human development and the ways people build relationships, families, communities and social systems. The program combines psychological and social research with ethical reflection, while recognising cultural variation and individual dignity.",
         modules: [
-          { title: "Understanding Human Relationships", lessons: ["Human needs, belonging and connection", "Attachment, trust and personal boundaries", "Communication, listening and mutual understanding", "Conflict, repair and reconciliation"] },
-          { title: "Family and Intergenerational Life", lessons: ["Family systems and changing family structures", "Parenting, childhood and adolescent development", "Learning across generations", "Care, responsibility and healthy boundaries"] },
-          { title: "Community and Cooperation", lessons: ["What makes a community resilient", "Cooperation, reciprocity and shared responsibility", "Leadership, participation and transparent decisions", "Inclusion, diversity and cultural respect"] }
+          { title: "Human Development and Belonging", lessons: ["Human needs, development and social connection", "Identity, belonging and the influence of culture", "Attachment, trust and relationships across life stages", "Individual differences, inclusion and human dignity"] },
+          { title: "Communication and Relationships", lessons: ["Listening, attention and mutual understanding", "Clear expression, needs and personal boundaries", "Communication across difference and disagreement", "Repair, accountability and rebuilding trust"] },
+          { title: "Family and Intergenerational Life", lessons: ["Family systems and diverse family structures", "Childhood, adolescence and adult development", "Caregiving, ageing and intergenerational responsibility", "Parenting, safeguarding and the wellbeing of children"] },
+          { title: "Groups, Cooperation and Social Influence", lessons: ["How groups shape identity and behaviour", "Social norms, conformity and independent judgement", "Cooperation, reciprocity and collective action", "Groupthink, power dynamics and constructive dissent"] },
+          { title: "Ethics, Rights and Shared Responsibility", lessons: ["Ethical reasoning in everyday decisions", "Human rights, dignity and equal protection", "Freedom, responsibility and the limits of authority", "Privacy, consent, fairness and accountability"] },
+          { title: "Community, Governance and Conflict Transformation", lessons: ["How communities organise and make shared decisions", "Participation, representation and transparent leadership", "Conflict analysis, mediation and nonviolent communication", "Peacebuilding, reconciliation and community repair"] }
         ]
       },
       {
         id: "humanity-community-practice",
-        name: "CONSCIOUS COMMUNITY · EXPERIENCE PROGRAM",
-        description: "Practise communication, collaborative problem-solving and community contribution through guided individual and group projects.",
+        name: "COMMUNITY COOPERATION & SOCIAL PRACTICE · EXPERIENCE PROGRAM",
+        description: "Develop practical skills for dialogue, collaborative decisions and community contribution. Learners work with real needs and local context, practise inclusive participation and evaluate both intended outcomes and unintended effects.",
         modules: [
-          { title: "Communication in Practice", lessons: ["Practising attentive listening", "Expressing needs and boundaries clearly", "Working through disagreement respectfully"] },
-          { title: "Collaborative Action", lessons: ["Mapping community strengths and needs", "Designing a small shared project", "Sharing roles and responsibilities", "Reviewing outcomes and learning together"] }
+          { title: "Practise Respectful Dialogue", lessons: ["Listen to understand before preparing a response", "Express a concern without attacking a person", "Ask questions that clarify rather than accuse", "Recognise when a conversation needs a pause or support"] },
+          { title: "Map a Community", lessons: ["Identify community strengths, needs and existing initiatives", "Notice who participates and who is left out", "Map relevant stakeholders and relationships", "Seek perspectives without assuming to speak for others"] },
+          { title: "Make Decisions Together", lessons: ["Choose a transparent decision-making process", "Make space for disagreement and minority views", "Clarify roles, responsibilities and accountability", "Record decisions and communicate them clearly"] },
+          { title: "Transform Conflict Constructively", lessons: ["Separate positions, interests and underlying needs", "Recognise escalation and de-escalation patterns", "Practise a structured conversation about disagreement", "Identify situations that require trained or independent support"] },
+          { title: "Create a Shared Contribution", lessons: ["Choose a useful and achievable community objective", "Design a small collaborative project", "Plan participation, resources and safeguarding", "Deliver the project with clear responsibilities"] },
+          { title: "Evaluate and Continue", lessons: ["Gather feedback from different participants", "Review inclusion, fairness and practical outcomes", "Recognise limitations and unintended consequences", "Decide what to improve, continue or responsibly close"] }
         ]
       }
     ],
     knowledge: [
-      { title: "Human Relationships & Communication", description: "Explore connection, listening, boundaries, conflict resolution and mutual understanding.", status: "coming-soon" },
-      { title: "Family, Parenting & Generational Wisdom", description: "Study human development, family systems, care and learning across generations.", status: "coming-soon" },
-      { title: "Community, Cooperation & Leadership", description: "Understand how communities organise, make decisions and share responsibility.", status: "coming-soon" },
-      { title: "Ethics, Diversity & Human Dignity", description: "Explore ethical choices, cultural respect, inclusion and the dignity of every person.", status: "coming-soon" }
+      { title: "Human Development & Relationships", description: "Explore belonging, identity, communication, family systems and development across life.", status: "coming-soon" },
+      { title: "Ethics, Human Rights & Dignity", description: "Study ethical reasoning, human rights, consent, fairness and shared responsibility.", status: "coming-soon" },
+      { title: "Social Systems, Power & Governance", description: "Understand social influence, institutions, participation, leadership and accountability.", status: "coming-soon" },
+      { title: "Conflict Transformation & Peacebuilding", description: "Learn about conflict, dialogue, mediation, reconciliation and nonviolent approaches.", status: "coming-soon" },
+      { title: "Community Cooperation & Collective Action", description: "Explore how people organise, collaborate, make decisions and contribute to shared life.", status: "coming-soon" }
     ],
     experience: [
-      { title: "Conscious Communication Practices", description: "Practise listening, clear expression, boundaries and constructive dialogue.", status: "coming-soon" },
-      { title: "Family & Intergenerational Projects", description: "Create practical learning and connection projects across generations.", status: "coming-soon" },
-      { title: "Community Collaboration Lab", description: "Develop and review a small, useful project with others.", status: "coming-soon" }
+      { title: "Conscious Communication Practices", description: "Practise attentive listening, clear expression, boundaries and constructive dialogue.", status: "coming-soon" },
+      { title: "Community Collaboration Lab", description: "Develop and evaluate a practical project with a local group or community.", status: "coming-soon" },
+      { title: "Conflict Transformation Practice", description: "Use structured reflection and dialogue exercises to understand disagreement and identify constructive next steps.", status: "coming-soon" },
+      { title: "Intergenerational Learning Project", description: "Create a respectful exchange of skills, stories and knowledge across generations.", status: "coming-soon" }
     ]
-  },
-  {
+  }  {
     id: "digital",
     number: "08",
     name: "BLINKITA DIGITAL",
