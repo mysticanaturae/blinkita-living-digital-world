@@ -54,6 +54,12 @@ const communityPaths = [
 
 export default function BlinkitaCommunity() {
     const [circles, setCircles] = React.useState(() => Circles.list());
+    const [cloudCircles, setCloudCircles] = React.useState([]);
+    const [circleBusy, setCircleBusy] = React.useState(false);
+    const [editingCircleId, setEditingCircleId] = React.useState("");
+    const [editCircleName, setEditCircleName] = React.useState("");
+    const [editCircleDescription, setEditCircleDescription] = React.useState("");
+    const [editCircleVisibility, setEditCircleVisibility] = React.useState("private");
     const [name, setName] = React.useState("");
     const [description, setDescription] = React.useState("");
     const [visibility, setVisibility] = React.useState("private");
@@ -82,6 +88,20 @@ export default function BlinkitaCommunity() {
     const [directoryProfiles, setDirectoryProfiles] = React.useState([]);
     const [directoryStatus, setDirectoryStatus] = React.useState("idle");
     const [directoryError, setDirectoryError] = React.useState("");
+
+    const loadMyCloudCircles = React.useCallback(async () => {
+        if (cloudConnection !== "signed-in" || !cloudAccountLinked) return;
+        try {
+            const rows = await PublicMultiverseCloud.listMyCircles();
+            setCloudCircles(rows);
+        } catch (error) {
+            setNotice(error.message || "Your cloud Circles could not be loaded.");
+        }
+    }, [cloudConnection, cloudAccountLinked]);
+
+    React.useEffect(() => {
+        loadMyCloudCircles();
+    }, [loadMyCloudCircles]);
 
     const loadPublicDirectory = React.useCallback(async (isActive = () => true) => {
         if (!PublicMultiverseCloud.getStatus().configured) return;
@@ -163,6 +183,8 @@ export default function BlinkitaCommunity() {
             await PublicMultiverseCloud.linkLocalCreator(creatorId);
             setCloudAccountLinked(true);
             setCloudNotice("Your local Creator identity is now privately linked to this BLINKITA account. No profile or local content has been published or transferred.");
+            const savedCircles = await PublicMultiverseCloud.listMyCircles();
+            setCloudCircles(savedCircles);
         } catch (error) {
             setCloudNotice(error.message || "The Creator identity could not be linked.");
         }
@@ -197,11 +219,32 @@ export default function BlinkitaCommunity() {
         setCircles(Circles.list());
     }
 
-    function createCircle(event) {
+    async function createCircle(event) {
         event.preventDefault();
         const creator = getWorldState()?.creator;
         if (!creator?.id) {
             setNotice("Your Creator profile is not ready yet. Complete the initial setup before creating a Circle.");
+            return;
+        }
+        if (!name.trim()) {
+            setNotice("Add a Circle name before saving.");
+            return;
+        }
+
+        if (cloudConnection === "signed-in" && cloudAccountLinked) {
+            setCircleBusy(true);
+            try {
+                await PublicMultiverseCloud.createMyCircle({ name, description, visibility });
+                setName("");
+                setDescription("");
+                setVisibility("private");
+                setNotice("Your Circle has been created in your BLINKITA account and is available across your signed-in devices.");
+                await loadMyCloudCircles();
+            } catch (error) {
+                setNotice(error.message || "Your Circle could not be created in the cloud.");
+            } finally {
+                setCircleBusy(false);
+            }
             return;
         }
 
@@ -209,25 +252,66 @@ export default function BlinkitaCommunity() {
             name,
             description,
             visibility,
-            owner: {
-                id: creator.id,
-                name: creator.identity?.name || "Creator"
-            }
+            owner: { id: creator.id, name: creator.identity?.name || "Creator" }
         });
-
         if (!result.ok) {
-            setNotice(
-                result.reason === "storage-unavailable"
-                    ? "This browser could not save the Circle. Check your local storage settings and try again."
-                    : "Add a Circle name before saving."
-            );
+            setNotice(result.reason === "storage-unavailable"
+                ? "This browser could not save the Circle. Check your local storage settings and try again."
+                : "The Circle could not be saved.");
             return;
         }
-
         setName("");
         setDescription("");
         setVisibility("private");
-        setNotice("Your Circle has been created in this browser.");
+        setNotice("Your Circle has been saved in this browser. Link your Creator identity to save future Circles across devices.");
+        refreshCircles();
+    }
+
+    function beginEditCloudCircle(circle) {
+        setEditingCircleId(circle.id);
+        setEditCircleName(circle.name || "");
+        setEditCircleDescription(circle.description || "");
+        setEditCircleVisibility(circle.visibility || "private");
+    }
+
+    async function saveCloudCircle(event, circleId) {
+        event.preventDefault();
+        setCircleBusy(true);
+        try {
+            await PublicMultiverseCloud.updateMyCircle(circleId, {
+                name: editCircleName,
+                description: editCircleDescription,
+                visibility: editCircleVisibility
+            });
+            setEditingCircleId("");
+            setNotice("Your Circle settings have been updated.");
+            await loadMyCloudCircles();
+            await loadPublicDirectory();
+        } catch (error) {
+            setNotice(error.message || "Your Circle could not be updated.");
+        } finally {
+            setCircleBusy(false);
+        }
+    }
+
+    async function archiveCircle(circleId, isCloud = false) {
+        if (isCloud) {
+            setCircleBusy(true);
+            try {
+                await PublicMultiverseCloud.archiveMyCircle(circleId);
+                setNotice("Your cloud Circle has been archived.");
+                await loadMyCloudCircles();
+                await loadPublicDirectory();
+            } catch (error) {
+                setNotice(error.message || "Your Circle could not be archived.");
+            } finally {
+                setCircleBusy(false);
+            }
+            return;
+        }
+        const creatorId = getWorldState()?.creator?.id;
+        const result = Circles.archive(circleId, creatorId);
+        setNotice(result.ok ? "The local Circle has been archived." : "Only the Circle owner can archive it.");
         refreshCircles();
     }
 
