@@ -1969,6 +1969,42 @@ const academyQuestionBank = {
       "explanation": "Dogmatism protects claims from examination and can use shame, authority or pressure to discourage independent judgement."
     }
   ],
+
+  "academy-article-spirit-four-models": [
+    {
+      "question": "What is the four-part body, mind, soul and spirit framework in this lesson?",
+      "options": [
+        "A universally accepted scientific map of four separate substances.",
+        "A contemporary pedagogical model for reflection, not a universal doctrine.",
+        "A description used identically by every religious tradition.",
+        "A medical diagnostic system."
+      ],
+      "correctIndex": 1,
+      "explanation": "The four-part model is a learning map used to explore dimensions of experience. Traditions differ, and the categories are not established as four separate scientific entities."
+    },
+    {
+      "question": "Which statement best describes the relationship between body and mind in current research?",
+      "options": [
+        "Research can investigate physiology and cognition, while philosophical questions about the nature of mind remain debated.",
+        "Science has proved that mind is an immaterial substance.",
+        "Body and mind are always unrelated.",
+        "Psychology cannot investigate attention or memory."
+      ],
+      "correctIndex": 0,
+      "explanation": "Physiology, brain activity and cognitive processes can be studied empirically, but the full nature of mind and consciousness remains philosophically contested."
+    },
+    {
+      "question": "How should a learner use the soul and spirit categories in the integration exercise?",
+      "options": [
+        "Assume that both are measurable energies.",
+        "Use them only if they fit the learner's language or chosen tradition, and distinguish belief from observation.",
+        "Treat them as identical in every culture.",
+        "Use them to diagnose the cause of physical symptoms."
+      ],
+      "correctIndex": 1,
+      "explanation": "Soul and spirit have context-dependent meanings. The exercise invites reflection without imposing beliefs or turning spiritual interpretations into diagnoses."
+    }
+  ],
   "academy-article-spirit-definitions-soul-spirit": [
     {
       "question": "Why should a comparative study avoid treating 'soul' and 'spirit' as universal equivalents?",
