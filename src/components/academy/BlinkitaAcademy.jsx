@@ -4,6 +4,7 @@ import ExpandableSection from "../shared/ExpandableSection";
 import academyCurriculum, { academyMembershipLevels, academyDomains } from "./academyCurriculum";
 import academyDomainCertifications from "./academyDomainCertifications";
 import AcademyDomainAssessment from "./AcademyDomainAssessment";
+import AcademyCapstoneWorkspace from "./AcademyCapstoneWorkspace";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 import AcademyModuleAssessment from "./AcademyModuleAssessment";
 import AcademyFinalAssessment from "./AcademyFinalAssessment";
@@ -330,6 +331,7 @@ export default function BlinkitaAcademy() {
                         <ol>{certification.criteria.map((item) => <li key={item}>{item}</li>)}</ol>
                       </div>
                       <AcademyDomainAssessment domainId={certification.domainId} domainTitle={domain.name} />
+                      <AcademyCapstoneWorkspace domainId={certification.domainId} domainTitle={domain.name} certification={certification} />
                       <p className="academy-domain-certification-note">The knowledge assessment is active and saves results on this device. The capstone project is a separate requirement; project submission, mentor review and competence certificate issuance are not yet connected.</p>
                     </section>
                   ))}
