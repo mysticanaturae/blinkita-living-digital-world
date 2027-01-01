@@ -303,7 +303,7 @@ export const PublicMultiverseCloud = {
 
     async acceptCircleInvitation(token) {
         const { session } = await authenticatedContext();
-        const tokenHash = await hashInvitationToken(token);
+        const tokenHash = await hashCircleInvitationToken(token);
         const response = await fetch(`${supabaseConfig.url}/rest/v1/rpc/blinkita_accept_circle_invitation`, {
             method: "POST",
             headers: {
