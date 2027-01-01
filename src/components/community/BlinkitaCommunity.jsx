@@ -500,10 +500,11 @@ export default function BlinkitaCommunity() {
                             VISIBILITY
                             <select value={visibility} onChange={event => setVisibility(event.target.value)}>
                                 <option value="private">Private · only the owner for now</option>
-                                <option value="invite-only">Invite-only · reserved for invited members</option>
+                                <option value="invite-only">Invite-only · not publicly listed; invitations coming next</option>
                                 <option value="discoverable">Discoverable · public directory when your profile is public</option>
                             </select>
                         </label>
+                        <p className="community-circle-form-help">Discoverable Circles appear in the public directory only when your Creator profile is also public. Invite-only visibility is stored now; member invitations will be added in a later step.</p>
 
                         <button type="submit" className="community-circle-submit" disabled={circleBusy}>{circleBusy ? "SAVING…" : "CREATE MY CIRCLE"}</button>
                         {notice && <p className="community-circle-notice" role="status">{notice}</p>}
