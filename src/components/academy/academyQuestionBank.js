@@ -2298,7 +2298,6 @@ const academyQuestionBank = {
       "explanation": "A random or undetermined event is not automatically an action controlled by an agent. Theories of freedom must explain how the person guides or owns the choice."
     }
   ],
-,
 
   "academy-article-spirit-karma-moral-causation": [
     {
