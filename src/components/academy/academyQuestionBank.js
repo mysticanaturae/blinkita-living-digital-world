@@ -2466,10 +2466,28 @@ const academyQuestionBank = {
     }
   ],
 
+,
 
-
-
-
+  "academy-article-spirit-discernment-humility-authority": [
+    {
+      "question": "Which statement best distinguishes a direct experience from an interpretation?",
+      "options": ["A strong feeling proves its external cause.", "A direct description records what was noticed; an interpretation proposes what it means or caused.", "An interpretation is always more accurate than observation.", "Personal experiences should never be discussed."],
+      "correctIndex": 1,
+      "explanation": "Separating observation from interpretation lets us respect an experience while examining explanations and claims proportionately."
+    },
+    {
+      "question": "What is a healthy understanding of intellectual humility?",
+      "options": ["Never expressing a confident view.", "Allowing an authority figure to decide what is true.", "Recognising the limits of one's knowledge and remaining open to correction.", "Assuming every perspective is equally supported."],
+      "correctIndex": 2,
+      "explanation": "Intellectual humility means matching confidence to reasons and evidence. It does not require self-erasure or treating all claims as equally credible."
+    },
+    {
+      "question": "Which is the clearest warning sign of spiritual coercion?",
+      "options": ["A teacher explains the limits of their expertise.", "A learner is free to ask questions and leave.", "A group uses fear, secrecy and threats of spiritual consequences to enforce obedience.", "A tradition has a defined practice and voluntary commitments."],
+      "correctIndex": 2,
+      "explanation": "Coercion is about patterns of control that undermine free choice and safety, not simply strong beliefs or disagreement."
+    }
+  ],
 };
 
 export default academyQuestionBank;
