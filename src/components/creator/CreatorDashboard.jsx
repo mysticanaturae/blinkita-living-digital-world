@@ -9,6 +9,7 @@ CREATOR DASHBOARD
 */
 
 import { useMemo, useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 import {
     calculateTzolkin as calculateCoreTzolkin,
@@ -385,7 +386,9 @@ WORLD BUILDER HOME
 ====================================================
 */
 
-export default function WorldBuilderHome() {
+export default function CreatorDashboard() {
+
+    const navigate = useNavigate();
 
     /*
     ====================================================
@@ -1316,6 +1319,11 @@ export default function WorldBuilderHome() {
                     <span className="creator-eyebrow">BLINKITA · THE CREATOR DIMENSION</span>
                     <h1>CREATOR SPACE</h1>
                     <p>A private space for your ideas, patterns and next creations.</p>
+                    <div className="creator-space-actions">
+                        <button type="button" onClick={() => navigate("/world/world-builder")}>BUILD A LIVING WORLD <span>↗</span></button>
+                        <button type="button" onClick={() => navigate("/world/studio")}>CREATE IN STUDIO <span>↗</span></button>
+                        <button type="button" onClick={() => navigate("/world/library")}>OPEN MY LIBRARY <span>↗</span></button>
+                    </div>
                 </div>
                 <div className="creator-heading-index">
                     <span>01</span>
