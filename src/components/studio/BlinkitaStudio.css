@@ -1284,3 +1284,17 @@
 .studio-chapter-image-field{margin:4px 0 16px}
 .studio-chapter-image-field>p{margin:0;color:#788b80;font-size:.76rem}
 @media(max-width:620px){.studio-book-mockup-preview{grid-template-columns:1fr}.studio-book-mockup{width:min(220px,100%);margin:0 auto}}
+
+
+.studio-book-mockup-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:28px;padding:16px 4px}
+.studio-book-mockup em{margin-top:9px;color:#a17b43;font:700 .5rem Arial,sans-serif;letter-spacing:.13em;font-style:normal}
+.studio-device-mockup{display:grid;gap:8px;justify-items:center;padding:9px;border:5px solid #354c45;background:#354c45;box-shadow:0 9px 20px rgba(37,82,66,.15)}
+.studio-device-mockup small{color:#e8eee5;font:700 .48rem Arial,sans-serif;letter-spacing:.09em}
+.studio-device-screen{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;overflow:hidden;background:#fbfaf4;color:#234b40;text-align:center}
+.studio-device-screen img{width:100%;height:68%;object-fit:contain}
+.studio-device-screen strong{padding:0 6px;font:400 .65rem/1.2 Georgia,serif;overflow-wrap:anywhere}
+.studio-tablet-mockup{width:175px;border-radius:15px}
+.studio-tablet-mockup .studio-device-screen{width:100%;height:118px}
+.studio-phone-mockup{width:92px;border-width:5px;border-radius:17px}
+.studio-phone-mockup .studio-device-screen{width:100%;height:145px}
+.studio-phone-mockup .studio-device-screen img{height:58%}
