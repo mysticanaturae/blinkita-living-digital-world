@@ -8243,6 +8243,11 @@ export default function BlinkitaAcademy() {
               </div>
               <p className="academy-spirit-meaning-note">The dimensions are related, but a person may experience strength or difficulty in one while the others feel different.</p>
             </div>
+            <figure className="academy-lesson-visual">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/20220630-FPAC-PJK-683_TONED.jpg" alt="A community garden member tending plants in a shared urban garden, illustrating how contribution and belonging can create meaning." loading="lazy" />
+              <figcaption>Community gardening can combine contribution, care for place, practical creativity and social connection. Photograph: Preston Keres, USDA, public domain, via Wikimedia Commons.</figcaption>
+            </figure>
+
             <h3>2. Coherence: making sense of experience</h3>
             <p>Coherence is the sense that events, relationships and choices can be understood as part of a life rather than experienced only as disconnected fragments. People build coherence through memory, reflection, conversation, cultural stories and the ways they interpret change.</p>
             <p>Coherence does not require believing that every event happened for a reason. Some events are unjust, accidental or painful. Meaning-making can involve acknowledging that something was wrong, grieving what was lost and deciding how to live with its consequences. A person can create a more coherent account without pretending that suffering was necessary or deserved.</p>
