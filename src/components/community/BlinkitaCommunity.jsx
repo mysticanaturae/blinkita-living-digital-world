@@ -4,7 +4,6 @@ import ExpandableSection from "../shared/ExpandableSection";
 import { getWorldState } from "../../core/state/WorldState.js";
 import { Circles } from "../../ecosystem/Circles.js";
 import { Ambassadors } from "../../ecosystem/Ambassadors.js";
-import { PublicCreatorProfile } from "../../ecosystem/PublicCreatorProfile.js";
 
 const communityPaths = [
     {
@@ -67,8 +66,6 @@ export default function BlinkitaCommunity() {
     const [ambassadorBio, setAmbassadorBio] = React.useState("");
     const [ambassadorConsent, setAmbassadorConsent] = React.useState(false);
     const [ambassadorNotice, setAmbassadorNotice] = React.useState("");
-    const [selectedCreatorId, setSelectedCreatorId] = React.useState(null);
-    const selectedPublicProfile = selectedCreatorId ? PublicCreatorProfile.get(selectedCreatorId) : null;
 
     function refreshCircles() {
         setCircles(Circles.list());
@@ -307,11 +304,7 @@ export default function BlinkitaCommunity() {
                                     <article className="community-ambassador-region" key={light.id}>
                                         <span className="community-ambassador-region-symbol" aria-hidden="true">✦</span>
                                         <div><h3>{light.locality}</h3><p>{light.country}</p><span>{light.count} {light.count === 1 ? "light" : "lights"}</span></div>
-                                        <div className="community-ambassador-names">{light.ambassadors.map(person => (
-                                            <button type="button" key={person.id} onClick={() => setSelectedCreatorId(person.creatorId)} aria-pressed={selectedCreatorId === person.creatorId}>
-                                                {person.displayName} <span aria-hidden="true">↗</span>
-                                            </button>
-                                        ))}</div>
+                                        <div className="community-ambassador-names">{light.ambassadors.map(person => <span key={person.id}>{person.displayName}</span>)}</div>
                                     </article>
                                 ))}
                             </div>
@@ -319,46 +312,6 @@ export default function BlinkitaCommunity() {
                             <div className="community-circle-empty"><span aria-hidden="true">✧</span><h3>The first lights are waiting to appear.</h3><p>When creators opt in, their chosen regions will begin to illuminate the network.</p></div>
                         )}
                     </div>
-                    {selectedCreatorId && (
-                        <section className="community-public-profile" aria-live="polite">
-                            {selectedPublicProfile ? (
-                                <>
-                                    <div className="community-public-profile-heading">
-                                        <div>
-                                            <span className="community-circle-eyebrow">PUBLIC AMBASSADOR PROFILE</span>
-                                            <h2>{selectedPublicProfile.displayName}</h2>
-                                            <p>{selectedPublicProfile.locality}, {selectedPublicProfile.country}</p>
-                                        </div>
-                                        <button type="button" className="community-circle-archive" onClick={() => setSelectedCreatorId(null)}>CLOSE</button>
-                                    </div>
-                                    {selectedPublicProfile.bio && <p className="community-public-profile-bio">{selectedPublicProfile.bio}</p>}
-                                    <div className="community-public-profile-circles">
-                                        <h3>DISCOVERABLE CIRCLES</h3>
-                                        {selectedPublicProfile.circles.length ? selectedPublicProfile.circles.map(circle => (
-                                            <article className="community-public-profile-circle" key={circle.id}>
-                                                <h4>{circle.name}</h4>
-                                                {circle.description && <p>{circle.description}</p>}
-                                                <span>{circle.memberCount} {circle.memberCount === 1 ? "member" : "members"}</span>
-                                                {circle.sharedListings.length > 0 && (
-                                                    <div className="community-public-profile-listings">
-                                                        <strong>PUBLIC LISTINGS SHARED WITH THIS CIRCLE</strong>
-                                                        {circle.sharedListings.map(listing => (
-                                                            <div key={listing.listingId}>
-                                                                {listing.publicUrl ? <a href={listing.publicUrl} target="_blank" rel="noreferrer">{listing.title} ↗</a> : <span>{listing.title}</span>}
-                                                                {listing.category && <small>{listing.category}</small>}
-                                                            </div>
-                                                        ))}
-                                                    </div>
-                                                )}
-                                            </article>
-                                        )) : <p>This creator has not added any discoverable Circles yet.</p>}
-                                    </div>
-                                </>
-                            ) : (
-                                <p>This public profile is no longer available. The creator may have switched off their Ambassador light.</p>
-                            )}
-                        </section>
-                    )}
                     <p className="community-circle-foundation-note"><strong>Privacy by design:</strong> no GPS, street address or automatic location lookup is used. This is a local browser preview; a shared global map and cross-account profiles will require the platform backend and a real map layer.</p>
                 </section>
             </ExpandableSection>
