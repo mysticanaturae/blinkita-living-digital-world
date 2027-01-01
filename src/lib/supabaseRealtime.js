@@ -1,5 +1,5 @@
 import { supabaseConfig, getSupabaseConfigurationStatus } from "./supabaseConfig.js";
-import { getSession } from "./supabaseClient.js";
+import { getSession, onAuthStateChange } from "./supabaseClient.js";
 
 const CHANNEL_PREFIX = "realtime:blinkita-circle-discussions:";
 const RECONNECT_DELAYS = [1000, 2000, 5000, 10000];
@@ -17,12 +17,18 @@ export function buildSupabaseRealtimeUrl(projectUrl = supabaseConfig.url, anonKe
     return url.toString();
 }
 
+export function hasMatchingRealtimeSubscription(payload, subscriptionIds) {
+    if (!Array.isArray(payload?.ids) || !(subscriptionIds instanceof Set)) return false;
+    return payload.ids.some(id => subscriptionIds.has(Number(id)));
+}
+
 /**
- * Subscribe to database changes for one Circle. Postgres RLS remains the
- * authorization boundary; the channel filter only narrows the event stream.
+ * Subscribe to database changes for one Circle. Supabase authenticates the
+ * channel with the current user JWT; database RLS remains the access boundary.
  */
 export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {}) {
     let stopped = false;
+    let authenticated = false;
     let socket = null;
     let heartbeatTimer = null;
     let tokenTimer = null;
@@ -32,8 +38,10 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
     let joinRef = "";
     let currentAccessToken = "";
     let joined = false;
+    let subscriptionIds = new Set();
 
     const id = String(circleId || "").trim();
+    const topic = CHANNEL_PREFIX + id;
     const setStatus = (status) => {
         if (!stopped && typeof onStatus === "function") onStatus(status);
     };
@@ -45,10 +53,10 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
         tokenTimer = null;
     }
 
-    function send(topic, event, payload, ref, activeJoinRef = joinRef) {
+    function send(targetTopic, event, payload, ref, activeJoinRef = joinRef) {
         if (!socket || socket.readyState !== globalThis.WebSocket.OPEN) return false;
         socket.send(JSON.stringify({
-            topic,
+            topic: targetTopic,
             event,
             payload,
             ref: String(ref ?? ++messageRef),
@@ -58,8 +66,9 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
     }
 
     function scheduleReconnect() {
-        if (stopped || reconnectTimer) return;
+        if (stopped || !authenticated || reconnectTimer) return;
         joined = false;
+        subscriptionIds = new Set();
         clearConnectionTimers();
         const delay = RECONNECT_DELAYS[Math.min(reconnectAttempt, RECONNECT_DELAYS.length - 1)];
         reconnectAttempt += 1;
@@ -71,7 +80,7 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
     }
 
     async function connect() {
-        if (stopped || !id) return;
+        if (stopped || !authenticated || !id || socket) return;
         const configStatus = getSupabaseConfigurationStatus();
         if (!configStatus.configured) {
             setStatus("offline");
@@ -83,10 +92,12 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
             const session = await getSession();
             if (stopped) return;
             if (!session?.access_token) {
+                authenticated = false;
                 setStatus("offline");
                 return;
             }
 
+            authenticated = true;
             currentAccessToken = session.access_token;
             socket = new globalThis.WebSocket(buildSupabaseRealtimeUrl());
             const activeSocket = socket;
@@ -95,10 +106,11 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
                 if (stopped || socket !== activeSocket) return;
                 joinRef = String(++messageRef);
                 joined = false;
-                send(CHANNEL_PREFIX + id, "phx_join", {
+                subscriptionIds = new Set();
+                send(topic, "phx_join", {
                     config: {
                         broadcast: { ack: false, self: false },
-                        presence: { key: "" },
+                        presence: { enabled: false, key: "" },
                         postgres_changes: [{
                             event: "*",
                             schema: "public",
@@ -119,14 +131,21 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
                     if (stopped || socket !== activeSocket || !joined) return;
                     try {
                         const refreshed = await getSession();
-                        if (refreshed?.access_token && refreshed.access_token !== currentAccessToken) {
+                        if (!refreshed?.access_token) {
+                            authenticated = false;
+                            setStatus("offline");
+                            activeSocket.close();
+                            return;
+                        }
+                        if (refreshed.access_token !== currentAccessToken) {
                             currentAccessToken = refreshed.access_token;
-                            send(CHANNEL_PREFIX + id, "access_token", {
+                            send(topic, "access_token", {
                                 access_token: currentAccessToken
                             }, ++messageRef);
                         }
                     } catch {
-                        setStatus("reconnecting");
+                        authenticated = false;
+                        setStatus("offline");
                         activeSocket.close();
                     }
                 }, 45000);
@@ -140,10 +159,20 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
                 } catch {
                     return;
                 }
-                if (frame.topic !== CHANNEL_PREFIX + id && frame.topic !== "phoenix") return;
+                if (frame.topic !== topic && frame.topic !== "phoenix") return;
 
                 if (frame.event === "phx_reply" && frame.ref === joinRef) {
                     if (frame.payload?.status === "ok") {
+                        const registered = frame.payload?.response?.postgres_changes;
+                        const ids = Array.isArray(registered)
+                            ? registered.map(subscription => Number(subscription.id)).filter(Number.isFinite)
+                            : [];
+                        if (!ids.length) {
+                            setStatus("offline");
+                            activeSocket.close();
+                            return;
+                        }
+                        subscriptionIds = new Set(ids);
                         joined = true;
                         reconnectAttempt = 0;
                         setStatus("connected");
@@ -155,8 +184,7 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
                 }
 
                 if (frame.event === "system" && frame.payload?.extension === "postgres_changes") {
-                    const message = String(frame.payload.message || "").toLowerCase();
-                    if (frame.payload.status === "ok" || message.includes("subscribed to postgresql")) {
+                    if (frame.payload.status === "ok") {
                         setStatus("connected");
                     } else {
                         setStatus("offline");
@@ -164,7 +192,8 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
                     return;
                 }
 
-                if (frame.event === "postgres_changes" && joined) {
+                if (frame.event === "postgres_changes" && joined
+                    && hasMatchingRealtimeSubscription(frame.payload, subscriptionIds)) {
                     if (typeof onChange === "function") onChange(frame.payload);
                     return;
                 }
@@ -181,29 +210,53 @@ export function subscribeToCircleMessages(circleId, { onChange, onStatus } = {})
                 if (socket !== activeSocket) return;
                 clearConnectionTimers();
                 joined = false;
+                subscriptionIds = new Set();
+                socket = null;
                 if (!stopped) scheduleReconnect();
             };
-        } catch (error) {
+        } catch {
             setStatus("offline");
             scheduleReconnect();
         }
     }
 
-    if (!id) {
-        setStatus("offline");
-    } else if (typeof globalThis.WebSocket !== "function") {
+    const unsubscribeAuth = onAuthStateChange((event, session) => {
+        if (event === "SIGNED_OUT" || !session?.access_token) {
+            authenticated = false;
+            setStatus("offline");
+            if (socket) socket.close();
+            return;
+        }
+        authenticated = true;
+        if (event === "TOKEN_REFRESHED" && session.access_token !== currentAccessToken) {
+            currentAccessToken = session.access_token;
+            if (joined) send(topic, "access_token", { access_token: currentAccessToken }, ++messageRef);
+        }
+        if (event === "SIGNED_IN" && !socket) connect();
+    });
+
+    if (!id || typeof globalThis.WebSocket !== "function") {
         setStatus("offline");
     } else {
-        connect();
+        getSession()
+            .then(session => {
+                if (stopped) return;
+                authenticated = Boolean(session?.access_token);
+                if (authenticated) connect();
+                else setStatus("offline");
+            })
+            .catch(() => setStatus("offline"));
     }
 
     return () => {
         stopped = true;
+        authenticated = false;
+        unsubscribeAuth();
         clearConnectionTimers();
         if (reconnectTimer) globalThis.clearTimeout(reconnectTimer);
         reconnectTimer = null;
         if (socket && socket.readyState === globalThis.WebSocket.OPEN) {
-            send(CHANNEL_PREFIX + id, "phx_leave", {}, ++messageRef);
+            send(topic, "phx_leave", {}, ++messageRef);
         }
         if (socket) {
             socket.onopen = null;
