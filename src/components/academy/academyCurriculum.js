@@ -874,14 +874,14 @@ export const academyMembershipLevels = [
     promise: "Build a clear foundation and begin learning at your own pace.",
     includes: [
       "Complete START HERE foundation program",
-      "Three guided modules on the BLINKITA ecosystem",
+      "Four guided modules on the BLINKITA ecosystem",
       "Core lessons, knowledge checks and personal learning notes",
       "Learning progress overview and a clear next step"
     ],
     status: "FOUNDATION AVAILABLE",
     learningOutcome: "Navigate the BLINKITA ecosystem, understand the role of its main spaces and define a purposeful starting point for your own learning.",
-    completionRequirements: ["Complete all 9 mapped START HERE lessons.", "Pass all 3 START HERE module assessments with at least 75%.", "Write a personal learning intention and identify one practical next step."],
-    evidence: "Your completed lesson record, three passed module assessments and written learning intention.",
+    completionRequirements: ["Complete all 13 published START HERE lessons.", "Pass all 4 START HERE module assessments with at least 75%.", "Write a personal learning intention and identify one practical next step."],
+    evidence: "Your completed 13-lesson record, four passed module assessments and written learning intention.",
     progression: "Completion establishes the foundation for the ADVANCED learning path."
   },
   {
@@ -897,7 +897,7 @@ export const academyMembershipLevels = [
     status: "LEVEL IN DEVELOPMENT",
     learningOutcome: "Explain the structure of the principal Maya calendar systems and approach day names, historical sources and living traditions with informed care.",
     completionRequirements: ["Complete the FREE · BASIC foundation requirements.", "Complete all 20 mapped LIVING TIME FOUNDATIONS lessons.", "Pass all 3 LIVING TIME FOUNDATIONS module assessments with at least 75%.", "Produce a sourced calendar comparison and a short source-context review."],
-    evidence: "A completed learning record, six passed module assessments across BASIC and ADVANCED, plus the two written learning outputs.",
+    evidence: "A completed learning record, seven passed module assessments across BASIC and ADVANCED, plus the two written learning outputs.",
     progression: "Completion establishes the knowledge foundation for PREMIUM practical creation."
   },
   {
@@ -913,7 +913,7 @@ export const academyMembershipLevels = [
     status: "PROGRAM EXPANSION IN DEVELOPMENT",
     learningOutcome: "Turn an idea into a defined, structured and reviewed first version, supported by a clear creative brief and evidence of practical work.",
     completionRequirements: ["Complete the FREE · BASIC and ADVANCED requirements.", "Complete all 9 mapped FROM IDEA TO CREATION lessons.", "Pass all 3 FROM IDEA TO CREATION module assessments with at least 75%.", "Pass the final assessment with at least 6 of 8 answers correct.", "Prepare all 7 Creation Portfolio deliverables and rate all 6 criteria at Demonstrated or Thoughtfully Developed."],
-    evidence: "A complete 38-lesson learning record, nine passed module assessments, passed final assessment and completed Creation Portfolio self-review.",
+    evidence: "A complete 42-lesson learning record, ten passed module assessments, passed final assessment and completed Creation Portfolio self-review.",
     progression: "Completion records a substantial personal learning and creation milestone. It is not an accredited professional qualification."
   },
   {
