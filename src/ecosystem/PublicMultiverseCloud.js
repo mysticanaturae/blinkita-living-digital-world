@@ -332,7 +332,7 @@ export const PublicMultiverseCloud = {
         return Promise.all(memberships.map(async membership => {
             const rows = await request(CIRCLE_TABLE, {
                 session,
-                query: `select=id,name,description,visibility,status,owner_user_id& id=eq.${encodeURIComponent(membership.circle_id)}&status=eq.active&limit=1`.replace("& id=", "&id=")
+                query: `select=id,name,description,visibility,status,owner_user_id&id=eq.${encodeURIComponent(membership.circle_id)}&status=eq.active&limit=1`
             });
             return rows?.[0] ? { ...rows[0], joined_at: membership.joined_at } : null;
         })).then(rows => rows.filter(Boolean));
