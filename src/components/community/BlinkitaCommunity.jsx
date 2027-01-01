@@ -348,13 +348,6 @@ export default function BlinkitaCommunity() {
         setAmbassadorNotice(result.ok ? "Your public Ambassador light has been switched off." : "The Ambassador profile could not be updated.");
     }
 
-    function archiveCircle(circleId) {
-        const creatorId = getWorldState()?.creator?.id;
-        const result = Circles.archive(circleId, creatorId);
-        setNotice(result.ok ? "The Circle has been archived." : "Only the Circle owner can archive it.");
-        refreshCircles();
-    }
-
     const allCircles = [
         ...cloudCircles.map(circle => ({ ...circle, isCloud: true })),
         ...circles.map(circle => ({ ...circle, isCloud: false }))
