@@ -69,6 +69,7 @@ const academyLessonLinks = {
   "what consciousness research investigates": "academy-article-spirit-consciousness-research",
   "first-person experience and third-person observation": "academy-article-spirit-first-third-person",
   "Major philosophical approaches to consciousness": "academy-article-spirit-major-consciousness-theories",
+  "Open questions and the limits of current knowledge": "academy-article-spirit-open-questions-consciousness",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -8102,6 +8103,119 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-major-consciousness-theories" />
           <AcademyLessonProgress lessonId="academy-article-spirit-major-consciousness-theories" lessonTitle="Major philosophical approaches to consciousness" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-open-questions-consciousness" aria-labelledby="spirit-open-questions-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 02 · LESSON 04</span>
+          <h2 id="spirit-open-questions-title">Open Questions and the Limits of Current Knowledge</h2>
+          <p>Explore what consciousness research can currently explain, what remains disputed and how to recognise the difference between a genuine open question and a claim that goes beyond the evidence.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">Consciousness is familiar because we experience it directly, yet difficult to explain because experience has a first-person character while much scientific evidence is gathered from the outside. This does not mean that nothing is known. It means that several different questions must be kept distinct, and that honest inquiry must be precise about what each method can and cannot establish.</p>
+
+            <h3>1. The questions are not all the same</h3>
+            <p>Researchers investigate many tractable questions: when a person is awake or unresponsive, which information is consciously accessible, how perception changes with attention, which neural processes accompany a reported experience, and how sleep, anaesthesia, injury or disease affect awareness.</p>
+            <p>Other questions are more difficult or more philosophical: why physical processes are accompanied by subjective experience at all; whether a complete functional account would explain the felt quality of experience; and whether consciousness can be understood within one existing picture of reality. Progress on one question does not automatically solve every other question.</p>
+
+            <div className="academy-spirit-open-map" role="group" aria-label="Four stages in investigating consciousness">
+              <div className="academy-spirit-open-map-heading">FROM EXPERIENCE TO EXPLANATION · FOUR DISTINCT STEPS</div>
+              <div className="academy-spirit-open-map-steps">
+                <div><span>01 · THE PHENOMENON</span><strong>Lived experience</strong><p>What is seen, heard, felt, remembered or reported?</p></div>
+                <div><span>02 · THE EVIDENCE</span><strong>Observation and measurement</strong><p>Reports, behaviour, physiology, brain signals and clinical findings.</p></div>
+                <div><span>03 · THE MODEL</span><strong>Explanatory theory</strong><p>Which mechanisms or principles account for the observed patterns?</p></div>
+                <div><span>04 · THE INTERPRETATION</span><strong>Philosophical meaning</strong><p>What does the explanation imply, and what does it leave open?</p></div>
+              </div>
+              <p className="academy-spirit-open-map-note">Each step can inform the next. None should be silently substituted for another.</p>
+            </div>
+
+            <figure className="academy-lesson-visual">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Functional_magnetic_resonance_imaging.jpg" alt="Functional MRI image showing coloured activation regions overlaid on a grayscale brain scan." loading="lazy" />
+              <figcaption>Functional MRI can reveal changes in blood-oxygen-level-dependent signals associated with a task. It helps researchers study brain activity, but it does not directly display the private quality of someone's experience. Image: Washington irving, Wikimedia Commons, public domain.</figcaption>
+            </figure>
+
+            <h3>2. The so-called easy problems</h3>
+            <p>In philosophy of mind, David Chalmers uses the phrase <strong>easy problems</strong> for questions about the functions and mechanisms associated with consciousness. “Easy” does not mean simple or already solved. It means that these questions can be approached using familiar scientific strategies: identify a capacity, measure it, propose a mechanism and test the explanation.</p>
+            <p>Examples include explaining how the brain discriminates a colour, integrates information, directs attention, makes information available for report, or distinguishes waking from certain unconscious states. These are demanding research problems, often involving complex interactions between brain, body and environment.</p>
+
+            <h3>3. The hard problem and the explanatory gap</h3>
+            <p>The <strong>hard problem</strong> asks why and how physical or functional processes are accompanied by subjective experience: why there is something it is like to see blue, hear a melody or feel pain. The <strong>explanatory gap</strong> describes the apparent difficulty of connecting a third-person account of mechanisms with a first-person account of what an experience feels like.</p>
+            <p>These terms name a philosophical challenge, not an experimentally established proof that the problem is impossible to solve. Some philosophers regard the hard problem as genuine and deep. Others argue that it arises from mistaken assumptions about explanation, introspection or the way we think about consciousness. There is no consensus that the gap is either permanently unbridgeable or already resolved.</p>
+            <p>It is also important not to confuse the hard problem with the difficulty of measuring consciousness in a particular patient or laboratory task. The practical and philosophical problems are related, but they are not identical.</p>
+
+            <h3>4. Why measurement has limits</h3>
+            <p>Every measurement is designed to capture something specific. A verbal report tells researchers what a participant can and chooses to communicate. Behaviour can reveal discrimination, learning or responsiveness. EEG records electrical activity at the scalp; fMRI estimates changes in blood oxygenation related to neural activity. Clinical assessment combines several forms of evidence.</p>
+            <ul>
+              <li><strong>Reports are informative but not complete.</strong> They depend on language, memory, attention, understanding and the ability or willingness to respond.</li>
+              <li><strong>Behaviour can be ambiguous.</strong> A lack of response does not always mean a lack of awareness; a response does not by itself settle every question about subjective experience.</li>
+              <li><strong>Brain signals require interpretation.</strong> A signal is not a direct photograph of a thought or feeling. Researchers infer processes from patterns, controls and validated methods.</li>
+              <li><strong>Correlations are not complete explanations.</strong> Finding a neural correlate helps identify conditions associated with experience. It does not by itself settle why experience exists.</li>
+            </ul>
+            <p>These limits are reasons to improve methods and combine evidence, not reasons to dismiss neuroscience or first-person accounts.</p>
+
+            <h3>5. Competing theories must face discriminating tests</h3>
+            <p>A useful theory should do more than fit observations after the fact. It should make predictions that can be compared with alternatives. When two theories explain the same result, researchers need experiments designed to reveal where their predictions differ.</p>
+            <p>A notable example is the 2025 adversarial collaboration comparing Integrated Information Theory (IIT) and Global Neuronal Workspace Theory (GNWT). Researchers representing the theories worked with a theory-neutral consortium to preregister predictions and test them across laboratories. The results challenged some predictions made by both accounts, while leaving important theoretical questions open. This is not a simple declaration that one theory has won. It illustrates how disagreement can be turned into a more informative research design.</p>
+            <p>Strong tests require clear definitions, adequate samples, transparent methods, independent analysis and willingness to revise a preferred theory. A result can support one prediction without proving an entire worldview.</p>
+
+            <h3>6. Questions about animals, infants and artificial systems</h3>
+            <p>Consciousness is difficult to assess when a subject cannot provide a verbal report. Researchers therefore consider converging evidence: nervous-system organisation, flexible behaviour, learning, responses to injury, sleep and wake patterns, and similarities or differences across species. No single indicator should be treated as a universal consciousness detector.</p>
+            <p>Questions about infants, non-human animals and artificial systems require careful distinctions. Sophisticated performance does not automatically establish subjective experience. At the same time, the absence of human-like language does not prove the absence of experience. For artificial systems, the debate is especially unsettled: fluent conversation or complex task performance alone is not sufficient evidence of consciousness.</p>
+
+            <h3>7. Free will, agency and the timing of decisions</h3>
+            <p>Some neuroscience experiments examine brain activity that precedes a person's reported awareness of a simple decision. These findings have generated important debate, but they do not by themselves settle the broader philosophical question of free will. The interpretation depends on what counts as a decision, how intention is measured, how the task relates to real-life choices and which account of freedom is being considered.</p>
+            <p>Agency includes more than the instant at which a person reports becoming aware of a movement. It can involve deliberation, reasons, habits, self-control, long-term commitments and the ability to respond to changing circumstances. Neuroscience can inform these debates, but conclusions should match the design and limits of each experiment.</p>
+
+            <h3>8. What can responsibly be said today?</h3>
+            <div className="academy-spirit-open-ledger">
+              <div><span className="is-established">WELL SUPPORTED</span><strong>Brain and conscious life are closely related.</strong><p>Changes in brain function can systematically alter perception, memory, attention, wakefulness and reported experience.</p></div>
+              <div><span className="is-active">ACTIVE RESEARCH</span><strong>Which neural processes are necessary and sufficient?</strong><p>Researchers continue to test competing accounts of the mechanisms and organisation associated with conscious experience.</p></div>
+              <div><span className="is-debated">PHILOSOPHICALLY DISPUTED</span><strong>Why is there subjective experience?</strong><p>There is no universally accepted answer to the hard problem or to the explanatory gap.</p></div>
+              <div><span className="is-unsettled">NOT ESTABLISHED</span><strong>One final metaphysical explanation.</strong><p>Current findings do not prove that consciousness is a separate substance, that everything is conscious, or that one complete theory has been confirmed.</p></div>
+            </div>
+            <p>Scientific humility is not the same as saying that all explanations are equally plausible. Evidence can strongly support some claims, weaken others and leave a narrower set of questions unresolved. The task is to describe that landscape accurately.</p>
+
+            <h3>9. Practice: build an open-question map</h3>
+            <p>Choose one question about consciousness that genuinely interests you. Write it at the top of a page, then divide the page into four parts:</p>
+            <ol>
+              <li><strong>What is already observed?</strong> List findings or experiences that can be described without adding an explanation.</li>
+              <li><strong>What is inferred?</strong> Identify the model or interpretation researchers use to explain those observations.</li>
+              <li><strong>What remains unknown?</strong> State the specific uncertainty rather than writing “science knows nothing”.</li>
+              <li><strong>What could change the answer?</strong> Name a new observation, experiment or argument that would make you revise your view.</li>
+            </ol>
+            <p>Keep personal meaning, philosophical argument and empirical evidence in separate columns. They may speak to one another, but they should not be presented as the same kind of knowledge.</p>
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>Which aspect of consciousness can current methods investigate most directly?</p>
+              <p>What is the difference between finding a neural correlate and explaining subjective experience?</p>
+              <p>How can you remain open to mystery without treating every unsupported claim as established truth?</p>
+              <p>Which new finding would genuinely change your current understanding?</p>
+            </div>
+
+            <h3>10. Video learning</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>David Chalmers · How do you explain consciousness?</strong><p>A clear introduction to the hard problem and why subjective experience remains a philosophical challenge.</p><a href="https://www.ted.com/talks/david_chalmers_how_do_you_explain_consciousness" target="_blank" rel="noreferrer">Watch the TED talk</a></div>
+              <div className="academy-video-resource"><strong>Yale · The Meta-Problem of Consciousness</strong><p>Chalmers examines whether cognitive science can explain why people report that consciousness is puzzling, and how this research relates to the hard problem.</p><a href="https://whc.yale.edu/videos/meta-problem-consciousness" target="_blank" rel="noreferrer">Watch the Yale lecture</a></div>
+              <div className="academy-video-resource"><strong>MIT · Theories of Consciousness</strong><p>David Chalmers introduces philosophical and scientific approaches to consciousness in an MIT course lecture.</p><a href="https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/resources/lecture-19-theories-of-consciousness/" target="_blank" rel="noreferrer">Watch the MIT lecture</a></div>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://plato.stanford.edu/entries/consciousness/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Consciousness</a> — an overview of major philosophical questions, including phenomenal consciousness and the explanatory gap.</p>
+              <p><a href="https://plato.stanford.edu/archives/sum2024/entries/consciousness-neuroscience/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · The Neuroscience of Consciousness</a> — explains neural correlates, research methods and the hard problem.</p>
+              <p><a href="https://www.nature.com/articles/s41586-025-08888-1" target="_blank" rel="noreferrer">Nature (2025) · Adversarial testing of global neuronal workspace and integrated information theories of consciousness</a> — a major collaborative test of competing theories.</p>
+              <p><a href="https://iep.utm.edu/hard-problem-of-conciousness/" target="_blank" rel="noreferrer">Internet Encyclopedia of Philosophy · The Hard Problem of Consciousness</a> — a focused introduction to the distinction between functional explanation and subjective experience.</p>
+              <p><a href="https://pubmed.ncbi.nlm.nih.gov/37385373/" target="_blank" rel="noreferrer">Welniarz et al. · Can neuroscience enlighten the philosophical debate about free will?</a> — a review discussing the limits of inferences from neuroscience to free-will conclusions.</p>
+              <p><a href="https://commons.wikimedia.org/wiki/File:Functional_magnetic_resonance_imaging.jpg" target="_blank" rel="noreferrer">Wikimedia Commons · Functional magnetic resonance imaging</a> — image description and public-domain licensing information.</p>
+            </div>
+            <p className="academy-article-editorial-note">The ability to say “we do not yet know” is not a weakness in serious inquiry. It is what keeps curiosity honest, makes better questions possible and leaves room for genuine discovery.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-open-questions-consciousness" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-open-questions-consciousness" lessonTitle="Open Questions and the Limits of Current Knowledge" />
         </details>
       </section>
 
