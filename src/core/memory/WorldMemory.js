@@ -92,6 +92,15 @@ export const WorldMemory = {
         return this.storeMemory({ type: MemoryTypes.LIBRARY_BOOK_REMOVED, message: `A book was removed from Library: ${book.title}.`, data: book, importance: 2 });
     },
 
+    rememberMarketDraftSaved(draft) {
+        return this.storeMemory({
+            type: MemoryTypes.MARKET_DRAFT_SAVED,
+            message: `A private Market ${draft.draftKind === "book_listing" ? "book listing" : "offer"} draft was saved for: ${draft.sourceFileName}.`,
+            data: draft,
+            importance: 2
+        });
+    },
+
     rememberEvolution(data) {
         return this.storeMemory({
             type: MemoryTypes.WORLD_EVOLUTION,

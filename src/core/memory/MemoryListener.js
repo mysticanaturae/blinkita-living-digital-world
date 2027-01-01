@@ -44,8 +44,12 @@ function handleArchiveAssetRemoved(event) { WorldMemory.rememberArchiveAssetRemo
 function handleLibraryBookPublished(event) { WorldMemory.rememberLibraryBookPublished(event.payload); }
 function handleLibraryBookImported(event) { WorldMemory.rememberLibraryBookImported(event.payload); }
 function handleLibraryBookRemoved(event) { WorldMemory.rememberLibraryBookRemoved(event.payload); }
+function handleMarketDraftSaved(event) { WorldMemory.rememberMarketDraftSaved(event.payload); }
+
+let initialized = false;
 
 export function initializeMemoryListener() {
+    if (initialized) return false;
     subscribe(EventTypes.PORTAL_ENTERED, handlePortalEntered);
     subscribe(EventTypes.PORTAL_COMPLETED, handlePortalCompleted);
     subscribe(EventTypes.WORLD_CREATED, handleWorldCreated);
@@ -58,4 +62,7 @@ export function initializeMemoryListener() {
     subscribe(EventTypes.LIBRARY_BOOK_PUBLISHED, handleLibraryBookPublished);
     subscribe(EventTypes.LIBRARY_BOOK_IMPORTED, handleLibraryBookImported);
     subscribe(EventTypes.LIBRARY_BOOK_REMOVED, handleLibraryBookRemoved);
+    subscribe(EventTypes.MARKET_DRAFT_SAVED, handleMarketDraftSaved);
+    initialized = true;
+    return true;
 }

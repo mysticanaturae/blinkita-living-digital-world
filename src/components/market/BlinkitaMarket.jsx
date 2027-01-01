@@ -1,5 +1,8 @@
 import React from "react";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
+import { createEvent } from "../../core/events/EventFactory.js";
+import { emit } from "../../core/events/EventBus.js";
+import { EventTypes } from "../../core/events/EventTypes.js";
 import { useNavigate } from "react-router-dom";
 import "./BlinkitaMarket.css";
 import ExpandableSection from "../shared/ExpandableSection";
@@ -121,6 +124,17 @@ export default function BlinkitaMarket() {
     try {
       const saved = await CreativeArchive.update(asset.id, { marketDraft: { ...draft, status: "draft", sourceAssetId: asset.id, sourceFileName: asset.name, updatedAt: new Date().toISOString() } });
       if (!saved) throw new Error("The original archive item could not be updated.");
+      emit(EventTypes.MARKET_DRAFT_SAVED, createEvent({
+        type: EventTypes.MARKET_DRAFT_SAVED,
+        source: "BlinkitaMarket",
+        payload: {
+          sourceAssetId: asset.id,
+          sourceFileName: asset.name,
+          draftKind: "book_listing",
+          status: "draft",
+          savedAt: new Date().toISOString()
+        }
+      }));
       setNotice(`Draft saved for “${draft.title || asset.name}”. It is private and has not been published.`);
     } catch (error) {
       setNotice(error.message || "The listing draft could not be saved.");

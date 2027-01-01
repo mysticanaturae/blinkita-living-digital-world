@@ -1,5 +1,8 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
+import { createEvent } from "../../core/events/EventFactory.js";
+import { emit } from "../../core/events/EventBus.js";
+import { EventTypes } from "../../core/events/EventTypes.js";
 import "./OfferCreator.css";
 
 const OFFER_TYPES = [
@@ -286,6 +289,17 @@ export default function OfferCreator() {
         }
       });
       if (!saved) throw new Error("The source item could not be updated.");
+      emit(EventTypes.MARKET_DRAFT_SAVED, createEvent({
+        type: EventTypes.MARKET_DRAFT_SAVED,
+        source: "OfferCreator",
+        payload: {
+          sourceAssetId: selected.id,
+          sourceFileName: selected.name,
+          draftKind: "offer",
+          status: "draft",
+          savedAt: new Date().toISOString()
+        }
+      }));
       setAssets(items => items.map(item => item.id === selected.id ? { ...item, offerDraft: { ...draft, aiPreparation: aiResult, status: "draft", sourceAssetId: selected.id, sourceFileName: selected.name } } : item));
       setNotice("Your private offer draft has been saved and linked to its original Archive item. It has not been published.");
     } catch (reason) {

@@ -26,6 +26,7 @@ export const MemoryTypes = {
     LIBRARY_BOOK_PUBLISHED: "library_book_published",
     LIBRARY_BOOK_IMPORTED: "library_book_imported",
     LIBRARY_BOOK_REMOVED: "library_book_removed",
+    MARKET_DRAFT_SAVED: "market_draft_saved",
     RELATIONSHIP: "relationship",
     WORLD_HARMONY: "world_harmony",
     WORLD_INTELLIGENCE: "world_intelligence",
