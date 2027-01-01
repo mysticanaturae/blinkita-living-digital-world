@@ -12090,3 +12090,55 @@
 @media (max-width: 380px) {
   .academy-hermetic-timeline { grid-template-columns: 1fr; }
 }
+
+/* SPIRIT · Hermetic Philosophy · Module 02 · Lesson 02 */
+.academy-hermetic-reading-map {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 1.25rem 0 1.5rem;
+}
+.academy-hermetic-reading-map > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.42rem;
+  min-height: 150px;
+  padding: 0.9rem;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 12px;
+  background: linear-gradient(150deg, rgba(238, 245, 239, 0.72), rgba(255, 255, 255, 0.9));
+}
+.academy-hermetic-reading-map > div > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.8rem;
+  min-height: 1.8rem;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: rgba(193, 160, 91, 0.17);
+  color: #80652f;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+.academy-hermetic-reading-map strong {
+  color: var(--academy-ink, #263d35);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+.academy-hermetic-reading-map small {
+  color: var(--academy-muted, #64736d);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  .academy-hermetic-reading-map { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .academy-hermetic-reading-map { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .academy-hermetic-reading-map > div { min-height: 130px; }
+}
+@media (max-width: 380px) {
+  .academy-hermetic-reading-map { grid-template-columns: 1fr; }
+}
