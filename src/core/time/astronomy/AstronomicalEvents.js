@@ -139,6 +139,22 @@ export function getAstronomicalEventsForDate(dataset, dateKey, timeZone = datase
         .sort((left, right) => Date.parse(left.utc) - Date.parse(right.utc));
 }
 
+export function getUpcomingAstronomicalEvents(dataset, fromInstant = new Date(), limit = 5) {
+    if (!dataset || !Array.isArray(dataset.events)) return [];
+
+    const fromTime = fromInstant instanceof Date
+        ? fromInstant.getTime()
+        : Date.parse(fromInstant);
+    if (!Number.isFinite(fromTime) || !Number.isInteger(limit) || limit < 1) return [];
+
+    return dataset.events
+        .map(normalizeAstronomicalEvent)
+        .filter(Boolean)
+        .filter(event => Date.parse(event.utc) >= fromTime)
+        .sort((left, right) => Date.parse(left.utc) - Date.parse(right.utc))
+        .slice(0, limit);
+}
+
 export function formatAstronomicalEventTime(event, {
     timeZone = "America/Belize",
     locale = "en-US"

@@ -7,6 +7,7 @@ import { BLINKITA_13_CALENDAR } from "./Blinkita13Calendar.js";
 import {
     formatAstronomicalEventTime,
     getAstronomicalEventsForDate,
+    getUpcomingAstronomicalEvents,
     normalizeAstronomicalEvent,
     validateAstronomicalDataset
 } from "./AstronomicalEvents.js";
@@ -58,6 +59,29 @@ test("date lookup uses the requested timezone rather than the machine timezone",
     assert.equal(getAstronomicalEventsForDate(dataset, "2027-06-21").length, 1);
     assert.equal(getAstronomicalEventsForDate(dataset, "2027-06-22").length, 0);
     assert.equal(getAstronomicalEventsForDate(dataset, "2027-06-22", "UTC").length, 1);
+});
+
+test("upcoming event lookup returns future transitions in chronological order", () => {
+    const second = {
+        ...event,
+        body: "venus",
+        bodyName: "Venera",
+        utc: "2027-06-23T03:28Z",
+        date: "2027-06-22",
+        time: "21:28",
+        from: "Gem",
+        to: "Cnc"
+    };
+    const source = { ...dataset, events: [second, event] };
+
+    const upcoming = getUpcomingAstronomicalEvents(
+        source,
+        new Date("2027-06-22T00:00:00Z"),
+        1
+    );
+
+    assert.equal(upcoming.length, 1);
+    assert.equal(upcoming[0].body, "venus");
 });
 
 test("event time can be formatted in another display timezone", () => {

@@ -9,6 +9,11 @@ import {
     BLINKITA_13_CALENDAR,
     getBlinkita13PeriodForDate
 } from "../../core/time/astronomy/Blinkita13Calendar.js";
+import {
+    formatAstronomicalEventTime,
+    getUpcomingAstronomicalEvents
+} from "../../core/time/astronomy/AstronomicalEvents.js";
+import planetaryEvents2027 from "../../core/time/astronomy/data/planetary-events-2027.json";
 import "./BlinkitaLivingTime.css";
 
 function getBelizeDate() {
@@ -43,6 +48,23 @@ function formatIngress(utc) {
     }).format(new Date(utc));
 }
 
+const constellationNames = {
+    Aqr: "Aquarius",
+    Ari: "Aries",
+    Cap: "Capricornus",
+    Cnc: "Cancer",
+    Gem: "Gemini",
+    Leo: "Leo",
+    Lib: "Libra",
+    Oph: "Ophiuchus",
+    Psc: "Pisces",
+    Sco: "Scorpius",
+    Sgr: "Sagittarius",
+    Tau: "Taurus",
+    Vir: "Virgo",
+    Sex: "Sextans"
+};
+
 export default function BlinkitaLivingTime() {
     const today = useMemo(() => getBelizeDate(), []);
     const currentPeriod = getBlinkita13PeriodForDate(today);
@@ -52,6 +74,10 @@ export default function BlinkitaLivingTime() {
     const nextPeriod = currentPeriodIndex >= 0
         ? BLINKITA_13_CALENDAR.periods[currentPeriodIndex + 1] || null
         : null;
+    const upcomingEvents = useMemo(
+        () => getUpcomingAstronomicalEvents(planetaryEvents2027, new Date(), 5),
+        []
+    );
     const todayTzolkin = useMemo(() => calculateTzolkin(today), [today]);
     const birthMatrix = getWorldState()?.creator?.identity?.birthMatrix || null;
     const personalTime = useMemo(
@@ -187,6 +213,42 @@ export default function BlinkitaLivingTime() {
                     Period dates are inclusive Belize calendar dates. The exact astronomical
                     ingress can occur during that date and is preserved separately as a UTC instant.
                 </p>
+                <div className="living-time-upcoming-events">
+                    <div className="living-time-section-heading">
+                        <span className="living-time-page-eyebrow">JPL HORIZONS · IAU CONSTELLATION BOUNDARIES</span>
+                        <h3>Upcoming celestial transitions</h3>
+                        <p>Verified event instants, displayed in Belize local time.</p>
+                    </div>
+                    {upcomingEvents.length ? (
+                        <div className="living-time-event-list">
+                            {upcomingEvents.map(event => (
+                                <article className="living-time-event-card" key={event.id}>
+                                    <div>
+                                        <span>{event.bodyName}</span>
+                                        <strong>
+                                            {constellationNames[event.from] || event.from}
+                                            {" → "}
+                                            {constellationNames[event.to] || event.to}
+                                        </strong>
+                                    </div>
+                                    <time dateTime={event.utc}>
+                                        {formatAstronomicalEventTime(event, {
+                                            timeZone: BLINKITA_13_CALENDAR.timeZone,
+                                            locale: "en-US"
+                                        })}
+                                    </time>
+                                    <small>
+                                        {event.direction === "retrograde" ? "Retrograde" : "Direct"}
+                                    </small>
+                                </article>
+                            ))}
+                        </div>
+                    ) : (
+                        <p className="living-time-data-note">
+                            No further transitions are available in this calendar edition.
+                        </p>
+                    )}
+                </div>
             </section>
 
             <section className="living-time-systems" aria-labelledby="living-time-systems-title">

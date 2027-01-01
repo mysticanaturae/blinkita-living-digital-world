@@ -273,3 +273,61 @@
         padding: 11px;
     }
 }
+
+
+.living-time-upcoming-events {
+    margin-top: 30px;
+}
+.living-time-upcoming-events .living-time-section-heading {
+    margin-bottom: 12px;
+}
+.living-time-upcoming-events .living-time-section-heading h3 {
+    margin: 7px 0;
+    color: #31584f;
+    font-size: 1.2rem;
+}
+.living-time-event-list {
+    display: grid;
+    gap: 8px;
+}
+.living-time-event-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(170px, auto) auto;
+    align-items: center;
+    gap: 16px;
+    padding: 13px 16px;
+    border: 1px solid rgba(71, 126, 111, .14);
+    border-radius: 12px;
+    background: #fffefa;
+}
+.living-time-event-card span {
+    display: block;
+    color: #a47738;
+    font-size: .66rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+.living-time-event-card strong {
+    display: block;
+    margin-top: 4px;
+    color: #31584f;
+    font-size: .95rem;
+}
+.living-time-event-card time {
+    color: #536e69;
+    font-size: .82rem;
+    font-weight: 700;
+}
+.living-time-event-card small {
+    color: #8a806c;
+    font-size: .7rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+}
+@media (max-width: 680px) {
+    .living-time-event-card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 7px;
+    }
+}
