@@ -1,5 +1,6 @@
 import React from "react";
 import { academyDomains } from "./academyCurriculum";
+import AcademyCapstoneReview from "./AcademyCapstoneReview";
 
 const ASSESSMENT_STORAGE_KEY = "blinkita_academy_domain_assessments_v1";
 const NAME_STORAGE_KEY = "blinkita_academy_certificate_name_v1";
@@ -124,6 +125,7 @@ export default function AcademyDomainCertificates() {
         </div>
         <button type="button" disabled={!masterEarned} onClick={printMaster}>PRINT NINE-DOMAIN CERTIFICATE</button>
       </div>
+      <AcademyCapstoneReview learnerName={learnerName} />
       <p className="academy-domain-certificates-note">These certificates recognise knowledge assessment results only. The practical capstone in each domain remains a separate project. A Certificate of Demonstrated Competence will require a submitted project and a documented review; drafts saved in this browser are not submissions and do not qualify for that certificate. Your assessment records are stored on this device.</p>
     </section>
   );
