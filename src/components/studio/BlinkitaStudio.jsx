@@ -288,9 +288,20 @@ function BookWorkspace({ project, onUpdate, onClose }) {
             </div>
             <div className="studio-book-mockup-preview">
               <span className="studio-section-eyebrow">LIVE COVER MOCKUP</span>
-              <div className="studio-book-mockup">
-                {book.coverImage?.assetId && imageUrls[book.coverImage.assetId] && <img src={imageUrls[book.coverImage.assetId]} alt="" /> }
-                <strong>{project.title}</strong>{book.subtitle && <span>{book.subtitle}</span>}{book.author && <small>{book.author}</small>}
+              <div className="studio-book-mockup-row">
+                <div className="studio-book-mockup">
+                  {book.coverImage?.assetId && imageUrls[book.coverImage.assetId] && <img src={imageUrls[book.coverImage.assetId]} alt="" />}
+                  <strong>{project.title}</strong>{book.subtitle && <span>{book.subtitle}</span>}{book.author && <small>{book.author}</small>}
+                  <em>PRINT BOOK</em>
+                </div>
+                <div className="studio-device-mockup studio-tablet-mockup">
+                  <div className="studio-device-screen">{book.coverImage?.assetId && imageUrls[book.coverImage.assetId] && <img src={imageUrls[book.coverImage.assetId]} alt="" />}<strong>{project.title}</strong></div>
+                  <small>TABLET EDITION</small>
+                </div>
+                <div className="studio-device-mockup studio-phone-mockup">
+                  <div className="studio-device-screen">{book.coverImage?.assetId && imageUrls[book.coverImage.assetId] && <img src={imageUrls[book.coverImage.assetId]} alt="" />}<strong>{project.title}</strong></div>
+                  <small>MOBILE EDITION</small>
+                </div>
               </div>
               <p>Preview of the cover composition. A full drag-and-drop layout editor and downloadable 3D mockup templates are planned for a later design-tool layer.</p>
             </div>
