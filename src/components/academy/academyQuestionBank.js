@@ -1971,6 +1971,42 @@ const academyQuestionBank = {
   ],
 
 
+
+  "academy-article-spirit-worldviews": [
+    {
+      "question": "What is the central difference between physicalist and dualist approaches?",
+      "options": [
+        "Physicalism relates mental life to physical reality, while dualist positions distinguish mental and physical reality in some significant sense.",
+        "Physicalism is a religion, while dualism is a scientific instrument.",
+        "Both positions necessarily claim that every soul survives bodily death.",
+        "Dualism denies that the body exists."
+      ],
+      "correctIndex": 0,
+      "explanation": "Physicalist approaches seek to understand mental life within a physical account of reality. Dualist theories distinguish mental and physical reality, though they differ about what that distinction means."
+    },
+    {
+      "question": "Why should spiritual and religious perspectives be described with specific context?",
+      "options": [
+        "Because all traditions teach the same account of soul and spirit.",
+        "Because traditions, schools and communities differ, and broad labels can hide important distinctions.",
+        "Because spiritual perspectives cannot be studied historically.",
+        "Because personal belief automatically proves a universal claim."
+      ],
+      "correctIndex": 1,
+      "explanation": "Spiritual and religious traditions are diverse. Responsible study names the specific source, community, school or period rather than inventing one universal doctrine."
+    },
+    {
+      "question": "Which example best separates observation from metaphysical interpretation?",
+      "options": [
+        "“My spirit definitely changed the measurable energy of the room.”",
+        "“Science has proved that every calm feeling is spiritual.”",
+        "“I noticed my breathing slow; I interpreted the experience as spiritually meaningful.”",
+        "“My interpretation and the observation are exactly the same kind of evidence.”"
+      ],
+      "correctIndex": 2,
+      "explanation": "The slower breathing is a reported observation; its spiritual meaning is an interpretation. Keeping these categories distinct allows both careful inquiry and personal meaning."
+    }
+  ],
   "academy-article-spirit-embodied-life": [
     {
       "question": "What does embodiment mean in this lesson?",
