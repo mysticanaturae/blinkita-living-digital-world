@@ -2317,7 +2317,29 @@ const academyQuestionBank = {
       "correctIndex": 3,
       "explanation": "Karmic doctrines should not be used to blame people for illness, abuse, poverty or loss. Compassion and practical care are ethically important."
     }
+  ],,
+
+  "academy-article-spirit-purpose-service-ethics": [
+    {
+      "question": "Which statement best distinguishes a value from a goal?",
+      "options": ["A value is a completed task, while a goal is a lifelong direction.","A value is an ongoing direction for action, while a goal is a specific outcome that can be completed.","Values are always religious, while goals are always secular.","A value is something other people choose for us."],
+      "correctIndex": 1,
+      "explanation": "A goal is a particular outcome; a value is a continuing direction that can guide many different actions, even when circumstances change."
+    },
+    {
+      "question": "What is a central concern of virtue ethics?",
+      "options": ["Cultivating good character and practical wisdom.","Maximising pleasure in every moment.","Following rules without considering context.","Avoiding all responsibility for consequences."],
+      "correctIndex": 0,
+      "explanation": "Virtue ethics focuses on character, dispositions, practical wisdom and the qualities that support living well with others."
+    },
+    {
+      "question": "Which approach best describes sustainable and ethical service?",
+      "options": ["Helping without asking what people need or want.","Giving until one's own safety and health are exhausted.","Offering useful support with consent, respect for local agency and appropriate boundaries.","Assuming good intentions guarantee good outcomes."],
+      "correctIndex": 2,
+      "explanation": "Ethical service listens to the people affected, respects their agency, considers impact and recognises the helper's own limits."
+    }
   ],
+
 
 };
 
