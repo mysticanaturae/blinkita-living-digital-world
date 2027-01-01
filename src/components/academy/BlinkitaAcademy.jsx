@@ -7911,6 +7911,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents non-attachment as loosening the grip on identity, possessions and desired outcomes so that suffering linked to clinging may ease.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Non-attachment is not indifference, emotional suppression or withdrawal from responsibility. It can be explored as caring deeply while recognising that people, circumstances and outcomes cannot be completely possessed or controlled.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Starš si želi, da bi odrasel otrok izbral določeno kariero. Lahko mu pove svoje skrbi in ponudi podporo, vendar se uči spoštovati otrokovo odločitev, tudi kadar bi sam izbral drugače.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>A tradition-rooted philosophical and contemplative teaching. Buddhist and yogic traditions have distinct accounts of attachment, craving, liberation and practice; this short compilation should not be treated as a full account of either.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where are you confusing care with control, and what would it mean to remain involved without trying to own the outcome?</p></div>
               </article>
@@ -7921,6 +7922,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source says that people and societies have a right to learn through their own choices, and that unseen forces should not override free will.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>As an ethical principle, it invites us to offer support without taking over another person's decisions. It does not mean ignoring abuse, danger or preventable harm, and it does not establish that unseen beings follow a particular rule.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Prijateljica pove, da razmišlja o spremembi službe. Namesto da ji takoj narekuješ rešitev, jo vprašaš, kaj potrebuje, in ponudiš pomoč pri raziskovanju možnosti. Če pa bi bila v neposredni nevarnosti, bi bilo odgovorno poiskati ustrezno pomoč.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Respect for autonomy and consent is an ethical position; claims about unseen beings being prevented from intervening are metaphysical beliefs that this source does not verify.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you offer help that respects another person's agency while still responding appropriately when safety is at risk?</p></div>
               
@@ -7933,6 +7935,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The compilation describes all existence as arising from one source and being interconnected.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Unity is a central idea in some non-dual, mystical and other religious philosophies, but traditions differ substantially in how they understand the relation between the divine, the world and individual beings. Shared language does not make these traditions identical.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>V soseski se prebivalci povežejo pri urejanju skupnega prostora. Sodelovanje pokaže praktično soodvisnost, vendar ne izbriše različnih jezikov, izkušenj, potreb in pravice vsakega človeka do lastnega pogleda.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical proposition and comparative religious theme, not an established scientific law. Interdependence can also be examined in ecological and social systems without assuming a single metaphysical source.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Can you recognise interdependence while still respecting difference, individuality and cultural specificity?</p></div>
               
@@ -7945,6 +7948,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes a sequence from spirit to thought to form, suggesting that creation begins in an unseen or subtle domain before taking material shape.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>As a practical model, an idea can be clarified, planned and translated into action and material form. That useful creative sequence should not be confused with proof that the physical universe was literally created through this exact metaphysical order.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Nekdo želi odpreti majhno trgovino. Najprej razjasni, kaj želi ponuditi, nato pripravi poslovni načrt, preveri stroške, uredi dovoljenja in začne z izvedljivim prvim korakom. Ideja dobi obliko skozi konkretno delo.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Esoteric cosmology and metaphor. Planning and implementation can be observed; the proposed universal sequence from spirit to matter is a belief claim.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Take one idea you want to bring into form. What are its stages from meaning and concept to plan, action and observable result?</p></div>
               </article>
@@ -7955,6 +7959,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents patience as a quality that helps a person test ideals, learn from experience and allow growth to unfold over time.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Patience can support persistence and thoughtful response, but it is not passive endurance of injustice, unsafe conditions or avoidable harm. Waiting is not always wise; sometimes the responsible action is to intervene, seek help or change direction.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Učenka se uči novega jezika in sprejme, da napredek zahteva ponavljanje. Ko pa jo učni proces izčrpava ali način poučevanja ne deluje, poišče drugo metodo, namesto da bi vztrajanje zamenjala za neskončno prenašanje neustreznih razmer.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical and contemplative principle. Its value can be explored in behaviour and relationships; claims about a universal cosmic timetable remain spiritual interpretation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Where would patience help you act more wisely, and where would waiting simply postpone a necessary decision?</p></div>
               </article>
@@ -7965,6 +7970,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source says that habits and patterns tend to repeat unless something changes, and that new choices can strengthen or interrupt them.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Repeated behaviour can be influenced by cues, learning, reinforcement, context and social conditions. Change often requires more than willpower: noticing triggers, adjusting environments, practising alternatives and seeking support can help.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Oseba opazi, da ob stresu vedno odlaša z neprijetnim telefonskim klicem. Zapiše, kaj sproži odlašanje, pripravi kratek uvodni stavek in naslednjič pokliče ob dogovorjeni uri, še preden se začne dolgotrajno premlevanje.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Behavioural observation with practical psychological relevance. The catalogue's language of a universal law is broader than the evidence warrants, but repetition and habit formation are legitimate areas of study.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify one repeating pattern. What tends to trigger it, what does it provide in the short term, and what small alternative could you practise?</p></div>
               
@@ -7977,6 +7983,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source suggests that life is perfect from a spiritual perspective even when it appears imperfect to human perception.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This may be meaningful as a faith-based way to find purpose or trust amid uncertainty. It must not be used to dismiss suffering, excuse injustice or tell someone that abuse, illness or loss was somehow perfect or necessary.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Po izgubi bližnjega nekdo najde uteho v svoji duhovni veri. Ta vera mu lahko pomaga nositi bolečino, vendar mu nihče ne sme vsiljevati razlage, da je bila izguba popolna, potrebna ali zaslužena.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological or metaphysical interpretation, not a testable universal fact. Ethical responsibility includes reducing preventable suffering and improving imperfect conditions.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Can you hold a sense of meaning or hope without describing another person's suffering as necessary, deserved or perfect?</p></div>
               </article>
@@ -7987,6 +7994,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes spiritual development as cyclical, with periods of activity and periods of apparent quiet.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Many natural and human processes have rhythms, cycles and fluctuations. Personal learning can also include phases of effort, consolidation and rest, but an individual's experience does not need to follow a fixed spiritual timetable.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Vrtnar opazi, da rastline skozi leto potrebujejo različne količine svetlobe, vode in počitka. Podobno lahko človek spremlja svoje delovne in počivalne ritme, ne da bi pričakoval, da bodo vsi dnevi ali življenjska obdobja enaki.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>The existence of cycles in nature is empirically observable; the claim that spiritual development follows one universal periodic law is interpretive.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What rhythms of effort and recovery can you actually observe in your life, and what evidence would help you distinguish rest from avoidance?</p></div>
               
@@ -7999,6 +8007,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes relationships or affinities between planets and associates the idea with astrological interpretation.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>In astronomy, planets interact through measurable gravitational forces and orbital dynamics. Astrological meanings assigned to planetary relationships are symbolic systems and are not established causal descriptions of personality or life events. Different astrological traditions use different rules.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Nekdo prebere astrološko razlago povezave dveh planetov. Najprej preveri astronomske podatke o njunem položaju, nato pa simbolni pomen obravnava kot interpretacijo določene astrološke tradicije, ne kot izmerjen vpliv na svojo osebnost.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Astronomical interactions are scientific topics; astrological correspondences are cultural and interpretive frameworks. They should not be conflated.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When reading a planetary correspondence, can you identify which part is an astronomical measurement and which part is an astrological interpretation?</p></div>
               
@@ -8011,6 +8020,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes paired opposites and suggests that qualities such as hot and cold or love and fear can be understood as degrees along a spectrum.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Some physical quantities do vary along measurable continua, but not every apparent opposite is simply the same thing in different degrees. Moral, emotional and social concepts need their own analysis; love and fear, for example, are not interchangeable physical poles.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Toplota in mraz lahko opisujeta različne vrednosti merljive temperature. Toda nasprotij, kot sta ljubezen in strah, ne moremo samodejno obravnavati kot dve stopnji ene fizikalne količine; za razumevanje potrebujemo ustrezen človeški in družbeni kontekst.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>A philosophical principle as presented in The Kybalion, using analogies to physical phenomena. It is not a universal scientific law that resolves every binary or contradiction.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one pair of opposites. Where is there a genuine continuum, and where might the comparison hide important differences?</p></div>
               
@@ -8023,6 +8033,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source distinguishes prayer as conscious communion with a source of life and meditation as a form of listening or inward attention.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Prayer and meditation are diverse practices across religions and secular settings. Their meanings, forms and aims vary; prayer is not always petition and meditation is not always silent observation. Neither should be reduced to one universal formula.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Nekdo zjutraj moli v skladu s svojo versko tradicijo, pozneje pa si vzame nekaj minut za tiho opazovanje misli. Obe praksi imata zanj pomen, vendar ju ne predstavlja kot enak postopek ali univerzalno pravilo za vse.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Established human practices with many documented forms. Claims of divine communication or guaranteed outcomes are matters of faith and interpretation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What distinguishes prayer, meditation and quiet reflection in the tradition or personal practice you are studying?</p></div>
               
@@ -8035,6 +8046,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source emphasises that life is experienced in the present, while past and future are encountered through memory and anticipation.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Present-focused awareness can help people notice current experience and respond deliberately. Yet the past remains consequential and the future can be planned for; living in the present does not mean denying history, obligations or foresight.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Med pogovorom z otrokom starš zavestno odloži telefon in posluša, kaj mu otrok pripoveduje. Pozneje si vzame čas za načrtovanje naslednjega dne; prisotnost v trenutku ne pomeni, da zanemari prihodnje obveznosti.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Contemplative principle with links to philosophical discussions of time and awareness. The claim that past and future have no reality is a metaphysical position, not a settled conclusion of physics.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What deserves your attention now, and what responsibility from the past or preparation for the future still needs a practical response?</p></div>
               </article>
@@ -8045,6 +8057,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes achievement as a process involving direction, preparation, incremental steps and attention to the journey.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Breaking complex goals into manageable steps can make action clearer and progress easier to review. Processes still need feedback and revision; following steps mechanically is not always wise when conditions change.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Oseba želi urediti domačo knjižnico. Najprej določi prostor, razvrsti knjige, pripravi police in si delo razdeli na manjše korake. Ko ugotovi, da je prvotni načrt nepraktičen, ga prilagodi.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical principle consistent with planning and learning approaches. It is not a guarantee that every goal can be achieved if the process is followed.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose a goal and define its next small step, the resource it requires and the signal that would tell you to adjust the plan.</p></div>
               
@@ -8057,6 +8070,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source associates progress with experience, desire and the unfolding of consciousness or life.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Progress is not always linear and should not be measured by one universal spiritual scale. In real settings, improvement depends on what is being measured, for whom and at what cost; growth can include setbacks, adaptation and changing the goal.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Nekdo se po daljšem obdobju brez gibanja vrne k sprehodom. Namesto primerjanja s prejšnjo telesno pripravljenostjo spremlja svojo rednost, počutje in realne zmožnosti ter cilj prilagaja dejanskemu napredku.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Broad philosophical and esoteric proposition. Specific claims about cosmic or deva energies belong to the source's metaphysical framework, not established empirical explanation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would progress mean in this particular area of life, and how could you measure it without comparing your path to someone else's?</p></div>
               
@@ -8069,6 +8083,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes the future as unfolding in the present according to a divine will and links prophecy with access to a greater field of knowledge.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Predictions can influence choices and sometimes change the outcomes they describe. A prophecy should therefore be examined for its source, wording, date, conditions and possible reinterpretation after events. A meaningful spiritual experience is not, by itself, proof of reliable foreknowledge.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Prijatelj napove, da se bo določen dogodek zgodil do konca leta. Zapišeš natančno napoved, datum in pogoje, nato pa preveriš, ali se je uresničila, ne da bi po dogodku spreminjal pomen prvotnih besed.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological and metaphysical belief. Claims of access to a universal record or certain knowledge of future events are not established by this compilation; forecasts require independent evaluation.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When you encounter a prophecy, what would count as a clear, dated and independently checkable prediction rather than a flexible interpretation after the event?</p></div>
               </article>
