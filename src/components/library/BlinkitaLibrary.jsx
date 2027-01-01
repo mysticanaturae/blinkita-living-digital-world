@@ -165,7 +165,8 @@ export default function BlinkitaLibrary() {
     const project = StudioProjects.create({
       title: `Develop: ${baseTitle}`,
       type,
-      brief: `Created from Creative Archive source: ${asset.name}. Original file remains in My Creative Archive. Source archive ID: ${asset.id}.\\n\\nNext step: review the source, define the intended outcome, and create a new version while preserving the original.`
+      brief: `Created from Creative Archive source: ${asset.name}. Original file remains in My Creative Archive. Source archive ID: ${asset.id}.\\n\\nNext step: review the source, define the intended outcome, and create a new version while preserving the original.`,
+      sourceArchiveAsset: asset
     });
     if (!project) {
       setArchiveNotice("The Studio project could not be created. Check browser storage and try again.");
