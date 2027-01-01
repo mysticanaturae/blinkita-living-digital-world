@@ -86,7 +86,7 @@ export default function BlinkitaMarket() {
     const intelligence = asset.bookIntelligence;
     const fields = intelligence.fields || {};
     const draft = asset.marketDraft || {
-      title: intelligence.profile?.title || asset.name.replace(/\\.[^.]+$/, ""),
+      title: intelligence.profile?.title || asset.name.replace(/\.[^.]+$/, ""),
       subtitle: fields.subtitle || "",
       description: fields.description || intelligence.profile?.summary || "",
       audience: fields.audience || (intelligence.profile?.readerProblems || []).join("\\n"),
