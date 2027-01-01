@@ -12,7 +12,7 @@ const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
 function BookWorkspace({ project, onUpdate, onClose }) {
   const navigate = useNavigate();
-  const book = project.book || { subtitle: "", audience: "", promise: "", voice: "", chapters: [] };
+  const book = project.book || { subtitle: "", author: "", language: "en", copyright: "", audience: "", promise: "", voice: "", chapters: [] };
   const [activeChapterId, setActiveChapterId] = useState(book.chapters[0]?.id || "");
   const [publishNotice, setPublishNotice] = useState("");
   const [isPublished, setIsPublished] = useState(false);
@@ -71,6 +71,8 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     const lines = [
       project.title,
       book.subtitle,
+      book.author ? `By: ${book.author}` : "",
+      book.copyright || "",
       "",
       `ABOUT THIS BOOK`,
       project.brief,
@@ -140,8 +142,27 @@ function BookWorkspace({ project, onUpdate, onClose }) {
                 <input value={book.subtitle} onChange={event => updateBook({ subtitle: event.target.value })} placeholder="A subtitle, if you have one" />
               </label>
               <label className="studio-field">
+                <span>AUTHOR / CREATOR</span>
+                <input value={book.author || ""} onChange={event => updateBook({ author: event.target.value })} placeholder="Name shown on the reading edition" />
+              </label>
+              <label className="studio-field">
+                <span>EDITION LANGUAGE</span>
+                <select value={book.language || "en"} onChange={event => updateBook({ language: event.target.value })}>
+                  <option value="en">English</option>
+                  <option value="sl">Slovenščina</option>
+                  <option value="es">Español</option>
+                  <option value="de">Deutsch</option>
+                  <option value="fr">Français</option>
+                  <option value="other">Other / multilingual</option>
+                </select>
+              </label>
+              <label className="studio-field">
                 <span>WHO IS THIS BOOK FOR?</span>
                 <input value={book.audience} onChange={event => updateBook({ audience: event.target.value })} placeholder="Describe your intended reader" />
+              </label>
+              <label className="studio-field">
+                <span>COPYRIGHT / RIGHTS NOTE</span>
+                <textarea rows={2} value={book.copyright || ""} onChange={event => updateBook({ copyright: event.target.value })} placeholder="For example: © 2027 Author name. All rights reserved." />
               </label>
               <label className="studio-field">
                 <span>WHAT WILL THE READER TAKE AWAY?</span>
