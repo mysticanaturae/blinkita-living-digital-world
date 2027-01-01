@@ -260,7 +260,8 @@ export default function OfferCreator() {
       setAiBusy(false);
     }
   }
-\n  async function save() {
+
+  async function save() {
     if (!selected) {
       setError("Choose a source item from your Creative Archive first.");
       return;
