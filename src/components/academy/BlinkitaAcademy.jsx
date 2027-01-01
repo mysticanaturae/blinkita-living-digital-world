@@ -81,6 +81,7 @@ const academyLessonLinks = {
   "Spirituality within ordinary embodied life": "academy-article-spirit-ordinary-embodied-life",
   "Nature, belonging and reverence across traditions": "academy-article-spirit-nature-belonging-reverence",
   "Discernment, humility and spiritual authority": "academy-article-spirit-discernment-humility-authority",
+  "Integrating meaning into everyday choices": "academy-article-spirit-integrating-meaning-everyday-choices",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -6154,6 +6155,122 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-discernment-humility-authority" />
           <AcademyLessonProgress lessonId="academy-article-spirit-discernment-humility-authority" lessonTitle="Discernment, Humility and Spiritual Authority" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-integrating-meaning-everyday-choices" aria-labelledby="spirit-integrating-meaning-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 05 · LESSON 04</span>
+          <h2 id="spirit-integrating-meaning-title">Integrating Meaning into Everyday Choices</h2>
+          <p>Bring values, awareness and responsibility into ordinary decisions, relationships, work, time, consumption and care.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">It is possible to speak beautifully about compassion and still speak harshly to someone who is tired. We can value health and repeatedly ignore the signals of our body. We can describe time as precious while giving most of our attention to whatever demands it loudest. This is not a reason for shame. It is an invitation to notice the distance that can grow between what we say matters and what our daily choices actually support. Meaning becomes lived when it begins to shape how we use our attention, resources, relationships and opportunities.</p>
+
+            <h3>1. Meaning is expressed through choices</h3>
+            <p>Meaning in life is often discussed through several related dimensions: coherence, the sense that life makes some kind of sense; purpose, the direction or aims that organise our efforts; and significance, the feeling that our existence and actions matter. These dimensions are not a checklist that everyone must satisfy in the same way. They can change across life stages and circumstances.</p>
+            <p>Everyday choices are one place where these dimensions become visible. A person may find meaning in caring for family, creating something, learning, serving a community, protecting a place, practising a faith, building a livelihood or living with integrity. The meaning is not determined by how impressive the action looks from outside. It depends on context, values, relationships and the reasons behind it.</p>
+
+            <div className="academy-spirit-meaning-path" role="group" aria-label="A path connecting meaning to everyday action and reflection">
+              <div className="academy-spirit-meaning-path-title">FROM INNER MEANING TO LIVED PRACTICE</div>
+              <div className="academy-spirit-meaning-path-grid">
+                <div><span>01</span><strong>What matters?</strong><small>Values, commitments and sources of meaning.</small></div>
+                <div><span>02</span><strong>What is happening?</strong><small>Real circumstances, needs, limits and people affected.</small></div>
+                <div><span>03</span><strong>What can I choose?</strong><small>Available actions and their likely consequences.</small></div>
+                <div><span>04</span><strong>What will I do?</strong><small>A clear, proportionate action in the present.</small></div>
+                <div><span>05</span><strong>What did I learn?</strong><small>Reflection, repair and adjustment when needed.</small></div>
+              </div>
+              <p className="academy-spirit-meaning-path-note">This is a learning cycle, not a formula for perfect decisions. New information and changing circumstances may require a different response.</p>
+            </div>
+
+            <h3>2. Values need translation into behaviour</h3>
+            <p>A value such as honesty can sound clear until it meets a difficult conversation. Compassion can be tested when another person's needs conflict with our own limits. Freedom can be tested when our choices affect someone else. Responsibility can be tested when acknowledging a mistake has a cost.</p>
+            <p>To make a value usable, describe what it looks like in a particular situation. “I value respect” might become: “When I disagree, I will ask what the other person means before responding.” “I value health” might become: “I will arrange the appointment I have been postponing.” “I value creativity” might become: “I will protect one regular period for making, even when the result is imperfect.” Behavioural definitions turn abstract ideals into choices that can be noticed and reviewed.</p>
+
+            <h3>3. The ordinary day is where integration happens</h3>
+            <p>Integration is rarely one dramatic transformation. It is often a series of small moments: how we begin a conversation, whether we keep a promise, what we do when we are frustrated, how we respond to a mistake, whether we make room for rest, and whether we notice who is carrying the invisible work.</p>
+            <p>Ordinary actions do not need to become solemn rituals. Washing a cup, preparing food, walking outside, answering a message or finishing a task can simply be done with attention and care. The point is not to turn every minute into a performance of mindfulness. It is to reduce the gap between our stated values and the way we actually treat life.</p>
+
+            <h3>4. Relationships: care with honesty and boundaries</h3>
+            <p>Relationships are a daily place where values meet complexity. Listening, telling the truth, keeping commitments, apologising and repairing harm can express respect. So can saying no when a request exceeds our capacity or violates a boundary. Kindness does not require agreement, unlimited availability or accepting mistreatment.</p>
+            <p>Care also asks us to consider the other person's agency. We can offer support without taking over, give advice without demanding that it be followed, and respect a person's right to make a different choice. A meaningful relationship is not one in which nobody feels discomfort. It is one where honesty, dignity, responsibility and repair remain possible.</p>
+
+            <h3>5. Time and attention are part of our ethical life</h3>
+            <p>Time is not only a productivity resource. How we distribute attention can reveal what we protect, neglect and prioritise. Constant availability may leave little room for rest, family, learning or meaningful work. A crowded schedule may reflect real obligations, financial pressures or care responsibilities, not simply poor planning. It is important to understand the conditions before judging a person's choices.</p>
+            <p>Begin with an honest review: where does attention go, what is necessary, what is chosen, what is imposed, and what can realistically change? Protecting a small period for something important can be more useful than creating an ideal schedule that ignores the realities of life.</p>
+
+            <h3>6. Work, contribution and integrity</h3>
+            <p>Work can provide income, structure, service, craft, identity and connection. It can also involve pressure, unfairness, exhaustion or compromises that deserve attention. Meaningful work is not always paid work, and paid work does not need to express a person's entire identity. Caregiving, study, household labour, volunteering and creative work can all carry value.</p>
+            <p>Integrity at work includes honest communication, fair treatment, appropriate competence, respect for confidentiality, acknowledging limitations and not making promises that cannot be kept. It also includes recognising structural conditions: individuals cannot solve every workplace problem through personal virtue alone. Fair systems, clear responsibilities and collective accountability matter.</p>
+
+            <h3>7. Money, consumption and the wider consequences of choice</h3>
+            <p>Purchases and everyday consumption connect personal needs with labour, resources, supply chains and environmental effects. No individual can investigate every product or carry responsibility for every global system. Still, we can ask practical questions: Do I need this? What will happen to it after use? Is the purchase within my means? Are there more durable or less harmful alternatives available? Who may bear the hidden costs?</p>
+            <p>Ethical consumption is not a competition in purity. Access, income, disability, geography, time and local availability shape what people can choose. A grounded approach avoids shaming individuals for constraints while supporting better information, fairer systems and realistic improvements.</p>
+
+            <h3>8. Body, rest and the limits of self-sacrifice</h3>
+            <p>Care for the body can be a practical expression of respect for life. Sleep, nourishment, movement, medical care, recovery and physical boundaries influence what we can sustain. Rest is not a reward that must be earned by exhausting ourselves first.</p>
+            <p>At the same time, bodily practices should not be turned into moral rankings. Health is shaped by biology, environment, resources, social conditions and chance as well as personal behaviour. A person living with illness, disability or limited access to care is not less disciplined or less spiritually developed. Responsible self-care begins with realistic attention, not blame or impossible standards.</p>
+
+            <h3>9. Digital choices and the quality of our attention</h3>
+            <p>Digital life creates ordinary ethical decisions: what we share, whose work we credit, whether we verify a claim, how we speak to people, what personal information we reveal and whether we allow outrage to determine our response. A post can affect a real person long after the moment in which it was written.</p>
+            <p>Before forwarding a claim, check its source and context. Before publishing a photograph or story, consider consent and privacy. When a conversation becomes heated, decide whether a public reply is useful, whether a private conversation is safer, or whether disengaging is the most responsible option. Attention is limited; choosing where to place it is part of how we shape our lives.</p>
+
+            <h3>10. Ethical decisions involve more than personal preference</h3>
+            <p>Some choices affect only us. Others affect family members, colleagues, clients, neighbours, communities or future generations. Ethical decision-making therefore asks more than “What do I want?” It also asks what is true, who is affected, what rights and responsibilities apply, what harms may follow and whether benefits and burdens are distributed fairly.</p>
+            <p>The Markkula Center for Applied Ethics at Santa Clara University offers several useful lenses: rights, justice, outcomes, common good, virtue and care. These lenses do not produce an automatic answer. They help us see dimensions we might otherwise overlook and make our reasoning more transparent. In difficult situations, seek perspectives from people who will be affected, especially those whose interests may be easy to ignore.</p>
+
+            <h3>11. When values conflict, choose with care rather than pretending there is a perfect answer</h3>
+            <p>Honesty and kindness can pull in different directions. Loyalty can conflict with fairness. Rest can conflict with an urgent responsibility. Personal freedom can affect the safety or rights of another person. Mature decision-making does not always mean finding an option that satisfies every value completely.</p>
+            <p>Clarify what is at stake, distinguish non-negotiable duties from preferences, consider short- and long-term consequences, and identify who needs to be consulted. Sometimes the best available choice still carries loss. Acknowledge that cost instead of disguising it with spiritual language or claiming that everything happened for a reason.</p>
+
+            <h3>12. Intention becomes more reliable when it has a practical plan</h3>
+            <p>Wanting to act according to a value does not guarantee that we will remember or manage to do so when the moment arrives. Research on implementation intentions suggests that specific “if–then” plans can help translate a goal into action. Instead of “I will be more present,” try: “When I sit down for dinner, I will put my phone away for the first ten minutes.” Instead of “I will speak more respectfully,” try: “If I notice that I am becoming defensive, I will pause, breathe and ask one clarifying question before replying.”</p>
+            <p>Plans work best when they are realistic and connected to a situation we can recognise. They should also allow for obstacles and adaptation. If a plan repeatedly fails, examine whether it is too demanding, poorly timed or unsupported by the conditions around you. Adjust the plan rather than turning every difficulty into a verdict about your character.</p>
+
+            <h3>13. A practical exercise: one value, one choice, one week</h3>
+            <p>Choose one value that matters to you now. Keep it specific: honesty, care, learning, courage, fairness, creativity, rest, responsibility or another value you can describe in your own words.</p>
+            <ol>
+              <li>Write what this value means to you in one clear sentence.</li>
+              <li>Identify one ordinary situation in which it could guide your behaviour.</li>
+              <li>List who may be affected and what constraints or responsibilities matter.</li>
+              <li>Choose one small action that is within your control and proportionate to the situation.</li>
+              <li>Make an if–then plan: “If [recognisable situation], then I will [specific action].”</li>
+              <li>At the end of the week, review what happened without self-punishment. What helped? What got in the way? What needs repair or adjustment?</li>
+            </ol>
+            <p>Do not choose the most dramatic challenge in your life. Begin with an ordinary, manageable moment. The purpose is to practise alignment, not to prove your worth through difficulty.</p>
+
+            <h3>14. Integration is a practice, not a performance of perfection</h3>
+            <p>Living by our values does not mean never becoming impatient, making mistakes or changing direction. It means noticing when our actions drift from what matters, taking responsibility for the effects, repairing what can be repaired and learning how to respond differently next time.</p>
+            <p>Sometimes integration means acting. Sometimes it means waiting, asking for help, setting a boundary, changing a commitment or admitting that we do not yet know enough. A meaningful life is not measured by constant intensity. It is shaped through repeated choices that are honest about reality and considerate of the people and places those choices touch.</p>
+
+            <figure className="academy-article-figure">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Seedling_planting.jpg" alt="Two hands gently cupping soil around a newly planted pine seedling, illustrating care expressed through a small practical action." loading="lazy" />
+              <figcaption>Hands surrounding a newly planted seedling. Photograph by USFS Region 5, United States Forest Service; public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:Seedling_planting.jpg" target="_blank" rel="noreferrer">Image source and licence</a>.</figcaption>
+            </figure>
+
+            <h3>Further learning: watch and explore</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>A Framework for Ethical Decision Making</strong><p>The Markkula Center for Applied Ethics introduces practical ways to identify ethical questions, consider different perspectives, choose responsibly and reflect on outcomes.</p><a href="https://www.youtube.com/watch?v=ft4UDdpT4v8" target="_blank" rel="noreferrer">Watch the Markkula Center video ↗</a></div>
+              <div className="academy-video-resource"><strong>Everyday Ethics: Frameworks in Action – Why Ethics Matters</strong><p>Don Heider of the Markkula Center discusses why ethical reflection matters in everyday life, not only in exceptional dilemmas.</p><a href="https://www.youtube.com/watch?v=8yXhze4FA9A" target="_blank" rel="noreferrer">Watch the conversation ↗</a></div>
+              <div className="academy-video-resource"><strong>How to Form Good Habits</strong><p>A short educational video explains implementation intentions and the value of linking a specific situation to a planned response.</p><a href="https://nutritionfacts.org/video/how-to-form-good-habits/" target="_blank" rel="noreferrer">Watch the lesson and read its transcript ↗</a></div>
+            </div>
+
+            <h3>Further reading and source notes</h3>
+            <div className="academy-article-reading-list">
+              <p><a href="https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/" target="_blank" rel="noreferrer">Santa Clara University · Markkula Center for Applied Ethics: A Framework for Ethical Decision Making</a> — practical ethical lenses covering rights, justice, outcomes, the common good, virtue and care.</p>
+              <p><a href="https://www.scu.edu/ethics/ethics-resources/ethical-decision-making/introduction-to-a-framework-for-ethical-decision-making/" target="_blank" rel="noreferrer">Kwan, McLean &amp; Raicu · Introduction to the Ethical Decision-Making Framework</a> — explains why a framework supports judgement without replacing it with an algorithm.</p>
+              <p><a href="https://link.springer.com/article/10.1007/s10902-022-00526-1" target="_blank" rel="noreferrer">The Relationship Between Prosociality, Meaning, and Happiness in Everyday Life</a> — daily-diary research examining how prosocial feelings and behaviours relate to meaning and happiness.</p>
+              <p><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0258769" target="_blank" rel="noreferrer">Searching for Meaning Is Associated with Costly Prosociality</a> — research exploring connections between the search for meaning and actions that benefit others.</p>
+              <p><a href="https://www.sciencedirect.com/science/article/abs/pii/S0065260106380021" target="_blank" rel="noreferrer">Gollwitzer &amp; Sheeran · Implementation Intentions and Goal Achievement: A Meta-analysis</a> — reviews evidence on specific if–then plans and goal attainment.</p>
+              <p><a href="https://www.uvm.edu/~skaza/publications/assets/worldreligions.pdf" target="_blank" rel="noreferrer">Comparative Perspectives of World Religions: Views of Nature and Implications for Land Management</a> — a comparative resource for reflecting on the relationships between values, traditions, land and practical responsibilities.</p>
+            </div>
+            <p className="academy-article-editorial-note">Meaning becomes visible in the way we live: in the promises we keep, the boundaries we respect, the work we do with integrity, the attention we give and the harm we choose not to cause. Not perfectly, every day, but consciously enough to keep learning and returning to what matters.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-integrating-meaning-everyday-choices" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-integrating-meaning-everyday-choices" lessonTitle="Integrating Meaning into Everyday Choices" />
         </details>
       </section>
 
