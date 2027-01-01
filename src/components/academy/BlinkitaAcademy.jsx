@@ -65,6 +65,7 @@ const academyLessonLinks = {
   "how different traditions define spirit and soul": "academy-article-spirit-definitions-soul-spirit",
   "body, mind, soul and spirit as philosophical models": "academy-article-spirit-four-models",
   "embodied life and the experience of being human": "academy-article-spirit-embodied-life",
+  "comparing materialist, dualist and spiritual perspectives": "academy-article-spirit-worldviews",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7617,6 +7618,109 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-embodied-life" />
           <AcademyLessonProgress lessonId="academy-article-spirit-embodied-life" lessonTitle="Embodied life and the experience of being human" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-worldviews" aria-labelledby="spirit-worldviews-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 01 · LESSON 04</span>
+          <h2 id="spirit-worldviews-title">Comparing Materialist, Dualist and Spiritual Perspectives</h2>
+          <p>Compare different ways of understanding body, mind, consciousness and spirit, while learning to distinguish evidence, philosophical argument and spiritual commitment.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">Questions about human existence rarely fit into one simple box. Is consciousness entirely dependent on the physical organism? Is mind distinct from matter? Does human life participate in a sacred or spiritual reality? Materialist, dualist and spiritual perspectives approach these questions differently. They are broad families of thought, not three perfectly uniform camps, and each contains internal disagreements.</p>
+
+            <h3>1. First identify the kind of question</h3>
+            <p>Before comparing answers, ask what is being discussed. A scientific question may concern how neural activity relates to attention or memory. A philosophical question may ask what consciousness is or whether mental properties can be reduced to physical properties. A theological or spiritual question may ask whether life has a sacred source or whether a person participates in a reality beyond the material world.</p>
+            <p>These questions can overlap, but they do not all use the same methods. A brain scan, a philosophical argument, a sacred text and a personal experience are different kinds of sources. Each can be relevant to a particular question, but none should be presented as if it automatically answers every other kind.</p>
+
+            <h3>2. Materialist and physicalist perspectives</h3>
+            <p>Materialism, often discussed today under the broader term <em>physicalism</em>, holds that reality is fundamentally physical or that everything that exists is physical in the relevant philosophical sense. Applied to human beings, physicalist approaches seek to understand mental life and consciousness in relation to the brain, body and natural world.</p>
+            <ul className="academy-law-entry-list">
+              <li className="academy-law-entry"><strong>What it highlights:</strong> <span>the importance of biological processes, nervous systems, behaviour, development and the continuity between human beings and the natural world.</span></li>
+              <li className="academy-law-entry"><strong>What it investigates:</strong> <span>how perception, memory, emotion, decision-making and conscious reports relate to physical processes.</span></li>
+              <li className="academy-law-entry"><strong>What remains debated:</strong> <span>how to explain subjective experience, whether current physical theories are sufficient and how concepts such as meaning and value fit into a physical account.</span></li>
+            </ul>
+            <p>Physicalism is not the claim that feelings are unreal or that human life has no meaning. A person can hold a physicalist philosophy and still regard love, art, ethics, relationships and purpose as deeply significant.</p>
+
+            <h3>3. Dualist perspectives</h3>
+            <p>Dualism is a family of positions that distinguish mental and physical reality in some important sense. Substance dualism, for example, proposes that mind and body are fundamentally different kinds of substance. Property dualism instead argues that mental properties cannot be fully reduced to physical properties, without necessarily proposing a separate mental substance.</p>
+            <ul className="academy-law-entry-list">
+              <li className="academy-law-entry"><strong>What it highlights:</strong> <span>the distinctive character of conscious experience, thought, intentionality or other features that may seem difficult to describe in purely physical terms.</span></li>
+              <li className="academy-law-entry"><strong>Questions it must address:</strong> <span>how mind and body relate, how mental events influence physical action and how a proposed distinction can be explained coherently.</span></li>
+              <li className="academy-law-entry"><strong>Important distinction:</strong> <span>not every dualist theory claims that a personal soul survives death, and not every account of soul requires the same form of mind–body dualism.</span></li>
+            </ul>
+            <p>Plato and René Descartes are often discussed in histories of dualist thought, but their arguments arose in different contexts and should not be treated as identical. Aristotle's account of soul as the form of a living body offers a different model from a simple picture of two independent things interacting.</p>
+
+            <h3>4. Spiritual and religious perspectives</h3>
+            <p>Spiritual and religious perspectives are especially diverse. Some understand human life in relation to a creator or sacred source; some speak of soul, spirit, breath, vital life or rebirth; others emphasise liberation, relationship, practice, moral transformation or participation in a wider living order. The words and assumptions vary between traditions and sometimes within the same tradition.</p>
+            <ul className="academy-law-entry-list">
+              <li className="academy-law-entry"><strong>Theistic traditions:</strong> <span>may understand human life and personhood in relation to God, creation, moral responsibility, resurrection or spiritual transformation. Teachings differ across religions and denominations.</span></li>
+              <li className="academy-law-entry"><strong>Indian traditions:</strong> <span>include distinct accounts of ātman, puruṣa, jīva, liberation and non-self. It is inaccurate to combine these into one universal doctrine.</span></li>
+              <li className="academy-law-entry"><strong>Buddhist traditions:</strong> <span>many explain experience through changing processes and dependent arising, and challenge the idea of a permanent, independent self. Schools differ in their philosophical language and practices.</span></li>
+              <li className="academy-law-entry"><strong>Indigenous and ancestral traditions:</strong> <span>may situate personhood within relationships among community, ancestors, land and more-than-human life. There is no single Indigenous worldview; learning must begin with specific peoples, languages and sources.</span></li>
+            </ul>
+            <p>Spiritual perspectives can be studied through texts, histories, practices, community knowledge and lived experience. A spiritual commitment may be meaningful to a person or community without being a claim that can be tested by the same methods as a laboratory hypothesis.</p>
+
+            <h3>5. Other approaches complicate the three-way comparison</h3>
+            <p>The materialist–dualist–spiritual comparison is a useful starting point, not an exhaustive map. Some philosophical positions are neither straightforwardly materialist nor substance-dualist. Idealism gives mind or experience a fundamental role in reality. Neutral monism proposes that mental and physical descriptions arise from a more basic reality that is neither simply mental nor physical. Panpsychist theories explore whether mind-like properties are fundamental or widespread in nature. These positions also have many variants and unresolved questions.</p>
+            <p>There are also religious and spiritual thinkers who accept much of contemporary science, and non-religious philosophers who take consciousness and meaning seriously. A person's worldview cannot always be inferred from a single label.</p>
+
+            <h3>6. Compare the perspectives without turning them into caricatures</h3>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>Ask what exists:</strong><p>What does this perspective say is fundamentally real: physical processes, mental reality, sacred reality, or something else?</p></div>
+              <div className="academy-law-entry"><strong>Ask how it knows:</strong><p>Does it rely on empirical research, logical argument, revelation, tradition, contemplative practice, lived experience or a combination?</p></div>
+              <div className="academy-law-entry"><strong>Ask what it explains:</strong><p>Does it address biological life, consciousness, personal identity, moral responsibility, meaning, death or relationship?</p></div>
+              <div className="academy-law-entry"><strong>Ask what remains open:</strong><p>Which questions does the perspective acknowledge as unresolved? What would count as a reason to revise its claims?</p></div>
+            </div>
+            <p>Fair comparison means describing a position in terms that informed supporters would recognise, then examining its arguments and limits. It does not mean pretending that all positions have equal empirical support for every claim.</p>
+
+            <h3>7. Evidence, interpretation and personal conviction</h3>
+            <p>Evidence should be judged in relation to the claim. If someone claims that a breathing practice changes heart rate, physiological measurement may be relevant. If someone claims that the practice connects them with the sacred, their account can describe personal meaning, while not independently proving a universal metaphysical explanation. If someone claims that a particular brain process is necessary for a cognitive task, relevant scientific research can be examined.</p>
+            <p>Three statements can sound similar while making different kinds of claims:</p>
+            <ul>
+              <li><strong>Observation:</strong> “During the exercise, I noticed my breathing slow.”</li>
+              <li><strong>Interpretation:</strong> “The slower breathing helped me feel calmer.”</li>
+              <li><strong>Metaphysical claim:</strong> “The exercise connected my spirit to a universal field.”</li>
+            </ul>
+            <p>The first can be recorded as an experience. The second is an interpretation that may be explored and compared with research. The third expresses a spiritual or metaphysical interpretation and needs to be identified as such. Keeping these distinctions clear protects both intellectual honesty and personal meaning.</p>
+
+            <h3>8. Practice: build a fair comparison</h3>
+            <ol>
+              <li>Choose one question, such as “What is consciousness?” or “What makes a person the same person over time?”</li>
+              <li>Write one materialist or physicalist answer using a reliable introductory source.</li>
+              <li>Write one dualist answer, making clear which kind of dualism you mean.</li>
+              <li>Choose one specific spiritual or religious tradition and describe its view using a source from that tradition or a careful academic study.</li>
+              <li>For each answer, record its main claim, method of knowing, strongest question and unresolved issue.</li>
+              <li>Write what you currently find persuasive, what you do not know and what evidence or argument could change your view.</li>
+            </ol>
+            <p>Do not select a whole religion as if it had one simple position. Name the school, text, community or teacher whose view you are describing, and distinguish their words from your own summary.</p>
+
+            <h3>9. Reflection: can you hold a question without rushing to certainty?</h3>
+            <div className="academy-reflection">
+              <strong>Personal inquiry</strong>
+              <p>Which perspective feels most familiar to me, and how did I come to know it?</p>
+              <p>Can I explain a perspective I disagree with in a way its informed supporters would recognise?</p>
+              <p>Am I using scientific evidence to answer a question it can address, or asking it to settle a metaphysical question?</p>
+              <p>Where do personal experience, community tradition and public evidence play different roles in my worldview?</p>
+              <p>What question can I leave open while continuing to learn?</p>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and source context</h3>
+              <p><a href="https://plato.stanford.edu/entries/physicalism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Physicalism</a> — a scholarly overview of physicalist approaches and their philosophical questions.</p>
+              <p><a href="https://plato.stanford.edu/entries/dualism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Dualism</a> — a detailed introduction to varieties of mind–body dualism.</p>
+              <p><a href="https://plato.stanford.edu/entries/idealism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Idealism</a> — an overview of philosophical positions that give mind or experience a fundamental role.</p>
+              <p><a href="https://plato.stanford.edu/entries/panpsychism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Panpsychism</a> — an introduction to theories concerning mind-like properties in nature.</p>
+              <p><a href="https://plato.stanford.edu/entries/aristotle-psychology/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Aristotle's Psychology</a> — context for Aristotle's account of soul and living organisms.</p>
+            </div>
+            <p className="academy-article-editorial-note">A mature worldview is not measured by how quickly it reaches certainty. It is measured by its ability to ask clear questions, recognise the limits of its methods, respect other people and revise its conclusions when there is a good reason to do so.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-worldviews" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-worldviews" lessonTitle="Comparing materialist, dualist and spiritual perspectives" />
         </details>
       </section>
 
