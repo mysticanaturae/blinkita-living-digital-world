@@ -218,8 +218,8 @@ export const LibraryBooks = {
 <style>
 :root{color-scheme:light;--ink:#234b40;--muted:#71847a;--gold:#b58a48;--paper:#fbfaf4}
 .palette-ocean{--ink:#145d70;--gold:#c6a66a;--paper:#f2f8f7}.palette-earth{--ink:#8a4d38;--gold:#bd8b58;--paper:#fbf2e9}.palette-midnight{--ink:#20294c;--gold:#d6b76d;--paper:#f4f3f8}.palette-rose{--ink:#74495d;--gold:#b98a91;--paper:#fbf3f5}
-.font-modern body{font-family:Arial,sans-serif}.font-literary body{font-family:"Palatino Linotype",Palatino,Georgia,serif}
-.width-narrow .book{width:min(680px,100% - 40px)}.width-wide .book{width:min(960px,100% - 40px)}
+.font-modern{font-family:Arial,sans-serif}.font-literary{font-family:"Palatino Linotype",Palatino,Georgia,serif}
+.book.width-narrow{width:min(680px,100% - 40px)}.book.width-wide{width:min(960px,100% - 40px)}
 .cover-editorial{border-bottom:2px solid var(--gold)}.cover-minimal{min-height:52vh;border:0;padding:9vh 7%;background:color-mix(in srgb,var(--ink) 5%,var(--paper))}.cover-botanical{padding:34px;border:1px solid var(--gold);border-radius:22px;background:color-mix(in srgb,var(--ink) 7%,var(--paper))}.cover-celestial{min-height:72vh;padding:8%;border-radius:8px;background:linear-gradient(145deg,color-mix(in srgb,var(--ink) 88%,#101827),var(--ink));color:#fff}
 .cover-celestial h1,.cover-celestial .subtitle,.cover-celestial .author,.cover-celestial .description{color:#fff}.cover-celestial .brand{color:#e4c783}
 .cover.align-left{align-items:flex-start;text-align:left}.cover.align-center{align-items:center;text-align:center}.cover.align-center .subtitle,.cover.align-center .description{margin-left:auto;margin-right:auto}
