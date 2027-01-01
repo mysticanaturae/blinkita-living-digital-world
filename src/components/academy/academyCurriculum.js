@@ -669,37 +669,70 @@ export const academyDomains = [
     id: "resilience",
     number: "11",
     name: "BLINKITA RESILIENCE",
-    essence: "Practical preparedness, adaptability, self-reliance and the capacity to respond wisely to disruption.",
+    essence: "The capacity to prepare wisely, protect essential needs, adapt through disruption and recover with dignity as individuals, families and communities.",
     programOutlines: [
       {
         id: "resilience-foundations",
-        name: "LIFE SKILLS & PRACTICAL RESILIENCE · KNOWLEDGE PROGRAM",
-        description: "Build practical knowledge for everyday security, emergency readiness, household resilience and responsible adaptation.",
+        name: "PERSONAL, FAMILY & HOUSEHOLD RESILIENCE · KNOWLEDGE PROGRAM",
+        description: "Build a grounded understanding of risk, household continuity, essential needs, health readiness, financial stability and emotional recovery. The program develops practical judgement without fear-based predictions or one-size-fits-all emergency rules.",
         modules: [
-          { title: "Personal and Household Preparedness", lessons: ["Assessing everyday risks without fear", "Creating a practical household preparedness plan", "Essential supplies, documents and communication plans", "Planning for children, older people and access needs"] },
-          { title: "Water, Food, Shelter and Energy", lessons: ["Safe water storage and basic treatment principles", "Food planning, storage and household growing", "Shelter, sanitation and household safety", "Understanding backup energy and essential services"] },
-          { title: "Responding to Emergencies", lessons: ["Recognising hazards and reliable alerts", "Basic first aid and when to seek emergency care", "Evacuation, sheltering and family communication", "Community response, recovery and mutual support"] }
+          { title: "Risk Literacy and Everyday Preparedness", lessons: ["Understand hazards, exposure, vulnerability and capacity", "Distinguish a hazard from the risk it creates", "Use reliable local alerts and official information", "Assess risk proportionately without panic or false certainty"] },
+          { title: "Family Safety and Household Continuity", lessons: ["Map the needs and responsibilities of everyone in a household", "Plan for children, older adults, disability and access needs", "Prepare contacts, meeting points and communication alternatives", "Organise essential documents, medication information and emergency contacts securely"] },
+          { title: "Water, Food, Sanitation and Essential Supplies", lessons: ["Understand safe water storage and treatment principles", "Plan food supplies around household needs and local conditions", "Maintain hygiene, sanitation and safe waste practices during disruption", "Review essential supplies, storage conditions and realistic rotation"] },
+          { title: "Shelter, Weather and Physical Safety", lessons: ["Recognise common household and environmental hazards", "Understand sheltering, evacuation and safe decision-making", "Prepare for storms, flooding, heat, fire and other locally relevant hazards", "Know when a situation exceeds personal skills and requires trained responders"] },
+          { title: "Health Readiness and First Aid Awareness", lessons: ["Understand the role and limits of first aid", "Recognise urgent warning signs and seek emergency assistance", "Learn why practical first-aid and CPR skills require recognised training", "Plan continuity for medicines, health records and essential care needs"] },
+          { title: "Financial Resilience and Household Resources", lessons: ["Map essential expenses, income dependencies and financial obligations", "Build a realistic emergency savings and cash-flow plan", "Prepare for interrupted income, payment systems or access to banking", "Recognise scams, predatory offers and high-pressure financial decisions during crises"] },
+          { title: "Psychological Resilience and Human Recovery", lessons: ["Understand stress responses and the value of supportive routines", "Use grounding, rest and connection without treating them as substitutes for care", "Recognise when distress requires qualified mental-health support", "Understand grief, uncertainty and recovery without demanding a positive outcome"] }
+        ]
+      },
+      {
+        id: "resilience-community-systems",
+        name: "COMMUNITY RESILIENCE & INTERDEPENDENT SYSTEMS · KNOWLEDGE PROGRAM",
+        description: "Explore how communities prepare, coordinate and recover when essential services or social systems are disrupted. Learners examine local knowledge, infrastructure, mutual aid, inclusive planning and the dependencies that connect households to wider systems.",
+        modules: [
+          { title: "Community Networks and Mutual Support", lessons: ["Identify trusted local relationships and support networks", "Understand mutual aid, volunteering and community-led response", "Share resources fairly while respecting consent and boundaries", "Include people who are isolated, underserved or easily overlooked"] },
+          { title: "Essential Services and Infrastructure", lessons: ["Understand dependencies among water, power, transport and communications", "Explore how service interruptions can affect one another", "Identify local authorities, utilities and emergency service roles", "Plan for service disruption using verified local information"] },
+          { title: "Climate, Geography and Local Risk", lessons: ["Read local maps and identify environmental exposure", "Understand storms, flooding, heat, drought and coastal hazards", "Use local history and community knowledge alongside reliable data", "Distinguish long-term climate trends from short-term forecasts and warnings"] },
+          { title: "Communication, Trust and Information Resilience", lessons: ["Verify urgent information before sharing it", "Recognise rumours, manipulated media and misleading emergency claims", "Communicate clearly when networks or power are unreliable", "Protect privacy and avoid exposing vulnerable people during emergencies"] },
+          { title: "Collective Preparedness and Responsible Coordination", lessons: ["Understand the difference between community support and professional response", "Clarify roles, decision-making and accountability in shared plans", "Coordinate help without creating unsafe or untrained interventions", "Review lessons after an exercise or disruption and improve the plan"] }
         ]
       },
       {
         id: "resilience-practice",
-        name: "PRACTICAL READINESS · EXPERIENCE PROGRAM",
-        description: "Translate learning into a realistic household and community readiness plan, with skills practice appropriate to local conditions.",
+        name: "PRACTICAL READINESS & HOUSEHOLD CONTINUITY · EXPERIENCE PROGRAM",
+        description: "Turn knowledge into a flexible plan that reflects the learner's actual household, location, resources and responsibilities. Activities focus on safe preparation, practice, review and knowing when qualified help is needed.",
         modules: [
-          { title: "Build Your Readiness Plan", lessons: ["Map local risks and available resources", "Prepare a household communication plan", "Review water, food, health and energy needs", "Identify trusted local services and support networks"] },
-          { title: "Practise and Improve", lessons: ["Run a simple family communication exercise", "Review and rotate essential supplies", "Practise safe responses within your training", "Update the plan after feedback and changing conditions"] }
+          { title: "Create a Personal and Household Risk Map", lessons: ["List locally relevant hazards and household vulnerabilities", "Map essential places, trusted contacts and available services", "Identify critical needs, dependencies and practical limits", "Choose a small number of realistic priorities for improvement"] },
+          { title: "Build a Family Communication and Safety Plan", lessons: ["Create a contact list and agreed meeting arrangements", "Plan for separated family members and interrupted communications", "Discuss age-appropriate roles with children without frightening them", "Review evacuation and shelter options using local official guidance"] },
+          { title: "Prepare Essential Resources", lessons: ["Review water, food, hygiene and household supply needs", "Check safe storage, expiry dates and rotation routines", "Plan for power interruptions and essential device charging", "Make a practical checklist that can be maintained within the household budget"] },
+          { title: "Strengthen Health and Care Continuity", lessons: ["Organise essential health contacts and care information securely", "Identify nearby clinics, pharmacies and emergency services", "Find recognised first-aid and CPR training opportunities", "Plan support for children, older people, pets and people with additional needs"] },
+          { title: "Protect Financial and Digital Continuity", lessons: ["Prepare a simple household cash-flow and emergency expense overview", "Secure copies of important documents and account recovery information", "Review password, device and backup practices", "Identify trusted ways to access money and communicate if systems are unavailable"] },
+          { title: "Practise, Review and Improve", lessons: ["Run a calm household tabletop exercise using a realistic scenario", "Practise communication and decision-making without creating unsafe conditions", "Record what worked, what was unclear and what support is missing", "Update the plan when household needs, local risks or official guidance change"] }
+        ]
+      },
+      {
+        id: "resilience-recovery",
+        name: "ADAPTATION, RECOVERY & REGENERATIVE CAPACITY · EXPERIENCE PROGRAM",
+        description: "Develop the capacity to adapt after disruption, learn from difficult experiences and rebuild supportive routines and relationships. Recovery is not linear, and resilience does not mean enduring harm without help.",
+        modules: [
+          { title: "Stabilise and Re-establish Essential Needs", lessons: ["Prioritise immediate safety and essential needs after disruption", "Use trusted services and qualified support when available", "Re-establish routines gradually and realistically", "Recognise limits and avoid taking on responsibilities beyond capacity"] },
+          { title: "Emotional Support, Grief and Change", lessons: ["Make space for different responses to loss and uncertainty", "Offer practical support without forcing disclosure or optimism", "Recognise signs that professional support may be needed", "Respect cultural, family and individual ways of grieving and rebuilding"] },
+          { title: "Learn, Adapt and Strengthen Capacity", lessons: ["Review decisions and outcomes without blame", "Identify which systems and relationships supported recovery", "Adapt plans in response to new evidence and changing needs", "Turn lessons into practical improvements for the next cycle"] },
+          { title: "Resilience Contribution Project", lessons: ["Choose one realistic improvement for a household or community", "Consult the people affected and respect their priorities", "Create a practical resource, plan or small collaborative action", "Evaluate usefulness, limitations and responsible next steps"] }
         ]
       }
     ],
     knowledge: [
-      { title: "Personal & Household Preparedness", description: "Learn practical planning for disruptions, emergencies and changing circumstances.", status: "coming-soon" },
-      { title: "Water, Food & Household Resilience", description: "Explore safe water, food storage, household growing, sanitation and essential resources.", status: "coming-soon" },
-      { title: "First Aid & Emergency Awareness", description: "Understand basic first-aid principles, emergency communication and when to seek professional help.", status: "coming-soon" },
-      { title: "Community Resilience & Recovery", description: "Study mutual aid, local resources, preparedness networks and recovery after disruption.", status: "coming-soon" }
+      { title: "Personal, Family & Household Resilience", description: "Understand risk literacy, family safety, essential needs, health readiness and emotional recovery.", status: "coming-soon" },
+      { title: "Community Resilience & Interdependent Systems", description: "Explore mutual aid, essential services, infrastructure, local hazards and inclusive community preparedness.", status: "coming-soon" },
+      { title: "Financial, Information & Digital Continuity", description: "Learn how households can protect essential resources, verify information and maintain access to important records and communication.", status: "coming-soon" },
+      { title: "Adaptation, Recovery & Regenerative Capacity", description: "Study how individuals and communities recover, learn and strengthen their capacity after disruption.", status: "coming-soon" }
     ],
     experience: [
-      { title: "My Household Readiness Plan", description: "Create and periodically review a realistic plan suited to your household and location.", status: "coming-soon" },
-      { title: "Practical Skills & Preparedness Exercises", description: "Practise appropriate everyday readiness skills and identify where certified training is needed.", status: "coming-soon" }
+      { title: "My Household Readiness Plan", description: "Create and periodically review a realistic plan suited to your household, location and available resources.", status: "coming-soon" },
+      { title: "Family Communication & Safety Exercise", description: "Practise calm communication, agreed contacts and safe decision-making using realistic scenarios.", status: "coming-soon" },
+      { title: "Community Resilience Contribution", description: "Create a useful local resource, practical improvement or collaborative action with the people it is intended to support.", status: "coming-soon" },
+      { title: "Recovery & Adaptation Reflection", description: "Reflect on a change or disruption, identify support and learning, and define a realistic next step.", status: "coming-soon" }
     ]
   },
   {
