@@ -162,18 +162,19 @@ const academyDomainCertifications = [
   },
   {
     domainId: "resilience",
-    title: "RESILIENCE · Personal & Household Readiness Portfolio",
-    purpose: "Demonstrate practical preparedness and the ability to create a realistic, locally appropriate plan for household and community resilience.",
-    task: "Prepare a household or small-community readiness portfolio. Assess relevant local risks, identify trusted information and services, document communication arrangements, and plan for essential needs such as water, food, health, shelter and energy. Adapt the work to local conditions and identify where qualified training or emergency services are necessary.",
+    title: "RESILIENCE · Household & Community Continuity Portfolio",
+    purpose: "Demonstrate the ability to assess relevant risks, protect essential needs, coordinate appropriate support and plan for responsible recovery in a real local context.",
+    task: "Prepare a household or small-community resilience portfolio. Assess locally relevant hazards and dependencies; identify trusted alerts, services and support networks; document communication arrangements; and create practical continuity plans for water, food, shelter, health, energy, finances and essential information. Include the needs of children, older people, people with disabilities and other dependants where relevant. Add a realistic practice exercise and a recovery review. Identify clearly where certified training, qualified professionals or emergency services are required.",
     evidence: [
-      "A proportionate local risk and resource assessment.",
-      "A household or group communication and contact plan.",
-      "A practical outline for essential supplies and continuity needs.",
-      "A response plan for relevant scenarios, including accessibility and dependants.",
-      "A review schedule and clear identification of training or professional support still needed."
+      "A proportionate local risk, resource and essential-service dependency assessment.",
+      "A household or group communication plan with accessible arrangements and trusted contacts.",
+      "A practical continuity plan for essential supplies, health needs, financial access and important information.",
+      "A safe response outline for relevant scenarios, adapted to local official guidance and household needs.",
+      "A short exercise review identifying strengths, gaps and realistic improvements.",
+      "A recovery and adaptation plan, including support networks and the limits of personal competence."
     ],
-    formats: ["Written readiness portfolio", "Household plan and checklists", "Recorded walkthrough with supporting documents", "Visual resource and communication map"],
-    criteria: ["Realism and suitability to local conditions", "Accuracy and use of reliable guidance", "Clarity and practicality of the plan", "Consideration of different needs and vulnerabilities", "Safety, adaptability and responsible limits"]
+    formats: ["Written resilience portfolio", "Household or community continuity plan with checklists", "Recorded walkthrough with supporting documents", "Visual risk, resource and communication map"],
+    criteria: ["Realism and suitability to local conditions", "Accuracy and use of reliable local guidance", "Clarity and practicality of continuity planning", "Inclusion of different needs and vulnerabilities", "Safety, ethical coordination and recognition of professional limits", "Capacity to review, adapt and recover responsibly"]
   },
   {
     domainId: "creation",
