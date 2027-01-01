@@ -74,10 +74,10 @@ $$EOE"""
     def test_ecliptic_longitude_and_apparent_direction(self):
         self.assertGreaterEqual(generator.ecliptic_longitude(0, 0), 0)
         self.assertLess(generator.ecliptic_longitude(0, 0), 360)
-        self.assertEqual(
-            generator.ecliptic_longitude(0.1, 0) > generator.ecliptic_longitude(359.9, 0),
-            False,
-        )
+        previous = (None, 359.9, 0.0)
+        current = (None, 0.1, 0.0)
+        self.assertEqual(generator.apparent_direction(previous, current), "direct")
+        self.assertEqual(generator.apparent_direction(current, previous), "retrograde")
 
 
 if __name__ == "__main__":

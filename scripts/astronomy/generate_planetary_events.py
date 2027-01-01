@@ -183,6 +183,13 @@ def ecliptic_longitude(ra_deg: float, dec_deg: float) -> float:
     return longitude % 360.0
 
 
+def apparent_direction(previous_position: tuple, current_position: tuple) -> str:
+    previous_longitude = ecliptic_longitude(previous_position[1], previous_position[2])
+    current_longitude = ecliptic_longitude(current_position[1], current_position[2])
+    delta_longitude = (current_longitude - previous_longitude + 180) % 360 - 180
+    return "retrograde" if delta_longitude < 0 else "direct"
+
+
 def event_record(body: tuple[str, str, str], stamp: datetime, ra: float, dec: float,
                  from_constellation: str, to_constellation: str, direction: str) -> dict:
     local = stamp.astimezone(BELIZE)
@@ -240,8 +247,7 @@ def crossings_for_body(features: list[dict], body: tuple[str, str, str]) -> list
             direction_left = (previous_position[0], previous_position[1], previous_position[2])
             direction_right = (stamp, ra, dec)
 
-        delta_lon = (ecliptic_longitude(direction_right[1], direction_right[2]) - ecliptic_longitude(direction_left[1], direction_left[2]) + 180) % 360 - 180
-        direction = "retrograde" if delta_lon < 0 else "direct"
+        direction = apparent_direction(direction_left, direction_right)
         events.append(event_record(body, stamp, ra, dec, old_name, current, direction))
 
     return events
