@@ -1542,39 +1542,40 @@ const academyQuestionBank = {
       "explanation": "Separating observation from interpretation supports curiosity and better-informed choices. It does not invalidate the emotional experience."
     }
   ],
-  "academy-article-spirit-105-laws-origins": [
+
+  "academy-article-spirit-105-laws-comparison": [
     {
-      "question": "What does the Studypool copy establish about the attribution to Dr Jeanine?",
+      "question": "Why is the Free-Ebooks PDF selected as the provisional base witness?",
       "options": [
-        "It independently proves Dr Jeanine wrote the original 105-law text.",
-        "It shows that a user-generated copy carries that attribution, but does not independently verify authorship.",
-        "It proves that Dr Jeanine and Nunchi Melchizadek are the same person.",
-        "It establishes the original publication date."
-      ],
-      "correctIndex": 1,
-      "explanation": "A user-uploaded document can preserve an attribution, but that alone does not verify the identity or authorship of the person named."
-    },
-    {
-      "question": "Why is the phrase “presented by” not sufficient proof of original authorship?",
-      "options": [
-        "Because presenters can never be authors.",
-        "Because all online attributions are false.",
-        "Because presenting, compiling, editing, uploading and originally writing a text can be different roles.",
-        "Because only printed books can have authors."
+        "It is proven to be the original publication.",
+        "Its title page identifies the original author.",
+        "It provides a paginated, accessible working copy of the numbered collection, while its authority remains unverified.",
+        "It is the only version that contains 105 entries."
       ],
       "correctIndex": 2,
-      "explanation": "The role named by a source should be recorded accurately. More evidence is needed before treating a presenter or uploader as the original author."
+      "explanation": "The choice is an editorial convenience for consistent transcription, not a claim that this PDF is the earliest or authoritative edition."
     },
     {
-      "question": "What is the most accurate conclusion from the digital witnesses reviewed in this lesson?",
+      "question": "What does the wording difference between “God Source” and “Most High Source” tell us?",
       "options": [
-        "The original author and first publication date are fully established.",
-        "Alice Bailey definitely authored the complete list.",
-        "Every website is an independent confirmation of the same author.",
-        "Different attributions and unattributed copies circulate, while original authorship and first publication remain unverified."
+        "It proves the documents have unrelated origins.",
+        "It is a textual variant that should be recorded rather than silently harmonised.",
+        "It proves one version is scientifically accurate.",
+        "It shows that the numbered laws have changed order."
       ],
-      "correctIndex": 3,
-      "explanation": "The located pages document several versions and attributions, but they do not establish a verified origin or an authoritative original edition."
+      "correctIndex": 1,
+      "explanation": "A wording difference is evidence of variation between witnesses. It does not, by itself, establish which wording came first."
+    },
+    {
+      "question": "What is the correct way to handle a spiritual statement presented as a universal law?",
+      "options": [
+        "Treat every numbered statement as a scientific law.",
+        "Reject it because it is not a scientific formula.",
+        "Record its wording and source, then identify its claim category and evidence status separately.",
+        "Assume the most repeated version is the original."
+      ],
+      "correctIndex": 2,
+      "explanation": "Source fidelity and careful classification allow spiritual teachings to be studied respectfully without presenting them as scientifically established laws."
     }
   ],
   "academy-article-spirit-universal-principles": [
