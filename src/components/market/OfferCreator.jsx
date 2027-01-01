@@ -59,8 +59,8 @@ async function waitForMediaSegment(media, seconds) {
   });
 }
 
-async function transcribeLocalMedia(blob, onProgress) {
-  const media = document.createElement(blob.type.startsWith("video/") ? "video" : "audio");
+async function transcribeLocalMedia(blob, category, onProgress) {
+  const media = document.createElement(category === "video" || blob.type.startsWith("video/") ? "video" : "audio");
   const objectUrl = URL.createObjectURL(blob);
   media.preload = "auto";
   media.src = objectUrl;
@@ -204,7 +204,7 @@ export default function OfferCreator() {
     try {
       const record = await CreativeArchive.get(selected.id);
       if (!record?.blob) throw new Error("The original media file could not be found in Creative Archive.");
-      const transcript = await transcribeLocalMedia(record.blob, setTranscribeProgress);
+      const transcript = await transcribeLocalMedia(record.blob, selected.category, setTranscribeProgress);
       setMediaTranscript(transcript);
       setSourceMaterial(current => [current.replace(mediaTranscript, "").trim(), transcript].filter(Boolean).join("\n\n"));
       setNotice("The media has been transcribed. Review the transcript below, then prepare the offer with BLINKITA AI.");
@@ -342,7 +342,7 @@ export default function OfferCreator() {
               </div>
               <div className="offer-ai-source">
                 <label htmlFor="offer-source-material">SOURCE MATERIAL FOR AI</label>
-                <p>BLINKITA can extract speech from audio and video files in your Archive. The original stays unchanged. Audio is processed in short segments through the connected AI transcription service.</p>
+                <p>BLINKITA can extract speech from audio and video files in your Archive. The original stays unchanged. Audio is processed in short segments through the connected AI transcription service. Playback runs in real time while the transcript is created.</p>
                 {["audio", "video"].includes(selected.category) && <div className="offer-media-transcription">
                   <button type="button" className="market-save-draft" onClick={transcribeSelectedMedia} disabled={transcribeBusy}>{transcribeBusy ? "TRANSCRIBING MEDIA..." : mediaTranscript ? "↻ TRANSCRIBE AGAIN" : "✧ TRANSCRIBE ORIGINAL MEDIA"}</button>
                   {transcribeProgress && <p role="status">{transcribeProgress}</p>}
