@@ -1827,6 +1827,42 @@ const academyQuestionBank = {
       "correctIndex": 1,
       "explanation": "The lesson distinguishes ordinary empathy and inference from extraordinary claims of information transfer without ordinary sensory communication."
     }
+  ],
+
+  "academy-article-spirit-principle-reflective-question": [
+    {
+      "question": "Why should you identify what kind of statement a principle makes before applying it?",
+      "options": [
+        "Because every spiritual principle is a scientific law.",
+        "Because ethical values, metaphysical beliefs and empirical claims require different kinds of examination.",
+        "Because a principle should never be questioned.",
+        "Because all principles have the same meaning in every context."
+      ],
+      "correctIndex": 1,
+      "explanation": "Classifying a statement helps prevent beliefs, values and empirical claims from being treated as if they had the same evidence status."
+    },
+    {
+      "question": "Which is the most responsible reflective rewrite of 'Everything happens for a reason'?",
+      "options": [
+        "Every painful event was necessary and deserved.",
+        "People who suffer must discover the lesson immediately.",
+        "What meaning, if any, can I make from this experience without assuming it was deserved or necessary?",
+        "There is no possible way to make meaning from difficult experiences."
+      ],
+      "correctIndex": 2,
+      "explanation": "The open question allows personal meaning without blaming people or declaring that suffering was intended."
+    },
+    {
+      "question": "What is the purpose of asking 'What makes you say that?' in the Project Zero thinking routine?",
+      "options": [
+        "To force learners to agree with the teacher.",
+        "To replace evidence with confidence.",
+        "To make the reasoning and evidence behind an interpretation visible.",
+        "To prove that every interpretation is equally accurate."
+      ],
+      "correctIndex": 2,
+      "explanation": "Project Zero's routine encourages learners to explain what supports their interpretation and consider multiple perspectives."
+    }
   ]
 };
 
