@@ -204,7 +204,7 @@ test("POST rejects manuscripts above the safe analysis size", async () => {
   const response = createResponse();
   await bookAssistantHandler({
     method: "POST",
-    body: { action: "prepare", book: { chapters: [{ content: "x".repeat(350001) }] } }
+    body: { action: "prepare", book: { chapters: [{ content: "x".repeat(1400001) }] } }
   }, response);
   assert.equal(response.statusCode, 413);
   assert.equal(response.body.code, "MANUSCRIPT_TOO_LARGE");
