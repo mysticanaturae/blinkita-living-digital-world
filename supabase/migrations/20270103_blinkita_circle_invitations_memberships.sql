@@ -68,18 +68,31 @@ using (
 );
 
 -- Invitation rows and hashes are visible only to the owning Circle account.
+-- Separate policies allow owners to revoke old links even after changing visibility.
 drop policy if exists "Circle owners manage invitations"
   on public.blinkita_circle_invitations;
-create policy "Circle owners manage invitations"
+drop policy if exists "Circle owners read invitations"
+  on public.blinkita_circle_invitations;
+drop policy if exists "Circle owners create invitations"
+  on public.blinkita_circle_invitations;
+drop policy if exists "Circle owners update invitations"
+  on public.blinkita_circle_invitations;
+drop policy if exists "Circle owners delete invitations"
+  on public.blinkita_circle_invitations;
+
+create policy "Circle owners read invitations"
 on public.blinkita_circle_invitations
-for all to authenticated
+for select to authenticated
 using (
-  invited_by = auth.uid()
-  and exists (
+  exists (
     select 1 from public.blinkita_public_circles c
     where c.id = circle_id and c.owner_user_id = auth.uid()
   )
-)
+);
+
+create policy "Circle owners create invitations"
+on public.blinkita_circle_invitations
+for insert to authenticated
 with check (
   invited_by = auth.uid()
   and exists (
@@ -91,18 +104,57 @@ with check (
   )
 );
 
+create policy "Circle owners update invitations"
+on public.blinkita_circle_invitations
+for update to authenticated
+using (
+  exists (
+    select 1 from public.blinkita_public_circles c
+    where c.id = circle_id and c.owner_user_id = auth.uid()
+  )
+)
+with check (
+  exists (
+    select 1 from public.blinkita_public_circles c
+    where c.id = circle_id and c.owner_user_id = auth.uid()
+  )
+);
+
+create policy "Circle owners delete invitations"
+on public.blinkita_circle_invitations
+for delete to authenticated
+using (
+  exists (
+    select 1 from public.blinkita_public_circles c
+    where c.id = circle_id and c.owner_user_id = auth.uid()
+  )
+);
+
+-- SECURITY DEFINER avoids a circular RLS dependency between Circle visibility
+-- and membership visibility while still checking the authenticated account.
+create or replace function public.blinkita_is_circle_member(p_circle_id uuid, p_user_id uuid)
+returns boolean
+language sql
+stable
+security definer
+set search_path = public, pg_temp
+as $
+  select exists (
+    select 1 from public.blinkita_circle_memberships m
+    where m.circle_id = p_circle_id and m.member_user_id = p_user_id
+  );
+$;
+
+revoke all on function public.blinkita_is_circle_member(uuid, uuid) from public;
+grant execute on function public.blinkita_is_circle_member(uuid, uuid) to authenticated;
+
 -- A member can read a Circle after successfully accepting an invitation.
 drop policy if exists "Members can view joined Circles"
   on public.blinkita_public_circles;
 create policy "Members can view joined Circles"
 on public.blinkita_public_circles
 for select to authenticated
-using (
-  exists (
-    select 1 from public.blinkita_circle_memberships m
-    where m.circle_id = id and m.member_user_id = auth.uid()
-  )
-);
+using (public.blinkita_is_circle_member(id, auth.uid()));
 
 -- The invitation token is checked and consumed atomically. The caller's identity
 -- comes exclusively from auth.uid(); clients cannot nominate another member.
@@ -128,13 +180,10 @@ begin
   select * into v_invitation
   from public.blinkita_circle_invitations i
   where i.token_hash = p_token_hash
-    and i.accepted_at is null
-    and i.revoked_at is null
-    and i.expires_at > now()
   for update;
 
-  if not found then
-    raise exception 'This Circle invitation is invalid, expired or has already been used.';
+  if not found or v_invitation.revoked_at is not null or v_invitation.expires_at <= now() then
+    raise exception 'This Circle invitation is invalid, expired or has been revoked.';
   end if;
 
   select * into v_circle
@@ -145,6 +194,15 @@ begin
 
   if not found then
     raise exception 'This Circle is no longer accepting invitations.';
+  end if;
+
+  -- Safe retry support for browser reloads and React development StrictMode.
+  if v_invitation.accepted_at is not null then
+    if v_invitation.accepted_by = v_user_id then
+      return query select v_circle.id, v_circle.name;
+      return;
+    end if;
+    raise exception 'This Circle invitation has already been used.';
   end if;
 
   if v_circle.owner_user_id = v_user_id then
