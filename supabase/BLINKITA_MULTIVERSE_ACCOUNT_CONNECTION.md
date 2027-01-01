@@ -9,7 +9,9 @@ The Community account connection creates a private association between the Creat
 - Lets a Creator explicitly save a curated public profile.
 - Requires an explicit consent flag before a profile can become discoverable.
 - Allows a Creator to turn public discovery off without deleting the profile.
-- Reads only discoverable public profiles, active discoverable Circles and published public listing references.
+- Provides a public Creator directory for visitors, including discoverable active Circles and published public listing references beneath each opted-in profile.
+- Refreshes the directory after a Creator changes their public visibility.
+- Displays locality and country only as entered by the Creator; it does not infer coordinates or expose precise location.
 
 ## What it does not do
 
@@ -37,4 +39,4 @@ All account-owned writes derive `user_id` or `owner_user_id` from the active Sup
 
 ## Current implementation boundary
 
-The Community panel exposes the private local Creator identity link and, after linking, a curated Creator profile editor. The editor saves the profile privately by default and requires a separate explicit consent checkbox before enabling public discovery. A creator can switch public visibility off while retaining their saved profile. Circle cloud service methods are available, but local Ambassador and Circle records are not silently synchronized. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
+The Community panel exposes the private local Creator identity link and, after linking, a curated Creator profile editor. The editor saves the profile privately by default and requires a separate explicit consent checkbox before enabling public discovery. A creator can switch public visibility off while retaining their saved profile. The public directory reads only opted-in profiles, their active discoverable Circles and published public listing references. It does not display account emails or internal Creator IDs, and it uses creator-entered locality text rather than map coordinates. Circle cloud service methods are available, but local Ambassador and Circle records are not silently synchronized. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
