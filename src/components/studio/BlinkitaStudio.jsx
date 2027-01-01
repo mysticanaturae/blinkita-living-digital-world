@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import "./BlinkitaStudio.css";
 import {
@@ -7,15 +7,44 @@ import {
   StudioProjects
 } from "../../core/studio/StudioProjects";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
+import { CreativeArchive } from "../../core/library/CreativeArchive";
 
 const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
 function BookWorkspace({ project, onUpdate, onClose }) {
   const navigate = useNavigate();
-  const book = project.book || { subtitle: "", author: "", language: "en", copyright: "", audience: "", promise: "", voice: "", chapters: [] };
+  const book = project.book || { subtitle: "", author: "", language: "en", copyright: "", coverImage: null, backCoverText: "", backCoverImage: null, audience: "", promise: "", voice: "", chapters: [] };
   const [activeChapterId, setActiveChapterId] = useState(book.chapters[0]?.id || "");
   const [publishNotice, setPublishNotice] = useState("");
   const [isPublished, setIsPublished] = useState(false);
+  const [imageUrls, setImageUrls] = useState({});
+  const [imageNotice, setImageNotice] = useState("");
+  useEffect(() => {
+    let active = true;
+    const refs = [book.coverImage, book.backCoverImage, ...book.chapters.map(chapter => chapter.image)].filter(Boolean);
+    const ids = [...new Set(refs.map(item => item.assetId).filter(Boolean))];
+    const urls = {};
+    Promise.all(ids.map(async id => { const record = await CreativeArchive.get(id); if (record?.blob) urls[id] = URL.createObjectURL(record.blob); }))
+      .then(() => { if (active) setImageUrls(urls); else Object.values(urls).forEach(URL.revokeObjectURL); });
+    return () => { active = false; Object.values(urls).forEach(URL.revokeObjectURL); };
+  }, [book.coverImage?.assetId, book.backCoverImage?.assetId, book.chapters.map(chapter => chapter.image?.assetId || "").join("|")]);
+
+  async function addBookImage(file, target, chapterId = null) {
+    if (!file) return;
+    if (!file.type.startsWith("image/")) { setImageNotice("Please choose an image file."); return; }
+    if (file.size > 20 * 1024 * 1024) { setImageNotice("Images must be 20 MB or smaller. Resize very large originals before importing."); return; }
+    const result = await CreativeArchive.addFiles([file], { tags: "book artwork" });
+    if (!result[0]?.ok) { setImageNotice("The image could not be saved to your Creative Archive."); return; }
+    const reference = { assetId: result[0].asset.id, name: result[0].asset.name, type: result[0].asset.type };
+    if (target === "chapter") updateChapter(chapterId, { image: reference });
+    else updateBook({ [target]: reference });
+    setImageNotice("Image added. The original is preserved in your Creative Archive.");
+  }
+
+  function removeBookImage(target, chapterId = null) {
+    if (target === "chapter") updateChapter(chapterId, { image: null, imageCaption: "" });
+    else updateBook({ [target]: null });
+  }
   const activeChapter = book.chapters.find(chapter => chapter.id === activeChapterId) || book.chapters[0];
 
   function updateBook(patch) {
@@ -112,6 +141,16 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     URL.revokeObjectURL(url);
   }
 
+  async function exportDigitalEdition() {
+    const edition = await LibraryBooks.exportHtml({ ...project, book });
+    if (!edition) return;
+    const blob = new Blob([edition.content], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url; link.download = edition.filename; link.click();
+    URL.revokeObjectURL(url);
+  }
+
   function exportManuscript() {
     const lines = [
       project.title,
@@ -181,6 +220,7 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           </div>
           <button type="button" className="studio-add-chapter" onClick={addChapter}>＋ ADD A CHAPTER</button>
           <button type="button" className="studio-export-button" onClick={exportManuscript}>↓ EXPORT MANUSCRIPT (.TXT)</button>
+          <button type="button" className="studio-export-button" onClick={exportDigitalEdition}>↓ EXPORT DESIGNED EBOOK (.HTML)</button>
           <button type="button" className="studio-publish-button" onClick={publishBook}>PUBLISH READING EDITION →</button>
           {publishNotice && <p className="studio-publish-notice" role="status">{publishNotice}</p>}
           {isPublished && <button type="button" className="studio-secondary-button studio-open-library-button" onClick={() => navigate("/world/library")}>OPEN MY LIBRARY ↗</button>}
@@ -228,6 +268,33 @@ function BookWorkspace({ project, onUpdate, onClose }) {
             </div>
           </details>
 
+          <details className="studio-book-planning" open>
+            <summary>COVER & BOOK DESIGN <span>Front cover, back cover and visual identity</span></summary>
+            <div className="studio-book-foundation-grid">
+              <div className="studio-book-art-field">
+                <span className="studio-section-eyebrow">FRONT COVER ARTWORK</span>
+                {book.coverImage?.assetId && imageUrls[book.coverImage.assetId] ? <img className="studio-book-art-preview" src={imageUrls[book.coverImage.assetId]} alt="Front cover artwork preview" /> : <div className="studio-book-art-placeholder">Your cover image will appear here</div>}
+                <label className="studio-import-art-button">＋ ADD COVER IMAGE<input type="file" accept="image/*" onChange={event => { addBookImage(event.target.files?.[0], "coverImage"); event.target.value = ""; }} /></label>
+                {book.coverImage && <button type="button" className="studio-delete-button" onClick={() => removeBookImage("coverImage")}>REMOVE COVER IMAGE</button>}
+              </div>
+              <div className="studio-book-art-field">
+                <span className="studio-section-eyebrow">BACK COVER ARTWORK</span>
+                {book.backCoverImage?.assetId && imageUrls[book.backCoverImage.assetId] ? <img className="studio-book-art-preview" src={imageUrls[book.backCoverImage.assetId]} alt="Back cover artwork preview" /> : <div className="studio-book-art-placeholder">Optional back cover image</div>}
+                <label className="studio-import-art-button">＋ ADD BACK COVER IMAGE<input type="file" accept="image/*" onChange={event => { addBookImage(event.target.files?.[0], "backCoverImage"); event.target.value = ""; }} /></label>
+                {book.backCoverImage && <button type="button" className="studio-delete-button" onClick={() => removeBookImage("backCoverImage")}>REMOVE BACK COVER IMAGE</button>}
+              </div>
+              <label className="studio-field studio-book-backcopy"><span>BACK COVER TEXT / BOOK DESCRIPTION</span><textarea rows={5} value={book.backCoverText || ""} onChange={event => updateBook({ backCoverText: event.target.value })} placeholder="Write the description readers will find on the back cover..." /></label>
+            </div>
+            <div className="studio-book-mockup-preview">
+              <span className="studio-section-eyebrow">LIVE COVER MOCKUP</span>
+              <div className="studio-book-mockup">
+                {book.coverImage?.assetId && imageUrls[book.coverImage.assetId] && <img src={imageUrls[book.coverImage.assetId]} alt="" /> }
+                <strong>{project.title}</strong>{book.subtitle && <span>{book.subtitle}</span>}{book.author && <small>{book.author}</small>}
+              </div>
+              <p>Preview of the cover composition. A full drag-and-drop layout editor and downloadable 3D mockup templates are planned for a later design-tool layer.</p>
+            </div>
+          </details>
+          {imageNotice && <p className="studio-publish-notice" role="status">{imageNotice}</p>}
           {activeChapter ? (
             <div className="studio-chapter-editor">
               <div className="studio-chapter-editor-heading">
@@ -247,6 +314,13 @@ function BookWorkspace({ project, onUpdate, onClose }) {
                 <span>WHAT SHOULD THIS CHAPTER DO?</span>
                 <textarea rows={3} value={activeChapter.purpose} onChange={event => updateChapter(activeChapter.id, { purpose: event.target.value })} placeholder="The key idea, story or question this chapter will explore..." />
               </label>
+              <div className="studio-chapter-image-field">
+                <span className="studio-section-eyebrow">CHAPTER IMAGE</span>
+                {activeChapter.image?.assetId && imageUrls[activeChapter.image.assetId] ? <img className="studio-chapter-image-preview" src={imageUrls[activeChapter.image.assetId]} alt={activeChapter.imageCaption || activeChapter.title} /> : <p>Add a photograph, illustration, diagram or other visual for this chapter.</p>}
+                <label className="studio-import-art-button">＋ ADD / REPLACE CHAPTER IMAGE<input type="file" accept="image/*" onChange={event => { addBookImage(event.target.files?.[0], "chapter", activeChapter.id); event.target.value = ""; }} /></label>
+                {activeChapter.image && <button type="button" className="studio-delete-button" onClick={() => removeBookImage("chapter", activeChapter.id)}>REMOVE IMAGE</button>}
+                {activeChapter.image && <label className="studio-field"><span>IMAGE CAPTION / CREDIT</span><input value={activeChapter.imageCaption || ""} onChange={event => updateChapter(activeChapter.id, { imageCaption: event.target.value })} placeholder="Caption, source or photographer credit" /></label>}
+              </div>
               <label className="studio-field studio-manuscript-field">
                 <span>YOUR MANUSCRIPT</span>
                 <textarea
