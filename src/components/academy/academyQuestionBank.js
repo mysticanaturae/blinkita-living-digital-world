@@ -2380,7 +2380,7 @@ const academyQuestionBank = {
       "correctIndex": 1,
       "explanation": "Practice should be proportionate, informed and attentive to wellbeing. Intensity is not a reliable measure of insight or maturity."
     }
-  ],,
+  ],
 
   "academy-article-spirit-sacred-texts-context": [
     {
