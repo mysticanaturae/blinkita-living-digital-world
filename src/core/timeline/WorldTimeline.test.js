@@ -103,3 +103,27 @@ test("legacy timeline records are merged and malformed legacy data is ignored", 
 
     assert.ok(Array.isArray(timeline));
 });
+
+test("World Timeline includes private Market draft activity from canonical Living Memory", () => {
+    addWorldMemory({
+        id: "timeline-market-draft",
+        type: "market_draft_saved",
+        message: "A private Market book listing draft was saved for: example.pdf.",
+        createdAt: "2027-01-01T12:00:00.000Z",
+        source: "living_world",
+        data: {
+            sourceAssetId: "asset-1",
+            sourceFileName: "example.pdf",
+            draftKind: "book_listing",
+            status: "draft"
+        }
+    });
+
+    const event = WorldTimeline.getTimeline().find(
+        item => item.id === "timeline-market-draft"
+    );
+
+    assert.ok(event);
+    assert.equal(event.type, "Market Draft Saved");
+    assert.match(event.description, /private Market book listing draft/);
+});
