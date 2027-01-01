@@ -40,8 +40,10 @@ test("the 88 IAU regions can each be classified from an interior sky position", 
 
     assert.deepEqual([...samples.keys()].sort(), [...ids].sort());
     for (const [id, [ra, dec]] of samples) {
-        const feature = constellationBounds.features.find(item => item.id === id);
-        assert.equal(isPointInConstellationFeature(feature, ra, dec), true);
+        const matchingFeature = constellationBounds.features.find(item =>
+            item.id === id && isPointInConstellationFeature(item, ra, dec)
+        );
+        assert.ok(matchingFeature);
         assert.equal(getConstellationAt(constellationBounds.features, ra, dec), id);
     }
 });
