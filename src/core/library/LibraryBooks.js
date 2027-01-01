@@ -106,24 +106,60 @@ export const LibraryBooks = {
     return writeBooks(readBooks().filter(book => book.id !== id));
   },
 
-  exportBackup(book) {
+  async exportBackup(book) {
     if (!book) return null;
+    const references = [book.coverImage, book.backCoverImage, ...(book.chapters || []).map(chapter => chapter.image)].filter(Boolean);
+    const embeddedImages = {};
+    for (const reference of references) {
+      const id = reference.assetId;
+      if (!id || embeddedImages[id]) continue;
+      const record = await CreativeArchive.get(id);
+      if (!record?.blob) continue;
+      embeddedImages[id] = {
+        name: record.name,
+        type: record.type,
+        data: await new Promise(resolve => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result || ""));
+          reader.onerror = () => resolve("");
+          reader.readAsDataURL(record.blob);
+        })
+      };
+    }
     return {
       filename: `${slugify(book.title)}-blinkita-library-backup.json`,
-      content: JSON.stringify({
-        format: "blinkita-library-book",
-        version: 1,
-        book
-      }, null, 2)
+      content: JSON.stringify({ format: "blinkita-library-book", version: 2, book, embeddedImages }, null, 2)
     };
   },
 
-  importBackup(payload) {
+  async importBackup(payload) {
     const source = payload?.format === "blinkita-library-book" ? payload.book : payload;
     if (!source || typeof source !== "object" || !String(source.title || "").trim() || !Array.isArray(source.chapters)) {
       return { ok: false, reason: "invalid-backup" };
     }
 
+    const embeddedImages = payload?.embeddedImages || {};
+    const restoredImages = {};
+    let imagesMissing = 0;
+    for (const [oldId, image] of Object.entries(embeddedImages)) {
+      try {
+        const match = String(image.data || "").match(/^data:([^;,]+);base64,(.+)$/);
+        if (!match) throw new Error("Invalid embedded image");
+        const binary = atob(match[2]);
+        const bytes = new Uint8Array(binary.length);
+        for (let index = 0; index < binary.length; index += 1) bytes[index] = binary.charCodeAt(index);
+        const file = new File([bytes], image.name || "book-image", { type: match[1] || image.type || "image/jpeg" });
+        const result = await CreativeArchive.addFiles([file], { tags: "restored book artwork" });
+        if (result[0]?.ok) restoredImages[oldId] = { assetId: result[0].asset.id, name: result[0].asset.name, type: result[0].asset.type };
+        else imagesMissing += 1;
+      } catch {
+        imagesMissing += 1;
+      }
+    }
+    const remapImage = reference => {
+      if (!reference?.assetId) return null;
+      return restoredImages[reference.assetId] || (embeddedImages[reference.assetId] ? null : reference);
+    };
     const now = new Date().toISOString();
     const imported = {
       id: String(source.id || globalThis.crypto?.randomUUID?.() || `library-${Date.now()}`),
@@ -133,9 +169,9 @@ export const LibraryBooks = {
       author: String(source.author || "").slice(0, 180),
       language: String(source.language || "en").slice(0, 20),
       copyright: String(source.copyright || "").slice(0, 500),
-      coverImage: source.coverImage || null,
+      coverImage: remapImage(source.coverImage),
       backCoverText: String(source.backCoverText || "").slice(0, 4000),
-      backCoverImage: source.backCoverImage || null,
+      backCoverImage: remapImage(source.backCoverImage),
       coverDesign: source.coverDesign || {},
       interiorDesign: source.interiorDesign || {},
       description: String(source.description || "").slice(0, 4000),
@@ -147,25 +183,24 @@ export const LibraryBooks = {
         title: String(chapter?.title || `Chapter ${index + 1}`).slice(0, 300),
         purpose: String(chapter?.purpose || "").slice(0, 2000),
         content: String(chapter?.content ?? chapter?.draft ?? ""),
-        image: chapter?.image || null,
+        image: remapImage(chapter?.image),
         imageCaption: String(chapter?.imageCaption || "").slice(0, 500)
       })).filter(chapter => chapter.title || chapter.content),
       publishedAt: source.publishedAt || now,
       updatedAt: now,
       status: "published",
-      formatVersion: 1
+      formatVersion: 2
     };
 
     if (!imported.chapters.some(chapter => chapter.content.trim())) {
       return { ok: false, reason: "empty-manuscript" };
     }
-
     const existing = readBooks();
     const previous = existing.find(item => item.projectId === imported.projectId || item.id === imported.id);
     if (previous) imported.id = previous.id;
     const next = [imported, ...existing.filter(item => item.id !== imported.id && item.projectId !== imported.projectId)];
     if (!writeBooks(next)) return { ok: false, reason: "storage-unavailable" };
-    return { ok: true, book: imported, updated: Boolean(previous) };
+    return { ok: true, book: imported, updated: Boolean(previous), imagesRestored: Object.keys(restoredImages).length, imagesMissing };
   },
 
   async exportHtml(book) {
