@@ -425,6 +425,7 @@ const CREATOR_WORKSPACE_CONFIG = {
 };
 
 function ProjectWorkspace({ project, onUpdate, onClose }) {
+  const navigate = useNavigate();
   const config = CREATOR_WORKSPACE_CONFIG[project.type] || CREATOR_WORKSPACE_CONFIG.other;
   const workspace = project.workspace || {};
   const legacyWorkspaceValues = {
