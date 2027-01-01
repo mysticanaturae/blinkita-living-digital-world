@@ -1265,3 +1265,22 @@
 .studio-source-origin .studio-secondary-button {
   justify-self: start;
 }
+
+
+.studio-book-art-field,.studio-book-mockup-preview,.studio-chapter-image-field{display:grid;align-content:start;gap:11px;padding:16px;border:1px solid rgba(53,111,91,.14);border-radius:13px;background:rgba(255,255,252,.72);min-width:0}
+.studio-book-art-preview,.studio-chapter-image-preview{display:block;width:100%;max-height:320px;object-fit:contain;border-radius:9px;background:#f1eee4}
+.studio-book-art-placeholder{display:grid;place-items:center;min-height:190px;padding:18px;border:1px dashed rgba(53,111,91,.28);border-radius:10px;color:#809187;text-align:center;background:rgba(244,245,235,.7);font-size:.78rem}
+.studio-import-art-button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:10px 13px;border:1px solid rgba(53,111,91,.22);border-radius:9px;color:#285b4e;background:#eef4eb;font-size:.66rem;font-weight:800;letter-spacing:.06em;cursor:pointer}
+.studio-import-art-button input{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.studio-book-backcopy{grid-column:1/-1}
+.studio-book-mockup-preview{grid-column:1/-1;grid-template-columns:1fr auto;align-items:center}
+.studio-book-mockup-preview>.studio-section-eyebrow,.studio-book-mockup-preview>p{grid-column:1/-1}
+.studio-book-mockup{display:flex;flex-direction:column;justify-content:flex-end;gap:9px;width:190px;min-height:260px;padding:18px;border:1px solid rgba(49,91,76,.22);border-radius:5px 12px 12px 5px;background:linear-gradient(145deg,#fffdf4,#e8eee2);box-shadow:9px 9px 0 #d9dfd3,14px 15px 22px rgba(37,82,66,.16);overflow:hidden}
+.studio-book-mockup img{width:100%;max-height:145px;object-fit:contain}
+.studio-book-mockup strong{color:#19483f;font:400 1.15rem/1.15 Georgia,serif;overflow-wrap:anywhere}
+.studio-book-mockup span{color:#64796e;font-size:.7rem}
+.studio-book-mockup small{margin-top:auto;color:#9a783e;font-size:.62rem;letter-spacing:.1em}
+.studio-book-mockup-preview>p{margin:0;color:#788b80;font-size:.72rem;line-height:1.6}
+.studio-chapter-image-field{margin:4px 0 16px}
+.studio-chapter-image-field>p{margin:0;color:#788b80;font-size:.76rem}
+@media(max-width:620px){.studio-book-mockup-preview{grid-template-columns:1fr}.studio-book-mockup{width:min(220px,100%);margin:0 auto}}
