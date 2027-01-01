@@ -104,6 +104,18 @@ test("POST sends the manuscript through the gateway and returns a structured dra
               profile: { title: "Test Book", summary: "A grounded summary.", themes: [], readerProblems: [], readerOutcomes: [], chapterSummaries: [] },
               fields: { subtitle: "", description: "A description", audience: "Readers", promise: "Explore ideas", voice: "Reflective", hook: "A hook", offer: "A guide", callToAction: "Discover the book", channels: "Website and newsletter" },
               chapterPurposes: [{ id: "c1", purpose: "Introduce the subject." }],
+              marketing: {
+                positioning: "A practical guide for curious readers.",
+                differentiators: ["A clear step-by-step approach."],
+                audienceSegments: [{ name: "New readers", need: "A starting point", messageAngle: "Begin with one clear step." }],
+                seoKeywords: ["living creativity"],
+                campaignAngles: [{ angle: "Start small", reason: "The book builds gradually", hook: "Begin where you are." }],
+                socialPosts: [{ platform: "Instagram", purpose: "Introduce the book", copy: "A first step.", hashtags: ["#Creativity"] }],
+                emailCampaign: { subject: "Discover the book", previewText: "A practical guide", body: "Hello reader." },
+                contentIdeas: [{ format: "Carousel", title: "Five ideas", connection: "Based on chapter one." }],
+                readerObjections: [{ question: "Is this for beginners?", response: "The opening chapter provides a starting point." }],
+                salesPageOutline: ["The reader's question", "What the book covers"]
+              },
               evidence: { description: { chapter: "Chapter 1", quote: "Exact passage." } },
               needsAuthorInput: ["Confirm copyright."]
             })
@@ -119,7 +131,11 @@ test("POST sends the manuscript through the gateway and returns a structured dra
   }, response);
   assert.equal(response.statusCode, 200);
   assert.equal(response.body.draft.profile.title, "Test Book");
+  assert.equal(response.body.draft.marketing.positioning, "A practical guide for curious readers.");
+  assert.equal(response.body.draft.marketing.socialPosts[0].copy, "A first step.");
+  assert.equal(response.body.draft.marketing.emailCampaign.subject, "Discover the book");
   assert.equal(requestBody.response_format.type, "json_object");
+  assert.equal(requestBody.max_completion_tokens, 8000);
   restoreEnvironment();
 });
 

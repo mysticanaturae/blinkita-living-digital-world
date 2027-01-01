@@ -217,7 +217,77 @@ function BookWorkspace({ project, onUpdate, onClose }) {
       });
       if (updated === false) throw new Error("The manuscript could not be saved in this browser. Export a backup and check available storage.");
       setActiveChapterId(parsed.chapters[0]?.id || "");
-      setPdfImportNotice(`Imported ${parsed.pageCount} PDF page(s) into ${parsed.chapters.length} editable chapter(s). The original PDF is preserved in My Creative Archive.`);
+      setPdfImportNotice("Your original PDF is safe. BLINKITA AI is reading the manuscript and preparing its book profile and marketing strategy...");
+      try {
+        const response = await fetch("/api/book-assistant", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            action: "prepare",
+            book: {
+              title: project.title.startsWith("Develop: ") ? parsed.title : project.title,
+              subtitle: nextBook.subtitle || "",
+              author: nextBook.author || "",
+              language: nextBook.language || "en",
+              description: project.brief || "",
+              chapters: parsed.chapters.map(chapter => ({
+                id: chapter.id,
+                title: chapter.title,
+                purpose: chapter.purpose || "",
+                content: chapter.draft || ""
+              }))
+            }
+          })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || "AI analysis could not be completed.");
+        const draft = result.draft;
+        if (!draft?.profile || !draft?.fields) throw new Error("The AI returned an incomplete analysis.");
+        const fields = draft.fields;
+        const chapterPurposes = new Map((draft.chapterPurposes || []).map(item => [item.id, item.purpose]));
+        const analysedBook = {
+          ...nextBook,
+          subtitle: fields.subtitle || nextBook.subtitle || "",
+          audience: fields.audience || nextBook.audience || "",
+          promise: fields.promise || nextBook.promise || "",
+          voice: fields.voice || nextBook.voice || "",
+          promotion: {
+            ...(nextBook.promotion || {}),
+            hook: fields.hook || "",
+            description: fields.description || "",
+            offer: fields.offer || "",
+            callToAction: fields.callToAction || "",
+            channels: fields.channels || ""
+          },
+          chapters: nextBook.chapters.map(chapter => ({
+            ...chapter,
+            purpose: chapterPurposes.get(chapter.id) || chapter.purpose
+          })),
+          intelligenceProfile: draft.profile,
+          intelligenceEvidence: draft.evidence || {},
+          intelligenceNeedsAuthorInput: draft.needsAuthorInput || [],
+          marketingStrategy: draft.marketing || {},
+          intelligencePreparedAt: new Date().toISOString(),
+          intelligenceStatus: "ready",
+          intelligenceModel: result.model || ""
+        };
+        const analysisSaved = onUpdate({
+          title: project.title.startsWith("Develop: ") ? parsed.title : project.title,
+          brief: fields.description || project.brief,
+          book: analysedBook
+        });
+        if (analysisSaved === false) throw new Error("The analysis was prepared but could not be saved in this browser.");
+        setPdfImportNotice("Your book has been analysed. Its reader profile, chapter purposes and marketing strategy are ready to review.");
+      } catch (analysisError) {
+        onUpdate({
+          book: {
+            ...nextBook,
+            intelligenceStatus: "needs-analysis",
+            intelligenceError: analysisError.message || "AI analysis could not be completed."
+          }
+        });
+        setPdfImportNotice("Your PDF and editable manuscript are safely imported. AI analysis still needs to run: " + (analysisError.message || "Use Prepare Everything with AI when the assistant is available."));
+      }
     } catch (error) {
       setPdfImportNotice(error.message || "The PDF could not be imported. Please try another file.");
     } finally {

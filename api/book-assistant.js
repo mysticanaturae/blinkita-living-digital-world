@@ -98,13 +98,25 @@ Return valid JSON only, with exactly these top-level keys:
     "channels": "Suggested promotional channels, clearly framed as ideas rather than known author plans."
   },
   "chapterPurposes": [{"id":"chapter id","purpose":"What this chapter contributes to the whole book."}],
+  "marketing": {
+    "positioning": "A distinctive, accurate market position for this specific book.",
+    "differentiators": ["What makes this book distinctive, supported by the manuscript."],
+    "audienceSegments": [{"name":"reader segment","need":"what this reader is looking for","messageAngle":"how to speak to this reader"}],
+    "seoKeywords": ["relevant search phrase"],
+    "campaignAngles": [{"angle":"campaign idea","reason":"why it fits this book","hook":"opening line"}],
+    "socialPosts": [{"platform":"Instagram","purpose":"post objective","copy":"ready-to-edit post copy","hashtags":["relevant hashtag"]}],
+    "emailCampaign": {"subject":"subject line","previewText":"preview text","body":"ready-to-edit email copy"},
+    "contentIdeas": [{"format":"article, video, live, carousel or other format","title":"content idea","connection":"how it connects to the book"}],
+    "readerObjections": [{"question":"a likely reader concern","response":"honest answer grounded in the book"}],
+    "salesPageOutline": ["recommended sales page section"]
+  },
   "evidence": {
     "fieldName": {"chapter":"exact chapter title","quote":"a short exact excerpt from that chapter, maximum 180 characters"}
   },
   "needsAuthorInput": ["Facts the manuscript cannot establish, such as author display name, rights/copyright wording, edition price, sales links, contact details, and personal facts."]
 }
 
-Use the same chapter IDs supplied above. Include evidence for summary, audience, promise, voice, description and offer when possible. Quotes must be exact excerpts from the supplied text. If no reliable evidence exists, leave the quote empty and explain the uncertainty in needsAuthorInput. Keep lists concise and useful. Do not fabricate missing information.
+Use the same chapter IDs supplied above. Include evidence for summary, audience, promise, voice, description and offer when possible. Quotes must be exact excerpts from the supplied text. If no reliable evidence exists, leave the quote empty and explain the uncertainty in needsAuthorInput. Create a complete, practical marketing strategy, not generic advice: positioning, audience segments, campaign angles, social copy, an email draft, content ideas, search phrases and a sales-page structure. Keep every claim truthful and traceable to the manuscript. Label creative campaign suggestions as suggestions, not facts. Do not fabricate missing information.
 
 BOOK METADATA
 Title: ${book.title}
@@ -187,7 +199,7 @@ export default async function bookAssistantHandler(req, res) {
           { role: "user", content: buildPrompt(book) }
         ],
         response_format: { type: "json_object" },
-        max_completion_tokens: 5500
+        max_completion_tokens: 8000
       })
     });
 
@@ -225,6 +237,37 @@ export default async function bookAssistantHandler(req, res) {
     draft.profile.chapterSummaries = Array.isArray(draft.profile.chapterSummaries) ? draft.profile.chapterSummaries.slice(0, MAX_CHAPTERS) : [];
     draft.chapterPurposes = draft.chapterPurposes.filter(item => item && typeof item.id === "string" && typeof item.purpose === "string")
       .map(item => ({ id: item.id.slice(0, 120), purpose: item.purpose.slice(0, 2000) }));
+    draft.marketing = draft.marketing && typeof draft.marketing === "object" && !Array.isArray(draft.marketing) ? draft.marketing : {};
+    const marketing = draft.marketing;
+    marketing.positioning = cleanString(marketing.positioning, 4000);
+    for (const key of ["differentiators", "seoKeywords", "salesPageOutline"]) {
+      marketing[key] = Array.isArray(marketing[key]) ? marketing[key].filter(item => typeof item === "string").slice(0, 30).map(item => item.slice(0, 1000)) : [];
+    }
+    for (const key of ["audienceSegments", "campaignAngles", "socialPosts", "contentIdeas", "readerObjections"]) {
+      marketing[key] = Array.isArray(marketing[key]) ? marketing[key].slice(0, 20).filter(item => item && typeof item === "object") : [];
+    }
+    marketing.emailCampaign = marketing.emailCampaign && typeof marketing.emailCampaign === "object" ? {
+      subject: cleanString(marketing.emailCampaign.subject, 300),
+      previewText: cleanString(marketing.emailCampaign.previewText, 500),
+      body: cleanString(marketing.emailCampaign.body, 12000)
+    } : { subject: "", previewText: "", body: "" };
+    marketing.audienceSegments = marketing.audienceSegments.map(item => ({
+      name: cleanString(item.name, 300), need: cleanString(item.need, 1000), messageAngle: cleanString(item.messageAngle, 1500)
+    }));
+    marketing.campaignAngles = marketing.campaignAngles.map(item => ({
+      angle: cleanString(item.angle, 500), reason: cleanString(item.reason, 1200), hook: cleanString(item.hook, 1000)
+    }));
+    marketing.socialPosts = marketing.socialPosts.map(item => ({
+      platform: cleanString(item.platform, 100), purpose: cleanString(item.purpose, 500),
+      copy: cleanString(item.copy, 4000),
+      hashtags: Array.isArray(item.hashtags) ? item.hashtags.filter(tag => typeof tag === "string").slice(0, 20) : []
+    }));
+    marketing.contentIdeas = marketing.contentIdeas.map(item => ({
+      format: cleanString(item.format, 100), title: cleanString(item.title, 500), connection: cleanString(item.connection, 1200)
+    }));
+    marketing.readerObjections = marketing.readerObjections.map(item => ({
+      question: cleanString(item.question, 500), response: cleanString(item.response, 1500)
+    }));
     draft.evidence = draft.evidence && typeof draft.evidence === "object" && !Array.isArray(draft.evidence) ? draft.evidence : {};
     draft.needsAuthorInput = Array.isArray(draft.needsAuthorInput)
       ? draft.needsAuthorInput.filter(item => typeof item === "string").slice(0, 30)
