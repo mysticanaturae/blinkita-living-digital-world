@@ -2,6 +2,7 @@
 import "./BlinkitaAcademy.css";
 import ExpandableSection from "../shared/ExpandableSection";
 import academyCurriculum, { academyMembershipLevels, academyDomains } from "./academyCurriculum";
+import academyDomainCertifications from "./academyDomainCertifications";
 import AcademyKnowledgeCheck from "./AcademyKnowledgeCheck";
 import AcademyModuleAssessment from "./AcademyModuleAssessment";
 import AcademyFinalAssessment from "./AcademyFinalAssessment";
@@ -301,6 +302,35 @@ export default function BlinkitaAcademy() {
                       ))}
                     </section>
                   )}
+                  {academyDomainCertifications.filter((item) => item.domainId === domain.id).map((certification) => (
+                    <section className="academy-domain-certification" key={certification.domainId}>
+                      <div className="academy-domain-certification-heading">
+                        <span>DOMAIN CERTIFICATION PATHWAY</span>
+                        <strong>CAPSTONE FRAMEWORK</strong>
+                      </div>
+                      <h4>{certification.title}</h4>
+                      <p className="academy-domain-certification-purpose">{certification.purpose}</p>
+                      <div className="academy-domain-capstone-task">
+                        <strong>FINAL PROJECT</strong>
+                        <p>{certification.task}</p>
+                      </div>
+                      <div className="academy-domain-certification-columns">
+                        <div>
+                          <strong>WHAT TO PREPARE</strong>
+                          <ul>{certification.evidence.map((item) => <li key={item}>{item}</li>)}</ul>
+                        </div>
+                        <div>
+                          <strong>HOW TO PRESENT YOUR WORK</strong>
+                          <ul>{certification.formats.map((item) => <li key={item}>{item}</li>)}</ul>
+                        </div>
+                      </div>
+                      <div className="academy-domain-certification-criteria">
+                        <strong>ASSESSMENT CRITERIA</strong>
+                        <ol>{certification.criteria.map((item) => <li key={item}>{item}</li>)}</ol>
+                      </div>
+                      <p className="academy-domain-certification-note">This is the planned capstone framework. Online submission, mentor review and certificate issuance will become available when the assessment system is connected.</p>
+                    </section>
+                  ))}
                 </div>
               </details>
             ))}
