@@ -50,6 +50,7 @@ const academyPaths = [
 const academyLessonLinks = {
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
+  "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -5411,6 +5412,97 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-origins" />
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-origins" lessonTitle="Tracing a circulating 105-law compilation and its uncertain publication history" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-105-laws-comparison" aria-labelledby="academy-spirit-105-laws-comparison-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 02</span>
+          <h2 id="academy-spirit-105-laws-comparison-title">Comparing the Circulating Copies and Establishing a Working Text</h2>
+          <p>Compare the wording, attributions and publication traces before choosing a provisional base text for the BLINKITA research catalogue.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">The previous lesson established that the 105-law collection circulates under different attributions. We can now compare the available witnesses more closely. The purpose is modest but important: identify the text that can be used consistently for research, record visible variants and avoid turning an accessible online copy into an imaginary “original edition”.</p>
+
+            <h3>1. Three witnesses, three different kinds of evidence</h3>
+            <div className="academy-spirit-comparison-map" role="img" aria-label="Comparison of a Studypool user upload, a Free-Ebooks PDF preview and a dated 2011 repost">
+              <span className="academy-spirit-comparison-label">THE DOCUMENT TRAIL</span>
+              <div className="academy-spirit-comparison-grid">
+                <div><span>WITNESS A · STUDYPOOL</span><strong>“By: Dr Jeanine”</strong><p>A user-generated document page labels the text “The 105 Universal Spiritual Laws by: Dr Jeanine” and includes a MySpace-style reference.</p><small>Useful for: recording one explicit author attribution.</small></div>
+                <div><span>WITNESS B · FREE-EBOOKS</span><strong>“Presented by” two names</strong><p>The PDF title page names Nunchi Melchizadek and Zoa Yogy as presenters, not explicitly as original authors.</p><small>Useful for: a readable, paginated working witness.</small></div>
+                <div><span>WITNESS C · RESISTANCE 2010</span><strong>Dated repost · 24 Dec 2011</strong><p>The post says it restores a link to an earlier post from “about 2 years” before. Its wording names “Most High Source” where the Free-Ebooks copy uses “God Source”.</p><small>Useful for: a dated online transmission trace and a visible textual variant.</small></div>
+              </div>
+              <div className="academy-spirit-comparison-conclusion"><span>WHAT THIS COMPARISON ESTABLISHES</span><strong>Related versions of the same circulating collection are visible. No witness located here proves the original author or definitive edition.</strong></div>
+            </div>
+
+            <h3>2. What matches, and what changes?</h3>
+            <p>The Free-Ebooks PDF and the Resistance 2010 repost share a recognisable opening sequence and the same first numbered titles: Abundance, Action, Akasha, Analogy and Ascension. Their descriptions also share distinctive wording and concepts. The Studypool page likewise reproduces the Dr Jeanine attribution and entries beginning with Abundance and Action. This supports a relationship between the copies, but it does not by itself tell us which copy came first or whether one was copied directly from another.</p>
+            <div className="academy-spirit-variant-table-wrap">
+              <table className="academy-spirit-variant-table">
+                <thead><tr><th>Comparison point</th><th>Free-Ebooks PDF</th><th>Resistance 2010 repost</th><th>Research note</th></tr></thead>
+                <tbody>
+                  <tr><td>Opening attribution</td><td>“Presented by” Nunchi Melchizadek and Zoa Yogy</td><td>No equivalent presenter line in the visible post heading</td><td>Different presentation context</td></tr>
+                  <tr><td>Opening invocation</td><td>“God Source” and “Our God and higher self”</td><td>“Most High Source” and “Our higher self”</td><td>Substantive wording variant; preserve exactly</td></tr>
+                  <tr><td>First numbered titles</td><td>Abundance, Action, Akasha, Analogy, Ascension</td><td>Same sequence in the visible text</td><td>Strong evidence of a shared textual family</td></tr>
+                  <tr><td>Spelling and formatting</td><td>“Color” in the PDF text</td><td>“Color” in the repost; paragraph breaks differ</td><td>Record formatting separately from content</td></tr>
+                  <tr><td>Publication trail</td><td>Current PDF preview and platform listing</td><td>Post dated 24 December 2011; author says earlier post was about two years old</td><td>2011 is a dated trace, not proof of first publication</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Small differences matter. A changed word in an invocation, a different attribution or a modified explanation can tell us that a copy has been edited, adapted or transmitted through another source. We should not silently harmonise those versions.</p>
+
+            <h3>3. Choosing a provisional base text</h3>
+            <p>For the first catalogue pass, we will use the Free-Ebooks PDF preview as the <strong>provisional transcription witness</strong>. It presents a paginated document with all 105 numbered entries in one place, and its title page clearly records the “presented by” wording. This is a practical editorial choice, not a declaration that this PDF is the oldest, most authoritative or original edition.</p>
+            <div className="academy-spirit-working-text">
+              <span>BLINKITA EDITORIAL DECISION · VERSION 0.1</span>
+              <strong>Base witness: Free-Ebooks PDF preview</strong>
+              <p>Transcribe the numbered headings and descriptions from this witness, preserve its spelling and punctuation in the source-text field, and attach a variant note whenever another witness differs. Keep “author unknown” as the authorship status until primary evidence supports a stronger conclusion.</p>
+            </div>
+
+            <h3>4. The evidence register we will use for every entry</h3>
+            <div className="academy-spirit-register-grid">
+              <div><strong>Source wording</strong><p>Exact title and text as it appears in the selected witness. Editorial corrections belong in a separate field.</p></div>
+              <div><strong>Witness and location</strong><p>Platform, document title, page or section, URL and date accessed.</p></div>
+              <div><strong>Variants</strong><p>Alternative wording, numbering, spelling or attribution in another located copy.</p></div>
+              <div><strong>Attribution status</strong><p>Named author, presenter, compiler, uploader or unknown. Never merge these roles.</p></div>
+              <div><strong>Claim category</strong><p>Scientific claim, philosophical proposition, spiritual teaching, metaphor, practical advice or unclear.</p></div>
+              <div><strong>Evidence status</strong><p>Verified, attributed but unverified, corroborated as a circulating text, disputed or unknown.</p></div>
+            </div>
+
+            <h3>5. A note about the word “law”</h3>
+            <p>The collection itself combines very different kinds of statements. Some describe ordinary conduct, such as action or forgiveness. Others use Theosophical vocabulary, metaphysical cosmology, claims about subtle energy, channeling or spiritual beings. The shared numbering does not make these claims scientifically equivalent. In the catalogue, we will describe what each entry says, then assess its category and evidence separately. A spiritual teaching can be studied respectfully without being labelled a proven law of nature.</p>
+
+            <h3>6. Your research practice: preserve before interpreting</h3>
+            <ol className="academy-body-practice-steps">
+              <li><strong>Open the base witness.</strong> Use the PDF preview and note the exact page for one selected entry.</li>
+              <li><strong>Copy the title faithfully.</strong> Preserve the number, spelling and punctuation before adding your own explanation.</li>
+              <li><strong>Check a second witness.</strong> Compare the same numbered entry in the Resistance 2010 repost or Studypool document.</li>
+              <li><strong>Record the difference.</strong> Do not “correct” the source. Add a variant note with the second URL.</li>
+              <li><strong>Separate interpretation.</strong> Write your reflection in your own words and label it as interpretation, not source text.</li>
+            </ol>
+            <div className="academy-reflection">
+              <span>YOUR PRACTICAL ASSIGNMENT</span>
+              <p>Create a sample catalogue record for one of the first five entries. Include its number and title, the base-witness location, one comparison note and an evidence-status label. Do not yet decide whether the teaching is true or false. First establish what the document actually says.</p>
+            </div>
+
+            <h3>7. Source register</h3>
+            <div className="academy-lesson-sources">
+              <a href="https://www.free-ebooks.net/self-improvement/105-Universal-Laws-You-Need/pdf?dl=&preview=" target="_blank" rel="noreferrer">Free-Ebooks · 105 Universal Laws · PDF preview and title page ↗</a>
+              <a href="https://resistance2010.com/forum/topics/105-universal-laws" target="_blank" rel="noreferrer">The Official Resistance · 105 Universal Laws · post dated 24 December 2011 ↗</a>
+              <a href="https://www.studypool.com/documents/7268548/105-universal-laws" target="_blank" rel="noreferrer">Studypool · user-generated copy attributed to Dr Jeanine ↗</a>
+              <a href="https://www.larinaslabyrinth.com/universal-laws-105-manifestation" target="_blank" rel="noreferrer">Larina’s Labyrinth · reproduction marked as source unknown ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>RESEARCH STATUS · UPDATED 31 DECEMBER 2026</span>
+              <p>This comparison records the pages and document previews located for this lesson. It does not establish a complete publication history, prove direct copying between witnesses or identify the original author. The working text can be revised if an earlier dated edition or stronger primary evidence is found.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-comparison" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-comparison" lessonTitle="Comparing the circulating copies and establishing a working text" />
         </details>
       </section>
 
