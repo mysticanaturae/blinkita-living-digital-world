@@ -31,18 +31,16 @@ export function isSafePublicUrl(value) {
 }
 
 
-async function hashInvitationToken(token) {
+export async function hashCircleInvitationToken(token, cryptoApi = globalThis.crypto) {
     const value = cleanText(token, 200);
     if (!/^[a-f0-9]{64}$/i.test(value)) throw new Error("This Circle invitation link is invalid.");
-    const cryptoApi = globalThis.crypto;
     if (!cryptoApi?.subtle) throw new Error("Secure invitation verification is not available in this browser.");
     const bytes = new TextEncoder().encode(value.toLowerCase());
     const digest = await cryptoApi.subtle.digest("SHA-256", bytes);
     return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, "0")).join("");
 }
 
-function createSecureInvitationToken() {
-    const cryptoApi = globalThis.crypto;
+export function createCircleInvitationToken(cryptoApi = globalThis.crypto) {
     if (!cryptoApi?.getRandomValues) throw new Error("Secure invitation generation is not available in this browser.");
     const bytes = new Uint8Array(32);
     cryptoApi.getRandomValues(bytes);
@@ -233,8 +231,8 @@ export const PublicMultiverseCloud = {
         const { session, userId } = await authenticatedContext();
         const id = cleanText(circleId, 80);
         if (!id) throw new Error("A Circle reference is required.");
-        const token = createSecureInvitationToken();
-        const tokenHash = await hashInvitationToken(token);
+        const token = createCircleInvitationToken();
+        const tokenHash = await hashCircleInvitationToken(token);
         const rows = await request("blinkita_circle_invitations", {
             method: "POST",
             session,
