@@ -1,3 +1,5 @@
+import { CreativeArchive } from "./CreativeArchive";
+
 const STORAGE_KEY = "blinkita_library_books_v1";
 
 function readBooks() {
@@ -58,7 +60,9 @@ export const LibraryBooks = {
           id: chapter.id || `chapter-${index + 1}`,
           title: String(chapter.title || `Chapter ${index + 1}`).trim(),
           purpose: String(chapter.purpose || "").trim(),
-          content: String(chapter.draft || "").trim()
+          content: String(chapter.draft || "").trim(),
+          image: chapter.image || null,
+          imageCaption: String(chapter.imageCaption || "").trim()
         })).filter(chapter => chapter.title || chapter.content)
       : [];
 
@@ -77,6 +81,9 @@ export const LibraryBooks = {
       author: String(book.author || "").trim(),
       language: String(book.language || "en").trim(),
       copyright: String(book.copyright || "").trim(),
+      coverImage: book.coverImage || null,
+      backCoverText: String(book.backCoverText || "").trim(),
+      backCoverImage: book.backCoverImage || null,
       description: String(project.brief || "").trim(),
       audience: String(book.audience || "").trim(),
       promise: String(book.promise || "").trim(),
@@ -124,6 +131,9 @@ export const LibraryBooks = {
       author: String(source.author || "").slice(0, 180),
       language: String(source.language || "en").slice(0, 20),
       copyright: String(source.copyright || "").slice(0, 500),
+      coverImage: source.coverImage || null,
+      backCoverText: String(source.backCoverText || "").slice(0, 4000),
+      backCoverImage: source.backCoverImage || null,
       description: String(source.description || "").slice(0, 4000),
       audience: String(source.audience || "").slice(0, 500),
       promise: String(source.promise || "").slice(0, 2000),
@@ -132,7 +142,9 @@ export const LibraryBooks = {
         id: String(chapter?.id || `chapter-${index + 1}`),
         title: String(chapter?.title || `Chapter ${index + 1}`).slice(0, 300),
         purpose: String(chapter?.purpose || "").slice(0, 2000),
-        content: String(chapter?.content ?? chapter?.draft ?? "")
+        content: String(chapter?.content ?? chapter?.draft ?? ""),
+        image: chapter?.image || null,
+        imageCaption: String(chapter?.imageCaption || "").slice(0, 500)
       })).filter(chapter => chapter.title || chapter.content),
       publishedAt: source.publishedAt || now,
       updatedAt: now,
@@ -152,13 +164,27 @@ export const LibraryBooks = {
     return { ok: true, book: imported, updated: Boolean(previous) };
   },
 
-  exportHtml(book) {
+  async exportHtml(book) {
     if (!book) return null;
+    const imageIds = [book.coverImage?.assetId, book.backCoverImage?.assetId, ...(book.chapters || []).map(chapter => chapter.image?.assetId)].filter(Boolean);
+    const imageData = {};
+    for (const id of [...new Set(imageIds)]) {
+      const record = await CreativeArchive.get(id);
+      if (record?.blob) imageData[id] = await new Promise(resolve => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result || ""));
+        reader.onerror = () => resolve("");
+        reader.readAsDataURL(record.blob);
+      });
+    }
+    const imageFor = reference => reference?.assetId ? imageData[reference.assetId] || "" : "";
     const title = escapeHtml(book.title);
     const subtitle = escapeHtml(book.subtitle);
     const description = escapeHtml(book.description);
     const author = escapeHtml(book.author);
     const copyright = escapeHtml(book.copyright);
+    const coverImage = imageFor(book.coverImage);
+    const backCoverImage = imageFor(book.backCoverImage);
     const language = escapeHtml(book.language || "en");
     const chapterList = book.chapters || [];
     const tableOfContents = chapterList.map((chapter, index) =>
@@ -169,6 +195,7 @@ export const LibraryBooks = {
         <p class="chapter-number">CHAPTER ${String(index + 1).padStart(2, "0")}</p>
         <h2>${escapeHtml(chapter.title)}</h2>
         ${chapter.purpose ? `<p class="chapter-purpose">${escapeHtml(chapter.purpose)}</p>` : ""}
+        ${imageFor(chapter.image) ? `<figure class="chapter-image"><img src="${imageFor(chapter.image)}" alt="${escapeHtml(chapter.imageCaption || chapter.title)}">${chapter.imageCaption ? `<figcaption>${escapeHtml(chapter.imageCaption)}</figcaption>` : ""}</figure>` : ""}
         <div class="chapter-content">${escapeHtml(chapter.content)}</div>
       </section>
     `).join("");
@@ -193,15 +220,16 @@ h1{margin:26px 0 12px;color:var(--ink);font-size:clamp(42px,8vw,72px);font-weigh
 .chapter-number{font:700 10px/1.5 Arial,sans-serif;letter-spacing:.2em;color:var(--gold)}
 h2{margin:12px 0 24px;color:var(--ink);font-size:34px;font-weight:400;line-height:1.2}
 .chapter-purpose{color:var(--muted);font-style:italic}
-.chapter-content{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter-content{white-space:pre-wrap;overflow-wrap:anywhere}.cover-image{display:block;max-width:100%;max-height:420px;object-fit:contain;margin:28px auto}.chapter-image{margin:28px 0;text-align:center}.chapter-image img{max-width:100%;max-height:620px;object-fit:contain}.chapter-image figcaption{margin-top:8px;color:var(--muted);font:12px/1.5 Arial,sans-serif}.back-cover{min-height:60vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid #dedbcc;margin-top:70px;padding-top:48px;break-before:page}.back-cover img{max-width:100%;max-height:360px;object-fit:contain;margin:0 auto 28px}.back-cover p{white-space:pre-wrap}
 .footer{padding-top:28px;color:#8b958d;font:11px/1.6 Arial,sans-serif;letter-spacing:.08em;text-align:center}
 @media print{body{background:#fff}.book{width:100%;padding:0}.cover{min-height:85vh;page-break-after:always}.chapter{break-inside:avoid-page}a{color:inherit}}
 </style>
 </head>
 <body><main class="book">
-<header class="cover"><span class="brand">BLINKITA · LIVING KNOWLEDGE</span><h1>${title}</h1>${subtitle ? `<p class="subtitle">${subtitle}</p>` : ""}${author ? `<p class="author">${author}</p>` : ""}${description ? `<p class="description">${description}</p>` : ""}${copyright ? `<p class="copyright">${copyright}</p>` : ""}</header>
+<header class="cover"><span class="brand">BLINKITA · LIVING KNOWLEDGE</span>${coverImage ? `<img class="cover-image" src="${coverImage}" alt="Book cover artwork">` : ""}<h1>${title}</h1>${subtitle ? `<p class="subtitle">${subtitle}</p>` : ""}${author ? `<p class="author">${author}</p>` : ""}${description ? `<p class="description">${description}</p>` : ""}${copyright ? `<p class="copyright">${copyright}</p>` : ""}</header>
 <nav class="toc" aria-label="Table of contents"><h2>Contents</h2><ol>${tableOfContents}</ol></nav>
 ${chapters}
+<section class="back-cover">${backCoverImage ? `<img src="${backCoverImage}" alt="Back cover artwork">` : ""}<p>${escapeHtml(book.backCoverText || "")}</p></section>
 <footer class="footer">CREATED WITH BLINKITA STUDIO · ${new Date(book.publishedAt || Date.now()).getFullYear()}</footer>
 </main></body></html>`;
 
