@@ -1417,3 +1417,25 @@
   .studio-pdf-import { grid-template-columns:1fr; }
   .studio-pdf-import-mark { display:none; }
 }
+
+
+.studio-start-actions {
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.studio-start-actions .studio-primary-button,
+.studio-start-actions .studio-pdf-import-button {
+  min-height:44px;
+  white-space:normal;
+  text-align:center;
+}
+@media(max-width:760px) {
+  .studio-start-actions { justify-content:flex-start; }
+}
+@media(max-width:520px) {
+  .studio-start-actions { display:grid; grid-template-columns:1fr; width:100%; }
+  .studio-start-actions > * { width:100%; }
+}
