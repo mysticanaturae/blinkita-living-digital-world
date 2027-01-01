@@ -70,6 +70,7 @@ const academyLessonLinks = {
   "first-person experience and third-person observation": "academy-article-spirit-first-third-person",
   "Major philosophical approaches to consciousness": "academy-article-spirit-major-consciousness-theories",
   "Open questions and the limits of current knowledge": "academy-article-spirit-open-questions-consciousness",
+  "How people create and discover meaning": "academy-article-spirit-meaning-discovery",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -8216,6 +8217,98 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-open-questions-consciousness" />
           <AcademyLessonProgress lessonId="academy-article-spirit-open-questions-consciousness" lessonTitle="Open Questions and the Limits of Current Knowledge" />
+        </details>
+      </section>
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-meaning-discovery" aria-labelledby="spirit-meaning-discovery-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 03 · LESSON 01</span>
+          <h2 id="spirit-meaning-discovery-title">How People Create and Discover Meaning</h2>
+          <p>Explore how people experience meaning through coherence, purpose and significance, and how values, relationships, culture, work, creativity and spiritual worldviews shape a meaningful life.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">People often ask, “What is the meaning of life?” Yet another question is closer to everyday experience: “What makes my life feel meaningful?” These questions overlap, but they are not identical. One asks about ultimate meaning or the nature of existence; the other explores how a person experiences direction, connection, coherence and value in a particular life.</p>
+            <h3>1. Meaning is not the same as happiness</h3>
+            <p>Happiness often refers to positive feelings, pleasure or satisfaction. Meaning concerns a broader sense that life makes sense, is directed toward something valued and matters. The two can support one another, but they can also diverge. A demanding act of care, study, service or creative work may feel meaningful even when it is tiring or difficult. A pleasant experience may be enjoyable without changing a person's larger sense of direction.</p>
+            <p>Meaning is also different from status, productivity or constant positivity. A meaningful life need not look impressive from the outside, follow one prescribed path or feel good every day.</p>
+            <div className="academy-spirit-meaning-triad" role="group" aria-label="Three dimensions of meaning in life: coherence, purpose and significance">
+              <div className="academy-spirit-meaning-heading">THREE CONNECTED DIMENSIONS OF MEANING</div>
+              <div className="academy-spirit-meaning-grid">
+                <div><span>01 · COHERENCE</span><strong>Does my life make sense?</strong><p>Understanding experiences and seeing how parts of life relate to one another.</p></div>
+                <div><span>02 · PURPOSE</span><strong>Where am I going?</strong><p>Having valued aims, direction and commitments that guide choices.</p></div>
+                <div><span>03 · SIGNIFICANCE</span><strong>Does my life matter?</strong><p>Experiencing one's existence and actions as valuable and worthwhile.</p></div>
+              </div>
+              <p className="academy-spirit-meaning-note">The dimensions are related, but a person may experience strength or difficulty in one while the others feel different.</p>
+            </div>
+            <h3>2. Coherence: making sense of experience</h3>
+            <p>Coherence is the sense that events, relationships and choices can be understood as part of a life rather than experienced only as disconnected fragments. People build coherence through memory, reflection, conversation, cultural stories and the ways they interpret change.</p>
+            <p>Coherence does not require believing that every event happened for a reason. Some events are unjust, accidental or painful. Meaning-making can involve acknowledging that something was wrong, grieving what was lost and deciding how to live with its consequences. A person can create a more coherent account without pretending that suffering was necessary or deserved.</p>
+            <h3>3. Purpose: direction and valued commitment</h3>
+            <p>Purpose concerns aims that organise attention and action over time. It may be expressed through raising children, caring for others, learning, building something, protecting a place, practising a craft, contributing to a community or pursuing a question that matters deeply.</p>
+            <p>A purpose is more than a wish or a job title. It often includes a valued direction, some degree of commitment and actions that give the direction practical form. Purposes can change as circumstances, responsibilities and understanding change. Revising a goal is not automatically a failure; sometimes it is an honest response to new knowledge or a changed season of life.</p>
+            <h3>4. Significance: the sense that life matters</h3>
+            <p>Significance, sometimes called mattering, concerns the felt sense that one's life has value. It can arise through being loved, belonging, contributing, creating, protecting something, being recognised or caring for what is vulnerable. It need not depend on fame, achievement or being indispensable to everyone.</p>
+            <p>Significance is not measured by how visible a person's contribution is. Quiet acts of attention and responsibility can matter deeply, even when no public recognition follows.</p>
+            <h3>5. Meaning can be discovered, created and received</h3>
+            <p>People use different words to describe how meaning enters their lives. Some experience it as <strong>discovered</strong>: they recognise a value, relationship, calling or reality that they believe was already there to be encountered. Others describe meaning as <strong>created</strong>: they shape commitments, projects, relationships and interpretations through choices and action. Many experience it as <strong>received</strong>: meaning comes through love, nature, beauty, community, tradition, faith or an event they did not plan.</p>
+            <p>These are useful descriptions of human experience, not mutually exclusive scientific categories. A person may discover a value, choose to commit to it and receive unexpected meaning through the people and circumstances encountered along the way. Philosophical and religious traditions disagree about whether meaning is ultimately objective, subjective, relational, divinely grounded or constructed. Psychology can study how people experience and pursue meaning without settling every metaphysical disagreement.</p>
+            <h3>6. Relationships, contribution and belonging</h3>
+            <p>Close relationships can support meaning through love, mutual recognition, shared history, responsibility and belonging. Meaning can also grow through contribution: teaching, caring, making, repairing, protecting, sharing knowledge or helping a community meet a real need.</p>
+            <p>Connection does not mean self-erasure. A meaningful relationship includes boundaries, reciprocity and respect. A person can care deeply for others while also recognising their own needs, limits and dignity. Nor does meaning require having a partner, children or a particular family structure. People build meaningful lives through many forms of kinship, friendship, community and chosen commitment.</p>
+            <h3>7. Work, creativity and everyday life</h3>
+            <p>Paid work can provide purpose, skill, service and structure, but it is not the only source of meaning. Unpaid care, study, craft, art, gardening, movement, learning and ordinary routines may carry deep value. When work becomes the only measure of worth, people can lose sight of the relationships and experiences that also make life meaningful.</p>
+            <p>Creativity can contribute meaning by bringing something into the world: an idea, a meal, a garden, a song, a useful tool, a story or a more humane way of doing things. The value of creating is not limited to public success or commercial results.</p>
+            <h3>8. Meaning through difficult experience: care and caution</h3>
+            <p>Viktor Frankl's logotherapy places the search for meaning at the centre of its approach to human life. Frankl described meaning through creative values, experiential values and attitudinal values: what a person gives to the world, what they receive through encounter and experience, and the stance they take toward circumstances that cannot be changed.</p>
+            <p>This framework has influenced existential psychotherapy and discussions of purpose. It must be handled with care. It does not mean that suffering is good, that people should remain in harmful situations, or that every tragedy contains a hidden lesson. People are not responsible for making injustice meaningful for the comfort of others. Support, safety, treatment, practical change and grief may be needed before reflection feels possible.</p>
+            <h3>9. Culture, philosophy and spiritual worldviews</h3>
+            <p>Ideas about a meaningful life are shaped by culture and history. Some traditions emphasise duty, virtue, liberation, harmony, service, relationship with the sacred or care for the land. Existentialist approaches often explore freedom, responsibility and the task of living without a guaranteed script. Humanist approaches may locate meaning in human flourishing, reason, compassion and shared responsibility. Religious traditions may understand meaning through relationship with God, divine purpose, sacred order or spiritual development.</p>
+            <p>These traditions are diverse and should not be reduced to a single slogan. Nor should one worldview be presented as a scientific conclusion. A respectful comparison asks what a tradition means by a good life, what practices embody that view, what assumptions it makes and how its members interpret it in different contexts.</p>
+            <h3>10. Meaning changes across a lifetime</h3>
+            <p>What feels meaningful can change with age, relationships, health, migration, loss, parenthood, work, learning and social conditions. Some values remain steady while their expression changes. A former ambition may become less important; a quiet responsibility may become central. Meaning is therefore both something people can experience as enduring and something they continually reinterpret.</p>
+            <p>There is no universal timetable. Comparing your life to someone else's milestones can obscure the values and circumstances that are actually yours. The useful question is not whether your life matches an external script, but whether your commitments and daily actions reflect what you consider worthwhile.</p>
+            <h3>11. What research can and cannot tell us</h3>
+            <p>Psychologists study meaning through interviews, questionnaires, longitudinal research and experiments. A widely used framework distinguishes coherence, purpose and significance. Researchers examine how these dimensions relate to relationships, health, well-being, identity, culture and life transitions. These studies can reveal patterns and associations, but they do not prove that one life purpose is universally correct or that a high score captures the whole depth of a person's existence.</p>
+            <p>Measures depend on definitions and context. People may interpret questions differently across languages, cultures and life stages. Research findings should be read with attention to how a study defines meaning, whom it includes and whether it shows correlation or causation.</p>
+            <h3>12. Practice: notice where meaning is already present</h3>
+            <p>Take a quiet moment and write one example for each prompt. Small, ordinary examples are welcome; you do not need to identify a grand mission.</p>
+            <ol>
+              <li><strong>Coherence:</strong> What experience, value or relationship helps you understand your life more clearly?</li>
+              <li><strong>Purpose:</strong> What valued direction is shaping one choice you are making this month?</li>
+              <li><strong>Significance:</strong> Where do you experience that your presence or actions matter?</li>
+              <li><strong>Discovery:</strong> What value or truth have you come to recognise through experience?</li>
+              <li><strong>Creation:</strong> What commitment or project are you actively shaping?</li>
+              <li><strong>Receiving:</strong> What relationship, encounter, place or experience has given you meaning unexpectedly?</li>
+            </ol>
+            <p>Finally, choose one small action for the coming week that expresses a value you have named. Keep it realistic and specific. Meaning becomes more tangible when it is connected to lived choices, not only to abstract reflection.</p>
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>Which of the three dimensions—coherence, purpose or significance—feels most present in your life right now?</p>
+              <p>Where have you been following an external expectation that no longer reflects your values?</p>
+              <p>What meaningful contribution do you make that may be easy to overlook?</p>
+              <p>How might your understanding of meaning change without losing what matters most to you?</p>
+            </div>
+            <h3>13. Video and audio learning</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Laura A. King · The Experience of Meaning in Life in an Ever-Changing World</strong><p>A psychology research webinar explaining coherence, purpose and significance, with examples of how meaning can be disrupted and restored.</p><a href="https://www.psichi.org/page/Webinar10232020" target="_blank" rel="noreferrer">Watch the research webinar</a></div>
+              <div className="academy-video-resource"><strong>Viktor Frankl · Our Need for Meaning and Purpose</strong><p>A historical television interview in which Frankl explains the role of meaning in his logotherapy approach. Treat it as a primary historical perspective, not as a substitute for current research.</p><a href="https://www.youtube.com/watch?v=lD09bO0Ht00" target="_blank" rel="noreferrer">Watch the interview</a></div>
+              <div className="academy-video-resource"><strong>American Psychological Association · How to Find Meaning in Life</strong><p>Clara Hill, professor of psychology, discusses meaning in life and how people explore it through reflection and psychological work.</p><a href="https://www.apa.org/research/action/speaking-of-psychology/life-meaning" target="_blank" rel="noreferrer">Listen to the APA podcast</a></div>
+            </div>
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-psych-072420-122921" target="_blank" rel="noreferrer">King and Hicks · The Science of Meaning in Life (Annual Review of Psychology, 2021)</a> — reviews how meaning is defined, measured and studied.</p>
+              <p><a href="https://researchportal.helsinki.fi/en/publications/the-three-meanings-of-meaning-in-life-distinguishing-coherence-pu/" target="_blank" rel="noreferrer">Martela and Steger · The Three Meanings of Meaning in Life (2016)</a> — explains coherence, purpose and significance as related dimensions.</p>
+              <p><a href="https://hfh.fas.harvard.edu/post/meaning-in-life-and-human-flourishing" target="_blank" rel="noreferrer">Harvard · Meaning in Life and Human Flourishing (2025)</a> — distinguishes meaning, purpose and flourishing.</p>
+              <p><a href="https://journals.sagepub.com/doi/10.1177/10892680251324154" target="_blank" rel="noreferrer">Damon · The Psychology of Purpose: A Comprehensive Approach (2025)</a> — reviews different ways purpose is defined in psychological research.</p>
+              <p><a href="https://www.viktorfrankl.org/clipgallery.html" target="_blank" rel="noreferrer">Viktor Frankl Institute · Clips from the Archives</a> — historical recordings that place Frankl's ideas in context.</p>
+            </div>
+            <p className="academy-article-editorial-note">Meaning does not have to arrive as one perfect answer. It can become clearer through what you understand, what you value, whom you care for and what you choose to put into the world.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-meaning-discovery" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-meaning-discovery" lessonTitle="How People Create and Discover Meaning" />
         </details>
       </section>
 
