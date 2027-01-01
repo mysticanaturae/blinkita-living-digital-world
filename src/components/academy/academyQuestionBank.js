@@ -2718,6 +2718,76 @@ const academyQuestionBank = {
       "explanation": "Ethical choices often involve competing goods. Careful reflection makes the trade-offs visible and helps us act proportionately and learn afterward."
     }
   ],
+  "academy-article-spirit-105-laws-origins": [
+    {
+      "question": "How should a circulating compilation described as 105 universal laws be introduced?",
+      "options": [
+        "As a verified ancient canon shared by every spiritual tradition.",
+        "As a modern circulating compilation whose publication history and attribution require source-based investigation.",
+        "As a scientific list of laws of nature.",
+        "As a text with a fully established author and date."
+      ],
+      "correctIndex": 1,
+      "explanation": "The responsible approach is to trace available copies, publication records and attributions rather than assume an ancient or universal origin."
+    },
+    {
+      "question": "What is useful evidence when investigating the origin of a text?",
+      "options": [
+        "A social media post repeating an attribution.",
+        "The earliest traceable edition, bibliographic records and verifiable source references.",
+        "The number of websites that copy the same description.",
+        "A claim that the text feels ancient."
+      ],
+      "correctIndex": 1,
+      "explanation": "Traceable editions and independent bibliographic evidence provide a stronger basis for a historical claim."
+    },
+    {
+      "question": "What should a researcher do when the original source cannot be established?",
+      "options": [
+        "Choose the most impressive attribution.",
+        "Present uncertainty clearly and avoid claiming more than the evidence supports.",
+        "Treat the compilation as false in every respect.",
+        "Remove all references to the text."
+      ],
+      "correctIndex": 1,
+      "explanation": "Uncertainty should be reported honestly. A source may still be studied as a circulating text without a settled origin."
+    }
+  ],
+  "academy-article-spirit-105-laws-comparison": [
+    {
+      "question": "What can a comparison of two attributed copies establish most directly?",
+      "options": [
+        "The exact identity of the original author.",
+        "Textual similarities, differences, ordering and variations between the copies examined.",
+        "That every statement in both copies is historically ancient.",
+        "That one attribution must be correct."
+      ],
+      "correctIndex": 1,
+      "explanation": "Text comparison establishes observable relationships between the copies; authorship requires separate historical evidence."
+    },
+    {
+      "question": "If two copies contain similar passages, what is the careful conclusion?",
+      "options": [
+        "They have identical publication histories.",
+        "The shared wording may indicate textual dependence or a common source, but does not by itself prove authorship.",
+        "Both copies must be ancient.",
+        "Their attributions are automatically verified."
+      ],
+      "correctIndex": 1,
+      "explanation": "Similarity is evidence of a textual relationship, not sufficient proof of who wrote or first published the material."
+    },
+    {
+      "question": "How should differences between versions be recorded?",
+      "options": [
+        "Ignore differences that complicate the story.",
+        "Record wording, order, omissions and additions with page or source references.",
+        "Assume every difference is intentional symbolism.",
+        "Combine the copies into one text without noting changes."
+      ],
+      "correctIndex": 1,
+      "explanation": "A transparent comparison preserves the evidence and allows readers to assess the conclusions."
+    }
+  ]
 };
 
 export default academyQuestionBank;
