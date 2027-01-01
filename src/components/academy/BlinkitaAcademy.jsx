@@ -6943,6 +6943,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source links abundance with visualisation and with forms of success beyond money, including communication and relationships.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A reflective idea about noticing possibilities, defining what “enough” means and acting toward meaningful forms of wellbeing.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person wants greater financial stability. Alongside imagining a more secure life, they review spending, identify one realistic income opportunity and ask for advice. The useful change comes through attention and action, not through a guarantee that thoughts attract money.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Personal-development proposition. Visualisation can support goal clarity for some people, but the text does not establish that thoughts directly attract wealth or external outcomes.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Ask: What does abundance mean in this area of my life, and what observable action would support it?</p></div>
               </article>
@@ -6954,6 +6955,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source argues that values and abilities become real through action, and that doing develops understanding.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A practical reminder that intention, knowledge and skill need practice, feedback and follow-through.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Someone values honesty but avoids a necessary conversation. The principle becomes practical when they prepare what needs to be said, choose a respectful moment and follow through while remaining open to listening.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Practical/philosophical principle. It is not a universal law of physics; the value of action depends on context, resources and consequences.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Choose one small action that would turn a stated value into observable behaviour.</p></div>
               </article>
@@ -6965,6 +6967,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes Akasha as a cosmic principle involving the intelligence of substance.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Akasha has different meanings across Indian philosophical and religious traditions and later esoteric writing. The catalogue records this text’s broad metaphysical use without treating it as one fixed definition.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A learner encounters the word Akasha in two different traditions. Rather than assuming both use it identically, they compare the texts, historical settings and explanations offered by practitioners.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical teaching. No scientific evidence is supplied here for a cosmic substance with the properties claimed.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Research how the term is used in a named tradition before assigning it one universal meaning.</p></div>
               </article>
@@ -6976,6 +6979,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source says analogies can reveal broad correspondences but are never exact in every detail.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>An analogy can help explain an unfamiliar idea by comparing selected features of two things. Its limits matter as much as its similarities.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A teacher compares the mind to a garden to explain attention and care. The analogy helps, but it does not mean thoughts literally grow like plants or that every human experience follows the same process.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical and reasoning principle. Analogy is a tool for explanation, not proof that two systems share the same mechanism.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Write one useful analogy, then list two ways in which the comparison breaks down.</p></div>
               </article>
@@ -6987,6 +6991,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source frames ascension as a spiritual shift away from separation and toward loving conduct in everyday life.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Read as a spiritual model of inner development: a change in self-understanding expressed through conduct, care and responsibility.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person describes spiritual growth as becoming less reactive. Instead of ranking themselves as more evolved, they notice whether they listen more carefully, repair harm and act with greater compassion.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical belief. “Vibration” and “ascension” are not operationally defined or measured in this passage as scientific variables.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Describe one observable behaviour that would show greater compassion or responsibility without claiming to measure another person’s spiritual level.</p></div>
               </article>
@@ -6998,6 +7003,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source presents attraction as a major cosmic force and connects it with planetary, atomic and subtle-body systems.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>The entry combines astronomical imagery, metaphysical cosmology and spiritual ideas of attraction. These claims need to be separated rather than treated as one scientific explanation.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person feels drawn to a new opportunity and calls it attraction. They can explore that feeling while also checking practical conditions, evidence, risks and whether their actions make the opportunity more likely.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Gravitational and electromagnetic interactions are scientific topics, but the passage’s Sirian and subtle-body account is not established by those sciences. It does not prove manifestation through thought.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify each distinct claim in the passage. Which belongs to astronomy or physics, and which is metaphysical interpretation?</p></div>
               </article>
@@ -7009,6 +7015,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source associates balance with fair exchange, equality, self-respect and allowing different viewpoints.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>A practical ethical theme: seek proportion, reciprocity and respect without surrendering personal boundaries or treating every viewpoint as equally well-supported.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A family tries to balance work, care and rest. They discuss who carries which responsibilities and adjust the arrangement when it becomes unfair, rather than treating balance as a fixed formula.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical/philosophical principle. The text’s broad claim that balance governs all manifestation is metaphysical, not demonstrated as a natural law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Review one relationship or decision: where is reciprocity present, and where is a boundary needed?</p></div>
               </article>
@@ -7020,6 +7027,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source recommends questioning the identity and intent of a disembodied communicator and repeats a specific three-question procedure.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>The useful general theme is discernment: ask who is making a claim, what evidence supports it and whether the information can be independently checked.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Before making a consequential decision, someone pauses and asks for guidance through prayer or reflection. They then compare the insight with facts, consequences and trusted perspectives instead of treating the experience as unquestionable proof.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual practice claim. Repeating a question three times is not evidence that a channelled answer is true; the procedure is not independently validated by this text.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Apply ordinary source checks to one extraordinary claim. Do not treat repetition or confidence as verification.</p></div>
               </article>
@@ -7031,6 +7039,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes chemical affinity through poetic language about atoms and the mineral kingdom, then adds a metaphysical interpretation.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Chemistry does study interactions, bonding and the energetics of chemical reactions. The source’s “soul aspect” and Monad language are a separate spiritual overlay.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A student learns that chemical affinity describes interactions between substances under specific conditions. They keep that scientific meaning distinct from a spiritual claim that minerals possess a soul.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Chemical bonding and reaction affinity are scientific subjects; a soul governing minerals is a metaphysical claim and is not established by chemistry.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Separate the observable chemical process from the spiritual explanation added by the source.</p></div>
               </article>
@@ -7042,6 +7051,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source places cohesion within a Theosophical-style hierarchy of planes and describes it as divine coherence.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>In ordinary scientific language, cohesion can describe forces or interactions that hold parts of a material together. The entry uses the same word in an esoteric cosmology.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A group notices that people cooperate more easily when they trust one another. The word cohesion can describe the group’s connectedness, but it does not prove the existence of a hidden spiritual force.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed terminology. Scientific cohesion in materials is not evidence for the planes or Monad described in the passage.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Find one scientific use of “cohesion” and compare its definition with the source’s metaphysical use.</p></div>
               
@@ -7055,6 +7065,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source claims that colours attract or repel, affect several bodies and can produce change when directed toward a body area.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Colour and light can affect perception, mood and some biological processes, but effects depend on wavelength, intensity, exposure and context. The aura claims are a separate proposition.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A designer studies how colour influences perception and mood in a particular setting. They avoid assuming that a colour has the same healing effect on every person or that this proves the existence of an aura.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed claim. Specific light-based treatments can be studied scientifically; this passage does not establish aura composition or broad healing effects from colour rays.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>When evaluating a colour or light-health claim, ask what wavelength, dose, outcome and controlled evidence are specified.</p></div>
               
@@ -7068,6 +7079,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes people gathering to reconcile differences and adds a ritual of cleansing a place with loving energy and a golden net.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>The social idea of creating shared ground for dialogue can be explored as a group practice. The energetic cleansing instructions are a spiritual ritual claim.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>Neighbours with different priorities identify a shared concern, such as keeping a public space clean. Common ground gives them a starting point for cooperation without requiring them to agree on everything.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed ethical/social and spiritual content. Dialogue and cooperation can be studied through social research; the proposed energy field is not verified by the passage.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Design a respectful group conversation with shared purpose, turn-taking and clear consent. Label any cleansing ritual as optional spiritual practice.</p></div>
               </article>
@@ -7079,6 +7091,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source suggests that expanded consciousness widens the range of possibilities and time perspectives a person can perceive.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>This can be read as a reflective claim about attention, awareness and perspective changing what a person notices and considers.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person notices that greater self-awareness helps them recognise habitual reactions. This is a meaningful personal observation, not proof that consciousness has expanded into additional physical dimensions.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Philosophical/spiritual proposition. The passage does not define consciousness or provide a testable measure for the proposed expansion of dimensions.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Notice how a change in attention or information changes the options you can see, without assuming literal extra dimensions.</p></div>
               
@@ -7092,6 +7105,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source describes an ongoing universe, universal interconnectedness and a merging of individual with cosmic consciousness.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>The entry combines metaphysical unity, the term “implicate order” and a spiritual path of awakening. These elements have distinct histories and should not be collapsed into one scientific theory.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A person finds comfort in the belief that consciousness continues beyond death. They can honour that belief while distinguishing personal faith, philosophical argument and evidence that can be independently examined.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual/metaphysical synthesis. The text does not establish universal consciousness or omniscience as scientific facts; using a scientific-sounding term does not prove the metaphysical claim.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Mark which phrases are spiritual beliefs, which are philosophical concepts and which borrow terminology from scientific discourse.</p></div>
               
@@ -7105,6 +7119,7 @@ export default function BlinkitaAcademy() {
                   <div><span>WHAT THE SOURCE SAYS</span><p>The source points to day and night and seasonal change, then extends the idea into a broader pattern of rising and falling.</p></div>
                   <div><span>CONTEMPORARY READING</span><p>Natural systems do exhibit many cycles, including daily, seasonal, biological and astronomical rhythms. Not every process is periodic, and cycles do not guarantee that every personal circumstance will reverse.</p></div>
                 </div>
+                <div className="academy-law-example"><span>IN EVERYDAY LIFE</span><p>A community tracks seasonal rainfall to plan planting. The cycle is observable and useful, but it does not mean every difficult period in a person's life must automatically be followed by an equally predictable recovery.</p></div>
                 <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Partly grounded in observation, then extended philosophically. Natural cycles are real; the universal claim that everything that falls must rise again is not a scientific law.</p></div>
                 <div className="academy-law-practice"><strong>REFLECTION</strong><p>Identify a real cycle, its period and limits. Then distinguish it from a hopeful metaphor about personal change.</p></div>
               
