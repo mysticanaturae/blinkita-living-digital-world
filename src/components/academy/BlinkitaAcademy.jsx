@@ -57,6 +57,7 @@ const academyLessonLinks = {
   "Natural laws, philosophical principles and spiritual beliefs": "academy-article-spirit-natural-philosophical-spiritual",
   "How spiritual teachings are transmitted and interpreted": "academy-article-spirit-teaching-transmission",
   "Studying extraordinary claims with discernment": "academy-article-spirit-extraordinary-claims",
+  "The historical sources associated with Hermeticism": "academy-article-spirit-hermetic-sources",
   "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
   "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
   "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
@@ -7087,6 +7088,123 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-extraordinary-claims" />
           <AcademyLessonProgress lessonId="academy-article-spirit-extraordinary-claims" lessonTitle="Studying extraordinary claims with discernment" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-hermetic-sources" aria-labelledby="academy-spirit-hermetic-sources-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · HERMETIC PHILOSOPHY · MODULE 02 · LESSON 01</span>
+          <h2 id="academy-spirit-hermetic-sources-title">The Historical Sources Associated with Hermeticism</h2>
+          <p>Meet Hermes Trismegistus, explore the different writings known as the Hermetica, and discover how ancient texts became influential in later philosophical and esoteric traditions.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <div className="academy-article-intro">
+              <p>Hermeticism is often presented as one ancient body of secret wisdom, preserved unchanged through the ages. The historical record is more interesting and more complex. The name refers to a diverse body of writings and practices associated with the legendary figure Hermes Trismegistus, developed, translated, interpreted and reused in different periods.</p>
+              <p>To understand Hermetic philosophy, begin with the surviving sources. Separate what the texts say, when scholars believe they were written, and what later readers came to believe about them.</p>
+            </div>
+
+            <h3>1. Who is Hermes Trismegistus?</h3>
+            <p>Hermes Trismegistus, commonly translated as “Hermes the Thrice-Great”, is a legendary sage rather than a securely identifiable historical author. His figure emerged through the meeting of Greek and Egyptian religious and intellectual worlds. Greek writers associated the Egyptian god Thoth with their own god Hermes. Both figures were connected, in different ways, with writing, language, knowledge and divine communication.</p>
+            <p>The title “Thrice-Great” became part of the identity of this composite sage. Ancient and later writers developed different explanations for the title and for Hermes’ place in sacred history. These stories are important evidence for how communities understood his authority; they are not, by themselves, proof that one historical person wrote all the works attributed to him.</p>
+            <p>The texts associated with Hermes emerged in a world shaped by Egyptian traditions, Greek language and philosophy, and the religious diversity of the wider Roman Empire. This setting should not be reduced to a simple claim that Hermeticism was either exclusively Greek or an unchanged survival of pharaonic Egyptian religion.</p>
+
+            <h3>2. The Hermetica: a family of sources, not one book</h3>
+            <p>Scholars use the term <em>Hermetica</em> for a broad body of texts attributed to Hermes Trismegistus. These writings differ in language, subject, purpose and historical setting. They were not all written by one author, at one time, or as chapters of a single organised system.</p>
+            <p>For an introductory study, it is useful to recognise two broad groups. The distinction is a scholarly tool, not a claim that ancient writers themselves always separated the material in this way.</p>
+            <div className="academy-hermetic-source-grid">
+              <div>
+                <strong>Philosophical Hermetica</strong>
+                <p>Dialogues and treatises exploring God, the cosmos, mind, knowledge, human nature, spiritual rebirth and the relationship between the human being and the divine.</p>
+                <small>Key examples include the Greek Corpus Hermeticum and the Latin Asclepius.</small>
+              </div>
+              <div>
+                <strong>Technical or practical Hermetica</strong>
+                <p>Texts associated with astrology, alchemy, medicine, magic and other practical arts. They address different questions and do not form one uniform philosophical teaching.</p>
+                <small>These writings survive across several languages, collections and historical settings.</small>
+              </div>
+            </div>
+            <p>These categories can overlap in their interests. Philosophical texts may refer to practices, while technical writings may include religious or cosmological ideas. The distinction helps us avoid treating every text bearing the Hermetic name as if it had the same purpose.</p>
+
+            <h3>3. The Corpus Hermeticum</h3>
+            <p>The <em>Corpus Hermeticum</em> is the best-known collection of philosophical Hermetic writings. In its familiar form, it contains seventeen Greek treatises, traditionally numbered I–XIV and XVI–XVIII. The numbering reflects the history of the collection and its editions; the absence of a treatise numbered XV should not be taken as proof that a chapter has simply gone missing from an original complete book.</p>
+            <p>The treatises address themes such as the nature of God, the origin and order of the cosmos, the human condition, the mind, knowledge of the divine and spiritual transformation. The first treatise, often called <em>Poimandres</em>, is especially well known. Other dialogues explore rebirth, the senses, the mind and the relationship between humanity and the universe.</p>
+            <p>The collection is generally placed in the early centuries of the Common Era, with many of its philosophical treatises dated to the second and third centuries CE. Individual texts may have different histories. The authors are not securely known; the works speak through the authoritative literary figure of Hermes and other named dialogue partners.</p>
+            <p>Reading the Corpus as a collection does not mean every treatise expresses precisely the same position. Pay attention to the speaker, the question being discussed, the argument and the vocabulary of each text.</p>
+
+            <h3>4. The Asclepius and other Hermetic writings</h3>
+            <p>The <em>Asclepius</em>, also known as the <em>Perfect Discourse</em>, is another major philosophical Hermetic work. It survives in a Latin version that was known in medieval Western Europe. Its themes include divine reality, the cosmos, humanity, religious practice and the role of sacred images. It is related to the wider Hermetic literature, but it is not simply another chapter of the Greek Corpus Hermeticum.</p>
+            <p>Other Hermetic material survives in fragments, quotations by later authors and translations into languages including Coptic and Arabic. The discovery of Hermetic writings in the Nag Hammadi collection, for example, expanded the evidence available to scholars and helped demonstrate the diversity of late antique religious and philosophical literature.</p>
+            <p>When studying a text, note the language in which it survives, the manuscript or collection that preserves it, and whether the version being read is an original-language text, a translation, a fragment or a later quotation. These details affect what can responsibly be said about its history.</p>
+
+            <h3>5. How old are the Hermetic texts?</h3>
+            <p>For centuries, many European readers believed Hermes Trismegistus had lived in an extremely remote sacred past, sometimes imagined as a contemporary of Moses. Renaissance scholars therefore treated the Hermetic writings as evidence of a primordial theology that preceded Greek philosophy and confirmed ancient religious wisdom.</p>
+            <p>In the early seventeenth century, the scholar Isaac Casaubon examined the language and ideas of the texts and argued that the philosophical Hermetica were products of a much later historical setting than Renaissance readers had assumed. His work, published in 1614, became an important turning point in the dating of the Corpus Hermeticum.</p>
+            <p>Modern scholarship generally places the principal philosophical Hermetic writings in late antiquity, especially the first few centuries CE. This does not make the texts unimportant, nor does it erase the older Egyptian and Greek traditions with which they interact. It changes the historical question: rather than treating the surviving works as direct documents from the earliest dynastic periods of Egypt, we study how authors in the late antique world drew on, combined and reinterpreted older religious and philosophical ideas.</p>
+            <p>Be careful with dates. The age of a tradition, the age of an idea, the date of a surviving manuscript and the date of the text's composition are four different things. A text may preserve older motifs without itself being thousands of years old.</p>
+
+            <h3>6. From late antiquity into Arabic and medieval traditions</h3>
+            <p>Hermetic writings and the figure of Hermes Trismegistus did not remain within one language or region. Hermetic material was translated, adapted and discussed in Arabic-speaking intellectual worlds from the early medieval period. In these settings, Hermes could be understood in different ways, including as an ancient sage connected with knowledge, astronomy, medicine and philosophy.</p>
+            <p>Arabic Hermetic literature is not simply a word-for-word continuation of the Greek Corpus Hermeticum. It includes its own texts, interpretations and intellectual contexts. The history of Hermeticism therefore cannot be described as one uninterrupted manuscript passing unchanged from ancient Egypt through Greece and the medieval world.</p>
+            <p>In medieval Western Europe, the Latin <em>Asclepius</em> was an important source. The wider Greek Corpus became especially influential in the Renaissance after Greek manuscripts reached Florence.</p>
+
+            <h3>7. The Renaissance revival</h3>
+            <p>In the fifteenth century, Cosimo de’ Medici asked the Florentine scholar Marsilio Ficino to translate a Greek Hermetic manuscript into Latin. Ficino completed his translation in the 1460s; it was printed in 1471 and circulated under the title <em>Pimander</em>. The work helped make the Corpus Hermeticum widely available to Renaissance readers.</p>
+            <p>Ficino and many of his contemporaries believed Hermes represented an ancient source of sacred wisdom. Hermetic writings became part of Renaissance debates about theology, philosophy, the cosmos, the human soul and the relationship between ancient traditions. Later thinkers interpreted them in different ways, sometimes combining Hermetic ideas with Platonism, Christian theology, astrology or forms of learned magic.</p>
+            <p>The Renaissance reception is a major chapter in Hermetic history, but it is not the same thing as the original late antique setting. When a modern author quotes a Renaissance interpretation, that author is presenting a later reading of an ancient text, not necessarily the original meaning intended by its first writers.</p>
+
+            <h3>8. A source map for studying Hermeticism</h3>
+            <div className="academy-hermetic-timeline" aria-label="Historical stages in the transmission of Hermetic writings">
+              <div><span>01</span><strong>Greco-Egyptian world</strong><small>Religious and philosophical environments in which Hermetic writings emerged.</small></div>
+              <div><span>02</span><strong>Late antique texts</strong><small>Philosophical dialogues and technical writings attributed to Hermes.</small></div>
+              <div><span>03</span><strong>Translation and commentary</strong><small>Greek, Latin, Coptic and Arabic witnesses, quotations and interpretations.</small></div>
+              <div><span>04</span><strong>Renaissance reception</strong><small>Ficino’s Latin translation and the renewed European influence of the Corpus.</small></div>
+              <div><span>05</span><strong>Modern scholarship</strong><small>Manuscript study, philology, historical context and revised dating.</small></div>
+            </div>
+            <p>This map is a guide to major historical contexts, not a claim that every Hermetic text passed through each stage or followed one continuous route.</p>
+
+            <h3>9. How to read a Hermetic source responsibly</h3>
+            <p>When you encounter a statement attributed to Hermes Trismegistus, ask a few questions before accepting a modern summary as an ancient quotation:</p>
+            <ul>
+              <li>Which text is being cited: the Corpus Hermeticum, the Asclepius, a technical Hermetic work, a fragment or a later commentary?</li>
+              <li>Can you identify the treatise, section, manuscript or reliable edition?</li>
+              <li>Is the wording from a translation? If so, who translated it and from which language?</li>
+              <li>Does the source support the full modern claim, or only a related idea?</li>
+              <li>Is the author discussing late antique Hermetic writing, medieval Arabic material, Renaissance Hermetism or a modern spiritual interpretation?</li>
+            </ul>
+            <p>A familiar phrase may express a modern summary, a later interpretation or a paraphrase rather than a direct quotation from an ancient text. Check the reference before placing quotation marks around it or assigning it a precise ancient date.</p>
+
+            <div className="academy-lesson-practice">
+              <span className="academy-curriculum-eyebrow">PRACTICAL ASSIGNMENT</span>
+              <h3>Build a Historical Source Profile</h3>
+              <p>Choose one source associated with Hermeticism: a treatise from the Corpus Hermeticum, the Asclepius, a technical Hermetic text, or a later work that interprets Hermes Trismegistus.</p>
+              <ol>
+                <li>Record the title and the name by which the work is commonly known.</li>
+                <li>Identify its language, surviving form and the collection or manuscript tradition through which it is known.</li>
+                <li>Find a scholarly estimate of its date and explain whether that date refers to composition, translation or a surviving manuscript.</li>
+                <li>Summarise its central subject in your own words, using a specific passage as evidence.</li>
+                <li>Identify one later interpretation and explain how it differs from the historical context of the source.</li>
+                <li>List what remains uncertain and which source would help you investigate further.</li>
+              </ol>
+              <p><strong>Final reflection:</strong> What changed when you separated the ancient text from the later story told about it? Which part of its history do you want to investigate next?</p>
+            </div>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-reading">
+              <a href="https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/hermetism-and-gnosticism/47102962FF3BFCEC05CF73ED3FA98930" target="_blank" rel="noreferrer">Cambridge University Press · Hermetism and Gnosticism ↗</a>
+              <a href="https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/renaissance-hermetism/1157C1288F0DE7091BDC8B7B4E7FEAF9" target="_blank" rel="noreferrer">Cambridge University Press · Renaissance Hermetism ↗</a>
+              <a href="https://academic.oup.com/book/26886" target="_blank" rel="noreferrer">Oxford Academic · The Arabic Hermes: From Pagan Sage to Prophet of Science ↗</a>
+              <a href="https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D" target="_blank" rel="noreferrer">Cambridge University Press · Hermetica, translated and edited by Brian P. Copenhaver ↗</a>
+              <a href="https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506" target="_blank" rel="noreferrer">Cambridge University Press · Hermeticism, the Cabala and the Search for Ancient Wisdom ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>HISTORICAL NOTE</span>
+              <p>This lesson introduces major scholarly distinctions in the study of Hermetic literature. Dates are approximate where the evidence does not support a single date for every text. “Hermeticism” is used here for a diverse historical field, not as a claim that every later teaching attributed to Hermes belongs to one unchanged ancient system.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-hermetic-sources" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-hermetic-sources" lessonTitle="The historical sources associated with Hermeticism" />
         </details>
       </section>
 
