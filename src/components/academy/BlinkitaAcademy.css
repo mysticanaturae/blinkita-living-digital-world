@@ -10172,3 +10172,137 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* SPIRIT · 105-law witness comparison and editorial working record */
+.academy-spirit-comparison-map,
+.academy-spirit-working-text {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid rgba(91, 130, 119, 0.24);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(231, 242, 237, 0.68), rgba(248, 245, 235, 0.82));
+}
+.academy-spirit-comparison-label,
+.academy-spirit-working-text > span {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.academy-spirit-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.academy-spirit-comparison-grid > div,
+.academy-spirit-register-grid > div {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.82);
+}
+.academy-spirit-comparison-grid span {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #71877d;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.academy-spirit-comparison-grid strong,
+.academy-spirit-working-text strong,
+.academy-spirit-register-grid strong {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--academy-heading, #263b34);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.academy-spirit-comparison-grid p,
+.academy-spirit-register-grid p,
+.academy-spirit-working-text p {
+  margin: 0;
+  color: var(--academy-muted, #64736d);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+.academy-spirit-comparison-grid small {
+  display: block;
+  margin-top: 0.7rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(91, 130, 119, 0.16);
+  color: #71877d;
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+.academy-spirit-comparison-conclusion {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: rgba(232, 225, 205, 0.45);
+}
+.academy-spirit-comparison-conclusion span {
+  color: #8a7957;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.academy-spirit-comparison-conclusion strong {
+  color: var(--academy-heading, #263b34);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.academy-spirit-variant-table-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  border: 1px solid rgba(91, 130, 119, 0.2);
+  border-radius: 12px;
+}
+.academy-spirit-variant-table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+.academy-spirit-variant-table th,
+.academy-spirit-variant-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid rgba(91, 130, 119, 0.14);
+  text-align: left;
+  vertical-align: top;
+}
+.academy-spirit-variant-table th {
+  color: var(--academy-heading, #263b34);
+  background: rgba(231, 242, 237, 0.62);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+}
+.academy-spirit-variant-table td:first-child {
+  font-weight: 700;
+  color: var(--academy-heading, #263b34);
+}
+.academy-spirit-working-text > span {
+  margin-bottom: 0.5rem;
+}
+.academy-spirit-working-text p {
+  margin-top: 0.4rem;
+}
+.academy-spirit-register-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 1.25rem 0;
+}
+@media (max-width: 760px) {
+  .academy-spirit-comparison-grid,
+  .academy-spirit-register-grid {
+    grid-template-columns: 1fr;
+  }
+}
