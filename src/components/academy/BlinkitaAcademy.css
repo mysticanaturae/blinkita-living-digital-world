@@ -10543,3 +10543,14 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Three-perspective comparison used in the consciousness curriculum. */
+.blinkita-academy .academy-lesson-diagram-note {
+  max-width: 520px;
+  margin: 5px auto 0;
+  color: #68776f;
+  font-size: .78rem;
+  line-height: 1.5;
+  text-align: center;
+}
