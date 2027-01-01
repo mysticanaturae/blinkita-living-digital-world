@@ -410,10 +410,10 @@ export const academyDomains = [
     experience: [
       { title: "Presence & Contemplation", description: "Optional practices for stillness, attentive reflection and personal discernment.", status: "coming-soon" },
       { title: "Intention, Prayer & Personal Ritual", description: "A respectful collection of optional practices adaptable to different beliefs and worldviews.", status: "coming-soon" },
-      { title: "Nature, Gratitude & Spiritual Integration", description: "Bring reflection and personal meaning into ordinary embodied life and practical care.", status: "coming-soon" ,
+      { title: "Nature, Gratitude & Spiritual Integration", description: "Bring reflection and personal meaning into ordinary embodied life and practical care.", status: "coming-soon" },
       { title: "Aqua Lemu Reiki Experience", description: "Explore the user's developed Reiki practice as a personal wellbeing and reflective experience, with transparent scope and consent.", status: "coming-soon" },
       { title: "Tz'ite Divination & Reflective Dialogue", description: "Learn about the user's personal practice with tz'ite' seeds in cultural context, treating readings as reflection rather than fixed prediction.", status: "coming-soon" },
-      { title: "Light Language & Symbolic Expression", description: "Explore sound, gesture and personal symbolic expression as a contemporary creative practice.", status: "coming-soon" }}
+      { title: "Light Language & Symbolic Expression", description: "Explore sound, gesture and personal symbolic expression as a contemporary creative practice.", status: "coming-soon" }
     ]
   },
   {
@@ -472,7 +472,8 @@ export const academyDomains = [
       { title: "Nature Observation Journal", description: "Build a record of local habitats, seasonal patterns and direct observations.", status: "coming-soon" },
       { title: "Place-Based Nature Learning", description: "Explore local ecosystems through guided observation and responsible outdoor learning.", status: "coming-soon" }
     ]
-  }  {
+  },
+  {
     id: "humanity",
     number: "07",
     name: "BLINKITA HUMANITY",
