@@ -1544,6 +1544,41 @@ const academyQuestionBank = {
   ],
 
 
+  "academy-article-spirit-105-laws-catalogue-16-30": [
+  {
+    "question": "What is the most careful way to understand the Law of Cyclic Return in this catalogue?",
+    "options": [
+      "As a scientifically proven account of reincarnation.",
+      "As a metaphysical belief found in traditions that teach rebirth, with its truth not established by this list.",
+      "As a synonym for the astronomical seasons.",
+      "As a guarantee that every life event repeats."
+    ],
+    "correctIndex": 1,
+    "explanation": "The entry expresses a belief about reincarnation. The catalogue can describe that belief without claiming it is scientifically verified."
+  },
+  {
+    "question": "Which statement best separates a grounded psychological idea from a stronger metaphysical claim in the Law of Expectation?",
+    "options": [
+      "Expectations can shape attention and behaviour, but that does not show thoughts control external events.",
+      "Expectations always determine what happens.",
+      "Thoughts have no relationship to attention or behaviour.",
+      "A strong expectation proves an outcome will occur."
+    ],
+    "correctIndex": 0,
+    "explanation": "Expectations can influence what people notice and how they act. This is different from claiming that thoughts directly cause external events."
+  },
+  {
+    "question": "What does forgiveness mean in a careful, boundary-aware reading of Law 30?",
+    "options": [
+      "Reconciliation is required in every case.",
+      "Harm should be excused if someone forgives.",
+      "Releasing retaliation can coexist with boundaries, accountability and no reconciliation.",
+      "Forgiveness means forgetting what happened."
+    ],
+    "correctIndex": 2,
+    "explanation": "Forgiveness is not the same as excusing harm or restoring a relationship. Safety and accountability can remain important."
+  }
+],
   "academy-article-spirit-105-laws-catalogue-01-15": [
     {
       "question": "What is the main purpose of the evidence-status field in each catalogue entry?",
