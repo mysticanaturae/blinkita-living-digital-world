@@ -1194,7 +1194,9 @@
   outline:none;
   color:#34564a;
   background:rgba(255,255,250,.9);
-  font:400 .84rem/1.65 inherit;
+  font:inherit;
+  font-size:.84rem;
+  line-height:1.65;
   resize:vertical;
 }
 .world-builder-home .world-builder-layer-editor textarea:focus {
