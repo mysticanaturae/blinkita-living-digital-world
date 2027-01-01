@@ -142,7 +142,8 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   }
 
   async function exportDigitalEdition() {
-    const edition = await LibraryBooks.exportHtml({ ...project, book });
+    const exportBook = { ...book, title: project.title, description: project.brief, chapters: book.chapters.map(chapter => ({ ...chapter, content: chapter.draft || "" })) };
+    const edition = await LibraryBooks.exportHtml(exportBook);
     if (!edition) return;
     const blob = new Blob([edition.content], { type: "text/html;charset=utf-8" });
     const url = URL.createObjectURL(blob);
