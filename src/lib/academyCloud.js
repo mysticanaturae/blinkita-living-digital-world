@@ -37,10 +37,12 @@ export async function getAcademyProfile() {
 export async function updateAcademyDisplayName(displayName) {
   const name = String(displayName || "").trim();
   if (!name) throw new Error("Enter a display name.");
+  const user = await getCurrentUser();
+  if (!user?.id) throw new Error("Please sign in to update your Academy profile.");
 
   return supabaseTableRequest("academy_profiles", {
     method: "PATCH",
-    query: encodeQuery({ id: "eq." + (await getCurrentUser()).id }),
+    query: encodeQuery({ id: "eq." + user.id }),
     body: { display_name: name },
     returning: "representation"
   });
