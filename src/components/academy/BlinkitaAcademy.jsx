@@ -68,6 +68,7 @@ const academyLessonLinks = {
   "comparing materialist, dualist and spiritual perspectives": "academy-article-spirit-worldviews",
   "what consciousness research investigates": "academy-article-spirit-consciousness-research",
   "first-person experience and third-person observation": "academy-article-spirit-first-third-person",
+  "Major philosophical approaches to consciousness": "academy-article-spirit-major-consciousness-theories",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7971,6 +7972,138 @@ export default function BlinkitaAcademy() {
 
 
 
+
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-major-consciousness-theories" aria-labelledby="spirit-major-consciousness-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 02 · LESSON 03</span>
+          <h2 id="spirit-major-consciousness-title">Major Philosophical Approaches to Consciousness</h2>
+          <p>Explore the major ways philosophers and researchers understand mind and experience. Learn to distinguish a worldview about what reality is from a scientific theory about how conscious processes may work.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">Consciousness raises two connected but different questions. What is ultimately real, and what makes experience possible? One question concerns the basic nature of reality; the other concerns the character and mechanisms of conscious experience. Confusing them can make a philosophical position sound like a scientific discovery, or a scientific model sound like a complete account of reality.</p>
+
+            <h3>1. Two levels of the debate</h3>
+            <p><strong>Metaphysical positions</strong> propose what kinds of things or properties are fundamental. Physicalism, dualism, idealism and panpsychism are examples. <strong>Theories of consciousness</strong> propose what consciousness is, which processes support it, or how it relates to information and cognition. Functionalism is a philosophical account of mental states; Global Workspace Theory, Integrated Information Theory and higher-order theories are more specific approaches to explaining consciousness.</p>
+            <p>These categories can overlap, but they are not interchangeable. A person may support a neuroscientific theory while remaining cautious about the ultimate nature of reality. Empirical research can constrain philosophical views without automatically resolving every metaphysical question.</p>
+
+            <div className="academy-spirit-theory-map" role="group" aria-label="Two levels of consciousness debate: metaphysical positions and explanatory theories">
+              <div className="academy-spirit-theory-map-heading">TWO LEVELS · KEEP THE QUESTIONS DISTINCT</div>
+              <div className="academy-spirit-theory-columns">
+                <div><span>LEVEL A · WHAT IS FUNDAMENTAL?</span><strong>Metaphysical positions</strong><p>Physicalism · Dualism · Idealism · Panpsychism</p><small>What is mind, matter and the basic nature of reality?</small></div>
+                <div><span>LEVEL B · HOW DOES EXPERIENCE WORK?</span><strong>Explanatory approaches</strong><p>Functionalism · Global Workspace · IIT · Higher-order theories</p><small>What processes or structures explain mental states and conscious access?</small></div>
+              </div>
+              <p className="academy-spirit-theory-map-note">A theory on one level does not automatically settle every question on the other.</p>
+            </div>
+
+            <figure className="academy-lesson-visual">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/T1-weighted-MRI.png" alt="Axial T1-weighted magnetic resonance image showing a cross-section of a human brain." loading="lazy" />
+              <figcaption>A T1-weighted brain MRI illustrates the kind of physical structure studied in neuroscience. An image of brain anatomy is not, by itself, an image of subjective experience. Image: Wikimedia Commons, T1-weighted-MRI.png.</figcaption>
+            </figure>
+
+            <h3>2. Physicalism: mind within the physical world</h3>
+            <p>Physicalism holds, broadly, that everything that exists is physical or depends in the relevant way on the physical. Applied to mind, it seeks to understand mental life as part of the natural world rather than as a separate non-physical substance. Some versions identify mental states with physical states; others allow psychological explanations and properties that are not simply reducible to everyday descriptions of brain activity.</p>
+            <p><strong>Strength:</strong> physicalism fits naturally with the extensive evidence that brain processes, bodily states and conscious life are closely connected. It supports systematic investigation of how injury, sleep, medication, development and neural activity relate to experience.</p>
+            <p><strong>Open question:</strong> explaining the mechanisms and functions associated with consciousness may still leave the philosophical question of why those processes are accompanied by subjective experience. Physicalists disagree about how this explanatory challenge should be understood and addressed.</p>
+
+            <h3>3. Dualism: mind and physical reality are distinct</h3>
+            <p>Dualist views hold that the mental and the physical are fundamentally different in some important sense. <strong>Substance dualism</strong> proposes distinct mental and physical substances. <strong>Property dualism</strong> holds that conscious properties are not identical to physical properties, even if they occur in embodied beings.</p>
+            <p><strong>Strength:</strong> dualism takes seriously the apparent difference between describing a physical process and describing what an experience feels like from within.</p>
+            <p><strong>Open question:</strong> how do mental and physical events relate, especially if they are fundamentally different? This is often called the interaction problem. Different forms of dualism answer it differently; it should not be treated as one single doctrine.</p>
+
+            <h3>4. Idealism: mind or experience as fundamental</h3>
+            <p>Idealism includes several philosophical positions that give mind, experience or the mental a fundamental role in the nature of reality. Some versions argue that what we call the physical world is dependent on mind; others develop more complex accounts of experience, perception and the structure of reality. Idealism is not simply the claim that an individual can create any external event by thinking about it.</p>
+            <p><strong>Strength:</strong> idealist approaches begin with the fact that the world is known through experience and ask whether mind can be understood as more basic than matter.</p>
+            <p><strong>Open question:</strong> how should an idealist account explain the apparent stability, shared structure and independence of the world that different observers encounter?</p>
+
+            <h3>5. Panpsychism: mentality as a basic feature of nature</h3>
+            <p>Panpsychism, in contemporary philosophy, broadly proposes that mentality or experiential properties are fundamental and widespread in nature. It does not necessarily claim that rocks, trees or particles think like humans. Some versions propose extremely simple forms of experience or proto-experiential properties at a basic level.</p>
+            <p><strong>Strength:</strong> panpsychism attempts to avoid treating experience as something that appears from wholly non-experiential ingredients, while retaining a unified picture of nature.</p>
+            <p><strong>Open question:</strong> how could simple experiential aspects combine into the unified, complex consciousness of a person? This is known as the combination problem. Panpsychism remains a debated philosophical position, not an established scientific finding.</p>
+
+            <h3>6. Functionalism: what a mental state does</h3>
+            <p>Functionalism characterises mental states by their causal or functional roles: how they relate to sensory inputs, other mental states, behaviour and action. For example, pain may be described in terms of the role it plays in perception, attention, learning and avoidance. The account is not defined simply by the material from which a system is made.</p>
+            <p>Functionalism can be combined with different views about the underlying nature of reality. It is therefore not a synonym for physicalism, and it does not by itself settle whether a particular artificial or biological system is conscious.</p>
+            <p><strong>Open question:</strong> does describing the role of a state fully explain its felt quality, or could a system perform the relevant functions without having the corresponding experience?</p>
+
+            <h3>7. Scientific theories that investigate conscious processes</h3>
+            <p>Several influential approaches are developed within cognitive science and neuroscience. They make more specific claims about processes or structures that may be necessary for conscious experience. Their predictions can be compared with experiments, although researchers continue to debate how well different theories are distinguished by the evidence.</p>
+            <div className="academy-spirit-theory-cards">
+              <div><span>GLOBAL WORKSPACE / GLOBAL NEURONAL WORKSPACE</span><strong>Global availability</strong><p>Information becomes conscious or reportable when it is made widely available to multiple systems involved in memory, attention, decision-making and action. The theory focuses on broadcasting and access.</p><small>Question to investigate: when and how does information become globally available?</small></div>
+              <div><span>INTEGRATED INFORMATION THEORY · IIT</span><strong>Integrated causal structure</strong><p>IIT relates consciousness to the intrinsic cause-and-effect structure of a system and the way its information is integrated. Its formal assumptions and empirical predictions are actively debated.</p><small>Question to investigate: what kind of integrated causal organisation is relevant to experience?</small></div>
+              <div><span>HIGHER-ORDER THEORIES</span><strong>Representation of mental states</strong><p>These approaches propose that a mental state is conscious when the system has an appropriate higher-order representation or awareness of being in that state. Different versions specify this relationship in different ways.</p><small>Question to investigate: what makes a first-order state consciously experienced?</small></div>
+              <div><span>RECURRENT PROCESSING &amp; PREDICTIVE APPROACHES</span><strong>Feedback and ongoing inference</strong><p>Recurrent-processing accounts emphasise feedback interactions within sensory systems. Predictive approaches examine how the brain uses expectations and incoming signals to interpret and regulate perception. These approaches are related in some research but are not identical.</p><small>Question to investigate: what roles do feedback and prediction play in conscious perception?</small></div>
+            </div>
+            <p>These scientific theories are not competing religions or complete metaphysical worldviews. They focus on different explanatory targets and may share some assumptions. Their value depends partly on whether they make clear predictions that can be tested and compared.</p>
+
+            <h3>8. Compare positions without turning them into caricatures</h3>
+            <div className="academy-spirit-theory-table-wrap">
+              <table className="academy-spirit-theory-table">
+                <thead><tr><th>Approach</th><th>Central question or claim</th><th>Important challenge</th></tr></thead>
+                <tbody>
+                  <tr><td>Physicalism</td><td>How is mind part of the physical world?</td><td>Explaining subjective experience</td></tr>
+                  <tr><td>Dualism</td><td>How are mental and physical reality distinct?</td><td>Explaining their relationship</td></tr>
+                  <tr><td>Idealism</td><td>Is mind or experience fundamental?</td><td>Explaining a stable shared world</td></tr>
+                  <tr><td>Panpsychism</td><td>Is mentality a basic feature of nature?</td><td>Explaining the combination of experience</td></tr>
+                  <tr><td>Functionalism</td><td>What causal role defines a mental state?</td><td>Whether function explains felt quality</td></tr>
+                  <tr><td>Global Workspace</td><td>How does information become globally available?</td><td>Which processes are necessary and sufficient?</td></tr>
+                  <tr><td>IIT</td><td>How does integrated causal structure relate to experience?</td><td>Testing assumptions and predictions</td></tr>
+                  <tr><td>Higher-order theories</td><td>How does awareness of a mental state arise?</td><td>Explaining the required higher-order relation</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>9. What evidence can and cannot tell us</h3>
+            <p>Brain imaging, electrophysiology, behavioural experiments, clinical observations and carefully collected first-person reports can all constrain theories. A theory becomes scientifically useful when it clarifies what would count in its favour, what would count against it, and how its predictions differ from alternatives.</p>
+            <ul>
+              <li>A correlation between brain activity and a report is important, but correlation alone does not establish a complete explanation.</li>
+              <li>A philosophical argument can expose assumptions or conceptual problems, but it is not a substitute for an experiment when an empirical claim is being made.</li>
+              <li>A spiritual or religious interpretation may be meaningful within a tradition or person's life, but it should be identified as an interpretation rather than presented as a laboratory result.</li>
+              <li>Scientific methods often investigate the natural world through measurable processes. That methodological approach does not, by itself, prove every metaphysical claim made in the name of physicalism.</li>
+            </ul>
+            <p>There is no single final theory accepted by all researchers. Some theories are more empirically developed than others, and each faces unresolved questions. Intellectual honesty means being able to say what a position explains, what it assumes and what remains open.</p>
+
+            <h3>10. Practice: make a fair comparison</h3>
+            <p>Choose two approaches from this lesson. For each one, write a short comparison using the same four prompts:</p>
+            <ol>
+              <li><strong>Claim:</strong> what does this position say is fundamental, or what process does it propose?</li>
+              <li><strong>Evidence:</strong> what kind of observation, argument or experiment could support it?</li>
+              <li><strong>Strength:</strong> what problem does it address especially well?</li>
+              <li><strong>Open question:</strong> what does it leave unexplained or difficult?</li>
+            </ol>
+            <p>Then write one sentence explaining what would make you revise your current view. You do not need to choose a winning theory. The aim is to compare ideas fairly and keep belief, evidence and interpretation distinct.</p>
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>Which approaches are metaphysical positions, and which are explanatory theories?</p>
+              <p>Can two people agree about a scientific finding while interpreting its philosophical meaning differently?</p>
+              <p>What would count as evidence against a position you currently find attractive?</p>
+              <p>Which question about consciousness do you think deserves more careful investigation?</p>
+            </div>
+
+            <h3>11. Video learning</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource"><strong>Richard Brown · Neuroscience and Contemporary Theories of Consciousness</strong><p>A wide-ranging lecture covering phenomenal and access consciousness, higher-order theories, IIT, Global Workspace Theory and objections to these approaches.</p><a href="https://www.youtube.com/watch?v=nYzI4ETRtII" target="_blank" rel="noreferrer">Watch the lecture</a></div>
+              <div className="academy-video-resource"><strong>Prof. Liad Mudrik · Consciousness and the Brain</strong><p>A research-focused comparison of Global Neuronal Workspace, IIT, recurrent processing and higher-order theory, including discussion of empirical testing.</p><a href="https://www.youtube.com/watch?v=NKdNK6HMU8Y" target="_blank" rel="noreferrer">Watch the research talk</a></div>
+              <div className="academy-video-resource"><strong>MIT · Brains, Minds, and Machines: Consciousness and Intelligence</strong><p>A university discussion of competing approaches, including global workspace, higher-order and information-based accounts, with critical questions about what each theory explains.</p><a href="https://infinite.mit.edu/video/brains-minds-and-machines-consciousness-and-intelligence/" target="_blank" rel="noreferrer">Watch the MIT lecture</a></div>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://plato.stanford.edu/entries/physicalism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Physicalism</a> — a detailed overview of physicalist positions and their philosophical commitments.</p>
+              <p><a href="https://plato.stanford.edu/entries/dualism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Dualism</a> — distinguishes forms of mind–body dualism and discusses the interaction problem.</p>
+              <p><a href="https://plato.stanford.edu/entries/idealism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Idealism</a> — surveys diverse forms of idealist philosophy.</p>
+              <p><a href="https://plato.stanford.edu/entries/panpsychism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Panpsychism</a> — explains contemporary versions and the combination problem.</p>
+              <p><a href="https://plato.stanford.edu/entries/functionalism/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Functionalism</a> — introduces functional accounts of mental states.</p>
+              <p><a href="https://www.nature.com/articles/s41583-022-00587-4" target="_blank" rel="noreferrer">Seth and Bayne · Theories of consciousness, Nature Reviews Neuroscience (2022)</a> — compares major neuroscientific approaches and discusses the challenge of empirically distinguishing them.</p>
+            </div>
+            <p className="academy-article-editorial-note">A thoughtful position is not the one that sounds most certain. It is the one that can explain what it claims, recognise what it does not yet know and remain open to serious examination.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-major-consciousness-theories" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-major-consciousness-theories" lessonTitle="Major philosophical approaches to consciousness" />
+        </details>
+      </section>
 
       <ExpandableSection
         className="academy-principle-disclosure"
