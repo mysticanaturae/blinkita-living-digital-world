@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "./BlinkitaStudio.css";
 import {
   STUDIO_CREATION_TYPES,
@@ -10,9 +11,11 @@ import { LibraryBooks } from "../../core/library/LibraryBooks";
 const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
 function BookWorkspace({ project, onUpdate, onClose }) {
+  const navigate = useNavigate();
   const book = project.book || { subtitle: "", audience: "", promise: "", voice: "", chapters: [] };
   const [activeChapterId, setActiveChapterId] = useState(book.chapters[0]?.id || "");
   const [publishNotice, setPublishNotice] = useState("");
+  const [isPublished, setIsPublished] = useState(false);
   const activeChapter = book.chapters.find(chapter => chapter.id === activeChapterId) || book.chapters[0];
 
   function updateBook(patch) {
@@ -46,6 +49,7 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   }
 
   function publishBook() {
+    setIsPublished(false);
     const result = LibraryBooks.publish(project);
     if (!result.ok) {
       const messages = {
@@ -57,6 +61,7 @@ function BookWorkspace({ project, onUpdate, onClose }) {
       return;
     }
     onUpdate({ stage: "publish" });
+    setIsPublished(true);
     setPublishNotice(result.updated
       ? "Your Library edition has been updated. Open Library to read or export it."
       : "Your digital reading edition is now saved in your Library on this device.");
@@ -123,6 +128,7 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           <button type="button" className="studio-export-button" onClick={exportManuscript}>↓ EXPORT MANUSCRIPT (.TXT)</button>
           <button type="button" className="studio-publish-button" onClick={publishBook}>PUBLISH READING EDITION →</button>
           {publishNotice && <p className="studio-publish-notice" role="status">{publishNotice}</p>}
+          {isPublished && <button type="button" className="studio-secondary-button studio-open-library-button" onClick={() => navigate("/world/library")}>OPEN MY LIBRARY ↗</button>}
         </aside>
 
         <div className="studio-book-main">
