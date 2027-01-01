@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./BlinkitaLibrary.css";
 import ExpandableSection from "../shared/ExpandableSection";
@@ -77,13 +77,9 @@ function downloadReadingEdition(book) {
 
 export default function BlinkitaLibrary() {
   const navigate = useNavigate();
-  const [books, setBooks] = useState([]);
+  const [books, setBooks] = useState(() => LibraryBooks.list());
   const [activeBookId, setActiveBookId] = useState(null);
   const [notice, setNotice] = useState("");
-
-  useEffect(() => {
-    setBooks(LibraryBooks.list());
-  }, []);
 
   const activeBook = books.find(book => book.id === activeBookId) || null;
 
