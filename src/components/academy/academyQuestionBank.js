@@ -1791,6 +1791,42 @@ const academyQuestionBank = {
       "correctIndex": 2,
       "explanation": "Sound is measurable physical vibration, and music may influence experience. Those facts do not establish universal cures or all metaphysical claims in the compilation."
     }
+  ],
+
+  "academy-article-spirit-105-laws-catalogue-91-105": [
+    {
+      "question": "What is a responsible interpretation of surrender in spiritual practice?",
+      "options": [
+        "Abandoning judgment and allowing a teacher to make all decisions.",
+        "Releasing the illusion of total control while keeping discernment, consent, safety and responsibility.",
+        "Accepting every harmful situation as divinely arranged.",
+        "Giving up personal boundaries to prove unconditional love."
+      ],
+      "correctIndex": 1,
+      "explanation": "Surrender can be a contemplative practice, but it must not mean giving up autonomy, safety or critical judgment."
+    },
+    {
+      "question": "Which statement best distinguishes physical vibration from the compilation's metaphysical use of the term?",
+      "options": [
+        "Physics proves that kindness and spiritual development have a measurable universal frequency.",
+        "All claims using the word vibration are scientific.",
+        "Physical vibration is measurable motion, while ranking consciousness by one universal spiritual frequency is a metaphysical claim.",
+        "Vibration is only a religious metaphor and has no physical meaning."
+      ],
+      "correctIndex": 2,
+      "explanation": "The same word can be used in different ways. Scientific definitions do not automatically validate spiritual extensions of the term."
+    },
+    {
+      "question": "How should the collection's claim about telepathy be classified?",
+      "options": [
+        "As an established physical mechanism explained by astral ether.",
+        "As an unverified parapsychological claim that requires independent evidence.",
+        "As the same thing as empathy and attentive listening.",
+        "As proof that intuition is always accurate."
+      ],
+      "correctIndex": 1,
+      "explanation": "The lesson distinguishes ordinary empathy and inference from extraordinary claims of information transfer without ordinary sensory communication."
+    }
   ]
 };
 
