@@ -66,6 +66,7 @@ const academyLessonLinks = {
   "body, mind, soul and spirit as philosophical models": "academy-article-spirit-four-models",
   "embodied life and the experience of being human": "academy-article-spirit-embodied-life",
   "comparing materialist, dualist and spiritual perspectives": "academy-article-spirit-worldviews",
+  "what consciousness research investigates": "academy-article-spirit-consciousness-research",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -7723,6 +7724,131 @@ export default function BlinkitaAcademy() {
           <AcademyLessonProgress lessonId="academy-article-spirit-worldviews" lessonTitle="Comparing materialist, dualist and spiritual perspectives" />
         </details>
       </section>
+      
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-consciousness-research" aria-labelledby="spirit-consciousness-research-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-featured-lesson-eyebrow">SPIRIT · PROGRAM 02 · MODULE 02 · LESSON 01</span>
+          <h2 id="spirit-consciousness-research-title">What Consciousness Research Investigates</h2>
+          <p>Explore how researchers study awareness, attention, perception, wakefulness and subjective experience, and why no single measure captures every dimension of consciousness.</p>
+        </div>
+        <details className="academy-article">
+          <summary>Explore the lesson <span aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <p className="academy-article-intro">Consciousness is familiar because every experience happens from somewhere: seeing a colour, hearing a voice, feeling pain, remembering a place or noticing a thought. Yet describing and explaining this first-person experience is difficult. Researchers therefore break the broad question into smaller questions that can be investigated with different methods.</p>
+
+            <h3>1. What do we mean by consciousness?</h3>
+            <p>In everyday language, consciousness can refer to being awake, being aware of something, having an experience or recognising oneself. In research and philosophy, these meanings need to be separated. A person may be awake but distracted; may process information without reporting awareness of it; or may be aware of a sensation without reflecting on themselves as the person having it.</p>
+            <p>There is no single definition used for every scientific and philosophical purpose. A useful starting point is to ask which phenomenon a study is investigating, how it defines that phenomenon and what evidence it treats as relevant.</p>
+
+            <h3>2. Five related concepts that should not be confused</h3>
+            <div className="academy-law-entry-list">
+              <div className="academy-law-entry"><strong>Wakefulness</strong><p>A state of arousal, often associated with open eyes and responsiveness. Wakefulness is not identical to rich conscious awareness.</p></div>
+              <div className="academy-law-entry"><strong>Awareness</strong><p>Having access to or experience of something, such as a sound, image, bodily sensation or thought. Researchers specify what kind of awareness they mean.</p></div>
+              <div className="academy-law-entry"><strong>Attention</strong><p>The selection or prioritisation of some information for processing. Attention and awareness interact, but they are not interchangeable; some processing occurs without focused attention.</p></div>
+              <div className="academy-law-entry"><strong>Self-awareness</strong><p>Awareness of oneself or of one's own states. It can range from basic bodily self-related processing to reflective thought about one's identity and mental life.</p></div>
+              <div className="academy-law-entry"><strong>Subjective experience</strong><p>The felt, first-person character of experience: what it is like to see red, hear music, feel discomfort or remember a childhood scene.</p></div>
+            </div>
+
+            <h3>3. What researchers actually investigate</h3>
+            <p>Consciousness research is interdisciplinary. Neuroscience, psychology, medicine, cognitive science, philosophy and computational research ask related but distinct questions. Some study how information becomes available for report and decision-making. Others investigate levels of consciousness in sleep, anaesthesia, coma or disorders of consciousness. Researchers also study how the brain and body support perception, memory, emotion and a sense of self.</p>
+            <ul>
+              <li><strong>Neural correlates:</strong> which brain activities reliably accompany a particular conscious experience?</li>
+              <li><strong>Access and report:</strong> when can information guide flexible reasoning, memory or verbal report?</li>
+              <li><strong>State and level:</strong> how do wakefulness and responsiveness change during sleep, anaesthesia or neurological injury?</li>
+              <li><strong>Contents:</strong> what determines which image, sound, thought or sensation is present in experience?</li>
+              <li><strong>Metacognition:</strong> how accurately can people assess what they know, perceive or remember?</li>
+              <li><strong>Subjective character:</strong> how should first-person experience be described and related to third-person measurements?</li>
+            </ul>
+
+            <figure className="academy-lesson-visual">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Neural_signaling-human_brain.gif" alt="Educational animation illustrating neural signalling and communication in the human brain." loading="lazy" />
+              <figcaption>Neural signalling in the human brain. This educational animation illustrates neural activity; it is not a picture of consciousness itself. Source: National Institute on Aging educational film, via Wikimedia Commons; public-domain U.S. government material.</figcaption>
+            </figure>
+
+            <h3>4. A visual map: from stimulus to report</h3>
+            <p>The sequence below is a simplified teaching model. Real perception involves recurrent, parallel and interacting processes; it is not a single straight line or a complete explanation of conscious experience.</p>
+            <div className="academy-lesson-diagram" role="img" aria-label="A simplified flow diagram from stimulus through sensory processing, attention and awareness to memory, decision or report.">
+              <div className="academy-lesson-diagram-node"><strong>Stimulus</strong><span>Light, sound, touch or internal signal</span></div>
+              <div className="academy-lesson-diagram-arrow" aria-hidden="true">↓</div>
+              <div className="academy-lesson-diagram-node"><strong>Sensory processing</strong><span>Signals are transformed and integrated</span></div>
+              <div className="academy-lesson-diagram-arrow" aria-hidden="true">↓</div>
+              <div className="academy-lesson-diagram-node"><strong>Selection and attention</strong><span>Some information is prioritised</span></div>
+              <div className="academy-lesson-diagram-arrow" aria-hidden="true">↓</div>
+              <div className="academy-lesson-diagram-node"><strong>Awareness and experience</strong><span>What is present to the person</span></div>
+              <div className="academy-lesson-diagram-arrow" aria-hidden="true">↓</div>
+              <div className="academy-lesson-diagram-node"><strong>Memory, decision or report</strong><span>Possible ways experience influences action</span></div>
+            </div>
+            <p>Not every conscious experience is verbally reported, and not every report is a perfect record of experience. Researchers combine reports with behaviour, physiology, brain measurements and carefully designed tasks to reduce the limitations of any one method.</p>
+
+            <h3>5. How consciousness is studied</h3>
+            <ul>
+              <li><strong>Psychophysical experiments:</strong> participants describe what they see or hear while researchers vary stimulus strength, timing or context.</li>
+              <li><strong>Behavioural tasks:</strong> performance, reaction times, errors and choices reveal how information guides behaviour.</li>
+              <li><strong>EEG and MEG:</strong> measure aspects of electrical or magnetic brain activity with high temporal resolution.</li>
+              <li><strong>fMRI and other imaging:</strong> estimate changes associated with brain activity and help identify networks involved in particular tasks.</li>
+              <li><strong>Clinical observation:</strong> carefully assesses responsiveness and signs of awareness in people with altered states of consciousness.</li>
+              <li><strong>Sleep and anaesthesia studies:</strong> compare changes in brain activity, responsiveness and reported experience across different states.</li>
+            </ul>
+            <p>Every method has limits. A brain signal correlated with a report does not automatically explain the experience. A person's inability to respond does not by itself prove an absence of all experience. Clinical assessment therefore uses multiple indicators and careful interpretation.</p>
+
+            <h3>6. Neural correlates are not the whole philosophical explanation</h3>
+            <p>A neural correlate of consciousness is a brain process associated with a conscious state or specific conscious content. Identifying such correlates is an important research goal. It can help explain how perception and awareness depend on brain function, and can inform clinical assessment.</p>
+            <p>However, finding a correlation is not the same as settling every philosophical question. Researchers distinguish the mechanisms that enable a report, the processes that support access to information and the deeper question of why experience has a subjective character. There is active debate about how these questions relate and which theories best explain the evidence.</p>
+
+            <h3>7. Theories are research frameworks, not settled answers</h3>
+            <p>Several influential frameworks guide current research. Global neuronal workspace approaches examine how information becomes widely available across distributed brain systems. Integrated information theory proposes a formal account centred on integrated causal structure. Higher-order approaches examine whether a mental state becomes conscious through another representation of that state. Recurrent-processing approaches emphasise feedback and recurrent activity in sensory systems.</p>
+            <p>These theories are not interchangeable, and their claims are debated. A theory may generate testable predictions without every part of its philosophical interpretation being established. In this Academy, we will study the approaches comparatively rather than present any one as the final answer.</p>
+
+            <h3>8. Video learning</h3>
+            <div className="academy-video-resources">
+              <div className="academy-video-resource">
+                <strong>MIT OpenCourseWare · Attention and Awareness</strong>
+                <p>Professor Nancy Kanwisher explores how perceptual information can be processed with or without awareness. A university lecture from the course The Human Brain, approximately 57 minutes.</p>
+                <a href="https://learn.mit.edu/?resource=7064&resource_title=lecture-24-attention-and-awareness" target="_blank" rel="noreferrer">Watch the free MIT lecture</a>
+              </div>
+              <div className="academy-video-resource">
+                <strong>TED-Ed · What is consciousness?</strong>
+                <p>Michael S. A. Graziano introduces questions about awareness and the relationship between brain processing and conscious experience. A short animated introduction.</p>
+                <a href="https://www.youtube.com/watch?v=MASBIB7zPo4" target="_blank" rel="noreferrer">Watch the TED-Ed video</a>
+              </div>
+              <div className="academy-video-resource">
+                <strong>University of Oxford · Consciousness in Humans and in Other Things</strong>
+                <p>Anil Seth's Charles Simonyi Lecture explores conscious experience, the self and the embodied brain. Approximately one hour.</p>
+                <a href="https://edmed-prod-green.podcasts.it.ox.ac.uk/consciousness-humans-and-other-things" target="_blank" rel="noreferrer">Watch the Oxford lecture</a>
+              </div>
+            </div>
+
+            <h3>9. Practical inquiry: notice the difference between attention and awareness</h3>
+            <p>Try a short, ordinary observation exercise. You do not need to change your breathing or enter a special state.</p>
+            <ol>
+              <li>Look around and quietly name three things you can see.</li>
+              <li>Notice one sound that was already present but had not been in the foreground of your attention.</li>
+              <li>Shift attention to a bodily sensation, such as the contact of your feet with the floor. If inward attention is uncomfortable, choose an external sound or object instead.</li>
+              <li>Notice whether the experience changes when attention shifts. Do not assume that what you did not notice was completely unprocessed.</li>
+              <li>Write down the observation separately from your explanation of it.</li>
+            </ol>
+            <div className="academy-reflection">
+              <strong>Reflection questions</strong>
+              <p>What was present before I deliberately attended to it?</p>
+              <p>Did the object of my attention change, or did the experience itself seem to change?</p>
+              <p>What can I confidently report, and what am I inferring?</p>
+              <p>Which aspects of consciousness can be investigated with public measurements, and which require careful first-person description?</p>
+            </div>
+
+            <div className="academy-lesson-sources">
+              <h3>Further reading and research sources</h3>
+              <p><a href="https://plato.stanford.edu/entries/consciousness/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Consciousness</a> — a scholarly overview of philosophical questions and distinctions.</p>
+              <p><a href="https://www.humanbrainproject.eu/en/follow-hbp/news/videos-of-understanding-consciousness-conference-now-available/" target="_blank" rel="noreferrer">Human Brain Project · Understanding Consciousness conference videos</a> — recordings of interdisciplinary research talks on theory, experiments, computational models and clinical implications.</p>
+              <p><a href="https://www.ninds.nih.gov/health-information/disorders/coma" target="_blank" rel="noreferrer">National Institute of Neurological Disorders and Stroke · Coma</a> — clinical context for altered states of consciousness and neurological injury.</p>
+            </div>
+            <p className="academy-article-editorial-note">Consciousness research does not begin by assuming that every question has already been answered. It begins by defining what is being investigated, choosing a method suited to that question and being honest about what the evidence can and cannot show.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-consciousness-research" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-consciousness-research" lessonTitle="What consciousness research investigates" />
+        </details>
+      </section>
+
+
 
       <ExpandableSection
         className="academy-principle-disclosure"
