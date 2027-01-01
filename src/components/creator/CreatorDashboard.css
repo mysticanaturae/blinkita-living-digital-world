@@ -5128,3 +5128,39 @@
 .world-builder-page .creator-journey-single .creator-journal-archive {
   margin-top: 18px;
 }
+
+
+.creator-space-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+  margin-top:18px;
+}
+.creator-space-actions button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:39px;
+  padding:10px 14px;
+  border:1px solid rgba(53,111,91,.2);
+  border-radius:999px;
+  color:#285b4e;
+  background:rgba(255,255,250,.84);
+  font:800 .61rem/1.35 Arial,sans-serif;
+  letter-spacing:.075em;
+  cursor:pointer;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;
+}
+.creator-space-actions button:first-child {
+  color:#fffef8;
+  border-color:#286c60;
+  background:#286c60;
+}
+.creator-space-actions button:first-child:hover { background:#1d554b; }
+.creator-space-actions button:hover { border-color:#6c9b86; transform:translateY(-1px); }
+.creator-space-actions button:focus-visible { outline:3px solid rgba(181,138,72,.4); outline-offset:3px; }
+@media(max-width:620px) {
+  .creator-space-actions { display:grid; grid-template-columns:1fr; }
+  .creator-space-actions button { width:100%; }
+}
