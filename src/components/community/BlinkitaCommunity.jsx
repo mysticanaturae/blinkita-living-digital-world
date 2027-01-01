@@ -383,7 +383,7 @@ export default function BlinkitaCommunity() {
             {cloudConnection === "signed-in" && cloudAccountLinked && (
                 <section className="community-public-profile" aria-labelledby="community-public-profile-title">
                     <div className="community-public-profile-heading">
-                        <span className="community-circle-eyebrow">YOUR MULTIVERSE PRESENCE</span>
+                        <span className="community-circle-eyebrow">YOUR COMMUNITY PRESENCE</span>
                         <h2 id="community-public-profile-title">Your Creator profile</h2>
                         <p>Choose the small set of details that can represent you across BLINKITA. Your account email, private work and local records are never included here.</p>
                     </div>
@@ -423,7 +423,7 @@ export default function BlinkitaCommunity() {
                 {directoryStatus === "ready" && directoryProfiles.length === 0 && (
                     <div className="community-directory-empty">
                         <span aria-hidden="true">✧</span>
-                        <h3>The Multiverse is waiting for its first public lights.</h3>
+                        <h3>The first public Creator profiles are waiting to appear.</h3>
                         <p>When Creators choose to make their profiles discoverable, they will appear here.</p>
                     </div>
                 )}
