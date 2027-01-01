@@ -183,8 +183,6 @@ export default function BlinkitaCommunity() {
             await PublicMultiverseCloud.linkLocalCreator(creatorId);
             setCloudAccountLinked(true);
             setCloudNotice("Your local Creator identity is now privately linked to this BLINKITA account. No profile or local content has been published or transferred.");
-            const savedCircles = await PublicMultiverseCloud.listMyCircles();
-            setCloudCircles(savedCircles);
         } catch (error) {
             setCloudNotice(error.message || "The Creator identity could not be linked.");
         }
@@ -509,8 +507,8 @@ export default function BlinkitaCommunity() {
                             VISIBILITY
                             <select value={visibility} onChange={event => setVisibility(event.target.value)}>
                                 <option value="private">Private · only the owner for now</option>
-                                <option value="invite-only">Invite-only · invitation access planned</option>
-                                <option value="discoverable">Discoverable · public discovery planned</option>
+                                <option value="invite-only">Invite-only · reserved for invited members</option>
+                                <option value="discoverable">Discoverable · public directory when your profile is public</option>
                             </select>
                         </label>
 
