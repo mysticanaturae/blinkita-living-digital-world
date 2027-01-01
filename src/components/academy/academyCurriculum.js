@@ -38,6 +38,17 @@ export const academyCurriculum = [
           "Create your first learning intention",
           "Turn curiosity into a practical next step"
         ]
+      },
+      {
+        title: "Orientation to BLINKITA Academy 5D+",
+        outcome: "Understand the Academy's 5D+ orientation as a contemporary spiritual and educational framework, explore the thirteen learning domains and approach the journey with discernment, autonomy and practical responsibility.",
+        evidence: "A personal orientation map identifying the domains most relevant to the learner, one question to investigate and one practical action that connects learning with everyday life.",
+        lessons: [
+          "What 5D+ means within BLINKITA Academy",
+          "From personal awakening to embodied integration",
+          "How the thirteen learning domains work together",
+          "Learning with discernment, autonomy and responsibility"
+        ]
       }
     ]
   },
