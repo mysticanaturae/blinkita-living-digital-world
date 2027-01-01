@@ -40,7 +40,15 @@ export const STUDIO_CREATION_TYPES = [
   { id: "other", label: "Something else", description: "A creation that does not fit a category yet.", icon: "＋" }
 ];
 
-function createBookWorkspace() {
+function createBookWorkspace(creationPlan = null) {
+  const proposedChapters = Array.isArray(creationPlan?.outline)
+    ? creationPlan.outline.map((title, index) => ({
+        id: "chapter-" + (index + 1),
+        title: String(title || "Chapter " + (index + 1)).slice(0, 240),
+        purpose: "",
+        draft: ""
+      }))
+    : [];
   return {
     subtitle: "",
     author: "",
@@ -49,10 +57,10 @@ function createBookWorkspace() {
     coverImage: null,
     backCoverText: "",
     backCoverImage: null,
-    audience: "",
-    promise: "",
+    audience: creationPlan?.audience || "",
+    promise: creationPlan?.promise || "",
     voice: "",
-    chapters: [
+    chapters: proposedChapters.length ? proposedChapters : [
       { id: "chapter-introduction", title: "Introduction", purpose: "Welcome the reader and explain why this book matters.", draft: "" },
       { id: "chapter-one", title: "Chapter 1", purpose: "", draft: "" },
       { id: "chapter-conclusion", title: "Conclusion", purpose: "Bring the central ideas together and leave the reader with a meaningful next step.", draft: "" }
@@ -85,7 +93,7 @@ export const StudioProjects = {
       stage: "idea",
       createdAt: now,
       updatedAt: now,
-      ...(type === "book" ? { book: createBookWorkspace() } : { workspace: { purpose: creationPlan?.concept || "", audience: creationPlan?.audience || "", outcome: creationPlan?.promise || "", requirements: Array.isArray(creationPlan?.outline) ? creationPlan.outline.join("\n") : "", notes: [creationPlan?.readerNeed, creationPlan?.firstStep].filter(Boolean).join("\n\n") } }),
+      ...(type === "book" ? { book: createBookWorkspace(creationPlan) } : { workspace: { purpose: creationPlan?.concept || "", audience: creationPlan?.audience || "", outcome: creationPlan?.promise || "", requirements: Array.isArray(creationPlan?.outline) ? creationPlan.outline.join("\n") : "", notes: [creationPlan?.readerNeed, creationPlan?.firstStep].filter(Boolean).join("\n\n") } }),
       history: [{ id: `event-${Date.now()}`, type: "project_created", title: "Project created", createdAt: now }]
     };
     if (!writeProjects([project, ...readProjects()])) return null;

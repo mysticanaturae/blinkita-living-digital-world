@@ -435,6 +435,19 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   return (
     <section className="studio-book-workspace" aria-labelledby="studio-book-title">
       <div className="studio-book-topbar">
+      {project.creationPlan && (
+        <div className="studio-ai-creation-plan">
+          <span className="studio-section-eyebrow">YOUR AI-GENERATED BOOK BLUEPRINT · REVIEW AND MAKE IT YOURS</span>
+          <h3>{project.title}</h3>
+          {project.creationPlan.concept && <p>{project.creationPlan.concept}</p>}
+          {project.creationPlan.audience && <div><strong>INTENDED READERS</strong><p>{project.creationPlan.audience}</p></div>}
+          {project.creationPlan.promise && <div><strong>WHAT THE BOOK CAN OFFER</strong><p>{project.creationPlan.promise}</p></div>}
+          {project.creationPlan.outline?.length > 0 && <div><strong>PROPOSED CHAPTER STRUCTURE</strong><ol>{project.creationPlan.outline.map((item,index)=><li key={index}>{item}</li>)}</ol></div>}
+          {project.creationPlan.firstStep && <div><strong>FIRST SMALL STEP</strong><p>{project.creationPlan.firstStep}</p></div>}
+          <p className="studio-ai-plan-note">This is a starting blueprint, not a finished manuscript. You remain the author and final decision-maker.</p>
+        </div>
+      )}
+
         <div>
           <span className="studio-section-eyebrow">BOOK CREATOR™ · YOUR MANUSCRIPT</span>
           <h2 id="studio-book-title">{project.title}</h2>
