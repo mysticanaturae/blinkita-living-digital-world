@@ -1970,6 +1970,42 @@ const academyQuestionBank = {
     }
   ],
 
+
+  "academy-article-spirit-embodied-life": [
+    {
+      "question": "What does embodiment mean in this lesson?",
+      "options": [
+        "That all thought is nothing more than a physical sensation.",
+        "That human experience is shaped through living bodies, perception, action and interaction with environments.",
+        "That every person experiences the same body signals in the same way.",
+        "That consciousness has been fully explained by neuroscience."
+      ],
+      "correctIndex": 1,
+      "explanation": "Embodiment highlights how bodily life, perception, action and environment shape experience without reducing every mental or philosophical question to a single explanation."
+    },
+    {
+      "question": "What is interoception?",
+      "options": [
+        "The ability to read another person's thoughts.",
+        "A spiritual energy field around the body.",
+        "Processes through which the nervous system senses and represents signals from within the body.",
+        "A diagnosis based on heartbeat alone."
+      ],
+      "correctIndex": 2,
+      "explanation": "Interoception concerns internal bodily signals such as heartbeat, breathing, hunger and temperature. A sensation is not by itself a diagnosis."
+    },
+    {
+      "question": "How should first-person experience and scientific research relate?",
+      "options": [
+        "Personal experience is always sufficient to establish the cause of a symptom.",
+        "Only external measurement matters; a person's account is irrelevant.",
+        "They can offer different, sometimes complementary perspectives while answering different questions.",
+        "They must always produce identical descriptions."
+      ],
+      "correctIndex": 2,
+      "explanation": "A lived account and third-person research can inform one another, but they have different methods and limits."
+    }
+  ],
   "academy-article-spirit-four-models": [
     {
       "question": "What is the four-part body, mind, soul and spirit framework in this lesson?",
