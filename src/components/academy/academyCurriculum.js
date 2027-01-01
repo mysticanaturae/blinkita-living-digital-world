@@ -227,6 +227,19 @@ export const academyDomains = [
           { title: "Your Sustainable Vitality Blueprint", lessons: ["Bringing identity, nourishment, movement and rest together", "Designing daily practices that express the person you are becoming", "Measuring progress beyond the scale", "Your next 30-day vitality and identity-in-action plan"] }
         ]
       }
+,
+      {
+        id: "body-energy-traditions",
+        name: "ENERGY PRACTICES & HEALING TRADITIONS · KNOWLEDGE PROGRAM",
+        description: "A contextual introduction to selected energy-based and traditional practices represented in the BLINKITA ecosystem. Learners examine origins, lineages where documented, contemporary adaptations, practitioner scope, consent and the distinction between personal wellbeing experiences and medical care.",
+        modules: [
+          { title: "Understanding Energy-Based Practices", lessons: ["How different traditions describe energy and vitality", "The difference between a traditional framework and scientific evidence", "Personal experience, expectation and interpretation", "Respectful language and responsible claims"] },
+          { title: "Reiki & Aqua Lemu", lessons: ["A brief introduction to Reiki history and practice", "The user's Aqua Lemu Reiki approach and its development", "Session structure, consent and practitioner boundaries", "Describing experiences without promising medical outcomes"] },
+          { title: "Jin Shin Jyutsu & Self-Help Practice", lessons: ["Introducing Jin Shin Jyutsu and its own terminology", "The role of guided self-help and attentive touch", "Respecting individual comfort and personal limits", "When a wellbeing practice is not a substitute for clinical care"] },
+          { title: "Maya-Informed & Cross-Cultural Practice", lessons: ["Understanding the diversity of Maya healing traditions", "Learning about Maya abdominal wisdom with cultural context", "Distinguishing lineage-based knowledge from contemporary synthesis", "Working with attribution, permission and cultural humility"] },
+          { title: "Ethics, Consent & Responsible Facilitation", lessons: ["Informed choice and the right to stop", "Scope of practice and transparent qualifications", "Privacy, safeguarding and referral boundaries", "Reflective practice, feedback and ongoing learning"] }
+        ]
+      },
     ],
     knowledge: [
       { title: "Body Intelligence", description: "Understand body awareness, everyday signals, movement and sustainable habits.", status: "coming-soon" },
@@ -371,6 +384,19 @@ export const academyDomains = [
           { title: "Integration & Personal Spiritual Philosophy", lessons: ["Reviewing practices that feel meaningful and appropriate", "Recognising spiritual bypassing and avoidance", "Translating insight into ethical everyday action", "Writing a personal statement of values and practice"] }
         ]
       }
+,
+      {
+        id: "spirit-maya-cosmovision",
+        name: "MAYA COSMOVISION & LIVING TRADITIONS · KNOWLEDGE PROGRAM",
+        description: "An educational pathway into Maya worldviews, calendar knowledge, cultural diversity and living traditions. It distinguishes historical and epigraphic evidence, community-held knowledge, contemporary teachings and the learner's personal interpretation. It does not present one Maya tradition as universal.",
+        modules: [
+          { title: "Maya Worlds, Peoples & Cultural Diversity", lessons: ["The Maya are many peoples and communities", "Language, place and cultural identity", "Historical periods and contemporary Maya life", "Approaching cultural knowledge with respect"] },
+          { title: "Cosmovision, Place & the Living Universe", lessons: ["What cosmovision means in cultural context", "The Ceiba and layered-world imagery in documented sources", "Land, direction, community and relationship", "Distinguishing source material from modern interpretation"] },
+          { title: "Ajq'ijab', Calendar Keepers & Living Practice", lessons: ["The role of day keepers in selected Maya communities", "Tzolk'in knowledge in historical and contemporary contexts", "Community-specific practice and variation", "Learning from living knowledge holders responsibly"] },
+          { title: "Maya Knowledge, Language & Sources", lessons: ["Reading historical and archaeological sources carefully", "Understanding inscriptions, languages and translations", "Oral knowledge, community authority and consent", "Evaluating modern books, courses and interpretations"] },
+          { title: "Yok'hah Maya & Contemporary Teachings", lessons: ["Introducing the contemporary teachings called Yok'hah Maya", "Embodied awareness and personal experience", "Identifying the origin and scope of a teaching", "Reflecting without presenting personal interpretation as historical fact"] }
+        ]
+      },
     ],
     knowledge: [
       { title: "Universal Principles & Spiritual Philosophy", description: "Explore Hermetic, Theosophical and other philosophical teachings with historical context and careful source attribution.", status: "coming-soon" },
@@ -711,139 +737,69 @@ export const academyDomains = [
     id: "circle",
     number: "13",
     name: "BLINKITA CIRCLE",
-    essence: "Connection, shared wisdom and respectful integration across all BLINKITA learning domains.",
+    essence: "The meeting point of the thirteen domains: shared learning, collective intelligence, integration and responsible contribution.",
     programOutlines: [
       {
-        id: "circle-maya-cosmovision",
-        name: "MAYA COSMOVISION & LIVING TRADITIONS · KNOWLEDGE PROGRAM",
-        description: "An educational pathway into Maya worldviews, calendar knowledge, cultural diversity and living traditions. It distinguishes historical and epigraphic evidence, community-held knowledge, contemporary teachings and the learner's personal interpretation. It does not present one Maya tradition as universal.",
+        id: "circle-collective-consciousness",
+        name: "COLLECTIVE CONSCIOUSNESS & HUMAN CONNECTION · KNOWLEDGE PROGRAM",
+        description: "Explore how people create shared meaning, coordinate attention, influence one another and solve problems together. The pathway connects social science, group psychology, network research and philosophical or spiritual interpretations while clearly distinguishing evidence from belief.",
         modules: [
-          { title: "Maya Worlds, Peoples & Cultural Diversity", lessons: ["The Maya are many peoples and communities", "Language, place and cultural identity", "Historical periods and contemporary Maya life", "Approaching cultural knowledge with respect"] },
-          { title: "Cosmovision, Place & the Living Universe", lessons: ["What cosmovision means in cultural context", "The Ceiba and layered-world imagery in documented sources", "Land, direction, community and relationship", "Distinguishing source material from modern interpretation"] },
-          { title: "Ajq'ijab', Calendar Keepers & Living Practice", lessons: ["The role of day keepers in selected Maya communities", "Tzolk'in knowledge in historical and contemporary contexts", "Community-specific practice and variation", "Learning from living knowledge holders responsibly"] },
-          { title: "Maya Knowledge, Language & Sources", lessons: ["Reading historical and archaeological sources carefully", "Understanding inscriptions, languages and translations", "Oral knowledge, community authority and consent", "Evaluating modern books, courses and interpretations"] },
-          { title: "Yok'hah Maya & Contemporary Teachings", lessons: ["Introducing the contemporary teachings called Yok'hah Maya", "Embodied awareness and personal experience", "Identifying the origin and scope of a teaching", "Reflecting without presenting personal interpretation as historical fact"] }
-        ]
-      },
-      {
-        id: "circle-energy-traditions",
-        name: "ENERGY PRACTICES & HEALING TRADITIONS · KNOWLEDGE PROGRAM",
-        description: "A contextual introduction to selected energy-based and traditional practices represented in the BLINKITA ecosystem. Learners examine origins, lineages where documented, contemporary adaptations, practitioner scope, consent and the distinction between personal wellbeing experiences and medical care.",
-        modules: [
-          { title: "Understanding Energy-Based Practices", lessons: ["How different traditions describe energy and vitality", "The difference between a traditional framework and scientific evidence", "Personal experience, expectation and interpretation", "Respectful language and responsible claims"] },
-          { title: "Reiki & Aqua Lemu", lessons: ["A brief introduction to Reiki history and practice", "The user's Aqua Lemu Reiki approach and its development", "Session structure, consent and practitioner boundaries", "Describing experiences without promising medical outcomes"] },
-          { title: "Jin Shin Jyutsu & Self-Help Practice", lessons: ["Introducing Jin Shin Jyutsu and its own terminology", "The role of guided self-help and attentive touch", "Respecting individual comfort and personal limits", "When a wellbeing practice is not a substitute for clinical care"] },
-          { title: "Maya-Informed & Cross-Cultural Practice", lessons: ["Understanding the diversity of Maya healing traditions", "Learning about Maya abdominal wisdom with cultural context", "Distinguishing lineage-based knowledge from contemporary synthesis", "Working with attribution, permission and cultural humility"] },
-          { title: "Ethics, Consent & Responsible Facilitation", lessons: ["Informed choice and the right to stop", "Scope of practice and transparent qualifications", "Privacy, safeguarding and referral boundaries", "Reflective practice, feedback and ongoing learning"] }
+          { title: "Shared Awareness and Human Connection", lessons: ["Individual awareness and shared attention", "Collective representations, norms and identity", "Belonging without losing individuality", "Collective consciousness as social concept, philosophy and spiritual interpretation"] },
+          { title: "Social Influence and Change", lessons: ["How ideas and behaviours spread through networks", "Social norms, minority influence and committed groups", "Critical mass and social tipping points", "Why no single percentage predicts every social change"] },
+          { title: "Group Meditation and Shared Intention", lessons: ["The history of group meditation and the Maharishi Effect hypothesis", "What group meditation studies attempt to measure", "Research design, confounding factors and replication", "Distinguishing personal experience from claims of external social effects"] },
+          { title: "Collective Intelligence and Networks", lessons: ["How groups solve problems and make decisions", "Network structure, information cascades and social proof", "Groupthink, echo chambers and misinformation", "Conditions that support diverse and responsible group judgement"] },
+          { title: "Synchrony, Rhythm and Resonance", lessons: ["Interpersonal synchrony in behavioural research", "Movement, music and shared rhythm", "Resonance as physical concept, metaphor and spiritual language", "Avoiding unsupported equivalence between scientific and symbolic meanings"] },
+          { title: "Ethical Collective Participation", lessons: ["Consent, boundaries and voluntary participation", "Power dynamics and the right to disagree", "Creating inclusion and psychological safety", "Evaluating group outcomes without exaggerating causation"] }
         ]
       },
       {
         id: "circle-integrative-practice",
-        name: "BLINKITA INTEGRATIVE PRACTICES · EXPERIENCE PROGRAM",
-        description: "A guided experiential pathway through selected BLINKITA practices and reflective methods. Each practice is introduced in its own context, with clear consent, personal choice and integration. These experiences support learning and self-reflection; they are not represented as diagnosis or medical treatment.",
+        name: "INTEGRATION ACROSS THE THIRTEEN DOMAINS · KNOWLEDGE PROGRAM",
+        description: "Learn to connect knowledge from the thirteen BLINKITA domains into a coherent understanding of everyday life. This pathway develops systems thinking, reflective synthesis and the ability to recognise relationships without collapsing distinct disciplines into one explanation.",
         modules: [
-          { title: "Aqua Lemu Reiki Experience", lessons: ["Understanding the intention and structure of an Aqua Lemu session", "Preparing a calm and consent-based practice space", "Exploring a guided personal Reiki experience", "Reflection, integration and personal practice notes"] },
-          { title: "Jin Shin Jyutsu & Attentive Self-Help", lessons: ["Preparing for a gentle self-guided session", "Learning the basic principles of attentive hand placement", "Practising with comfort, choice and body awareness", "Recording observations without medical interpretation"] },
-          { title: "Tz'ite Divination & Reflective Dialogue", lessons: ["The user's learning journey with sacred tz'ite' seeds", "Cultural context, lineage and respectful terminology", "Preparing a reflective question and setting an intention", "Interpreting a reading as reflection, not fixed prediction"] },
-          { title: "Light Language & Symbolic Expression", lessons: ["Understanding Light Language as a contemporary personal practice", "Sound, gesture, image and spontaneous expression", "Creating a personal symbolic exploration", "Grounding, reflection and individual meaning"] },
-          { title: "Personal Integration & Inner Exploration", lessons: ["Choosing a practice that fits your intention", "Combining reflection with body and mind awareness", "Keeping personal notes and noticing changes over time", "Recognising limits and seeking appropriate support"] },
-          { title: "Integrated BLINKITA Retreat Experience", lessons: ["Understanding the retreat theme and shared agreements", "Experiencing the five pillars as a connected journey", "Balancing guided sessions, rest, nature and personal space", "Integrating insights into everyday life after the retreat"] }
-        ]
-      }
-,
-      {
-        id: "circle-collective-consciousness",
-        name: "COLLECTIVE CONSCIOUSNESS & HUMAN CONNECTION · KNOWLEDGE PROGRAM",
-        description: "Explore individual, group and global dimensions of human connection. The program distinguishes established social and cognitive research from philosophical models and spiritual interpretations of collective consciousness.",
-        modules: [
-          { title: "Understanding Collective Consciousness", lessons: ["What do we mean by collective consciousness?", "Individual awareness and shared attention", "Collective representations, norms and identity", "Metaphor, philosophy and testable claims"] },
-          { title: "The Individual and the Group", lessons: ["How groups shape individual perception", "Belonging, identity and shared meaning", "Social influence and independent judgement", "The power of one and the power of many"] },
-          { title: "Emotional and Social Contagion", lessons: ["How emotions can spread between people", "Social learning and behavioural contagion", "Empathy, co-regulation and group atmosphere", "When collective influence becomes harmful"] },
-          { title: "Global Consciousness: Ideas and Evidence", lessons: ["The history of global-consciousness concepts", "The Global Consciousness Project and its claims", "Random event generators and research limitations", "Evaluating extraordinary claims responsibly"] },
-          { title: "Connection, Ethics and Responsibility", lessons: ["Collective belonging without losing individuality", "Consent, boundaries and group responsibility", "The difference between shared intention and proven influence", "Applying collective awareness in everyday life"] }
-        ]
-      },
-      {
-        id: "circle-critical-mass",
-        name: "CRITICAL MASS & SOCIAL TIPPING POINTS · KNOWLEDGE PROGRAM",
-        description: "Study how ideas, behaviours and social norms spread through populations, including critical-mass models and tipping points. Numerical thresholds are context-dependent findings, never universal laws.",
-        modules: [
-          { title: "How Social Change Spreads", lessons: ["Diffusion of ideas and behaviours", "Social networks and influence pathways", "Adoption, reinforcement and resistance", "Why some changes remain local"] },
-          { title: "Critical Mass and Tipping Points", lessons: ["What critical mass means in different fields", "Social tipping points and threshold models", "The 25 percent finding: context and limitations", "Why no single percentage predicts every change"] },
-          { title: "Collective Action and Social Norms", lessons: ["How norms form and change", "Minority influence and committed groups", "Trust, credibility and visible participation", "Collective action, coordination and free-riding"] },
-          { title: "The Hundredth Monkey Story", lessons: ["The documented Koshima potato-washing observations", "How the Hundredth Monkey story developed", "Separating social learning from extraordinary claims", "Lessons in source evaluation and scientific storytelling"] },
-          { title: "Creating Responsible Change", lessons: ["Choosing a meaningful change objective", "Mapping stakeholders and social context", "Building participation without coercion", "Reviewing outcomes and unintended effects"] }
-        ]
-      },
-      {
-        id: "circle-group-meditation",
-        name: "GROUP MEDITATION & THE MAHARISHI EFFECT · KNOWLEDGE PROGRAM",
-        description: "Examine group meditation, Transcendental Meditation, the Maharishi Effect and Super Radiance as historical and contemporary claims. Published studies are considered alongside methodological limitations, research affiliations and independent evaluation.",
-        modules: [
-          { title: "The History of Group Meditation", lessons: ["Maharishi Mahesh Yogi and Transcendental Meditation", "From individual practice to group meditation", "The emergence of the Maharishi Effect hypothesis", "Super Radiance and the square-root-of-one-percent claim"] },
-          { title: "Researching Group Meditation", lessons: ["What researchers have attempted to measure", "The 1993 Washington, DC study in context", "Study design, comparison groups and confounding factors", "Replication, independence and publication bias"] },
-          { title: "Meditation and Human Wellbeing", lessons: ["What meditation research can support", "Individual outcomes and group-level claims", "Stress, attention and subjective experience", "Avoiding unsupported claims about crime, peace or social change"] },
-          { title: "Comparing Traditions and Explanations", lessons: ["Collective prayer and contemplative traditions", "Shared intention as a spiritual concept", "Psychological and social explanations of group effects", "Distinguishing experience, interpretation and evidence"] },
-          { title: "Responsible Group Practice", lessons: ["Voluntary participation and informed choice", "Facilitating inclusive group sessions", "Respecting religious and cultural differences", "Documenting experiences without overstating causation"] }
-        ]
-      },
-      {
-        id: "circle-collective-intelligence",
-        name: "COLLECTIVE INTELLIGENCE & SOCIAL NETWORKS · KNOWLEDGE PROGRAM",
-        description: "Explore how groups solve problems, share information and make decisions. Learners examine collective intelligence, network structure, information cascades and the conditions that support or undermine good group judgement.",
-        modules: [
-          { title: "What Is Collective Intelligence?", lessons: ["Individual intelligence and group performance", "How researchers measure collective intelligence", "Coordination, communication and shared problem-solving", "Diversity of perspectives and cognitive contribution"] },
-          { title: "Networks and Information Flow", lessons: ["How social networks are structured", "Strong ties, weak ties and bridges", "Information cascades and social proof", "Echo chambers, misinformation and network effects"] },
-          { title: "Group Decisions and Behaviour", lessons: ["Consensus, dissent and independent thinking", "Groupthink and conformity pressure", "Trust, psychological safety and participation", "Designing fair and informed group decisions"] },
-          { title: "Collective Creativity and Collaboration", lessons: ["Combining knowledge across disciplines", "Collaborative creativity and shared ownership", "Digital communities and distributed collaboration", "When collaboration improves or weakens outcomes"] },
-          { title: "Building More Intelligent Communities", lessons: ["Creating conditions for constructive dialogue", "Including quieter and underrepresented voices", "Checking claims and sharing reliable information", "Evaluating the quality of collective decisions"] }
-        ]
-      },
-      {
-        id: "circle-synchrony-resonance",
-        name: "SYNCHRONY, RHYTHM & HUMAN CONNECTION · KNOWLEDGE PROGRAM",
-        description: "Study observable forms of interpersonal synchrony, rhythm and social coordination, alongside the different meanings of resonance in psychology, cultural practice and spiritual traditions.",
-        modules: [
-          { title: "Understanding Human Synchrony", lessons: ["What synchrony means in behavioural research", "Movement, timing and interpersonal coordination", "Shared rhythm, music and group activity", "Measuring synchrony and interpreting results"] },
-          { title: "Cooperation and Social Connection", lessons: ["Synchrony and cooperative behaviour", "Shared attention and interpersonal rapport", "Emotional contagion and group atmosphere", "Individual differences and cultural context"] },
-          { title: "Ritual, Rhythm and Culture", lessons: ["The role of rhythm in communal traditions", "Dance, song and collective participation", "Ritual meaning across cultural settings", "Respectful learning and cultural attribution"] },
-          { title: "Resonance: Scientific and Symbolic Uses", lessons: ["Resonance as a physical concept", "Metaphorical uses of resonance in human relationships", "Spiritual interpretations of energetic resonance", "Avoiding category errors and unsupported equivalence"] },
-          { title: "Practising Connection Responsibly", lessons: ["Accessible rhythm and coordination activities", "Choice, comfort and sensory differences", "Reflecting on group experience", "Integrating connection without pressure to conform"] }
+          { title: "Seeing the Whole and Its Parts", lessons: ["The difference between a collection and an integrated system", "How the thirteen domains relate and remain distinct", "Recognising patterns, relationships and context", "Avoiding simplistic explanations of complex experiences"] },
+          { title: "Connecting Knowledge Across Disciplines", lessons: ["Bring evidence and insight from different fields together", "Recognise when two fields use the same word differently", "Identify gaps, contradictions and unresolved questions", "Build a balanced picture from multiple perspectives"] },
+          { title: "Reflection, Meaning and Practical Wisdom", lessons: ["Distinguish information, understanding and judgement", "Reflect on values, assumptions and lived experience", "Translate insight into ethical everyday decisions", "Review the consequences of personal choices"] },
+          { title: "Integration Without Dogma", lessons: ["Hold uncertainty without rushing to a conclusion", "Respect different worldviews and cultural contexts", "Keep spiritual interpretation distinct from scientific explanation", "Revise a view when stronger evidence or experience warrants it"] }
         ]
       },
       {
         id: "circle-collective-awareness-practice",
-        name: "COLLECTIVE AWARENESS & SHARED PRACTICE · EXPERIENCE PROGRAM",
-        description: "A practical pathway for voluntary group reflection, meditation, attentive listening and collaborative intention. Exercises support connection and shared learning; they do not claim to transmit thoughts or produce measurable societal effects.",
+        name: "SHARED LEARNING & COLLECTIVE PRACTICE · EXPERIENCE PROGRAM",
+        description: "Practise voluntary group reflection, attentive listening, shared inquiry and collaborative creation. Every activity has clear agreements, consent and room for difference. Group practices support connection and learning; they do not claim to transmit thoughts or guarantee measurable effects beyond the group.",
         modules: [
-          { title: "Creating a Safe Shared Space", lessons: ["Agreeing on purpose and participation", "Consent, accessibility and the right to pass", "Creating shared agreements and boundaries", "Opening and closing a group practice"] },
-          { title: "Group Stillness and Meditation", lessons: ["Preparing a simple group meditation", "Practising quiet attention together", "Offering non-religious and adaptable alternatives", "Reflecting on individual experiences"] },
-          { title: "Shared Intention and Reflection", lessons: ["Formulating a clear collective intention", "Distinguishing intention from prediction or guarantee", "Listening without trying to persuade", "Recording insights and different perspectives"] },
-          { title: "Collective Creation and Collaboration", lessons: ["Choosing a shared question or project", "Gathering ideas without premature judgement", "Making decisions with transparent methods", "Sharing responsibility for next steps"] },
-          { title: "Integration and Community Contribution", lessons: ["Reviewing what the group experienced", "Noticing inclusion, influence and power dynamics", "Choosing a practical contribution to the community", "Evaluating impact with humility and evidence"] }
+          { title: "Creating a Respectful Learning Circle", lessons: ["Agree on purpose, roles and participation", "Consent, accessibility and the right to pass", "Listen without interrupting or rushing to advise", "Open and close a circle with clear agreements"] },
+          { title: "Shared Reflection and Inquiry", lessons: ["Bring a meaningful question to the group", "Separate observation, interpretation and assumption", "Invite different perspectives and constructive dissent", "Record insights without claiming one view represents everyone"] },
+          { title: "Collective Stillness and Attention", lessons: ["Prepare an optional quiet group practice", "Offer accessible alternatives for different needs and beliefs", "Reflect on individual experiences without comparison", "Respect cultural and religious boundaries"] },
+          { title: "Collaborative Creation", lessons: ["Choose a shared learning or community objective", "Gather ideas before selecting a direction", "Make decisions transparently and distribute responsibilities", "Create a practical outcome together"] },
+          { title: "Integration and Shared Responsibility", lessons: ["Review what the group learned and created", "Notice influence, inclusion and power dynamics", "Agree on realistic next steps", "Evaluate outcomes and close the process responsibly"] }
         ]
-      }    ],
+      },
+      {
+        id: "circle-capstone",
+        name: "THE CIRCLE CAPSTONE · INTEGRATION & CONTRIBUTION",
+        description: "Bring learning from the Academy into a grounded final project. Learners demonstrate how they connect domains, evaluate sources, consider ethical implications and contribute something useful to a person, community or shared learning environment.",
+        modules: [
+          { title: "Design Your Integrative Question", lessons: ["Choose a real question that crosses more than one domain", "Explain why the question matters", "Identify what you know and what remains uncertain", "Set a realistic scope and learning objective"] },
+          { title: "Research and Connect the Domains", lessons: ["Gather reliable sources and lived perspectives", "Compare evidence, interpretation and personal meaning", "Map relationships across relevant domains", "Identify limitations and perspectives that are missing"] },
+          { title: "Create and Share Your Contribution", lessons: ["Choose a suitable written, visual, audio or practical format", "Make the contribution accessible and understandable", "Acknowledge sources, collaborators and cultural knowledge", "Present the work with clarity and humility"] },
+          { title: "Reflect, Evaluate and Continue", lessons: ["Evaluate the quality and usefulness of the work", "Reflect on feedback and unintended effects", "Describe what changed in your understanding", "Set a responsible next step beyond the Academy"] }
+        ]
+      }
+    ],
     knowledge: [
-      { title: "START HERE · BLINKITA Foundations", description: "Understand the BLINKITA ecosystem, its five pillars and how the learning spaces work together.", status: "available", programId: "start-here" },
-      { title: "Maya Cosmovision & Living Traditions", description: "Explore worldviews, community knowledge, historical sources and contemporary Maya voices.", status: "coming-soon" },
-      { title: "Energy Practices & Healing Traditions", description: "Study the contexts, histories and contemporary forms of selected energy and healing practices.", status: "coming-soon" },
-      { title: "Yok'hah Maya & Embodied Awareness", description: "Explore contemporary teachings and embodied awareness while distinguishing them from independently documented historical evidence.", status: "coming-soon" },
-      { title: "Collective Consciousness & Human Connection", description: "Explore individual, group and global dimensions of shared attention, social influence and collective awareness.", status: "coming-soon" },
-      { title: "Critical Mass & Social Tipping Points", description: "Study how social norms, ideas and behaviours spread, and how committed minorities can contribute to change.", status: "coming-soon" },
-      { title: "Group Meditation & the Maharishi Effect", description: "Examine group meditation research and claims about collective influence with careful attention to evidence and limitations.", status: "coming-soon" },
-      { title: "Collective Intelligence & Social Networks", description: "Understand group problem-solving, information flow, network effects and responsible collective decision-making.", status: "coming-soon" },
-      { title: "Synchrony, Rhythm & Human Connection", description: "Explore interpersonal synchrony, shared rhythm, social coordination and cultural practices.", status: "coming-soon" }
+      { title: "Collective Consciousness & Human Connection", description: "Explore shared meaning, social influence, group psychology, collective intelligence and the limits of claims about collective effects.", status: "coming-soon" },
+      { title: "Integration Across the Thirteen Domains", description: "Connect knowledge across BLINKITA while respecting the methods, evidence and context of each field.", status: "coming-soon" },
+      { title: "Shared Learning, Dialogue & Collaboration", description: "Develop attentive listening, constructive inquiry, group learning and transparent collaboration.", status: "coming-soon" },
+      { title: "The Circle Capstone", description: "Bring together learning from multiple domains in a practical, well-researched and ethically grounded contribution.", status: "coming-soon" }
     ],
     experience: [
-      { title: "Aqua Lemu Reiki", description: "A guided introduction to the user's developed Reiki practice and its experiential framework.", status: "coming-soon" },
-      { title: "Jin Shin Jyutsu & Energy Awareness", description: "Explore guided self-help practices and reflective exercises, with clear scope and appropriate safety guidance.", status: "coming-soon" },
-      { title: "Tz'ite Divination & Reflection", description: "An introduction to the user's personal learning and practice with tz'ite' seeds, clearly distinguished from community-specific traditions.", status: "coming-soon" },
-      { title: "Light Language & Symbolic Expression", description: "Explore personal symbolic and creative expression as a contemporary experiential practice.", status: "coming-soon" },
-      { title: "Integrated BLINKITA Retreat Experiences", description: "Bring the five pillars together through guided reflection, learning and lived practice.", status: "coming-soon" },
-      { title: "Collective Awareness & Shared Practice", description: "Participate in voluntary group reflection, shared meditation, attentive listening and collaborative intention, with clear consent and no unsupported claims of external effects.", status: "coming-soon" }
+      { title: "Learning Circle & Shared Inquiry", description: "Participate in voluntary group reflection, attentive listening and collaborative exploration.", status: "coming-soon" },
+      { title: "Collective Creation Project", description: "Create a useful shared outcome through transparent decisions and distributed responsibility.", status: "coming-soon" },
+      { title: "Thirteen-Domain Integration Project", description: "Connect insights from several Academy domains in a grounded personal or community project.", status: "coming-soon" },
+      { title: "BLINKITA Circle Capstone", description: "Present a final contribution that demonstrates research, integration, discernment and responsible action.", status: "coming-soon" }
     ]
-  }
-];
+  };
 
 export const academyMembershipLevels = [
   {
