@@ -218,3 +218,42 @@ test("unsupported methods return 405", () => {
   assert.equal(response.headers.Allow, "GET, POST");
   restoreEnvironment();
 });
+
+
+test("POST transcribes an audio segment through the AI Gateway speech endpoint", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  let requestUrl;
+  let requestOptions;
+  globalThis.fetch = async (url, options) => {
+    requestUrl = url;
+    requestOptions = options;
+    return { ok: true, json: async () => ({ text: "A clear transcript.", language: "en", durationInSeconds: 12 }) };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    headers: {},
+    body: { action: "transcribe-media", audio: { audio: "YXVkaW8=", mediaType: "audio/webm" } }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(requestUrl, "https://ai-gateway.vercel.sh/v4/ai/transcription-model");
+  assert.equal(requestOptions.headers["ai-model-id"], "openai/gpt-transcribe");
+  assert.equal(requestOptions.headers.Authorization, "Bearer test-key");
+  assert.deepEqual(JSON.parse(requestOptions.body), { audio: "YXVkaW8=", mediaType: "audio/webm" });
+  assert.equal(response.body.transcript.text, "A clear transcript.");
+  restoreEnvironment();
+});
+
+test("POST rejects oversized transcription segments before calling the provider", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  globalThis.fetch = async () => { throw new Error("Provider should not be called"); };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    headers: {},
+    body: { action: "transcribe-media", audio: { audio: "x".repeat(3800001), mediaType: "audio/webm" } }
+  }, response);
+  assert.equal(response.statusCode, 413);
+  assert.equal(response.body.code, "AUDIO_SEGMENT_TOO_LARGE");
+  restoreEnvironment();
+});

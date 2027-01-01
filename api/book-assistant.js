@@ -3,6 +3,9 @@ const MAX_BATCH_CHARACTERS = 100000;
 const MAX_PARALLEL_BATCHES = 3;
 const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
 const RATE_LIMIT_MAX_REQUESTS = 3;
+const TRANSCRIPTION_RATE_LIMIT_MAX_REQUESTS = 40;
+const MAX_AUDIO_BASE64_CHARACTERS = 3800000;
+const TRANSCRIPTION_MODEL = process.env.BLINKITA_TRANSCRIPTION_MODEL || "openai/gpt-transcribe";
 const requestWindows = new Map();
 const MAX_CHAPTERS = 200;
 const MODEL = process.env.BLINKITA_BOOK_AI_MODEL || "openai/gpt-6-astra";
@@ -20,7 +23,7 @@ function send(res, status, body) {
   return res.status(status).json(body);
 }
 
-function requestGuard(req) {
+function requestGuard(req, maxRequests = RATE_LIMIT_MAX_REQUESTS) {
   const origin = req.headers?.origin;
   const host = req.headers?.host;
   if (origin && host) {
@@ -40,8 +43,8 @@ function requestGuard(req) {
     requestWindows.set(address, { startedAt: now, count: 1 });
     return { ok: true };
   }
-  if (window.count >= RATE_LIMIT_MAX_REQUESTS) {
-    return { ok: false, status: 429, error: "Too many book analyses were requested. Please wait a few minutes and try again." };
+  if (window.count >= maxRequests) {
+    return { ok: false, status: 429, error: "Too many AI requests were made. Please wait a few minutes and try again." };
   }
   window.count += 1;
   return { ok: true };
@@ -381,6 +384,48 @@ async function prepareOffer(input, credential) {
   };
 }
 
+
+async function transcribeMediaChunk(input, credential) {
+  const audio = cleanString(input.audio, MAX_AUDIO_BASE64_CHARACTERS + 1);
+  const mediaType = cleanString(input.mediaType, 120).split(";")[0].toLowerCase();
+  const allowedTypes = new Set(["audio/webm", "audio/ogg", "audio/mp4", "audio/mpeg", "audio/wav", "audio/x-wav", "audio/flac"]);
+  if (!audio || audio.length > MAX_AUDIO_BASE64_CHARACTERS) {
+    const error = new Error("This audio segment is too large to process safely. Try a shorter recording or a supported audio format.");
+    error.status = 413;
+    error.code = "AUDIO_SEGMENT_TOO_LARGE";
+    throw error;
+  }
+  if (!allowedTypes.has(mediaType)) {
+    const error = new Error("The browser produced an unsupported audio format. Try Chrome or Edge and upload a common audio file.");
+    error.status = 415;
+    error.code = "UNSUPPORTED_AUDIO_FORMAT";
+    throw error;
+  }
+  const response = await fetch("https://ai-gateway.vercel.sh/v4/ai/transcription-model", {
+    method: "POST",
+    headers: {
+      Authorization: "Bearer " + credential,
+      "ai-gateway-protocol-version": "0.0.1",
+      "ai-transcription-model-specification-version": "4",
+      "ai-model-id": TRANSCRIPTION_MODEL,
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ audio, mediaType })
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    const message = cleanString(result?.error?.message || result?.message, 500);
+    throw new Error(message || "The transcription provider could not process this audio segment.");
+  }
+  if (typeof result.text !== "string") throw new Error("The transcription provider returned no readable transcript.");
+  return {
+    text: result.text.slice(0, 120000),
+    language: cleanString(result.language, 40),
+    durationInSeconds: Number.isFinite(result.durationInSeconds) ? result.durationInSeconds : null,
+    model: TRANSCRIPTION_MODEL
+  };
+}
+
 export default async function bookAssistantHandler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("Content-Type", "application/json");
@@ -399,11 +444,6 @@ export default async function bookAssistantHandler(req, res) {
     return send(res, 405, { code: "METHOD_NOT_ALLOWED", error: "Method not allowed." });
   }
 
-  const guard = requestGuard(req);
-  if (!guard.ok) {
-    return send(res, guard.status, { code: guard.status === 429 ? "RATE_LIMITED" : "ORIGIN_REJECTED", error: guard.error });
-  }
-
   const credential = getCredential(req);
   if (!credential) {
     return send(res, 503, {
@@ -416,6 +456,20 @@ export default async function bookAssistantHandler(req, res) {
   if (typeof payload === "string") {
     try { payload = JSON.parse(payload); }
     catch { return send(res, 400, { code: "INVALID_JSON", error: "The request could not be read." }); }
+  }
+
+  const guard = requestGuard(req, payload?.action === "transcribe-media" ? TRANSCRIPTION_RATE_LIMIT_MAX_REQUESTS : RATE_LIMIT_MAX_REQUESTS);
+  if (!guard.ok) {
+    return send(res, guard.status, { code: guard.status === 429 ? "RATE_LIMITED" : "ORIGIN_REJECTED", error: guard.error });
+  }
+
+  if (payload?.action === "transcribe-media") {
+    try {
+      const transcript = await transcribeMediaChunk(payload.audio || {}, credential);
+      return send(res, 200, { transcript });
+    } catch (error) {
+      return send(res, error.status || 502, { code: error.code || "MEDIA_TRANSCRIPTION_FAILED", error: error.message || "The media transcription could not be completed." });
+    }
   }
 
   if (payload?.action === "prepare-offer") {

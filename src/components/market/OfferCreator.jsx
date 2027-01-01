@@ -25,11 +25,111 @@ function suggestedType(asset) {
   return "other";
 }
 
+
+async function blobToBase64(blob) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const value = String(reader.result || "");
+      resolve(value.slice(value.indexOf(",") + 1));
+    };
+    reader.onerror = () => reject(new Error("The audio segment could not be prepared for transcription."));
+    reader.readAsDataURL(blob);
+  });
+}
+
+async function waitForMediaSegment(media, seconds) {
+  const target = media.currentTime + seconds;
+  return new Promise(resolve => {
+    let settled = false;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      media.removeEventListener("timeupdate", checkTime);
+      media.removeEventListener("ended", finish);
+      resolve();
+    };
+    const checkTime = () => {
+      if (media.currentTime >= target || media.ended) finish();
+    };
+    const timer = setTimeout(finish, seconds * 1000 + 12000);
+    media.addEventListener("timeupdate", checkTime);
+    media.addEventListener("ended", finish);
+  });
+}
+
+async function transcribeLocalMedia(blob, onProgress) {
+  const media = document.createElement(blob.type.startsWith("video/") ? "video" : "audio");
+  const objectUrl = URL.createObjectURL(blob);
+  media.preload = "auto";
+  media.src = objectUrl;
+  media.playsInline = true;
+  try {
+    await new Promise((resolve, reject) => {
+      media.onloadedmetadata = resolve;
+      media.onerror = () => reject(new Error("This media file could not be opened by the browser."));
+    });
+    const capture = media.captureStream || media.mozCaptureStream;
+    if (!capture || typeof MediaRecorder === "undefined") {
+      throw new Error("This browser cannot extract audio from local media. Use a recent version of Chrome or Edge, or add a transcript manually.");
+    }
+    const stream = capture.call(media);
+    const audioTracks = stream.getAudioTracks();
+    if (!audioTracks.length) throw new Error("No audio track was found in this media file.");
+    const audioStream = new MediaStream(audioTracks);
+    const mimeCandidates = ["audio/webm;codecs=opus", "audio/ogg;codecs=opus", "audio/mp4"];
+    const mimeType = mimeCandidates.find(type => MediaRecorder.isTypeSupported(type));
+    const transcriptParts = [];
+    let segment = 0;
+    await media.play();
+    while (!media.ended) {
+      const recorder = new MediaRecorder(audioStream, mimeType ? { mimeType } : undefined);
+      const chunks = [];
+      const stopped = new Promise(resolve => {
+        recorder.ondataavailable = event => { if (event.data?.size) chunks.push(event.data); };
+        recorder.onstop = () => resolve(new Blob(chunks, { type: recorder.mimeType || mimeType || "audio/webm" }));
+      });
+      const startTime = media.currentTime;
+      recorder.start();
+      await waitForMediaSegment(media, 30);
+      if (recorder.state !== "inactive") recorder.stop();
+      const audioChunk = await stopped;
+      if (audioChunk.size) {
+        const audio = await blobToBase64(audioChunk);
+        const response = await fetch("/api/book-assistant", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ action: "transcribe-media", audio: { audio, mediaType: audioChunk.type || "audio/webm" } })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || "A media segment could not be transcribed.");
+        if (result.transcript?.text) transcriptParts.push(result.transcript.text.trim());
+      }
+      segment += 1;
+      onProgress?.("TRANSCRIBING · SEGMENT " + segment + " · " + Math.floor(media.currentTime / 60) + " MINUTES PROCESSED");
+      if (media.ended || media.currentTime <= startTime) break;
+    }
+    media.pause();
+    stream.getTracks().forEach(track => track.stop());
+    const transcript = transcriptParts.join("\n\n").trim();
+    if (!transcript) throw new Error("No speech could be recognised in this media file.");
+    return transcript;
+  } finally {
+    media.pause();
+    media.removeAttribute("src");
+    URL.revokeObjectURL(objectUrl);
+  }
+}
+
 export default function OfferCreator() {
   const [assets, setAssets] = useState([]);
   const [selectedId, setSelectedId] = useState("");
   const [draft, setDraft] = useState(EMPTY);
   const [sourceMaterial, setSourceMaterial] = useState("");
+  const [mediaTranscript, setMediaTranscript] = useState("");
+  const [transcribeBusy, setTranscribeBusy] = useState(false);
+  const [transcribeProgress, setTranscribeProgress] = useState("");
   const [aiBusy, setAiBusy] = useState(false);
   const [aiResult, setAiResult] = useState(null);
   const [busy, setBusy] = useState(false);
@@ -73,8 +173,9 @@ export default function OfferCreator() {
     if (!asset) { setDraft(EMPTY); setSourceMaterial(""); setAiResult(null); return; }
     const saved = asset.offerDraft;
     setAiResult(saved?.aiPreparation || null);
+    setMediaTranscript(saved?.mediaTranscript || "");
     const intelligence = asset.bookIntelligence;
-    setSourceMaterial([asset.description || "", (asset.tags || []).join(", "), intelligence?.profile?.summary || "", ...(intelligence?.profile?.chapterSummaries || []).map(chapter => [chapter.title, chapter.summary].filter(Boolean).join(": "))].filter(Boolean).join("\n\n"));
+    setSourceMaterial([asset.description || "", (asset.tags || []).join(", "), intelligence?.profile?.summary || "", ...(intelligence?.profile?.chapterSummaries || []).map(chapter => [chapter.title, chapter.summary].filter(Boolean).join(": ")), saved?.mediaTranscript || ""].filter(Boolean).join("\n\n"));
     setDraft(saved || {
       ...EMPTY,
       title: asset.bookIntelligence?.profile?.title || String(asset.name || "").replace(/\.[^.]+$/, ""),
@@ -93,6 +194,28 @@ export default function OfferCreator() {
     setDraft(current => ({ ...current, [field]: value }));
   }
 
+
+  async function transcribeSelectedMedia() {
+    if (!selected || !["audio", "video"].includes(selected.category)) return;
+    setTranscribeBusy(true);
+    setTranscribeProgress("OPENING ORIGINAL MEDIA");
+    setError("");
+    setNotice("");
+    try {
+      const record = await CreativeArchive.get(selected.id);
+      if (!record?.blob) throw new Error("The original media file could not be found in Creative Archive.");
+      const transcript = await transcribeLocalMedia(record.blob, setTranscribeProgress);
+      setMediaTranscript(transcript);
+      setSourceMaterial(current => [current.replace(mediaTranscript, "").trim(), transcript].filter(Boolean).join("\n\n"));
+      setNotice("The media has been transcribed. Review the transcript below, then prepare the offer with BLINKITA AI.");
+      setTranscribeProgress("TRANSCRIPTION COMPLETE");
+    } catch (reason) {
+      setError(reason.message || "Media transcription failed.");
+      setTranscribeProgress("");
+    } finally {
+      setTranscribeBusy(false);
+    }
+  }
 
   async function prepareWithAI() {
     if (!selected) return;
@@ -153,6 +276,7 @@ export default function OfferCreator() {
       const saved = await CreativeArchive.update(selected.id, {
         offerDraft: {
           ...draft,
+          mediaTranscript,
           status: "draft",
           sourceAssetId: selected.id,
           sourceFileName: selected.name,
@@ -218,9 +342,14 @@ export default function OfferCreator() {
               </div>
               <div className="offer-ai-source">
                 <label htmlFor="offer-source-material">SOURCE MATERIAL FOR AI</label>
-                <p>For audio and video, add a transcript or describe the actual content. For a book already analysed by BLINKITA AI, its summary and chapter notes are prefilled. The original file is not uploaded again by this action.</p>
+                <p>BLINKITA can extract speech from audio and video files in your Archive. The original stays unchanged. Audio is processed in short segments through the connected AI transcription service.</p>
+                {["audio", "video"].includes(selected.category) && <div className="offer-media-transcription">
+                  <button type="button" className="market-save-draft" onClick={transcribeSelectedMedia} disabled={transcribeBusy}>{transcribeBusy ? "TRANSCRIBING MEDIA..." : mediaTranscript ? "↻ TRANSCRIBE AGAIN" : "✧ TRANSCRIBE ORIGINAL MEDIA"}</button>
+                  {transcribeProgress && <p role="status">{transcribeProgress}</p>}
+                  {mediaTranscript && <p>TRANSCRIPT READY · {mediaTranscript.length.toLocaleString()} CHARACTERS</p>}
+                </div>}
                 <textarea id="offer-source-material" rows="6" value={sourceMaterial} onChange={event => setSourceMaterial(event.target.value)} placeholder="Paste a transcript, programme outline, session description, course lessons or a detailed explanation of what is included..." />
-                <button type="button" className="market-save-draft" onClick={prepareWithAI} disabled={aiBusy}>{aiBusy ? "PREPARING OFFER..." : "✧ PREPARE OFFER WITH AI"}</button>
+                <button type="button" className="market-save-draft" onClick={prepareWithAI} disabled={aiBusy || transcribeBusy}>{aiBusy ? "PREPARING OFFER..." : "✧ PREPARE OFFER WITH AI"}</button>
               </div>
               {aiResult && <div className="offer-ai-results"><h3>AI MARKETING STARTER</h3>{aiResult.offer.positioning && <p><strong>Positioning:</strong> {aiResult.offer.positioning}</p>}{aiResult.offer.keyBenefits?.length > 0 && <div><strong>Key value points</strong><ul>{aiResult.offer.keyBenefits.map((item,index)=><li key={index}>{item}</li>)}</ul></div>}{aiResult.offer.questionsForCreator?.length > 0 && <div><strong>Needs your confirmation</strong><ul>{aiResult.offer.questionsForCreator.map((item,index)=><li key={index}>{item}</li>)}</ul></div>}{aiResult.marketing.shortDescription && <div><strong>Short listing description</strong><p>{aiResult.marketing.shortDescription}</p></div>}{aiResult.marketing.socialPost && <div><strong>Social post draft</strong><p>{aiResult.marketing.socialPost}</p></div>}{aiResult.marketing.emailSubject && <div><strong>Email idea</strong><p>{aiResult.marketing.emailSubject}</p><p>{aiResult.marketing.emailBody}</p></div>}</div>}
               <div className="offer-form-grid">
@@ -240,7 +369,7 @@ export default function OfferCreator() {
               {error && <p className="offer-feedback is-error" role="alert">{error}</p>}
               <div className="offer-form-footer">
                 <p>All fields are editable and can remain empty while you are shaping the idea. Saving creates a private draft only. Public listings and payments are not enabled here.</p>
-                <button type="button" className="market-save-draft" onClick={save} disabled={busy}>{busy ? "SAVING..." : "SAVE PRIVATE OFFER DRAFT"}</button>
+                <button type="button" className="market-save-draft" onClick={save} disabled={busy || transcribeBusy}>{busy ? "SAVING..." : "SAVE PRIVATE OFFER DRAFT"}</button>
               </div>
             </>
           )}

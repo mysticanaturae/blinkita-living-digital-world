@@ -138,3 +138,16 @@
 .offer-ai-results p { margin:5px 0; }
 .offer-ai-results ul { margin:5px 0; padding-left:20px; }
 @media(max-width:760px) { .offer-ai-source button { width:100%; } }
+
+.offer-media-transcription {
+  display:grid;
+  gap:5px;
+  padding:10px 0 2px;
+}
+.offer-media-transcription p {
+  margin:0;
+  color:#6f887b;
+  font-size:.68rem;
+  line-height:1.5;
+  letter-spacing:.04em;
+}
