@@ -575,37 +575,62 @@ export const academyDomains = [
     id: "civilization",
     number: "10",
     name: "BLINKITA CIVILIZATION",
-    essence: "Human history, cultural memory, civilizational change and the ways societies adapt and transform.",
+    essence: "Human history, cultural memory, institutions, economic and social systems, civilizational change and the possible futures of human societies.",
     programOutlines: [
       {
         id: "civilization-foundations",
-        name: "CIVILIZATIONS & HISTORICAL CHANGE · KNOWLEDGE PROGRAM",
-        description: "Study civilizations through history, archaeology, anthropology, ecology and social change, distinguishing evidence from speculation.",
+        name: "HUMAN CIVILIZATIONS & HISTORICAL INQUIRY · KNOWLEDGE PROGRAM",
+        description: "Study the long and diverse histories of human societies through archaeology, history, anthropology, environmental research and primary sources. Learners examine how settlements, states, cultures and networks emerge and change, while recognising that the word civilization is a debated historical category and not a ranking of human worth.",
         modules: [
-          { title: "How Civilizations Develop", lessons: ["What historians mean by civilization", "Cities, agriculture, trade and institutions", "Culture, knowledge and technological change", "Different ways of organising human societies"] },
-          { title: "Civilizational Change and Collapse", lessons: ["How historians study societal transformation", "Environmental, economic and political pressures", "Resilience, adaptation and institutional change", "Why complex historical events rarely have one cause"] },
-          { title: "Ancient Knowledge and Living Heritage", lessons: ["Archaeology, anthropology and historical sources", "Ancient astronomy, mathematics and calendars", "Indigenous knowledge and living cultural traditions", "Preservation, interpretation and responsible cultural exchange"] }
+          { title: "How We Study Human History", lessons: ["What historians mean by history and historical evidence", "Primary sources, secondary sources and material evidence", "Chronology, periodisation and the limits of historical timelines", "Oral history, memory, archaeology and different forms of knowledge", "Bias, missing voices and the problem of interpreting the past"] },
+          { title: "Early Societies and the Growth of Settlements", lessons: ["Human migration and the diversity of early societies", "Agriculture, domestication and changing relationships with land", "Settlements, cities and the organisation of shared resources", "Trade routes, exchange networks and cultural contact", "Why complex societies developed in different ways"] },
+          { title: "States, Empires and Political Organisation", lessons: ["The emergence of states and systems of governance", "Kingship, republics, empires and other political forms", "Law, administration, taxation and public institutions", "Expansion, conquest, resistance and the limits of imperial power", "Comparing political systems without assuming one universal path"] },
+          { title: "Knowledge, Culture and Technology", lessons: ["Writing systems, record keeping and the preservation of knowledge", "Mathematics, astronomy, calendars and timekeeping in historical context", "Medicine, engineering, architecture and practical innovation", "Religions, philosophies, arts and systems of meaning", "How knowledge travels, changes and is sometimes lost"] },
+          { title: "Trade, Exchange and Interconnected Worlds", lessons: ["The development of regional and long-distance trade", "Money, markets, taxation and systems of exchange in history", "Migration, diaspora and the movement of ideas", "Cultural encounters, translation and knowledge exchange", "The historical roots of global interdependence"] },
+          { title: "Colonialism, Resistance and Historical Memory", lessons: ["Colonial expansion and the different forms it took", "Land, labour, extraction and the restructuring of societies", "Indigenous survival, resistance and cultural continuity", "Decolonisation, independence and postcolonial challenges", "Archives, monuments, public memory and contested histories"] },
+          { title: "Ancient Knowledge and Living Heritage", lessons: ["Archaeology, anthropology and the interpretation of material remains", "Ancient astronomy, mathematics and calendar traditions", "Indigenous knowledge and contemporary cultural communities", "Preservation, repatriation, attribution and cultural rights", "Distinguishing documented history, living knowledge and modern interpretation"] }
+        ]
+      },
+      {
+        id: "civilization-systems",
+        name: "SOCIETAL SYSTEMS, ECONOMIES & INSTITUTIONS · KNOWLEDGE PROGRAM",
+        description: "Understand the large-scale systems through which societies organise resources, authority, infrastructure and collective life. This is a historical and civic systems perspective; practical business creation belongs to BLINKITA BUSINESS, while interpersonal ethics and community practice are developed in BLINKITA HUMANITY.",
+        modules: [
+          { title: "Institutions and the Organisation of Society", lessons: ["What institutions are and how they shape social life", "The development of legal systems and public administration", "Education, religion, science and cultural institutions", "Formal rules, informal norms and institutional trust", "How institutions change, persist or lose legitimacy"] },
+          { title: "Economic Systems Through History", lessons: ["Subsistence, tribute, feudal, market and planned arrangements", "Property, land tenure, labour and the distribution of resources", "Industrialisation and the transformation of production", "Capitalism, socialism and mixed economic systems as historical categories", "Comparing economic systems through evidence rather than slogans"] },
+          { title: "Power, Governance and Public Authority", lessons: ["How power is organised and justified", "Democracy, authoritarianism and hybrid political systems", "Constitutions, citizenship and the rule of law", "Centralisation, decentralisation and local governance", "Accountability, corruption and institutional reform"] },
+          { title: "Infrastructure and the Shape of Civilisation", lessons: ["Food, water and energy systems at societal scale", "Transport, communication and built environments", "Public health, sanitation and urban development", "Technological networks and dependencies", "Infrastructure, inequality and access to essential services"] },
+          { title: "Science, Media and the Production of Knowledge", lessons: ["How scientific institutions develop and earn public trust", "The history of mass communication and media systems", "Information access, propaganda and public opinion", "Education, literacy and the distribution of knowledge", "Evaluating claims about institutions with reliable sources"] },
+          { title: "Globalisation and Interdependent Systems", lessons: ["The historical development of globalisation", "Supply chains, finance and international institutions", "Migration, cultural exchange and transnational networks", "Unequal development and competing interests", "Local consequences of global decisions"] }
         ]
       },
       {
         id: "civilization-futures",
-        name: "FUTURES & CIVILIZATIONAL TRANSITIONS · EXPERIENCE PROGRAM",
-        description: "Use historical case studies and scenario thinking to explore possible futures without treating predictions as certainties.",
+        name: "CIVILIZATIONAL TRANSITIONS & FUTURE STUDIES · EXPERIENCE PROGRAM",
+        description: "Use historical case studies, systems thinking and scenario methods to explore how societies respond to pressure and change. Learners distinguish documented trends from assumptions, possibilities from probabilities and scenarios from predictions. No single future or civilizational collapse is presented as inevitable.",
         modules: [
-          { title: "Learning from Historical Transitions", lessons: ["Compare different historical transitions", "Identify pressures, responses and consequences", "Separate documented history from popular myths"] },
-          { title: "Imagining Responsible Futures", lessons: ["Build more than one plausible future scenario", "Identify risks, opportunities and uncertainties", "Design a practical contribution to a preferred future"] }
+          { title: "Understanding Historical Transitions", lessons: ["Compare transitions across different regions and periods", "Identify interacting environmental, political and economic pressures", "Examine adaptation, reform, fragmentation and institutional change", "Understand why historical events rarely have one cause", "Separate evidence-based explanations from popular collapse narratives"] },
+          { title: "Systems Thinking for Societal Change", lessons: ["Map a society as connected systems and institutions", "Recognise feedback loops, delays and unintended consequences", "Identify dependencies, bottlenecks and points of vulnerability", "Understand gradual change, disruption and tipping dynamics", "Avoid simplistic explanations for complex social outcomes"] },
+          { title: "Reading the Present with Discernment", lessons: ["Distinguish current observations, long-term trends and speculation", "Evaluate demographic, ecological, technological and economic data", "Compare sources and recognise uncertainty or conflicting evidence", "Identify incentives, framing and emotional manipulation in public narratives", "Create a balanced brief on one contemporary transformation"] },
+          { title: "Building Plausible Future Scenarios", lessons: ["Define a clear question, scope and time horizon", "Identify drivers of change and major uncertainties", "Develop multiple contrasting but plausible scenarios", "Explore consequences for different communities and systems", "Use indicators to notice how a scenario may be unfolding"] },
+          { title: "Contributing to Desirable Futures", lessons: ["Clarify values and criteria for a more humane future", "Identify actions at personal, community and institutional levels", "Consider trade-offs, unintended effects and competing needs", "Design a practical contribution with measurable outcomes", "Review, adapt and communicate the work responsibly"] }
         ]
       }
     ],
     knowledge: [
-      { title: "History of Human Civilizations", description: "Explore the development of societies, institutions, cities, trade and cultural exchange.", status: "coming-soon" },
-      { title: "Archaeology, Anthropology & Ancient Knowledge", description: "Learn how material evidence, texts and living traditions contribute to historical understanding.", status: "coming-soon" },
-      { title: "Civilizational Change, Resilience & Collapse", description: "Examine the interacting environmental, social, economic and political factors behind major transitions.", status: "coming-soon" },
-      { title: "Future Studies & Scenario Thinking", description: "Explore possible futures through evidence, uncertainty and multiple scenarios rather than fixed predictions.", status: "coming-soon" }
+      { title: "Human Civilizations & Historical Inquiry", description: "Explore human history, archaeology, migration, states, empires, cultural exchange and historical methods.", status: "coming-soon" },
+      { title: "Ancient Knowledge & Living Heritage", description: "Study historical knowledge systems and living cultural traditions with attention to evidence, attribution and community context.", status: "coming-soon" },
+      { title: "Societal Systems, Economies & Institutions", description: "Understand how institutions, economic arrangements, governance and infrastructure shape societies over time.", status: "coming-soon" },
+      { title: "Power, Governance & Global Interdependence", description: "Explore political systems, public authority, globalisation, information networks and institutional change.", status: "coming-soon" },
+      { title: "Civilizational Transitions & Historical Change", description: "Examine how societies respond to interacting environmental, social, economic and political pressures.", status: "coming-soon" },
+      { title: "Future Studies & Scenario Thinking", description: "Explore plausible futures through systems thinking, evidence, uncertainty and multiple scenarios rather than fixed predictions.", status: "coming-soon" }
     ],
     experience: [
-      { title: "Civilization Case-Study Lab", description: "Investigate a historical society and present its sources, context, achievements and challenges.", status: "coming-soon" },
-      { title: "Future Scenarios Workshop", description: "Create and compare plausible future scenarios for a place, community or field of life.", status: "coming-soon" }
+      { title: "Civilization Case-Study Lab", description: "Investigate a historical society using reliable sources and present its context, institutions, knowledge, achievements and challenges.", status: "coming-soon" },
+      { title: "Societal Systems Mapping Project", description: "Map how institutions, resources, infrastructure and public decisions interact in a chosen society or region.", status: "coming-soon" },
+      { title: "Historical Memory & Source Investigation", description: "Create a documented inquiry into a historical question, including source evaluation and perspectives that may be missing from common accounts.", status: "coming-soon" },
+      { title: "Future Scenarios Workshop", description: "Create and compare multiple plausible scenarios for a place, community or field of life, identifying assumptions and indicators.", status: "coming-soon" },
+      { title: "My Contribution to a Preferred Future", description: "Develop a practical proposal that connects personal values with a realistic contribution to a community or wider system.", status: "coming-soon" }
     ]
   },
   {
