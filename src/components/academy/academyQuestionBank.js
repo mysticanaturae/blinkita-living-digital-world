@@ -2317,7 +2317,7 @@ const academyQuestionBank = {
       "correctIndex": 3,
       "explanation": "Karmic doctrines should not be used to blame people for illness, abuse, poverty or loss. Compassion and practical care are ethically important."
     }
-  ],,
+  ],
 
   "academy-article-spirit-purpose-service-ethics": [
     {
