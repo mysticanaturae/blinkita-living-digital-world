@@ -57,6 +57,7 @@ const academyLessonLinks = {
   "Building the next referenced catalogue: laws 46–60": "academy-article-spirit-105-laws-catalogue-46-60",
   "Building the next referenced catalogue: laws 61–75": "academy-article-spirit-105-laws-catalogue-61-75",
   "Building the next referenced catalogue: laws 76–90": "academy-article-spirit-105-laws-catalogue-76-90",
+  "Building the final referenced catalogue: laws 91–105": "academy-article-spirit-105-laws-catalogue-91-105",
   "What emotions are and what they do": "academy-article-soul-emotions-foundations",
   "The relationship between emotion, thought and body": "academy-article-soul-emotion-thought-body",
   "Primary, complex and mixed emotions": "academy-article-soul-emotion-types",
@@ -6700,6 +6701,204 @@ export default function BlinkitaAcademy() {
           <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-76-90" lessonTitle="The research catalogue: laws 76–90" />
         </details>
       </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson academy-law-catalogue-lesson" id="academy-article-spirit-105-laws-catalogue-91-105" aria-labelledby="academy-spirit-105-laws-catalogue-91-105-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 04 · LESSON 10</span>
+          <h2 id="academy-spirit-105-laws-catalogue-91-105-title">The Research Catalogue: Laws 91–105</h2>
+          <p>The final research group explores spiritual approach, awakening, surrender, synthesis, teaching, telepathy, time, love, unity, vibration and will.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE FINAL CATALOGUE</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <a className="academy-back-to-curriculum" href="#academy-curriculum-title">← BACK TO CURRICULUM</a>
+            <p className="academy-article-lead">This final lesson follows entries 91–105 in a contemporary online witness of the circulating 105-law compilation. The entries combine ethical ideals, theological beliefs, Theosophical cosmology and claims about extraordinary mental abilities. They are paraphrased here and assessed individually; their numbering does not establish a single ancient origin or scientific validity.</p>
+            <div className="academy-law-catalogue-note">
+              <span>CATALOGUE METHOD · FINAL RESEARCH GROUP</span>
+              <strong>Source claim → context → evidence status → responsible application</strong>
+              <p>Spiritual language can be meaningful without being treated as scientific proof. A claim about telepathy, vibration, time or divine will needs its own evidence and context. No spiritual teaching should override consent, safety, autonomy or critical thought.</p>
+            </div>
+            <h3>Entries 91–105</h3>
+            <div className="academy-law-entry-list">
+
+              <article className="academy-law-entry" id="blinkita-law-91">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 91 / 105</span><span className="academy-law-status">Ethical spiritual practice</span></div>
+                <h4>The Law of Spiritual Approach</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes aligning thoughts, words and actions with one's higher self, treating everyday conduct as a lived expression of prayer.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This can be read as an ethical invitation to make values visible through conduct: honesty, care, responsibility and consistency. The idea of a higher self is spiritual language and should not be used to claim that one person is spiritually superior to another.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical interpretation. Observable behaviour can be evaluated; a metaphysical higher-self reflection is a matter of belief, not a measurable status.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>Which everyday action would make one of your stated values visible to another person?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-92">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 92 / 105</span><span className="academy-law-status">Spiritual development and ethical responsibility</span></div>
+                <h4>The Law of Spiritual Awakening</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source links expanded states of awareness with self-control, stability and a heightened responsibility not to misuse perceived powers.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Experiences described as awakening vary widely across traditions and individuals. Grounding, sleep, emotional stability, consent and ordinary responsibilities matter. Unusual perceptions are not proof of special authority, and no teacher should use awakening language to demand obedience or money.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual framework with a sound ethical emphasis on responsibility. Claims about karmic consequences and elevated powers are not independently established by the compilation.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How could you remain grounded, accountable and open to feedback while exploring an intense spiritual experience?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-93">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 93 / 105</span><span className="academy-law-status">Esoteric claims about soul communication</span></div>
+                <h4>The Law of Summons</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes a practice called soul talk in which one soul is said to communicate with another beyond ordinary bodily awareness.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>This is a metaphysical claim about out-of-body experience and communication with another soul. It may be studied as a belief or reported experience, but the text does not establish that information is transferred independently of ordinary communication or memory. Grief and vulnerability deserve particular care; no one should be pressured to accept a claimed message from a deceased person.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified metaphysical claim. Personal experiences can be meaningful without being treated as independently confirmed evidence.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What would help you distinguish a personally meaningful inner experience from a claim that another person could independently verify?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-94">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 94 / 105</span><span className="academy-law-status">Religious and contemplative principle</span></div>
+                <h4>The Law of Surrender</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes surrender as relinquishing the separate ego and trusting a higher reality.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Surrender can mean releasing the illusion of total control, accepting uncertainty or dedicating action to a value. It must not mean abandoning discernment, consent, safety, financial autonomy or responsibility. Healthy spiritual practice allows questions and boundaries.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Religious and contemplative interpretation. The promised automatic merger with a higher reality is a faith claim, not a guaranteed process that can be verified from this source.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What can you release control over while keeping your judgment, dignity and responsibility intact?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-95">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 95 / 105</span><span className="academy-law-status">Theosophical cosmology</span></div>
+                <h4>The Law of Synthesis</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source classifies synthesis as a major law associated with the will aspect and describes reality as an integrated whole rather than a collection of separate parts.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>As a philosophical lens, synthesis invites us to connect information and perspectives without erasing their differences. In Theosophical writing, the term has a specific cosmological place. It should not be presented as a universally accepted scientific law or as proof that disagreement is unreal.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theosophical metaphysical framework and philosophical metaphor. The collection's classification should be compared with the original texts before being attributed more broadly.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you bring different perspectives into a coherent understanding without flattening their real differences?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-96">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 96 / 105</span><span className="academy-law-status">Educational and ethical responsibility</span></div>
+                <h4>The Law of Teaching</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source frames teaching as passing on knowledge when doing so benefits others and serves their interests.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Responsible teaching includes accuracy, context, attribution, clear limits and respect for the learner's autonomy. Teachers should distinguish what they know, what they infer and what they believe. Good teaching develops independent judgment rather than dependence on the teacher.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ethical educational principle. The value of sharing knowledge can be examined through educational practice; the source's spiritual framing is interpretive.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What should a teacher disclose when a lesson contains evidence, personal experience and spiritual belief side by side?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-97">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 97 / 105</span><span className="academy-law-status">Parapsychological claim</span></div>
+                <h4>The Law of Telepathy</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes thoughts as messages transmitted through subtle fields and received through a mental or heart-centred channel.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Telepathy is a claim of information transfer without ordinary sensory communication. The proposed astral and etheric mechanism in this source is not an established physical explanation. Experiments in parapsychology have been debated, and this list alone cannot establish the phenomenon. Ordinary inference, expectation, selective memory and nonverbal cues should also be considered.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified parapsychological claim. The proposed mechanism is not supported by established physics in the form presented here.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>If you believe you received information intuitively, what independent check could distinguish telepathy from inference, coincidence or prior knowledge?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-98">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 98 / 105</span><span className="academy-law-status">Prayer and ritual practice</span></div>
+                <h4>The Law of Three Requests</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source suggests that repeating a prayer or request three times intensifies the request's energy.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Repetition can structure attention, intention and ritual. The number three has symbolic importance in many traditions, but the text does not establish a universal mechanism by which repeating a request exactly three times guarantees an outcome.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Ritual and religious practice. Repetition may have personal meaning; guaranteed external effects are not demonstrated by the source.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What role does repetition play in your own practice: focus, remembrance, emotional regulation, tradition or a belief about external results?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-99">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 99 / 105</span><span className="academy-law-status">Spiritual philosophy and present-centred practice</span></div>
+                <h4>The Law of Time</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source places creative action in the present and describes past and future through karma, memory and higher-dimensional interpretations of time.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>The present is where action occurs, but the past remains consequential through history, memory and material effects, while the future can be studied and planned. Physics treats time as a measurable dimension in models of the universe; this spiritual entry's claims about dimensions and vibration are not established by that fact. Being present should not invalidate trauma, responsibility or planning.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed philosophical and metaphysical claims. Present-centred practice can be useful; the source's account of fourth-dimensional time and karmic rewriting is not an established scientific description.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you stay present while still learning from the past and making responsible plans for the future?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-100">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 100 / 105</span><span className="academy-law-status">Ethical, relational and spiritual ideal</span></div>
+                <h4>The Law of Unconditional Love</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes love without judgment or reservation as recognition of shared spiritual nature and a path toward connection with the higher self.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Unconditional regard can mean recognising a person's dignity. It does not require unconditional access, trust or continued relationship. Love can coexist with boundaries, accountability, consequences and leaving unsafe situations. A healthy interpretation distinguishes a person's worth from the acceptability of their behaviour.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Spiritual and ethical ideal. It should not be turned into a rule that requires tolerating harm or suppressing legitimate needs.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can you honour someone's dignity while setting a firm boundary around behaviour that harms you or others?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-101">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 101 / 105</span><span className="academy-law-status">Metaphysical and religious principle</span></div>
+                <h4>The Law of Unity</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes all beings as expressions of one divine reality and interprets separation as a limited perspective of embodied existence.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Unity is a central idea in several religious and philosophical traditions, but its meaning differs across them. It can inspire solidarity and ecological responsibility. It should not erase individual identity, cultural difference, disagreement or the reality of unequal power.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Metaphysical and religious belief with ethical applications. The claim that all substance is one divine consciousness is not established by this compilation as a scientific finding.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a sense of shared humanity strengthen solidarity while still respecting difference and individual boundaries?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-102">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 102 / 105</span><span className="academy-law-status">Yogic and esoteric claim</span></div>
+                <h4>The Law of Universal Sympathy</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source attributes to an advanced yogi a capacity to transfer information or influence another person's mind through a state beyond ego.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Compassion and empathy are observable human capacities, but they are not the same as remotely transferring information or controlling another mind. Claims of influence without consent require especially careful scrutiny and should never be used to excuse manipulation or coercion.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Unverified yogic/parapsychological claim. Ethical empathy and interpersonal influence are real, but the proposed extraordinary power is not established here.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How do you distinguish empathy, attentive listening and ordinary influence from a claim to know or direct another person's mind?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-103">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 103 / 105</span><span className="academy-law-status">Physical terminology used in a metaphysical framework</span></div>
+                <h4>The Law of Vibration</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source presents vibration as a foundational principle underlying matter, energy, mind and spirit, and uses differences in vibration to explain differences between forms.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>In physics, vibration and oscillation are measurable motions with defined quantities such as frequency and amplitude. Those concepts do not demonstrate that moral qualities, consciousness or spiritual advancement can be ranked on one universal frequency scale. A metaphorical use of vibration should be labelled as such.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Physical vibration is scientifically established. The compilation's extension to a universal hierarchy of spiritual states is metaphysical and is not validated by the physics vocabulary alone.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>When someone says a person or place has a 'higher vibration', is this a metaphor for mood and atmosphere, or a measurable physical claim? What evidence would distinguish them?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-104">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 104 / 105</span><span className="academy-law-status">Theological and religious doctrine</span></div>
+                <h4>The Law of Will of God</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes creation as moving toward divine goodness and presents divine will as the underlying direction of form and purpose.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>Different religious traditions understand divine will in different ways, including personal, impersonal, providential and non-theistic accounts. In practical ethics, a claim to know God's will should not override another person's consent, safety or rights, and should remain open to humility and interpretation.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Theological belief. The collection states one particular view but does not establish it as universal across religions or as an empirical law.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>How can a person act from faith and conscience while remaining humble about claiming to know the will of God for someone else?</p></div>
+              </article>
+              <article className="academy-law-entry" id="blinkita-law-105">
+                <div className="academy-law-entry-top"><span>CATALOGUE ENTRY 105 / 105</span><span className="academy-law-status">Personal agency and esoteric soul doctrine</span></div>
+                <h4>The Law of Will Power</h4>
+                <div className="academy-law-entry-grid">
+                  <div><span>WHAT THE SOURCE SAYS</span><p>The source describes will power as an individual capacity that differs between soul extensions and personalities, shaped by the conditions of an incarnation.</p></div>
+                  <div><span>CONTEMPORARY READING</span><p>In everyday psychology, persistence, self-regulation, motivation and agency are influenced by many factors, including health, resources, environment, learning and social support. Willpower is not an unlimited resource and should not be used to blame people facing constraints. The soul-family explanation belongs to the source's metaphysical system.</p></div>
+                </div>
+                <div className="academy-law-evidence"><span>EVIDENCE &amp; CLASSIFICATION</span><p>Mixed psychological language and esoteric doctrine. Self-regulation can be studied, but the proposed differences among soul extensions are not empirically established.</p></div>
+                <div className="academy-law-practice"><strong>REFLECTION</strong><p>What supports your ability to follow through: clear purpose, manageable steps, rest, supportive relationships, resources or practice?</p></div>
+              </article>
+            </div>
+            <div className="academy-reflection">
+              <span>INTEGRATION · QUESTIONS FOR YOUR RESEARCH JOURNAL</span>
+              <ol>
+                <li>Which entries are ethical principles that can be translated into observable conduct?</li>
+                <li>Which entries make metaphysical or parapsychological claims that need independent evidence?</li>
+                <li>How can surrender and unconditional love coexist with consent, boundaries and personal responsibility?</li>
+                <li>What is the difference between physical vibration and a metaphorical claim about spiritual frequency?</li>
+                <li>How can you stay present without denying history, consequences or future planning?</li>
+                <li>What conclusions can you responsibly draw after reading all 105 entries, and what remains unresolved?</li>
+              </ol>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>FURTHER READING · SOURCE WITNESSES &amp; CONTEXT</span>
+              <p><a href="https://infusedlights.com/blogs/infused-lights-wisdom/105-universal-laws" target="_blank" rel="noreferrer">105 Universal Laws · Infused Lights · contemporary online witness, entries 91–105</a></p>
+              <p><a href="https://resistance2010.com/forum/topics/105-universal-laws" target="_blank" rel="noreferrer">105 Universal Laws · Resistance 2010 · an earlier circulated version</a></p>
+              <p><a href="https://www.deidremadsen.com/the-pulse-blog/awakening-ascension/item/laws-to-shift-from-3d-5d-universal-living" target="_blank" rel="noreferrer">3D–5D Universal Laws · Deidre Madsen · another published witness</a></p>
+              <p><a href="https://plato.stanford.edu/entries/time/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Time</a></p>
+              <p><a href="https://plato.stanford.edu/entries/telepathy/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Parapsychology and telepathy context</a></p>
+              <p><a href="https://www.nist.gov/pml/time-and-frequency-division" target="_blank" rel="noreferrer">NIST · Time and Frequency Division · physical measurement context</a></p>
+            </div>
+            <p className="academy-article-editorial-note">Editorial note: This is the final group in a circulating collection whose authorship and publication history remain uncertain. The lesson does not present the 105 entries as a universally recognised canon. Its purpose is to preserve the source claims accurately enough to study them while distinguishing ethical reflection, religious belief, esoteric doctrine and empirical evidence.</p>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-105-laws-catalogue-91-105" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-105-laws-catalogue-91-105" lessonTitle="The research catalogue: laws 91–105" />
+        </details>
+      </section>
+
 
 
 
