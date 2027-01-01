@@ -56,6 +56,7 @@ const academyLessonLinks = {
   "The meaning of a universal law, principle and teaching": "academy-article-spirit-universal-principles",
   "Natural laws, philosophical principles and spiritual beliefs": "academy-article-spirit-natural-philosophical-spiritual",
   "How spiritual teachings are transmitted and interpreted": "academy-article-spirit-teaching-transmission",
+  "Studying extraordinary claims with discernment": "academy-article-spirit-extraordinary-claims",
   "Tracing a circulating 105-law compilation and its uncertain publication history": "academy-article-spirit-105-laws-origins",
   "Comparing copies attributed to Dr Jeanine and to Nunchi Melchizadek and Zoa Yogy": "academy-article-spirit-105-laws-comparison",
   "Building the first referenced catalogue: laws 1–15": "academy-article-spirit-105-laws-catalogue-01-15",
@@ -6968,6 +6969,124 @@ export default function BlinkitaAcademy() {
           </article>
           <AcademyKnowledgeCheck lessonId="academy-article-spirit-teaching-transmission" />
           <AcademyLessonProgress lessonId="academy-article-spirit-teaching-transmission" lessonTitle="How spiritual teachings are transmitted and interpreted" />
+        </details>
+      </section>
+
+      <section className="academy-featured-lesson academy-article-destination academy-spirit-lesson" id="academy-article-spirit-extraordinary-claims" aria-labelledby="academy-spirit-extraordinary-claims-title">
+        <div className="academy-featured-lesson-heading">
+          <span className="academy-curriculum-eyebrow">SPIRIT · UNIVERSAL PRINCIPLES · MODULE 01 · LESSON 04</span>
+          <h2 id="academy-spirit-extraordinary-claims-title">Studying Extraordinary Claims with Discernment</h2>
+          <p>Learn to examine unusual, far-reaching and difficult-to-verify claims without ridicule, blind acceptance or premature conclusions.</p>
+        </div>
+        <details className="academy-article">
+          <summary><span>READ THE LESSON</span><span className="academy-article-toggle" aria-hidden="true">+</span></summary>
+          <article className="academy-article-body">
+            <div className="academy-article-intro">
+              <p>A story can be moving, a witness sincere and an experience deeply meaningful. Those qualities deserve attention. They do not, by themselves, establish every explanation attached to the story.</p>
+              <p>Discernment is the ability to stay open to what we do not yet understand while remaining honest about what the available evidence can and cannot support.</p>
+            </div>
+
+            <h3>1. What makes a claim extraordinary?</h3>
+            <p>A claim is extraordinary when it is unusual, counterintuitive or carries significant implications about how the world works, what happened in the past, or what caused an event. The word describes the scope and implications of a claim. It is not a judgement about the intelligence, character or sincerity of the person making it.</p>
+            <p>Consider the difference between these statements:</p>
+            <ul>
+              <li>“I felt warmth in my hands during meditation.” This is a report of personal experience.</li>
+              <li>“The warmth helped me feel calmer.” This is an interpretation of an experience and its effect.</li>
+              <li>“The warmth proves that a measurable energy field transferred between two people.” This is a causal and potentially measurable claim requiring a different kind of evidence.</li>
+              <li>“This practice was used in an ancient civilisation exactly as it is taught today.” This is a historical claim that needs traceable historical sources.</li>
+            </ul>
+            <p>These statements may appear in the same conversation, but they are not the same kind of statement. Each needs to be examined according to what it actually says.</p>
+
+            <h3>2. Identify the kind of statement before evaluating it</h3>
+            <div className="academy-claim-types">
+              <div><strong>Observation</strong><span>What someone directly noticed, measured or recorded.</span></div>
+              <div><strong>Testimony</strong><span>What a person reports having experienced or witnessed.</span></div>
+              <div><strong>Interpretation</strong><span>The meaning someone gives to an observation or experience.</span></div>
+              <div><strong>Hypothesis</strong><span>A proposed explanation that can be explored or tested.</span></div>
+              <div><strong>Causal claim</strong><span>A statement that one factor produced a particular effect.</span></div>
+              <div><strong>Historical claim</strong><span>A statement about people, events, dates or practices in the past.</span></div>
+              <div><strong>Metaphysical claim</strong><span>A statement about the fundamental nature of reality that may not be empirically testable.</span></div>
+              <div><strong>Prediction</strong><span>A statement about what should happen under specified conditions.</span></div>
+            </div>
+            <p>A personal or metaphysical statement does not become meaningless simply because it cannot be tested in a laboratory. The important distinction is that an untestable statement should not be presented as an experimentally established scientific fact.</p>
+
+            <h3>3. Follow the source, not just the story</h3>
+            <p>When a claim is important, trace it back as far as possible. Ask who made the statement, whether the source is first-hand, when it was recorded and whether the original context is available.</p>
+            <ul>
+              <li><strong>First-hand or second-hand?</strong> Did the source witness the event, or repeat another person's account?</li>
+              <li><strong>Identifiable source?</strong> Can you identify the author, witness, institution, document or community?</li>
+              <li><strong>Contemporaneous record?</strong> Was the account recorded close to the event, or much later?</li>
+              <li><strong>Independent corroboration?</strong> Do genuinely independent sources support the same details?</li>
+              <li><strong>Context?</strong> Has the statement been quoted accurately and kept in its original cultural, historical or technical context?</li>
+              <li><strong>Possible interests?</strong> Could reputation, money, status, fear, loyalty or another incentive influence how the claim is presented?</li>
+            </ul>
+            <p>Several websites repeating the same wording do not necessarily provide several independent confirmations. They may all be copying one original source. Trace the chain rather than counting repetitions.</p>
+
+            <h3>4. Match the evidence to the size of the claim</h3>
+            <p>The wider the implications of a claim, the more carefully its supporting evidence needs to be examined. This is the practical meaning behind the familiar principle that extraordinary claims call for strong evidence. It is not a demand for impossible certainty. It is a reminder that a striking conclusion should not rest on a weak or indirect foundation.</p>
+            <p>For example, one person's account may be good evidence that the person remembers an unusual experience. It is not automatically sufficient evidence for a universal explanation of that experience. A historical object may establish that an object existed, while leaving open who made it, how it was used and what meaning it held.</p>
+            <p>Ask whether the evidence supports the exact claim being made, or only a smaller part of it. Do not let a modest observation silently carry a much larger conclusion.</p>
+
+            <h3>5. Consider other explanations</h3>
+            <p>Before settling on one explanation, identify other possibilities that could also account for the available information. This does not mean that every explanation is equally likely. It means that a conclusion becomes stronger when reasonable alternatives have been considered rather than ignored.</p>
+            <p>Memory can change over time. Expectations can influence perception. A coincidence can feel meaningful, especially when an event is emotionally important. A measurement can be affected by the instrument, the environment or the way a question was asked. These possibilities do not prove that an experience was false. They help clarify what can responsibly be concluded from it.</p>
+            <p>Confirmation bias is the tendency to notice, interpret and remember information in ways that support an existing expectation. A useful discipline is to ask: “What information would make me reconsider this interpretation?”</p>
+
+            <h3>6. Test, document and verify where testing is possible</h3>
+            <p>For empirical claims, useful questions include whether the method is described clearly, whether measurements are documented, whether other people can repeat the procedure and whether independent investigators obtain comparable results.</p>
+            <p>In research, replication and independent verification matter because a result should not depend entirely on one person's authority or one isolated demonstration. Clear records also make it possible to identify changes in methods, missing information and unexpected outcomes.</p>
+            <p>Not every spiritual, philosophical or metaphysical statement can be tested in this way. In those cases, be precise about the kind of reasoning being used: personal reflection, philosophical argument, interpretation of tradition, historical documentation or empirical research. Each can contribute to understanding, but they answer different questions.</p>
+
+            <h3>7. Respect experience without surrendering judgement</h3>
+            <p>Discernment does not require mocking a person, dismissing a culture or treating unfamiliar beliefs as foolish. It also does not require accepting every explanation offered in the name of tradition, spirituality or science.</p>
+            <p>A respectful response can hold two thoughts together: “I accept that this experience was real and important to you,” and “I do not yet know whether the explanation attached to it is established.” This leaves room for curiosity, further investigation and honest disagreement.</p>
+            <p>When working with Indigenous, ancestral or living spiritual traditions, remember that a public description may not tell the whole story. Communities may have their own protocols about who can share particular knowledge, how it is interpreted and what should remain within the community. Research should respect those boundaries.</p>
+
+            <h3>8. A practical claim-analysis method</h3>
+            <p>Use this sequence whenever you encounter a striking statement, a powerful story or a claim that could influence an important decision.</p>
+            <div className="academy-claim-path" aria-label="A sequence for examining a claim">
+              <div><span>01</span><strong>State the claim</strong><small>Write exactly what is being asserted.</small></div>
+              <div><span>02</span><strong>Identify the source</strong><small>Find the original account or document.</small></div>
+              <div><span>03</span><strong>Examine the evidence</strong><small>Separate direct support from interpretation.</small></div>
+              <div><span>04</span><strong>Check independently</strong><small>Look for genuinely independent confirmation.</small></div>
+              <div><span>05</span><strong>Explore alternatives</strong><small>Consider other explanations and limitations.</small></div>
+              <div><span>06</span><strong>Calibrate the conclusion</strong><small>State what is known, uncertain or unsupported.</small></div>
+            </div>
+
+            <h3>9. Confidence is allowed to change</h3>
+            <p>Good judgement is not measured by how quickly someone reaches certainty. It is measured by how accurately their confidence reflects the available information, and by their willingness to revise a conclusion when stronger evidence appears.</p>
+            <p>You can record a claim as well-supported, plausible but unconfirmed, uncertain, unsupported by the sources currently available, or contradicted by reliable evidence. These are working assessments, not permanent labels. New information can change them.</p>
+            <p>Also distinguish “I have not found evidence” from “evidence proves this did not happen.” Sometimes the record is incomplete. Sometimes a claim has been tested and contradicted. Those are different situations and should be described differently.</p>
+
+            <div className="academy-lesson-practice">
+              <span className="academy-curriculum-eyebrow">PRACTICAL ASSIGNMENT</span>
+              <h3>Create a Claim Examination Record</h3>
+              <p>Choose one extraordinary or widely repeated claim from a book, article, video, teaching or personal account. You may choose a scientific, historical, cultural, spiritual or everyday claim. Examine it without beginning from the assumption that it must be true or false.</p>
+              <ol>
+                <li>Write the claim in one clear sentence.</li>
+                <li>Identify whether it is an observation, testimony, interpretation, hypothesis, causal, historical, metaphysical or predictive claim.</li>
+                <li>Record the earliest traceable source you can find and distinguish it from later repetitions.</li>
+                <li>List the evidence that directly supports the claim and note what the evidence does not establish.</li>
+                <li>Look for independent confirmation and at least one reasonable alternative explanation.</li>
+                <li>Write a balanced conclusion using your own confidence level and explain what new information could change it.</li>
+              </ol>
+              <p><strong>Final reflection:</strong> Did your confidence change during the investigation? Which part of the process was most difficult: finding the original source, separating experience from interpretation, or allowing uncertainty to remain?</p>
+            </div>
+
+            <h3>Further reading</h3>
+            <div className="academy-lesson-reading">
+              <a href="https://plato.stanford.edu/entries/scientific-method/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy · Scientific Method ↗</a>
+              <a href="https://www.nationalacademies.org/our-work/communicating-science-effectively-a-research-agenda" target="_blank" rel="noreferrer">National Academies · Communicating Science Effectively ↗</a>
+              <a href="https://www.cochrane.org/about-us" target="_blank" rel="noreferrer">Cochrane · Evidence and systematic review ↗</a>
+              <a href="https://www.britannica.com/science/confirmation-bias" target="_blank" rel="noreferrer">Encyclopaedia Britannica · Confirmation Bias ↗</a>
+            </div>
+            <div className="academy-lesson-sources">
+              <span>LEARNING NOTE</span>
+              <p>This lesson offers a general method for evaluating claims. It does not assume that every meaningful human experience is scientifically testable, or that scientific methods alone answer every philosophical, cultural or spiritual question. It asks learners to describe clearly what kind of knowledge they are presenting.</p>
+            </div>
+          </article>
+          <AcademyKnowledgeCheck lessonId="academy-article-spirit-extraordinary-claims" />
+          <AcademyLessonProgress lessonId="academy-article-spirit-extraordinary-claims" lessonTitle="Studying extraordinary claims with discernment" />
         </details>
       </section>
 
