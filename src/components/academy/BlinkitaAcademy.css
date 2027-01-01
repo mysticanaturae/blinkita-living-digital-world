@@ -11152,3 +11152,145 @@
     gap: 14px;
   }
 }
+
+/* Domain-level knowledge assessments */
+.blinkita-academy .academy-domain-assessment {
+  margin-top: 20px;
+  padding: 19px;
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 13px;
+  background: rgba(245,249,246,.82);
+}
+.blinkita-academy .academy-domain-assessment-heading > span {
+  color: #8a6a35;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+.blinkita-academy .academy-domain-assessment-heading h4 {
+  margin: 7px 0 5px;
+  color: #285a4b;
+  font-family: Georgia,serif;
+  font-size: 1.12rem;
+  font-weight: 500;
+}
+.blinkita-academy .academy-domain-assessment-heading p,
+.blinkita-academy .academy-domain-assessment-note {
+  margin: 0;
+  color: #66766e;
+  font-size: .76rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-domain-assessment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 13px 0;
+}
+.blinkita-academy .academy-domain-assessment-meta span {
+  padding: 5px 8px;
+  border: 1px solid rgba(53,111,91,.15);
+  border-radius: 999px;
+  color: #557365;
+  background: rgba(255,255,255,.75);
+  font-size: .59rem;
+  font-weight: 750;
+  letter-spacing: .06em;
+}
+.blinkita-academy .academy-domain-assessment-history,
+.blinkita-academy .academy-domain-assessment-progress {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: rgba(255,255,255,.8);
+  color: #68766f;
+  font-size: .7rem;
+}
+.blinkita-academy .academy-domain-assessment-history { margin-bottom: 8px; }
+.blinkita-academy .academy-domain-assessment-history strong { color: #356b58; font-size: .63rem; letter-spacing: .05em; }
+.blinkita-academy .academy-domain-assessment-question {
+  min-width: 0;
+  margin: 12px 0;
+  padding: 13px 14px;
+  border: 1px solid rgba(53,111,91,.16);
+  border-radius: 10px;
+  background: rgba(255,255,255,.86);
+}
+.blinkita-academy .academy-domain-assessment-question legend {
+  max-width: 100%;
+  padding: 0 4px;
+  color: #344f43;
+  font-size: .82rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-domain-assessment-question legend span {
+  display: block;
+  margin-bottom: 4px;
+  color: #9a8050;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .09em;
+}
+.blinkita-academy .academy-domain-assessment-options { display: grid; gap: 7px; margin-top: 9px; }
+.blinkita-academy .academy-domain-assessment-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 9px 10px;
+  border: 1px solid rgba(83,111,97,.13);
+  border-radius: 8px;
+  color: #596b62;
+  cursor: pointer;
+  font-size: .75rem;
+  line-height: 1.5;
+}
+.blinkita-academy .academy-domain-assessment-option input { flex: 0 0 auto; margin-top: 3px; accent-color: #397361; }
+.blinkita-academy .academy-domain-assessment-option > span { flex: 1; }
+.blinkita-academy .academy-domain-assessment-option > strong { color: #397361; font-size: .64rem; white-space: nowrap; }
+.blinkita-academy .academy-domain-assessment-option.is-correct { border-color: rgba(57,115,97,.42); background: rgba(57,115,97,.06); }
+.blinkita-academy .academy-domain-assessment-option.is-incorrect { border-color: rgba(170,93,78,.38); background: rgba(170,93,78,.05); }
+.blinkita-academy .academy-domain-assessment-explanation {
+  margin: 9px 0 0;
+  color: #69776f;
+  font-size: .73rem;
+  line-height: 1.6;
+}
+.blinkita-academy .academy-domain-assessment-submit,
+.blinkita-academy .academy-domain-assessment-retry {
+  padding: 10px 15px;
+  border: 1px solid #397361;
+  border-radius: 7px;
+  background: #397361;
+  color: #fff;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+  cursor: pointer;
+}
+.blinkita-academy .academy-domain-assessment-submit:disabled { opacity: .45; cursor: not-allowed; }
+.blinkita-academy .academy-domain-assessment-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid rgba(53,111,91,.2);
+  border-radius: 9px;
+  background: rgba(255,255,255,.85);
+}
+.blinkita-academy .academy-domain-assessment-result > div { flex: 1 1 220px; }
+.blinkita-academy .academy-domain-assessment-result > div > strong { color: #356b58; font-size: .79rem; }
+.blinkita-academy .academy-domain-assessment-result > div > p { margin: 5px 0 0; color: #66766e; font-size: .73rem; line-height: 1.5; }
+.blinkita-academy .academy-domain-assessment-result.is-review > div > strong { color: #936c3e; }
+.blinkita-academy .academy-domain-assessment-note { margin-top: 12px; font-size: .68rem; }
+@media (max-width: 560px) {
+  .blinkita-academy .academy-domain-assessment { padding: 13px; }
+  .blinkita-academy .academy-domain-assessment-result { align-items: stretch; }
+  .blinkita-academy .academy-domain-assessment-retry { width: 100%; }
+}
