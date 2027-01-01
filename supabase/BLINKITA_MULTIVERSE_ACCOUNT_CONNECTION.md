@@ -37,4 +37,4 @@ All account-owned writes derive `user_id` or `owner_user_id` from the active Sup
 
 ## Current implementation boundary
 
-The Community panel currently exposes the private local Creator identity link when the user is signed in. The profile and Circle cloud service methods are available for the next UI workflow, but local Ambassador and Circle records are not silently synchronized. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
+The Community panel exposes the private local Creator identity link and, after linking, a curated Creator profile editor. The editor saves the profile privately by default and requires a separate explicit consent checkbox before enabling public discovery. A creator can switch public visibility off while retaining their saved profile. Circle cloud service methods are available, but local Ambassador and Circle records are not silently synchronized. The Market listing write method is intentionally withheld until listing ownership can be verified against the actual Market data source.
