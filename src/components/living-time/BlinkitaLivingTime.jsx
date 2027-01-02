@@ -21,6 +21,8 @@ import {
     getUpcomingMoonPhases
 } from "../../core/time/astronomy/MoonPhases.js";
 import "./BlinkitaLivingTime.css";
+import LivingTimeCalendar from "./LivingTimeCalendar.jsx";
+import "./LivingTimeCalendar.css";
 
 function getBelizeDate() {
     const parts = new Intl.DateTimeFormat("en-CA", {
@@ -345,6 +347,8 @@ export default function BlinkitaLivingTime() {
                     )}
                 </div>
             </section>
+
+            <LivingTimeCalendar />
 
             <section className="living-time-systems" aria-labelledby="living-time-systems-title">
                 <div className="living-time-section-heading">
