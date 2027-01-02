@@ -28,6 +28,10 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   const [bookAiError, setBookAiError] = useState("");
   const [bookAiDraft, setBookAiDraft] = useState(null);
   const [replaceWithAiDraft, setReplaceWithAiDraft] = useState(false);
+  const [chapterAiBusy, setChapterAiBusy] = useState(false);
+  const [chapterAiError, setChapterAiError] = useState("");
+  const [chapterAiDraft, setChapterAiDraft] = useState(null);
+  const [chapterAiTargetWords, setChapterAiTargetWords] = useState(1400);
   useEffect(() => {
     let active = true;
     fetch("/api/book-assistant", { headers: { Accept: "application/json" } })
@@ -72,10 +76,11 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     } else {
       setPublishNotice("");
     }
+    return saved !== false;
   }
 
   function updateChapter(chapterId, patch) {
-    updateBook({
+    return updateBook({
       chapters: book.chapters.map(chapter =>
         chapter.id === chapterId ? { ...chapter, ...patch } : chapter
       )
@@ -170,6 +175,83 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     setBookAiError("");
     setReplaceWithAiDraft(false);
     setPublishNotice("AI suggestions have been added to your book. Review and edit every field before publishing.");
+  }
+
+  async function generateActiveChapterWithAI() {
+    if (!activeChapter) return;
+    setChapterAiBusy(true);
+    setChapterAiError("");
+    setChapterAiDraft(null);
+    const chapterIndex = book.chapters.findIndex(chapter => chapter.id === activeChapter.id);
+    const previousChapters = book.chapters.slice(Math.max(0, chapterIndex - 3), chapterIndex);
+    const summaries = new Map((book.intelligenceProfile?.chapterSummaries || []).map(item => [item.id, item.summary]));
+    const context = previousChapters.map(chapter => ({
+      title: chapter.title || "Untitled chapter",
+      summary: summaries.get(chapter.id) || chapter.aiDraftSummary || "",
+      content: String(chapter.draft || "").slice(-12000)
+    }));
+    try {
+      const response = await fetch("/api/book-assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          action: "generate-chapter",
+          targetWords: chapterAiTargetWords,
+          book: {
+            title: project.title,
+            subtitle: book.subtitle || "",
+            author: book.author || "",
+            language: book.language || "en",
+            description: project.brief || "",
+            audience: book.audience || "",
+            promise: book.promise || "",
+            voice: book.voice || "",
+            chapters: book.chapters.map(chapter => ({
+              id: chapter.id,
+              title: chapter.title || "",
+              purpose: chapter.purpose || "",
+              status: chapter.draft?.trim() ? "draft-started" : "not-started"
+            }))
+          },
+          chapter: {
+            id: activeChapter.id,
+            title: activeChapter.title || "",
+            purpose: activeChapter.purpose || "",
+            notes: activeChapter.authorNotes || "",
+            existingDraft: activeChapter.draft || ""
+          },
+          context
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "The AI Book Creator could not generate this chapter. Please try again.");
+      if (!result.draft?.id || !result.draft?.content?.trim()) {
+        throw new Error("The assistant returned an incomplete chapter. Your existing manuscript has not been changed.");
+      }
+      setChapterAiDraft(result.draft);
+    } catch (error) {
+      setChapterAiError(error.message || "The AI Book Creator is temporarily unavailable.");
+    } finally {
+      setChapterAiBusy(false);
+    }
+  }
+
+  function applyChapterAiDraft() {
+    if (!chapterAiDraft?.id || !chapterAiDraft.content?.trim()) return;
+    const saved = updateChapter(chapterAiDraft.id, {
+      draft: chapterAiDraft.content,
+      aiDraftSummary: chapterAiDraft.summary || "",
+      aiContinuityNotes: chapterAiDraft.continuityNotes || [],
+      aiAuthorReview: chapterAiDraft.authorReview || [],
+      aiDraftGeneratedAt: new Date().toISOString()
+    });
+    if (!saved) {
+      setChapterAiError("The generated chapter could not be saved. Your previous chapter text remains in place. Export a manuscript backup and check available browser storage.");
+      return;
+    }
+    setChapterAiDraft(null);
+    setChapterAiError("");
+    setPublishNotice("The AI chapter draft has been saved. Review it carefully and make it your own before moving on.");
   }
 
   async function importPdf(event) {
@@ -634,6 +716,64 @@ function BookWorkspace({ project, onUpdate, onClose }) {
                 <span>WHAT SHOULD THIS CHAPTER DO?</span>
                 <textarea rows={3} value={activeChapter.purpose} onChange={event => updateChapter(activeChapter.id, { purpose: event.target.value })} placeholder="The key idea, story or question this chapter will explore..." />
               </label>
+              <section className="studio-chapter-ai" aria-label="AI chapter writing assistant">
+                <div className="studio-chapter-ai-heading">
+                  <div>
+                    <span className="studio-section-eyebrow">BLINKITA AI BOOK CREATOR</span>
+                    <h4>Develop this chapter with AI.</h4>
+                    <p>Generate one chapter at a time. The assistant uses your book foundation, chapter purpose and previous chapters to maintain continuity. Your existing text stays untouched until you choose to replace it.</p>
+                  </div>
+                  <div className="studio-chapter-ai-controls">
+                    <label>
+                      <span>APPROX. WORD COUNT</span>
+                      <select value={chapterAiTargetWords} onChange={event => setChapterAiTargetWords(Number(event.target.value))} disabled={chapterAiBusy}>
+                        <option value={800}>800 words</option>
+                        <option value={1200}>1,200 words</option>
+                        <option value={1400}>1,400 words</option>
+                        <option value={1800}>1,800 words</option>
+                        <option value={2200}>2,200 words</option>
+                        <option value={2800}>2,800 words</option>
+                      </select>
+                    </label>
+                    <button type="button" className="studio-primary-button" onClick={generateActiveChapterWithAI} disabled={chapterAiBusy || !bookAiAvailable}>
+                      {chapterAiBusy ? "WRITING THIS CHAPTER..." : "✧ GENERATE CHAPTER"}
+                    </button>
+                  </div>
+                </div>
+                {chapterAiBusy && <p className="studio-book-ai-status" role="status">Developing “{activeChapter.title}” and checking its connection to the surrounding book. Your current manuscript remains unchanged.</p>}
+                {chapterAiError && <p className="studio-book-ai-error" role="alert">{chapterAiError}</p>}
+                {chapterAiDraft?.id === activeChapter.id && (
+                  <div className="studio-chapter-ai-preview">
+                    <div className="studio-chapter-ai-preview-header">
+                      <div>
+                        <span className="studio-section-eyebrow">AI DRAFT · REVIEW BEFORE APPLYING</span>
+                        <h5>{chapterAiDraft.title || activeChapter.title}</h5>
+                        {chapterAiDraft.summary && <p>{chapterAiDraft.summary}</p>}
+                      </div>
+                      <span>{chapterAiDraft.content.trim().split(/\s+/).filter(Boolean).length.toLocaleString()} words</span>
+                    </div>
+                    <pre>{chapterAiDraft.content}</pre>
+                    {chapterAiDraft.continuityNotes?.length > 0 && (
+                      <div className="studio-chapter-ai-notes">
+                        <strong>Continuity notes for later chapters</strong>
+                        <ul>{chapterAiDraft.continuityNotes.map((item, index) => <li key={index}>{item}</li>)}</ul>
+                      </div>
+                    )}
+                    {chapterAiDraft.authorReview?.length > 0 && (
+                      <div className="studio-chapter-ai-notes">
+                        <strong>Points for your review</strong>
+                        <ul>{chapterAiDraft.authorReview.map((item, index) => <li key={index}>{item}</li>)}</ul>
+                      </div>
+                    )}
+                    <div className="studio-book-ai-actions">
+                      <button type="button" className="studio-primary-button" onClick={applyChapterAiDraft}>REPLACE CHAPTER TEXT WITH THIS DRAFT</button>
+                      <button type="button" className="studio-secondary-button" onClick={() => setChapterAiDraft(null)}>DISCARD DRAFT</button>
+                      <button type="button" className="studio-secondary-button" onClick={generateActiveChapterWithAI} disabled={chapterAiBusy}>GENERATE ANOTHER VERSION</button>
+                    </div>
+                  </div>
+                )}
+                {bookAiAvailable === false && <p className="studio-book-ai-status" role="status">Connect the server-side AI Gateway to activate chapter generation. You can continue writing and editing manually.</p>}
+              </section>
               <div className="studio-chapter-image-field">
                 <span className="studio-section-eyebrow">CHAPTER IMAGE</span>
                 {activeChapter.image?.assetId && imageUrls[activeChapter.image.assetId] ? <img className="studio-chapter-image-preview" src={imageUrls[activeChapter.image.assetId]} alt={activeChapter.imageCaption || activeChapter.title} /> : <p>Add a photograph, illustration, diagram or other visual for this chapter.</p>}
