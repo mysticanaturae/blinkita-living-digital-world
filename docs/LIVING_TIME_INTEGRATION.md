@@ -186,3 +186,8 @@ The standalone calendar's explicit export action produces a versioned `BLINKITA_
 The OS import validates the format, schema, date keys, duplicate dates and text length before showing a preview. Import occurs only after the user confirms. Existing OS notes for the same category/date take precedence; conflicting imported entries are skipped rather than overwriting the existing note.
 
 **Current persistence boundary:** imported notes are stored under the active Creator profile in the existing `WorldState`, whose `WorldStorage` adapter currently persists to browser `localStorage` (`blinkita_world_state`). This is local browser persistence only, not authenticated account storage or cross-device synchronization. Do not describe it as cloud-backed. A later migration to account-owned storage must define ownership, access policies, export/delete behavior and acceptance tests before any Supabase migration is applied.
+
+
+## Account-owned Living Time notes
+
+Migration `20270107_blinkita_creator_living_time_notes.sql` defines private day and Moon note rows with a unique account/type/date key and RLS ownership enforced by `auth.uid()`. The cloud adapter derives the account from the authenticated Supabase session. Import inserts use `resolution=ignore-duplicates`, preserving existing cloud notes. Local browser notes remain in WorldState as a local copy; they are not automatically erased after upload. This migration is authored but has not been applied.
