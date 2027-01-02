@@ -55,13 +55,13 @@ async function authenticatedContext() {
     return { session, userId: requireUuid(userId) };
 }
 
-async function readOwnRow(table, columns, ownerColumn, userId, session) {
-    const query = new URLSearchParams({
+async function readOwnRows(table, columns, ownerColumn, userId, session, order = null) {
+    const params = new URLSearchParams({
         select: columns,
-        [ownerColumn]: `eq.${userId}`,
-        limit: "1"
+        [ownerColumn]: `eq.${userId}`
     });
-    const response = await fetch(`${supabaseConfig.url}/rest/v1/${table}?${query.toString()}`, {
+    if (order) params.set("order", order);
+    const response = await fetch(`${supabaseConfig.url}/rest/v1/${table}?${params.toString()}`, {
         method: "GET",
         headers: {
             apikey: supabaseConfig.anonKey,
@@ -74,13 +74,13 @@ async function readOwnRow(table, columns, ownerColumn, userId, session) {
         throw new Error(payload?.message || payload?.hint || "The Younique account request failed.");
     }
     if (!Array.isArray(payload)) throw new Error("The Younique account service returned an invalid response.");
-    if (payload.length > 1) throw new Error("The Younique account service returned more than one account record.");
-    return payload[0] || null;
+    return payload;
 }
 
 /**
  * Read-only bridge to the existing Younique account and membership records.
- * It deliberately exposes no profile, membership, invitation or permission writes.
+ * Memberships are returned as a collection because the existing schema does
+ * not enforce one membership row per user. No write operations are exposed.
  */
 export const YouniqueAccountCloud = {
     getStatus() {
@@ -89,38 +89,41 @@ export const YouniqueAccountCloud = {
 
     async getMyProfile() {
         const { session, userId } = await authenticatedContext();
-        const row = await readOwnRow(
+        const rows = await readOwnRows(
             PROFILE_TABLE,
             "id,full_name,avatar_url,created_at,updated_at",
             "id",
             userId,
             session
         );
-        return normalizeYouniqueProfile(row, userId);
+        if (rows.length > 1) throw new Error("The Younique account service returned more than one profile record.");
+        return normalizeYouniqueProfile(rows[0] || null, userId);
     },
 
-    async getMyMembership() {
+    async listMyMemberships() {
         const { session, userId } = await authenticatedContext();
-        const row = await readOwnRow(
+        const rows = await readOwnRows(
             MEMBERSHIP_TABLE,
             "user_id,plan,status,current_period_end,created_at,updated_at",
             "user_id",
             userId,
-            session
+            session,
+            "created_at.desc"
         );
-        return normalizeYouniqueMembership(row, userId);
+        return rows.map(row => normalizeYouniqueMembership(row, userId));
     },
 
     async getMyAccountSnapshot() {
         const { session, userId } = await authenticatedContext();
-        const [profileRow, membershipRow] = await Promise.all([
-            readOwnRow(PROFILE_TABLE, "id,full_name,avatar_url,created_at,updated_at", "id", userId, session),
-            readOwnRow(MEMBERSHIP_TABLE, "user_id,plan,status,current_period_end,created_at,updated_at", "user_id", userId, session)
+        const [profileRows, membershipRows] = await Promise.all([
+            readOwnRows(PROFILE_TABLE, "id,full_name,avatar_url,created_at,updated_at", "id", userId, session),
+            readOwnRows(MEMBERSHIP_TABLE, "user_id,plan,status,current_period_end,created_at,updated_at", "user_id", userId, session, "created_at.desc")
         ]);
+        if (profileRows.length > 1) throw new Error("The Younique account service returned more than one profile record.");
         return {
             userId,
-            profile: normalizeYouniqueProfile(profileRow, userId),
-            membership: normalizeYouniqueMembership(membershipRow, userId)
+            profile: normalizeYouniqueProfile(profileRows[0] || null, userId),
+            memberships: membershipRows.map(row => normalizeYouniqueMembership(row, userId))
         };
     }
 };

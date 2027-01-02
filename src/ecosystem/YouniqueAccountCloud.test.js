@@ -34,7 +34,7 @@ test("rejects a profile returned for a different account", () => {
     }, userId), /does not belong/);
 });
 
-test("normalizes the membership without exposing provider or subscription identifiers", () => {
+test("normalizes membership fields without exposing provider identifiers", () => {
     assert.deepEqual(
         normalizeYouniqueMembership({
             user_id: userId,
