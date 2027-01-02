@@ -36,6 +36,7 @@ import BlinkitaAI from "../components/ai/BlinkitaAI";
 import BlinkitaMarket from "../components/market/BlinkitaMarket";
 import PremiumWorldShell from "../components/shared/PremiumWorldShell";
 import BlinkitaOS from "../components/os/BlinkitaOS";
+import BlinkitaAccount from "../components/account/BlinkitaAccount";
 
 
 
@@ -184,6 +185,10 @@ export default function AppRouter() {
     element={<PremiumWorldShell showNavigation={false}><WorldBuilderHome /></PremiumWorldShell>}
 />
 
+<Route
+    path="/world/account"
+    element={<PremiumWorldShell><BlinkitaAccount /></PremiumWorldShell>}
+/>
 <Route
     path="/world/os"
     element={

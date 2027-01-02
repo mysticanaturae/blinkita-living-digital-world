@@ -58,6 +58,7 @@ const systems = [
 ];
 
 const portals = [
+  ["MY BLINKITA ACCOUNT", "/world/account"],
   ["BLINKITA METHOD™", "/world/method"],
   ["BLINKITA OS™", "/world/os"],
   ["BLINKITA AI™", "/world/ai"],
