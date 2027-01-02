@@ -149,6 +149,73 @@ test("POST rejects manuscripts above the safe analysis size", async () => {
   restoreEnvironment();
 });
 
+test("generate-chapter returns a chapter draft for review without changing the source manuscript", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  let requestBody;
+  globalThis.fetch = async (url, options) => {
+    requestBody = JSON.parse(options.body);
+    return {
+      ok: true,
+      json: async () => ({
+        choices: [{ message: { content: JSON.stringify({
+          title: "The First Chapter",
+          draft: "A complete chapter draft for the author to review.",
+          summary: "This chapter establishes the central idea.",
+          continuityNotes: ["Keep the key term consistent."],
+          authorReview: ["Add a personal example."]
+        }) } }]
+      })
+    };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: {
+      action: "generate-chapter",
+      book: { title: "Test Book", language: "en", chapters: [{ id: "c1", title: "The First Chapter", purpose: "Introduce the subject." }] },
+      chapter: { id: "c1", title: "The First Chapter", purpose: "Introduce the subject.", existingDraft: "Author's original notes." },
+      context: [{ title: "Introduction", summary: "Sets the scene.", content: "Earlier material." }],
+      targetWords: 1200
+    }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(response.body.draft.id, "c1");
+  assert.match(response.body.draft.content, /complete chapter draft/);
+  assert.deepEqual(response.body.draft.authorReview, ["Add a personal example."]);
+  assert.match(requestBody.messages[1].content, /Author's original notes/);
+  assert.equal(requestBody.response_format.type, "json_object");
+  restoreEnvironment();
+});
+
+test("generate-chapter rejects a missing chapter title before calling the provider", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  globalThis.fetch = async () => { throw new Error("Provider should not be called"); };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: { action: "generate-chapter", book: { chapters: [] }, chapter: { id: "c1", title: "" } }
+  }, response);
+  assert.equal(response.statusCode, 400);
+  assert.equal(response.body.code, "INVALID_CHAPTER");
+  restoreEnvironment();
+});
+
+test("generate-chapter refuses malformed AI output without returning an empty draft", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  globalThis.fetch = async () => ({
+    ok: true,
+    json: async () => ({ choices: [{ message: { content: JSON.stringify({ title: "Empty", draft: " " }) } }] })
+  });
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: { action: "generate-chapter", book: { title: "Test" }, chapter: { id: "c1", title: "Chapter 1" } }
+  }, response);
+  assert.equal(response.statusCode, 502);
+  assert.equal(response.body.code, "INCOMPLETE_CHAPTER_DRAFT");
+  restoreEnvironment();
+});
+
 test("unsupported methods return 405", () => {
   const response = createResponse();
   bookAssistantHandler({ method: "PUT" }, response);
