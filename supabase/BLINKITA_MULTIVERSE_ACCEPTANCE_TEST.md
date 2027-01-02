@@ -1,6 +1,6 @@
 # BLINKITA MULTIVERSE · Functional acceptance test
 
-This is a controlled, manual end-to-end test for the account-linked Creator profile, Circle invitations, memberships, private discussions and Realtime updates.
+This is a controlled, manual end-to-end test for account-linked Creator profiles, private Living Time notes, Circle invitations, memberships, private discussions and Realtime updates.
 
 It uses three dedicated test accounts. Do not use real member conversations, personal profiles or production customer data.
 
@@ -90,6 +90,23 @@ Before starting:
 
 **Pass criteria:** UI hiding is not the only protection. Direct authenticated and anonymous database requests are denied by RLS.
 
+
+### F. Private Living Time notes and account isolation
+
+1. In Account A, import a small dedicated JSON export from the standalone BLINKITA 13 calendar. Include at least one day note and one Moon note with unique test text and dates. Use the normal preview and explicit confirmation flow.
+2. Confirm the imported non-conflicting notes are saved to Account A's private account storage and appear in its Living Time calendar after a reload.
+3. Sign out of Account A and sign in as Account B in a separate browser profile. Confirm Account A's test notes do not appear.
+4. As Account B, create or import a note on one of the same dates with different text. Confirm Account B sees only its own note and Account A's note remains unchanged when Account A signs back in.
+5. As Account C, attempt a direct authenticated read of `blinkita_creator_living_time_notes`. The query must return no rows belonging to Account A or Account B.
+6. While authenticated as Account C, attempt to insert or update a note using Account A's `user_id`. Row Level Security must reject the forged ownership or prevent the row from being created under Account A. The application client should derive ownership from the active session, not a caller-supplied ID.
+7. While authenticated as Account A, attempt to read Account B's notes by filtering the table to Account B's user ID. No Account B rows may be returned.
+8. Test the import conflict rule: import a second export containing a date already present in Account A's cloud notes. The existing account note must remain unchanged; the conflicting imported note must be skipped.
+9. Test deletion using the authenticated account-scoped delete operation. Account A can delete its own test note, while Account B and Account C cannot delete Account A's note.
+10. Switch between signed-in accounts and sign out. Confirm the visible account-note state refreshes and no previous account's private notes remain displayed.
+11. Confirm the standalone calendar's original browser-local note values were not modified by export or import. If testing account deletion/cascade, use a disposable account and verify its notes are removed when that Auth user is deleted.
+
+**Pass criteria:** notes are isolated by authenticated account at the database layer, forged user IDs cannot cross the ownership boundary, imports preserve existing cloud notes, deletion is owner-scoped, account switching does not leak stale notes, and the standalone source notes remain unchanged.
+
 ## Results record
 
 Record each scenario as **PASS**, **FAIL** or **BLOCKED**. For failures, include:
@@ -113,7 +130,7 @@ After the test:
 
 ## Scope and limitations
 
-- This is a manual end-to-end protocol, not a claim that the live Supabase project has already passed.
+- This is a manual end-to-end protocol, not a claim that the live Supabase project has already passed. Living Time note checks require migration 20270107 to be applied.
 - It requires two or three real test accounts and the migrations to be applied first.
 - The SQL installation verifier checks schema and policy presence; it does not simulate all three account roles.
 - Realtime delivery depends on the project's Supabase Realtime service and network configuration.
