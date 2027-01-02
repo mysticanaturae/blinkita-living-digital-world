@@ -465,7 +465,7 @@ export default function LivingTimeCalendar() {
                         {noteActionError && <p className="living-time-import-error" role="alert">{noteActionError}</p>}
                         {noteActionStatus && <p className="living-time-import-status" role="status">{noteActionStatus}</p>}
                     </div>
-                    <p className="living-time-calendar-note">Signed-in notes are saved to your private BLINKITA account and this browser. When signed out, notes stay in this browser. The standalone calendar's original notes remain unchanged.</p>
+                    <p className="living-time-calendar-note">When signed in, notes are saved to your private BLINKITA account. When signed out, notes stay in this browser. The standalone calendar's original notes remain unchanged.</p>
                 </aside>
             </div>
         </section>
