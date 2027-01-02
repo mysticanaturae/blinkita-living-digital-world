@@ -28,6 +28,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Set up Deno
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Type-check BLINKITA account Edge Function
+        run: deno check supabase/functions/blinkita-account/index.ts
+
       - name: Run core regression tests
         run: npm test
 
