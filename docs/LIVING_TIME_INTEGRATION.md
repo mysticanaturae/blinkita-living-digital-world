@@ -172,3 +172,17 @@ The Living Time page now includes a date-based calendar explorer inside the OS.
 Personal day notes and Moon notes are intentionally not imported or synchronized in this step. The standalone calendar's browser-local notes remain untouched. A future import flow must inspect the original localStorage schema, show the user exactly what will be imported, preserve the source values, and obtain explicit consent before any account persistence or cloud synchronization.
 
 The current implementation is a read-only calendar explorer. It does not create Supabase tables, apply migrations, or change account entitlements.
+
+
+## Personal note export and import
+
+The standalone BLINKITA 13 calendar stores personal notes as separate browser-local string values:
+- `blinkita13_note_YYYY-MM-DD` for day notes.
+- `blinkita13_moon_note_YYYY-MM-DD` for Moon notes.
+- Both note editors limit saved text to 2,000 characters.
+
+The standalone calendar's explicit export action produces a versioned `BLINKITA_LIVING_TIME_NOTES` JSON file (schema version 1), containing only the two note categories and export metadata. It does not include `blinkita.personalNatal.v1` or other birth data.
+
+The OS import validates the format, schema, date keys, duplicate dates and text length before showing a preview. Import occurs only after the user confirms. Existing OS notes for the same category/date take precedence; conflicting imported entries are skipped rather than overwriting the existing note.
+
+**Current persistence boundary:** imported notes are stored under the active Creator profile in the existing `WorldState`, whose `WorldStorage` adapter currently persists to browser `localStorage` (`blinkita_world_state`). This is local browser persistence only, not authenticated account storage or cross-device synchronization. Do not describe it as cloud-backed. A later migration to account-owned storage must define ownership, access policies, export/delete behavior and acceptance tests before any Supabase migration is applied.

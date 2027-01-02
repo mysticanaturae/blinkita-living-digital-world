@@ -75,6 +75,9 @@ export default function LivingTimeCalendar() {
     const transitions = getAstronomicalEventsForDate(
         planetaryEvents2027, selectedDate, "America/Belize"
     );
+    const personalNotes = getWorldState()?.creator?.livingTimeNotes || {};
+    const selectedDayNote = personalNotes.day?.[selectedDate]?.text || "";
+    const selectedMoonNote = personalNotes.moon?.[selectedDate]?.text || "";
 
     async function handleNotesFile(event) {
         const file = event.target.files?.[0];
@@ -238,7 +241,14 @@ export default function LivingTimeCalendar() {
                             </p>
                         )) : <small>No recorded constellation transition on this date.</small>}
                     </div>
-                    <p className="living-time-calendar-note">Personal notes are not yet connected. Existing notes in the standalone calendar remain untouched; importing or syncing them will require your explicit choice.</p>
+                    {(selectedDayNote || selectedMoonNote) && (
+                        <div className="living-time-calendar-personal-notes">
+                            <span className="living-time-card-label">YOUR PERSONAL NOTES</span>
+                            {selectedDayNote && <p><strong>Day note</strong><span>{selectedDayNote}</span></p>}
+                            {selectedMoonNote && <p><strong>Moon note</strong><span>{selectedMoonNote}</span></p>}
+                        </div>
+                    )}
+                    <p className="living-time-calendar-note">Imported notes are currently saved in this browser's Creator profile only. They are not yet synchronized to your account or other devices. The source calendar's original notes remain unchanged.</p>
                 </aside>
             </div>
         </section>
