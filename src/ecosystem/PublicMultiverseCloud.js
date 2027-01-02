@@ -228,7 +228,7 @@ export const PublicMultiverseCloud = {
     async saveMyLivingTimeNote(noteType, date, text) {
         const { session, userId } = await authenticatedContext();
         if (!["day", "moon"].includes(noteType)) throw new Error("Choose a valid Living Time note type.");
-        if (typeof date !== "string" || !/^\\d{4}-\\d{2}-\\d{2}$/.test(date)) throw new Error("A valid note date is required.");
+        if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error("A valid note date is required.");
         const [year, month, day] = date.split("-").map(Number);
         const parsedDate = new Date(Date.UTC(year, month - 1, day));
         if (parsedDate.getUTCFullYear() !== year || parsedDate.getUTCMonth() !== month - 1 || parsedDate.getUTCDate() !== day) {
