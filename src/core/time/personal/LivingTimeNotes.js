@@ -1,4 +1,4 @@
-const DATE_KEY_PATTERN = /^\\d{4}-\\d{2}-\\d{2}$/;
+const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 function isRealDateKey(value) {
     if (typeof value !== "string" || !DATE_KEY_PATTERN.test(value)) return false;
