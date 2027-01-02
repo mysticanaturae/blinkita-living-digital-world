@@ -225,6 +225,33 @@ export const PublicMultiverseCloud = {
         });
         return { inserted: Array.isArray(inserted) ? inserted.length : 0 };
     },
+    async saveMyLivingTimeNote(noteType, date, text) {
+        const { session, userId } = await authenticatedContext();
+        if (!["day", "moon"].includes(noteType)) throw new Error("Choose a valid Living Time note type.");
+        if (typeof date !== "string" || !/^\\d{4}-\\d{2}-\\d{2}$/.test(date)) throw new Error("A valid note date is required.");
+        const [year, month, day] = date.split("-").map(Number);
+        const parsedDate = new Date(Date.UTC(year, month - 1, day));
+        if (parsedDate.getUTCFullYear() !== year || parsedDate.getUTCMonth() !== month - 1 || parsedDate.getUTCDate() !== day) {
+            throw new Error("A valid calendar date is required.");
+        }
+        if (typeof text !== "string" || !text.trim() || text.length > 2000) {
+            throw new Error("Living Time notes must contain 1 to 2,000 characters.");
+        }
+        const rows = await request("blinkita_creator_living_time_notes", {
+            method: "POST",
+            session,
+            query: "on_conflict=user_id,note_type,note_date",
+            prefer: "resolution=merge-duplicates,return=representation",
+            body: {
+                user_id: userId,
+                note_type: noteType,
+                note_date: date,
+                note_text: text
+            }
+        });
+        return rows?.[0] || null;
+    },
+
     async deleteMyLivingTimeNote(noteType, date) {
         const { session } = await authenticatedContext();
         if (!["day", "moon"].includes(noteType) || !/^\d{4}-\d{2}-\d{2}$/.test(date || "")) {
