@@ -166,9 +166,6 @@ export default function BlinkitaAccount() {
               <p className="blinkita-account-muted">No membership records are currently available for this account.</p>
             )}
           </section>
-        </>
-      )}
-
           <section className="blinkita-account-memberships">
             <div className="blinkita-account-section-heading">
               <div>
@@ -188,8 +185,11 @@ export default function BlinkitaAccount() {
               <p className="blinkita-account-muted">No personal profiles are currently available for this account.</p>
             )}
           </section>
+        </>
+      )}
 
-      <p className="blinkita-account-footnote">This page currently provides read-only access to your own account, membership and personal profile records. Permissions and other private records remain protected and are not accessed here.</p>This page currently provides read-only access to your own account profile and membership records. Personal birth profiles, permissions and other private records remain protected and are not accessed here.</p>
+
+      <p className="blinkita-account-footnote">This page currently provides read-only access to your own account, membership and personal profile records. Permissions and other private records remain protected and are not accessed here.</p>
     </main>
   );
 }
