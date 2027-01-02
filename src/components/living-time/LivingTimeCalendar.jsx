@@ -161,19 +161,20 @@ export default function LivingTimeCalendar() {
         }
         try {
             const session = await getSession().catch(() => null);
+            const latest = creator.livingTimeNotes || {};
+            let notesToMerge = importPreview.parsed;
             if (session?.user?.id) {
                 const existingCloudNotes = cloudNotes || await PublicMultiverseCloud.listMyLivingTimeNotes();
-                const notesToAdd = selectNonConflictingLivingTimeNotes(
+                notesToMerge = selectNonConflictingLivingTimeNotes(
                     importPreview.parsed,
-                    getWorldState()?.creator?.livingTimeNotes || {},
+                    latest,
                     existingCloudNotes
                 );
-                await PublicMultiverseCloud.addMyLivingTimeNotes(notesToAdd);
+                await PublicMultiverseCloud.addMyLivingTimeNotes(notesToMerge);
                 setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
                 setCloudNoteStatus("ready");
             }
-            const latest = creator.livingTimeNotes || {};
-            const merged = mergeLivingTimeNotes(latest, importPreview.parsed);
+            const merged = mergeLivingTimeNotes(latest, notesToMerge);
             updateWorldState({
                 creator: {
                     ...creator,
@@ -184,10 +185,14 @@ export default function LivingTimeCalendar() {
                     }
                 }
             });
+            const skippedConflicts = importPreview.parsed.day.length
+                + importPreview.parsed.moon.length
+                - merged.summary.importedDay
+                - merged.summary.importedMoon;
             const accountMessage = session?.user?.id
-                ? " Notes were also saved to your signed-in BLINKITA account."
+                ? " Non-conflicting notes were saved to your signed-in BLINKITA account."
                 : " You are signed out, so these notes are saved in this browser only.";
-            setImportStatus(`Imported ${merged.summary.importedDay} day notes and ${merged.summary.importedMoon} Moon notes. Existing local notes were preserved; ${merged.summary.skippedDayConflicts + merged.summary.skippedMoonConflicts} local date conflicts were skipped.${accountMessage}`);
+            setImportStatus(`Imported ${merged.summary.importedDay} day notes and ${merged.summary.importedMoon} Moon notes. Existing local or account notes were preserved; ${skippedConflicts} date conflicts were skipped.${accountMessage}`);
             setImportPreview(null);
         } catch (error) {
             setImportError(error instanceof Error ? error.message : "The notes could not be saved to your BLINKITA account.");
