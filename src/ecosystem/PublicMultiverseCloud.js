@@ -107,6 +107,9 @@ export function normalizeLivingTimeNoteInput(noteType, date, text, userId) {
 }
 
 export function normalizeLivingTimeNoteRows(notes = {}, userId) {
+    if (typeof userId !== "string" || !userId.trim()) {
+        throw new Error("A signed-in account is required to save Living Time notes.");
+    }
     const rows = [];
     for (const noteType of ["day", "moon"]) {
         const values = notes?.[noteType] || [];
