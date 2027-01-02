@@ -117,6 +117,13 @@ export default function LivingTimeCalendar() {
                     }
                     return;
                 }
+                // Clear the previous account's notes before requesting the
+                // newly authenticated account's data. This prevents even a
+                // brief cross-account display during account switching.
+                if (active && version === requestVersion) {
+                    setCloudNotes(null);
+                    setCloudNoteStatus("loading");
+                }
                 const notes = await PublicMultiverseCloud.listMyLivingTimeNotes();
                 if (active && version === requestVersion) {
                     setCloudNotes(notes);
