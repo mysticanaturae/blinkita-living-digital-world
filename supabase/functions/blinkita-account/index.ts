@@ -95,10 +95,16 @@ function normalizeProfile(row: Record<string, unknown>) {
 
 Deno.serve(async (request: Request) => {
   const origin = request.headers.get("Origin");
-  const configuredOrigins = (Deno.env.get("BLINKITA_ALLOWED_ORIGINS") ?? "")
-    .split(",")
-    .map((value) => value.trim())
-    .filter(Boolean);
+  // The approved production origin is explicit in source so the endpoint
+  // remains safely usable without changing project-wide Supabase secrets.
+  // Additional exact origins may be configured for future approved previews.
+  const configuredOrigins = [
+    "https://os.blinkita.com",
+    ...(Deno.env.get("BLINKITA_ALLOWED_ORIGINS") ?? "")
+      .split(",")
+      .map((value) => value.trim())
+      .filter(Boolean),
+  ];
   const allowedOrigin = origin && configuredOrigins.includes(origin) ? origin : null;
 
   if (origin && !allowedOrigin) {
