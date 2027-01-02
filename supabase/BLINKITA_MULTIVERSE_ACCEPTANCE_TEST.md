@@ -15,8 +15,8 @@ Create three temporary authenticated accounts in the intended Supabase project:
 Use three separate browser profiles or isolated sessions. Never sign into multiple accounts in the same browser profile during this test. Keep the invitation URL private and do not paste it into public channels.
 
 Before starting:
-- Apply migrations 20270101 through 20270106 in order.
-- Run `supabase/verify_multiverse_setup.sql` and require a successful notice.
+- Apply migrations 20270101 through 20270107 in order.
+- Run `supabase/verify_multiverse_setup.sql` and require a successful notice. This verifies the Living Time notes table, its RLS setting, absence of anon/PUBLIC policies and its `updated_at` trigger.
 - Configure the frontend with the intended Supabase project URL and anon key.
 - Confirm Supabase Auth and Realtime are enabled.
 - Open browser developer tools in each profile so failed network requests and WebSocket disconnects can be inspected.

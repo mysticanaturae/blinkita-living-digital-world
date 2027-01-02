@@ -1,5 +1,5 @@
 -- BLINKITA MULTIVERSE installation verification.
--- Run after migrations 20270101 through 20270106 in the Supabase SQL Editor.
+-- Run after migrations 20270101 through 20270107 in the Supabase SQL Editor.
 -- Read-only: this script checks the installed schema and does not modify it.
 
 do $verify$
@@ -11,6 +11,7 @@ declare
   realtime_enabled boolean;
   invitation_update_policy boolean;
   private_anon_policy boolean;
+  living_time_trigger boolean;
 begin
   select array_agg(required.table_name order by required.table_name)
   into missing_tables
@@ -21,7 +22,8 @@ begin
     ('blinkita_creator_identity_links'),
     ('blinkita_circle_memberships'),
     ('blinkita_circle_invitations'),
-    ('blinkita_circle_messages')
+    ('blinkita_circle_messages'),
+    ('blinkita_creator_living_time_notes')
   ) as required(table_name)
   left join pg_class c
     on c.relname = required.table_name
@@ -42,7 +44,8 @@ begin
     ('blinkita_creator_identity_links'),
     ('blinkita_circle_memberships'),
     ('blinkita_circle_invitations'),
-    ('blinkita_circle_messages')
+    ('blinkita_circle_messages'),
+    ('blinkita_creator_living_time_notes')
   ) as required(table_name)
   join pg_class c
     on c.relname = required.table_name
@@ -107,15 +110,38 @@ begin
         'blinkita_creator_identity_links',
         'blinkita_circle_memberships',
         'blinkita_circle_invitations',
-        'blinkita_circle_messages'
+        'blinkita_circle_messages',
+        'blinkita_creator_living_time_notes'
       )
-      and 'anon'::name = any(roles)
+      and (
+        'anon'::name = any(roles)
+        or 'public'::name = any(roles)
+      )
   ) into private_anon_policy;
 
   if private_anon_policy then
-    raise exception 'BLINKITA MULTIVERSE verification failed. An anonymous policy exists on a private account or discussion table.';
+    raise exception 'BLINKITA MULTIVERSE verification failed. An anon or PUBLIC policy exists on a private account, discussion or Living Time notes table.';
   end if;
 
-  raise notice 'BLINKITA MULTIVERSE verification passed: required tables, RLS, protected functions, private-table policies and Circle Realtime publication are present.';
+  select exists (
+    select 1
+    from pg_trigger t
+    join pg_class c on c.oid = t.tgrelid
+    join pg_namespace n on n.oid = c.relnamespace
+    join pg_proc p on p.oid = t.tgfoid
+    join pg_namespace pn on pn.oid = p.pronamespace
+    where n.nspname = 'public'
+      and c.relname = 'blinkita_creator_living_time_notes'
+      and t.tgname = 'blinkita_living_time_notes_touch_updated_at'
+      and not t.tgisinternal
+      and pn.nspname = 'public'
+      and p.proname = 'blinkita_touch_updated_at'
+  ) into living_time_trigger;
+
+  if not living_time_trigger then
+    raise exception 'BLINKITA MULTIVERSE verification failed. Living Time notes updated_at trigger is missing or incorrectly attached.';
+  end if;
+
+  raise notice 'BLINKITA MULTIVERSE verification passed: required tables, RLS, protected functions, private-table policies, Living Time notes trigger and Circle Realtime publication are present.';
 end;
 $verify$;

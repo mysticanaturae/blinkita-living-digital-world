@@ -36,7 +36,7 @@ The Community account connection creates a private association between the Creat
 
 ## Supabase setup
 
-Apply the migrations in this order after the existing base schema:
+Apply the migrations in this order after the existing base schema, then run `supabase/verify_multiverse_setup.sql`:
 
 1. `supabase/schema.sql` (only if the base schema has not already been installed).
 2. `supabase/migrations/20270101_blinkita_public_multiverse.sql`.
@@ -45,6 +45,7 @@ Apply the migrations in this order after the existing base schema:
 5. `supabase/migrations/20270104_blinkita_circle_discussions.sql`.
 6. `supabase/migrations/20270105_blinkita_circle_realtime.sql`.
 7. `supabase/migrations/20270106_blinkita_circle_invitation_integrity.sql`.
+8. `supabase/migrations/20270107_blinkita_creator_living_time_notes.sql`.
 
 Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the application environment.
 
@@ -61,4 +62,4 @@ The Community panel exposes the private local Creator identity link and, after l
 
 ## Private Living Time notes
 
-Migration `20270107_blinkita_creator_living_time_notes.sql` adds account-owned day and Moon notes. Each record is scoped to `auth.uid()` through Row Level Security; the client does not submit a user ID. Notes are limited to 2,000 characters and uniquely identified by account, note type and date. The client import path uses conflict-ignore semantics so an existing cloud note is never overwritten by an imported local note. The migration must be applied manually after migrations 20270101–20270106. It has not been applied to any Supabase project as part of this code change.
+Migration `20270107_blinkita_creator_living_time_notes.sql` adds account-owned day and Moon notes. Each record is scoped to `auth.uid()` through Row Level Security; the client does not submit a user ID. Notes are limited to 2,000 characters and uniquely identified by account, note type and date. The client import path uses conflict-ignore semantics so an existing cloud note is never overwritten by an imported local note. Apply it manually after migrations 20270101–20270106. The setup verifier now checks the notes table, RLS, absence of anon/PUBLIC policies and the `updated_at` trigger. The migration has not been applied to any Supabase project as part of this code change.
