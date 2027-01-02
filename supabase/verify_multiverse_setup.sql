@@ -7,7 +7,6 @@ declare
   missing_tables text[];
   rls_disabled_tables text[];
   missing_functions text[];
-  missing_policies text[];
   realtime_enabled boolean;
   invitation_update_policy boolean;
   private_anon_policy boolean;
