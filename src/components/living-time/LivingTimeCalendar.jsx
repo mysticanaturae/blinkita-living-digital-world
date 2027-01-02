@@ -43,14 +43,13 @@ function formatSelectedDate(dateKey) {
 }
 
 function dateHasEvents(dateKey) {
-    return planetaryEvents2027.events.some(event => {
-        const instant = new Date(event.utc);
-        const parts = new Intl.DateTimeFormat("en-CA", {
-            timeZone: "America/Belize", year: "numeric", month: "2-digit", day: "2-digit"
-        }).formatToParts(instant);
-        const value = Object.fromEntries(parts.map(part => [part.type, part.value]));
-        return `${value.year}-${value.month}-${value.day}` === dateKey;
-    });
+    return planetaryEvents2027.events.some(event => event.date === dateKey);
+}
+
+function formatSolarIngress(utc) {
+    return new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/Belize", dateStyle: "medium", timeStyle: "short"
+    }).format(new Date(utc));
 }
 
 export default function LivingTimeCalendar() {
@@ -149,11 +148,7 @@ export default function LivingTimeCalendar() {
                             <>
                                 <strong>Sun in {period.name}</strong>
                                 <small>{period.startDate} – {period.endDate}</small>
-                                <small>Solar ingress: {formatAstronomicalEventTime({
-                                    body: "sun", bodyName: "Sun", utc: period.sunIngressUtc,
-                                    from: period.previousConstellationId, to: period.constellationId,
-                                    direction: "direct", id: period.id
-                                }, { timeZone: "America/Belize", locale: "en-US" })}</small>
+                                <small>Solar ingress: {formatSolarIngress(period.sunIngressUtc)} · Belize</small>
                             </>
                         ) : <strong>Outside the published 2027 BLINKITA 13 calendar edition</strong>}
                     </div>
