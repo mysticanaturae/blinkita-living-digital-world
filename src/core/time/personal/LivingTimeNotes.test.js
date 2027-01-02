@@ -57,7 +57,7 @@ test("merge preserves existing notes and imports only missing dates", () => {
 });
 
 
-test("cloud import selection preserves both local and existing account notes", () => {
+test("signed-in imports compare conflicts only with the destination account", () => {
     const incoming = {
         day: [
             { date: "2027-01-01", text: "Imported day" },
@@ -76,8 +76,22 @@ test("cloud import selection preserves both local and existing account notes", (
         day: {},
         moon: { "2027-01-03": { text: "Keep cloud Moon" } }
     };
-    assert.deepEqual(selectNonConflictingLivingTimeNotes(incoming, local, cloud), {
-        day: [{ date: "2027-01-02", text: "New day" }],
+
+    // Signed-in destination: browser-local notes must not suppress imports.
+    assert.deepEqual(selectNonConflictingLivingTimeNotes(incoming, cloud), {
+        day: [
+            { date: "2027-01-01", text: "Imported day" },
+            { date: "2027-01-02", text: "New day" }
+        ],
         moon: [{ date: "2027-01-04", text: "New Moon" }]
+    });
+
+    // Signed-out destination: local notes remain protected.
+    assert.deepEqual(selectNonConflictingLivingTimeNotes(incoming, local), {
+        day: [{ date: "2027-01-02", text: "New day" }],
+        moon: [
+            { date: "2027-01-03", text: "Imported Moon" },
+            { date: "2027-01-04", text: "New Moon" }
+        ]
     });
 });
