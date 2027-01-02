@@ -68,7 +68,10 @@ async function authRequest(path, options = {}) {
 
   const payload = await response.json().catch(() => ({}));
   if (!response.ok) {
-    throw new Error(payload.msg || payload.message || payload.error_description || "Authentication request failed.");
+    const error = new Error(payload.msg || payload.message || payload.error_description || "Authentication request failed.");
+    error.status = response.status;
+    error.code = payload.code || payload.error || null;
+    throw error;
   }
   return payload;
 }
@@ -86,6 +89,20 @@ function normalizeSession(payload) {
   };
 }
 
+export function isInvalidRefreshTokenError(error) {
+  if (error?.status !== 400 && error?.status !== 401) return false;
+  const code = String(error?.code || "").toLowerCase();
+  const message = String(error?.message || "").toLowerCase();
+  return [
+    "invalid_grant",
+    "refresh_token_not_found",
+    "refresh_token_already_used",
+    "invalid_refresh_token"
+  ].includes(code) || message.includes("refresh token") && (
+    message.includes("invalid") || message.includes("not found") || message.includes("already used")
+  );
+}
+
 async function refreshSession(session) {
   if (!session?.refresh_token) return null;
   if (refreshPromise) return refreshPromise;
@@ -96,13 +113,18 @@ async function refreshSession(session) {
   })
     .then((payload) => {
       const nextSession = normalizeSession(payload);
+      if (!nextSession) {
+        throw new Error("The authentication service returned an incomplete refreshed session.");
+      }
       writeStoredSession(nextSession);
       notifyAuthListeners("TOKEN_REFRESHED", nextSession);
       return nextSession;
     })
     .catch((error) => {
-      writeStoredSession(null);
-      notifyAuthListeners("SIGNED_OUT", null);
+      if (isInvalidRefreshTokenError(error)) {
+        writeStoredSession(null);
+        notifyAuthListeners("SIGNED_OUT", null);
+      }
       throw error;
     })
     .finally(() => {
