@@ -109,9 +109,22 @@ The standalone calendar currently has browser-local unlock flags. These are not 
 5. **Integrate the experience:** bring the calendar UI into the Living Time module, preserving its printable output, maps, month navigation, planetary details and notes.
 6. **Retire duplication only after parity:** compare the standalone and integrated results across known dates, all 13 periods, retrograde crossings, moon events and Tzolk'in anchors before changing the standalone app's role.
 
-## Current implementation boundary
+## Current implementation status
 
-The initial Living Time page is a navigation and orientation layer. It displays the native Tzolk'in calculation and explains the independent astronomical calendar. It does not yet import calendar data, personal notes, natal data or access entitlements. No Supabase migration is required for this initial UI layer.
+The Living Time experience now includes:
+
+- The native Tzolk'in calculation, without replacing or duplicating its engine.
+- The extracted BLINKITA 13 calendar periods and solar ingress dates.
+- The 2027 Moon phase snapshot and planetary constellation transition timeline, displayed in Belize local time with UTC instants retained in source data.
+- A monthly calendar with date selection, Tzolk'in details, actual-sky solar period, Moon phase and planetary transition details.
+- Personal day and Moon note editors with explicit Save and Clear actions and a 2,000-character limit.
+- A validated import path for the standalone calendar's day and Moon notes. The original browser-local values are not modified by export or import; imports require preview and explicit confirmation.
+- Private account persistence for signed-in users through `blinkita_creator_living_time_notes`. Ownership is derived from the authenticated Supabase session and enforced by RLS. Existing cloud notes take precedence over imported notes.
+- Browser-local persistence for signed-out users. Signed-in users see only notes belonging to their authenticated account; browser-local notes are not shown across signed-in accounts.
+
+The account-owned notes migration is defined in `supabase/migrations/20270107_blinkita_creator_living_time_notes.sql`, but has not been applied to a live Supabase project as part of this development work. Until the migration is applied, cloud note operations cannot be considered live-verified. The app's frontend code and CI tests do not replace a real two-account RLS acceptance test.
+
+Not yet migrated from the standalone calendar: personal natal data, paid access entitlements and any browser-only unlock flags. These require separate consent, data contracts and server-side authorization. The full standalone experience has not yet reached feature parity inside BLINKITA OS.
 
 
 ## Source-code forensic findings · BLINKITA 13 calendar
