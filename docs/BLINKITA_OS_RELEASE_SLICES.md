@@ -126,3 +126,13 @@ The current frontend stores the Supabase session in origin-local browser storage
 ## Current decision
 
 Continue development and testing in the feature branch only. No merge to `main`, no production deployment and no shared Supabase schema or Auth changes are authorized by this plan.
+
+
+## Known branch divergence to reconcile
+
+The current comparison identifies one commit on `main` that is not yet included in the development branch:
+
+- `fd4699dc358f8c2dc6f2726e303429d2ee9b61d9` — **Add AI chapter-by-chapter Book Creator workflow**.
+- It changes `api/book-assistant.js`, its tests, `BlinkitaStudio.jsx` and CSS, and `PdfBookImport.js`.
+
+This is a Book Creator/Studio change, not a Younique database change. It must still be reviewed against the newer Studio/Library work on the development branch before integration. Do not blindly merge or cherry-pick it: compare overlapping Studio files and API assumptions, then integrate the compatible behavior while preserving the branch's newer work. The current branch has its own separate changes and must remain isolated until that reconciliation is tested.
