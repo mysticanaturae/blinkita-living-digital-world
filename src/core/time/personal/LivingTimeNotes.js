@@ -89,3 +89,22 @@ export function mergeLivingTimeNotes(existing = {}, incoming) {
 
     return { notes: next, summary };
 }
+
+
+/**
+ * Select imported notes that do not overwrite an existing local or account note.
+ * Existing records win independently for each note category and date.
+ */
+export function selectNonConflictingLivingTimeNotes(incoming, ...existingCollections) {
+    const selected = { day: [], moon: [] };
+    for (const category of ["day", "moon"]) {
+        const collections = existingCollections.map(value => value?.[category] || {});
+        for (const note of incoming?.[category] || []) {
+            const conflict = collections.some(collection =>
+                Object.prototype.hasOwnProperty.call(collection, note.date)
+            );
+            if (!conflict) selected[category].push(note);
+        }
+    }
+    return selected;
+}

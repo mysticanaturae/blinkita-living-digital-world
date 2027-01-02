@@ -2,7 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
     mergeLivingTimeNotes,
-    parseLivingTimeNotesExport
+    parseLivingTimeNotesExport,
+    selectNonConflictingLivingTimeNotes
 } from "./LivingTimeNotes.js";
 
 const validExport = {
@@ -53,4 +54,30 @@ test("merge preserves existing notes and imports only missing dates", () => {
     assert.equal(result.summary.importedDay, 0);
     assert.equal(result.summary.importedMoon, 1);
     assert.equal(result.summary.skippedDayConflicts, 1);
+});
+
+
+test("cloud import selection preserves both local and existing account notes", () => {
+    const incoming = {
+        day: [
+            { date: "2027-01-01", text: "Imported day" },
+            { date: "2027-01-02", text: "New day" }
+        ],
+        moon: [
+            { date: "2027-01-03", text: "Imported Moon" },
+            { date: "2027-01-04", text: "New Moon" }
+        ]
+    };
+    const local = {
+        day: { "2027-01-01": { text: "Keep local day" } },
+        moon: {}
+    };
+    const cloud = {
+        day: {},
+        moon: { "2027-01-03": { text: "Keep cloud Moon" } }
+    };
+    assert.deepEqual(selectNonConflictingLivingTimeNotes(incoming, local, cloud), {
+        day: [{ date: "2027-01-02", text: "New day" }],
+        moon: [{ date: "2027-01-04", text: "New Moon" }]
+    });
 });

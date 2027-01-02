@@ -1,8 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
-import { getSession } from "../../lib/supabaseClient.js";
+import { getSession, onAuthStateChange } from "../../lib/supabaseClient.js";
 import { PublicMultiverseCloud } from "../../ecosystem/PublicMultiverseCloud.js";
 import { getWorldState, updateWorldState } from "../../core/state/WorldState.js";
-import { mergeLivingTimeNotes, parseLivingTimeNotesExport } from "../../core/time/personal/LivingTimeNotes.js";
+import {
+    mergeLivingTimeNotes,
+    parseLivingTimeNotesExport,
+    selectNonConflictingLivingTimeNotes
+} from "../../core/time/personal/LivingTimeNotes.js";
 import { calculateTzolkin } from "../../core/tzolkin/TzolkinCalculator.js";
 import { tzolkinTones } from "../../core/tzolkin/TzolkinData.js";
 import { getBlinkita13PeriodForDate } from "../../core/time/astronomy/Blinkita13Calendar.js";
@@ -89,24 +93,42 @@ export default function LivingTimeCalendar() {
 
     useEffect(() => {
         let active = true;
-        async function loadAccountNotes() {
+        let requestVersion = 0;
+
+        async function refreshAccountNotes(sessionPromise) {
+            const version = ++requestVersion;
             try {
-                const session = await getSession();
+                const session = await sessionPromise;
                 if (!session?.user?.id) {
-                    if (active) setCloudNoteStatus("signed-out");
+                    if (active && version === requestVersion) {
+                        setCloudNotes(null);
+                        setCloudNoteStatus("signed-out");
+                    }
                     return;
                 }
                 const notes = await PublicMultiverseCloud.listMyLivingTimeNotes();
-                if (active) {
+                if (active && version === requestVersion) {
                     setCloudNotes(notes);
                     setCloudNoteStatus("ready");
                 }
             } catch {
-                if (active) setCloudNoteStatus("unavailable");
+                if (active && version === requestVersion) {
+                    setCloudNotes(null);
+                    setCloudNoteStatus("unavailable");
+                }
             }
         }
-        loadAccountNotes();
-        return () => { active = false; };
+
+        const unsubscribe = onAuthStateChange((_event, session) => {
+            refreshAccountNotes(Promise.resolve(session));
+        });
+        refreshAccountNotes(getSession());
+
+        return () => {
+            active = false;
+            requestVersion += 1;
+            unsubscribe();
+        };
     }, []);
 
     async function handleNotesFile(event) {
@@ -141,10 +163,11 @@ export default function LivingTimeCalendar() {
             const session = await getSession().catch(() => null);
             if (session?.user?.id) {
                 const existingCloudNotes = cloudNotes || await PublicMultiverseCloud.listMyLivingTimeNotes();
-                const notesToAdd = {
-                    day: importPreview.parsed.day.filter(note => !existingCloudNotes.day?.[note.date]),
-                    moon: importPreview.parsed.moon.filter(note => !existingCloudNotes.moon?.[note.date])
-                };
+                const notesToAdd = selectNonConflictingLivingTimeNotes(
+                    importPreview.parsed,
+                    getWorldState()?.creator?.livingTimeNotes || {},
+                    existingCloudNotes
+                );
                 await PublicMultiverseCloud.addMyLivingTimeNotes(notesToAdd);
                 setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
                 setCloudNoteStatus("ready");
@@ -303,7 +326,7 @@ export default function LivingTimeCalendar() {
                             {selectedMoonNote && <p><strong>Moon note</strong><span>{selectedMoonNote}</span></p>}
                         </div>
                     )}
-                    <p className="living-time-calendar-note">Imported notes are currently saved in this browser's Creator profile only. They are not yet synchronized to your account or other devices. The source calendar's original notes remain unchanged.</p>
+                    <p className="living-time-calendar-note">Your personal notes are shown from this browser and, when signed in, your private BLINKITA account. The standalone calendar's original notes remain unchanged.</p>
                 </aside>
             </div>
         </section>
