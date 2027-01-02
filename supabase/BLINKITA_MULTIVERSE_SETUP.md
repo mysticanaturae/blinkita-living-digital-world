@@ -19,12 +19,13 @@ This guide prepares the Supabase database for account-linked Creator profiles, c
 5. `supabase/migrations/20270104_blinkita_circle_discussions.sql` — private text messages and owner/member policies.
 6. `supabase/migrations/20270105_blinkita_circle_realtime.sql` — ensures the `supabase_realtime` publication exists and adds the messages table.
 7. `supabase/migrations/20270106_blinkita_circle_invitation_integrity.sql` — removes direct invitation-row updates and adds a narrowly scoped owner-only revocation function.
+8. `supabase/migrations/20270107_blinkita_creator_living_time_notes.sql` — adds private, account-owned Living Time day and Moon notes with owner-only Row Level Security.
 
 If the base schema was previously attempted and failed, first inspect the database rather than blindly rerunning it. The base file uses `create table if not exists` and replaces its policies/triggers, but the correct starting point should still be confirmed.
 
 ## Post-install verification
 
-After all six migrations have completed, run `supabase/verify_multiverse_setup.sql` in the Supabase SQL Editor. This read-only verification script checks that all seven required tables exist, RLS is enabled on each, the three protected invitation/member functions are present and executable by authenticated users, Circle messages are included in the Realtime publication, direct invitation UPDATE policies are absent, and private identity/membership/invitation/message tables have no anonymous policies. It raises an error at the first failed check and emits a success notice only when all checks pass.
+After all seven migrations have completed, run `supabase/verify_multiverse_setup.sql` in the Supabase SQL Editor. This read-only verification script checks that all eight required tables exist, RLS is enabled on each, the three protected invitation/member functions are present and executable by authenticated users, Circle messages are included in the Realtime publication, direct invitation UPDATE policies are absent, private identity/membership/invitation/message/Living Time notes tables have no anon or PUBLIC policies, and Living Time notes have the expected authenticated owner-only policy and `updated_at` trigger. It raises an error at the first failed check and emits a success notice only when all checks pass.
 
 The individual queries below remain available when you need to inspect a particular part of the installation.
 
@@ -43,7 +44,8 @@ where t.schemaname = 'public'
     'blinkita_creator_identity_links',
     'blinkita_circle_memberships',
     'blinkita_circle_invitations',
-    'blinkita_circle_messages'
+    'blinkita_circle_messages',
+    'blinkita_creator_living_time_notes'
   )
 order by t.tablename;
 ```
@@ -96,7 +98,7 @@ Expected invitation policies are owner read, create and delete. There should be 
 
 ## End-to-end acceptance test
 
-After the schema verification passes, follow `supabase/BLINKITA_MULTIVERSE_ACCEPTANCE_TEST.md` with three dedicated test accounts (Circle owner, invited member and unrelated account) in separate browser profiles. It covers Creator consent, Circle visibility, invitation lifecycle, membership, bidirectional Realtime INSERT/UPDATE/DELETE delivery, reconnect behavior and direct RLS denial for non-members and anonymous visitors. This is a manual test protocol; do not treat the project as acceptance-tested until the scenarios have actually been run and recorded.
+After the schema verification passes, follow `supabase/BLINKITA_MULTIVERSE_ACCEPTANCE_TEST.md` with three dedicated test accounts (Circle owner, invited member and unrelated account) in separate browser profiles. It covers Creator consent, Circle visibility, invitation lifecycle, membership, bidirectional Realtime INSERT/UPDATE/DELETE delivery, reconnect behavior, direct RLS denial for non-members and anonymous visitors, and private Living Time note ownership, conflict handling and account isolation. This is a manual test protocol; do not treat the project as acceptance-tested until the scenarios have actually been run and recorded.
 
 ## Application configuration
 
