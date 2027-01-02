@@ -34,7 +34,7 @@ jobs:
           deno-version: v2.x
 
       - name: Type-check BLINKITA account Edge Function
-        run: deno check supabase/functions/blinkita-account/index.ts
+        run: deno check --config supabase/functions/blinkita-account/deno.json supabase/functions/blinkita-account/index.ts
 
       - name: Run core regression tests
         run: npm test
