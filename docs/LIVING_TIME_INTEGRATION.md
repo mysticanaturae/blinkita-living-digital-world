@@ -183,11 +183,25 @@ The standalone BLINKITA 13 calendar stores personal notes as separate browser-lo
 
 The standalone calendar's explicit export action produces a versioned `BLINKITA_LIVING_TIME_NOTES` JSON file (schema version 1), containing only the two note categories and export metadata. It does not include `blinkita.personalNatal.v1` or other birth data.
 
-The OS import validates the format, schema, date keys, duplicate dates and text length before showing a preview. Import occurs only after the user confirms. Existing OS notes for the same category/date take precedence; conflicting imported entries are skipped rather than overwriting the existing note.
+The OS import validates the format, schema, real calendar dates, duplicate dates and text length before showing a preview. Import occurs only after the user confirms. Existing local Creator notes and existing account notes take precedence independently for each category/date; conflicting imported entries are skipped and do not replace either existing copy.
 
-**Current persistence boundary:** imported notes are stored under the active Creator profile in the existing `WorldState`, whose `WorldStorage` adapter currently persists to browser `localStorage` (`blinkita_world_state`). This is local browser persistence only, not authenticated account storage or cross-device synchronization. Do not describe it as cloud-backed. A later migration to account-owned storage must define ownership, access policies, export/delete behavior and acceptance tests before any Supabase migration is applied.
-
+**Persistence boundary:** the Creator profile retains a browser-local copy in `WorldState` / `blinkita_world_state`. When signed in and the account storage is available, non-conflicting imported notes are also stored in the private account table. The original standalone calendar values are never modified by the export or OS import flow. Account notes are loaded when the signed-in session changes, so switching accounts in the same app session does not intentionally retain the previous account's cloud-note view.
 
 ## Account-owned Living Time notes
 
-Migration `20270107_blinkita_creator_living_time_notes.sql` defines private day and Moon note rows with a unique account/type/date key and RLS ownership enforced by `auth.uid()`. The cloud adapter derives the account from the authenticated Supabase session. Import inserts use `resolution=ignore-duplicates`, preserving existing cloud notes. Local browser notes remain in WorldState as a local copy; they are not automatically erased after upload. This migration is authored but has not been applied.
+Migration `20270107_blinkita_creator_living_time_notes.sql` defines private day and Moon note rows with a unique account/type/date key and RLS ownership enforced by `auth.uid()`. The cloud adapter derives ownership from the authenticated Supabase session rather than trusting a caller-supplied user ID. Reads and deletes are scoped to the authenticated account; inserts use `resolution=ignore-duplicates`. The table has no public/anonymous policy. The shared `blinkita_touch_updated_at()` trigger function is created by migration `20270101_blinkita_public_multiverse.sql`, which is an earlier migration dependency.
+
+**Migration status:** authored on the development branch, not applied to Supabase. Automated unit tests and production build do not prove live RLS isolation. Before applying it, run the two-account acceptance checks below in a non-production Supabase project.
+
+### Required Supabase acceptance checks before applying to production
+
+1. Apply the base schema and migrations `20270101` through `20270107` in order in a disposable test project.
+2. Sign in as Account A and create one day note and one Moon note. Confirm A can list both and delete only the selected note.
+3. Sign in as Account B. Confirm B cannot read, update or delete either of A's rows, including when B supplies A's row ID or date in a direct REST request.
+4. With no session / the anon key only, confirm no rows can be selected, inserted, updated or deleted.
+5. Attempt an insert with a forged `user_id` for Account A while authenticated as B. Confirm RLS rejects it.
+6. Confirm duplicate account/type/date imports preserve the original cloud note, and local date conflicts preserve the original local note.
+7. Sign out and sign in as the other account in the same browser tab. Confirm the calendar clears the prior account's cloud-note state and loads only the newly authenticated account's notes.
+8. Delete a test account and confirm its rows are removed by the foreign-key cascade. Export and re-import a test set to verify the source export remains unchanged.
+
+Record the test project, migration versions, account roles and observed outcomes before any production migration. Do not claim cross-account isolation until these live checks have passed.
