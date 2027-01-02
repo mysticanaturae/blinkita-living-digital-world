@@ -252,3 +252,68 @@
     color: #74827b;
     font-size: .72rem;
 }
+
+
+.living-time-note-intro {
+    margin: 7px 0 12px;
+    color: #74827b;
+    font-size: .76rem;
+    line-height: 1.5;
+}
+.living-time-note-editor {
+    display: grid;
+    gap: 6px;
+    margin-top: 13px;
+    color: #31584f;
+    font-size: .75rem;
+    font-weight: 800;
+}
+.living-time-note-editor textarea {
+    width: 100%;
+    min-height: 94px;
+    box-sizing: border-box;
+    resize: vertical;
+    padding: 11px 12px;
+    border: 1px solid rgba(71,126,111,.25);
+    border-radius: 10px;
+    background: #fffefa;
+    color: #31584f;
+    font: inherit;
+    font-weight: 450;
+    line-height: 1.55;
+}
+.living-time-note-editor textarea:focus {
+    outline: 2px solid rgba(71,126,111,.25);
+    border-color: #477e6f;
+}
+.living-time-note-count {
+    justify-self: end;
+    color: #8a948d;
+    font-size: .66rem;
+    font-weight: 500;
+}
+.living-time-note-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+.living-time-note-actions button {
+    padding: 8px 11px;
+    border: 1px solid #477e6f;
+    border-radius: 9px;
+    background: #31584f;
+    color: white;
+    font: inherit;
+    font-size: .72rem;
+    font-weight: 750;
+    cursor: pointer;
+}
+.living-time-note-actions button.secondary {
+    background: transparent;
+    color: #31584f;
+}
+.living-time-note-actions button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
