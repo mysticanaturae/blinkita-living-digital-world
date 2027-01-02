@@ -1,0 +1,225 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import bookAssistantHandler from "./book-assistant.js";
+
+function createResponse() {
+  return {
+    statusCode: null,
+    body: null,
+    headers: {},
+    setHeader(name, value) { this.headers[name] = value; },
+    status(code) { this.statusCode = code; return this; },
+    json(body) { this.body = body; return this; }
+  };
+}
+
+const originalGatewayKey = process.env.AI_GATEWAY_API_KEY;
+const originalOidcToken = process.env.VERCEL_OIDC_TOKEN;
+const originalFetch = globalThis.fetch;
+
+function restoreEnvironment() {
+  if (originalGatewayKey === undefined) delete process.env.AI_GATEWAY_API_KEY;
+  else process.env.AI_GATEWAY_API_KEY = originalGatewayKey;
+  if (originalOidcToken === undefined) delete process.env.VERCEL_OIDC_TOKEN;
+  else process.env.VERCEL_OIDC_TOKEN = originalOidcToken;
+  globalThis.fetch = originalFetch;
+}
+
+test("GET reports whether the server-side AI connection is configured", () => {
+  delete process.env.AI_GATEWAY_API_KEY;
+  delete process.env.VERCEL_OIDC_TOKEN;
+  const response = createResponse();
+  bookAssistantHandler({ method: "GET" }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(response.body.available, false);
+  assert.equal(response.headers["Cache-Control"], "no-store");
+  restoreEnvironment();
+});
+
+test("POST refuses to send manuscript text when no credential is configured", async () => {
+  delete process.env.AI_GATEWAY_API_KEY;
+  delete process.env.VERCEL_OIDC_TOKEN;
+  const response = createResponse();
+  await bookAssistantHandler({ method: "POST", body: { action: "prepare", book: { chapters: [{ content: "Private manuscript" }] } } }, response);
+  assert.equal(response.statusCode, 503);
+  assert.match(response.body.error, /has not been sent/i);
+  restoreEnvironment();
+});
+
+test("GET recognises the Vercel runtime OIDC request header", () => {
+  delete process.env.AI_GATEWAY_API_KEY;
+  delete process.env.VERCEL_OIDC_TOKEN;
+  const response = createResponse();
+  bookAssistantHandler({ method: "GET", headers: { "x-vercel-oidc-token": "runtime-oidc-token" } }, response);
+  assert.equal(response.body.available, true);
+  restoreEnvironment();
+});
+
+test("POST uses the Vercel runtime OIDC header to authenticate to AI Gateway", async () => {
+  delete process.env.AI_GATEWAY_API_KEY;
+  delete process.env.VERCEL_OIDC_TOKEN;
+  let authorization;
+  globalThis.fetch = async (url, options) => {
+    authorization = options.headers.Authorization;
+    return { ok: true, json: async () => ({ choices: [{ message: { content: JSON.stringify({
+      profile: { title: "OIDC Book", summary: "Summary" },
+      fields: {},
+      chapterPurposes: []
+    }) } }] }) };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    headers: { "x-vercel-oidc-token": "runtime-oidc-token" },
+    body: { action: "prepare", book: { chapters: [{ id: "c1", title: "Chapter 1", content: "A manuscript." }] } }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(authorization, "Bearer runtime-oidc-token");
+  restoreEnvironment();
+});
+
+test("POST rejects empty manuscripts before calling the provider", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  globalThis.fetch = async () => { throw new Error("Provider should not be called"); };
+  const response = createResponse();
+  await bookAssistantHandler({ method: "POST", body: { action: "prepare", book: { chapters: [{ content: "  " }] } } }, response);
+  assert.equal(response.statusCode, 400);
+  assert.equal(response.body.code, "EMPTY_MANUSCRIPT");
+  restoreEnvironment();
+});
+
+test("POST sends the manuscript through the gateway and returns a structured draft", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  let requestBody;
+  globalThis.fetch = async (url, options) => {
+    assert.equal(url, "https://ai-gateway.vercel.sh/v1/chat/completions");
+    assert.equal(options.headers.Authorization, "Bearer test-key");
+    requestBody = JSON.parse(options.body);
+    return {
+      ok: true,
+      json: async () => ({
+        choices: [{
+          message: {
+            content: JSON.stringify({
+              profile: { title: "Test Book", summary: "A grounded summary.", themes: [], readerProblems: [], readerOutcomes: [], chapterSummaries: [] },
+              fields: { subtitle: "", description: "A description", audience: "Readers", promise: "Explore ideas", voice: "Reflective", hook: "A hook", offer: "A guide", callToAction: "Discover the book", channels: "Website and newsletter" },
+              chapterPurposes: [{ id: "c1", purpose: "Introduce the subject." }],
+              evidence: { description: { chapter: "Chapter 1", quote: "Exact passage." } },
+              needsAuthorInput: ["Confirm copyright."]
+            })
+          }
+        }]
+      })
+    };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: { action: "prepare", book: { title: "Test Book", chapters: [{ id: "c1", title: "Chapter 1", content: "Exact passage." }] } }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(response.body.draft.profile.title, "Test Book");
+  assert.equal(requestBody.response_format.type, "json_object");
+  restoreEnvironment();
+});
+
+test("POST rejects cross-origin browser requests", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    headers: { origin: "https://attacker.example", host: "blinkita.example" },
+    body: { action: "prepare", book: { chapters: [{ content: "A manuscript." }] } }
+  }, response);
+  assert.equal(response.statusCode, 403);
+  assert.equal(response.body.code, "ORIGIN_REJECTED");
+  restoreEnvironment();
+});
+
+test("POST rejects manuscripts above the safe analysis size", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  globalThis.fetch = async () => { throw new Error("Provider should not be called"); };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: { action: "prepare", book: { chapters: [{ content: "x".repeat(350001) }] } }
+  }, response);
+  assert.equal(response.statusCode, 413);
+  assert.equal(response.body.code, "MANUSCRIPT_TOO_LARGE");
+  restoreEnvironment();
+});
+
+test("generate-chapter returns a chapter draft for review without changing the source manuscript", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  let requestBody;
+  globalThis.fetch = async (url, options) => {
+    requestBody = JSON.parse(options.body);
+    return {
+      ok: true,
+      json: async () => ({
+        choices: [{ message: { content: JSON.stringify({
+          title: "The First Chapter",
+          draft: "A complete chapter draft for the author to review.",
+          summary: "This chapter establishes the central idea.",
+          continuityNotes: ["Keep the key term consistent."],
+          authorReview: ["Add a personal example."]
+        }) } }]
+      })
+    };
+  };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: {
+      action: "generate-chapter",
+      book: { title: "Test Book", language: "en", chapters: [{ id: "c1", title: "The First Chapter", purpose: "Introduce the subject." }] },
+      chapter: { id: "c1", title: "The First Chapter", purpose: "Introduce the subject.", existingDraft: "Author's original notes." },
+      context: [{ title: "Introduction", summary: "Sets the scene.", content: "Earlier material." }],
+      targetWords: 1200
+    }
+  }, response);
+  assert.equal(response.statusCode, 200);
+  assert.equal(response.body.draft.id, "c1");
+  assert.match(response.body.draft.content, /complete chapter draft/);
+  assert.deepEqual(response.body.draft.authorReview, ["Add a personal example."]);
+  assert.match(requestBody.messages[1].content, /Author's original notes/);
+  assert.equal(requestBody.response_format.type, "json_object");
+  restoreEnvironment();
+});
+
+test("generate-chapter rejects a missing chapter title before calling the provider", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  globalThis.fetch = async () => { throw new Error("Provider should not be called"); };
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: { action: "generate-chapter", book: { chapters: [] }, chapter: { id: "c1", title: "" } }
+  }, response);
+  assert.equal(response.statusCode, 400);
+  assert.equal(response.body.code, "INVALID_CHAPTER");
+  restoreEnvironment();
+});
+
+test("generate-chapter refuses malformed AI output without returning an empty draft", async () => {
+  process.env.AI_GATEWAY_API_KEY = "test-key";
+  globalThis.fetch = async () => ({
+    ok: true,
+    json: async () => ({ choices: [{ message: { content: JSON.stringify({ title: "Empty", draft: " " }) } }] })
+  });
+  const response = createResponse();
+  await bookAssistantHandler({
+    method: "POST",
+    body: { action: "generate-chapter", book: { title: "Test" }, chapter: { id: "c1", title: "Chapter 1" } }
+  }, response);
+  assert.equal(response.statusCode, 502);
+  assert.equal(response.body.code, "INCOMPLETE_CHAPTER_DRAFT");
+  restoreEnvironment();
+});
+
+test("unsupported methods return 405", () => {
+  const response = createResponse();
+  bookAssistantHandler({ method: "PUT" }, response);
+  assert.equal(response.statusCode, 405);
+  assert.equal(response.headers.Allow, "GET, POST");
+  restoreEnvironment();
+});

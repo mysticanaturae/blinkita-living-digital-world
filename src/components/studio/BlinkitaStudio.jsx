@@ -8,6 +8,7 @@ import {
 } from "../../core/studio/StudioProjects";
 import { LibraryBooks } from "../../core/library/LibraryBooks";
 import { CreativeArchive } from "../../core/library/CreativeArchive";
+import { importPdfAsChapters } from "../../core/studio/PdfBookImport";
 
 const EMPTY_FORM = { title: "", type: "book", brief: "" };
 
@@ -20,6 +21,26 @@ function BookWorkspace({ project, onUpdate, onClose }) {
   const [isPublished, setIsPublished] = useState(false);
   const [imageUrls, setImageUrls] = useState({});
   const [imageNotice, setImageNotice] = useState("");
+  const [pdfImportNotice, setPdfImportNotice] = useState("");
+  const [pdfImportBusy, setPdfImportBusy] = useState(false);
+  const [bookAiAvailable, setBookAiAvailable] = useState(null);
+  const [bookAiBusy, setBookAiBusy] = useState(false);
+  const [bookAiError, setBookAiError] = useState("");
+  const [bookAiDraft, setBookAiDraft] = useState(null);
+  const [replaceWithAiDraft, setReplaceWithAiDraft] = useState(false);
+  const [chapterAiBusy, setChapterAiBusy] = useState(false);
+  const [chapterAiError, setChapterAiError] = useState("");
+  const [chapterAiDraft, setChapterAiDraft] = useState(null);
+  const [chapterAiTargetWords, setChapterAiTargetWords] = useState(1400);
+  useEffect(() => {
+    let active = true;
+    fetch("/api/book-assistant", { headers: { Accept: "application/json" } })
+      .then(response => response.ok ? response.json() : null)
+      .then(data => { if (active) setBookAiAvailable(Boolean(data?.available)); })
+      .catch(() => { if (active) setBookAiAvailable(false); });
+    return () => { active = false; };
+  }, []);
+
   useEffect(() => {
     let active = true;
     const refs = [book.coverImage, book.backCoverImage, ...book.chapters.map(chapter => chapter.image)].filter(Boolean);
@@ -55,15 +76,238 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     } else {
       setPublishNotice("");
     }
+    return saved !== false;
   }
 
   function updateChapter(chapterId, patch) {
-    updateBook({
+    return updateBook({
       chapters: book.chapters.map(chapter =>
         chapter.id === chapterId ? { ...chapter, ...patch } : chapter
       )
     });
   }
+
+  async function prepareBookWithAI() {
+    const chapters = book.chapters
+      .map(chapter => ({
+        id: chapter.id,
+        title: String(chapter.title || "").slice(0, 240),
+        purpose: String(chapter.purpose || "").slice(0, 2000),
+        content: String(chapter.draft || "")
+      }))
+      .filter(chapter => chapter.content.trim());
+
+    if (!chapters.length) {
+      setBookAiError("Add or import your manuscript text before asking the assistant to analyse this book.");
+      return;
+    }
+
+    setBookAiBusy(true);
+    setBookAiError("");
+    setBookAiDraft(null);
+    try {
+      const response = await fetch("/api/book-assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          action: "prepare",
+          book: {
+            title: project.title,
+            subtitle: book.subtitle || "",
+            author: book.author || "",
+            language: book.language || "en",
+            description: project.brief || "",
+            chapters
+          }
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "The Book Assistant could not prepare this book. Please try again.");
+      if (!result.draft?.profile || !result.draft?.fields) throw new Error("The assistant returned an incomplete book analysis. Nothing has been changed.");
+      setBookAiDraft(result.draft);
+    } catch (error) {
+      setBookAiError(error.message || "The Book Assistant is temporarily unavailable.");
+    } finally {
+      setBookAiBusy(false);
+    }
+  }
+
+  function applyBookAiDraft() {
+    if (!bookAiDraft?.fields) return;
+    const fields = bookAiDraft.fields;
+    const choose = (current, suggested) => replaceWithAiDraft || !String(current || "").trim()
+      ? String(suggested || current || "")
+      : current;
+    const nextPromotion = {
+      ...promotion,
+      hook: choose(promotion.hook, fields.hook),
+      description: choose(promotion.description, fields.description),
+      offer: choose(promotion.offer, fields.offer),
+      callToAction: choose(promotion.callToAction, fields.callToAction),
+      channels: choose(promotion.channels, fields.channels)
+    };
+    const chapterPurposes = new Map((bookAiDraft.chapterPurposes || []).map(item => [item.id, item.purpose]));
+    const nextChapters = book.chapters.map(chapter => ({
+      ...chapter,
+      purpose: choose(chapter.purpose, chapterPurposes.get(chapter.id))
+    }));
+    const updated = onUpdate({
+      brief: choose(project.brief, fields.description),
+      book: {
+        ...book,
+        subtitle: choose(book.subtitle, fields.subtitle),
+        audience: choose(book.audience, fields.audience),
+        promise: choose(book.promise, fields.promise),
+        voice: choose(book.voice, fields.voice),
+        promotion: nextPromotion,
+        chapters: nextChapters,
+        intelligenceProfile: bookAiDraft.profile,
+        intelligenceEvidence: bookAiDraft.evidence || {},
+        intelligenceNeedsAuthorInput: bookAiDraft.needsAuthorInput || [],
+        intelligencePreparedAt: new Date().toISOString()
+      }
+    });
+    if (updated === false) {
+      setBookAiError("Your browser could not save the AI suggestions. Export a manuscript backup and check available storage.");
+      return;
+    }
+    setBookAiDraft(null);
+    setBookAiError("");
+    setReplaceWithAiDraft(false);
+    setPublishNotice("AI suggestions have been added to your book. Review and edit every field before publishing.");
+  }
+
+  async function generateActiveChapterWithAI() {
+    if (!activeChapter) return;
+    setChapterAiBusy(true);
+    setChapterAiError("");
+    setChapterAiDraft(null);
+    const chapterIndex = book.chapters.findIndex(chapter => chapter.id === activeChapter.id);
+    const previousChapters = book.chapters.slice(Math.max(0, chapterIndex - 3), chapterIndex);
+    const summaries = new Map((book.intelligenceProfile?.chapterSummaries || []).map(item => [item.id, item.summary]));
+    const context = previousChapters.map(chapter => ({
+      title: chapter.title || "Untitled chapter",
+      summary: summaries.get(chapter.id) || chapter.aiDraftSummary || "",
+      content: String(chapter.draft || "").slice(-12000)
+    }));
+    try {
+      const response = await fetch("/api/book-assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          action: "generate-chapter",
+          targetWords: chapterAiTargetWords,
+          book: {
+            title: project.title,
+            subtitle: book.subtitle || "",
+            author: book.author || "",
+            language: book.language || "en",
+            description: project.brief || "",
+            audience: book.audience || "",
+            promise: book.promise || "",
+            voice: book.voice || "",
+            chapters: book.chapters.map(chapter => ({
+              id: chapter.id,
+              title: chapter.title || "",
+              purpose: chapter.purpose || "",
+              status: chapter.draft?.trim() ? "draft-started" : "not-started"
+            }))
+          },
+          chapter: {
+            id: activeChapter.id,
+            title: activeChapter.title || "",
+            purpose: activeChapter.purpose || "",
+            notes: activeChapter.authorNotes || "",
+            existingDraft: activeChapter.draft || ""
+          },
+          context
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "The AI Book Creator could not generate this chapter. Please try again.");
+      if (!result.draft?.id || !result.draft?.content?.trim()) {
+        throw new Error("The assistant returned an incomplete chapter. Your existing manuscript has not been changed.");
+      }
+      setChapterAiDraft(result.draft);
+    } catch (error) {
+      setChapterAiError(error.message || "The AI Book Creator is temporarily unavailable.");
+    } finally {
+      setChapterAiBusy(false);
+    }
+  }
+
+  function applyChapterAiDraft() {
+    if (!chapterAiDraft?.id || !chapterAiDraft.content?.trim()) return;
+    const saved = updateChapter(chapterAiDraft.id, {
+      draft: chapterAiDraft.content,
+      aiDraftSummary: chapterAiDraft.summary || "",
+      aiContinuityNotes: chapterAiDraft.continuityNotes || [],
+      aiAuthorReview: chapterAiDraft.authorReview || [],
+      aiDraftGeneratedAt: new Date().toISOString()
+    });
+    if (!saved) {
+      setChapterAiError("The generated chapter could not be saved. Your previous chapter text remains in place. Export a manuscript backup and check available browser storage.");
+      return;
+    }
+    setChapterAiDraft(null);
+    setChapterAiError("");
+    setPublishNotice("The AI chapter draft has been saved. Review it carefully and make it your own before moving on.");
+  }
+
+  async function importPdf(event) {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    if (book.chapters.some(chapter => chapter.draft?.trim()) && !window.confirm("Importing this PDF will replace the current chapter drafts in this book. Continue?")) {
+      event.target.value = "";
+      return;
+    }
+    setPdfImportBusy(true);
+    setPdfImportNotice("Reading the PDF and preparing editable chapters...");
+    try {
+      const parsed = await importPdfAsChapters(file);
+      let sourceArchive = project.sourceArchive;
+      if (!sourceArchive || sourceArchive.name !== file.name || !sourceArchive.assetId) {
+        const saved = await CreativeArchive.addFiles([file], {
+          tags: "book source PDF",
+          description: "Original PDF preserved as the source for this Book Creator project."
+        });
+        if (!saved[0]?.ok) throw new Error("The PDF text was extracted, but the original could not be preserved in your Creative Archive. Check available browser storage and try again.");
+        const asset = saved[0].asset;
+        sourceArchive = {
+          assetId: asset.id,
+          name: asset.name,
+          category: asset.category,
+          mimeType: asset.type,
+          importedAt: asset.createdAt
+        };
+      }
+      const nextBook = {
+        ...book,
+        chapters: parsed.chapters,
+        sourceImport: {
+          type: "pdf",
+          name: file.name,
+          pageCount: parsed.pageCount,
+          extractedCharacters: parsed.extractedCharacters,
+          importedAt: new Date().toISOString()
+        }
+      };
+      const updated = onUpdate({
+        title: project.title.startsWith("Develop: ") ? parsed.title : project.title,
+        sourceArchive,
+        book: nextBook
+      });
+      if (updated === false) throw new Error("The manuscript could not be saved in this browser. Export a backup and check available storage.");
+      setActiveChapterId(parsed.chapters[0]?.id || "");
+      setPdfImportNotice(`Imported ${parsed.pageCount} PDF page(s) into ${parsed.chapters.length} editable chapter(s). The original PDF is preserved in My Creative Archive.`);
+    } catch (error) {
+      setPdfImportNotice(error.message || "The PDF could not be imported. Please try another file.");
+    } finally {
+      setPdfImportBusy(false);
+      event.target.value = "";
+    }
+  }
+
 
   function addChapter() {
     const chapter = {
@@ -81,6 +325,21 @@ function BookWorkspace({ project, onUpdate, onClose }) {
     const remaining = book.chapters.filter(chapter => chapter.id !== chapterId);
     updateBook({ chapters: remaining });
     if (activeChapterId === chapterId) setActiveChapterId(remaining[0].id);
+  }
+
+  async function importArchivedPdf() {
+    if (!project.sourceArchive?.assetId) return;
+    try {
+      const record = await CreativeArchive.get(project.sourceArchive.assetId);
+      if (!record?.blob) {
+        setPdfImportNotice("The archived PDF could not be found in this browser. Re-import the original PDF from your computer.");
+        return;
+      }
+      const file = new File([record.blob], record.name, { type: record.type || "application/pdf" });
+      await importPdf({ target: { files: [file], value: "" } });
+    } catch (error) {
+      setPdfImportNotice(error.message || "The archived PDF could not be opened.");
+    }
   }
 
   function publishBook() {
@@ -200,9 +459,29 @@ function BookWorkspace({ project, onUpdate, onClose }) {
           <span className="studio-section-eyebrow">SOURCE FILE · ORIGINAL PRESERVED</span>
           <strong>{project.sourceArchive.name}</strong>
           <p>This project is a new working space linked to your archived original. Editing this project does not overwrite the source file.</p>
+          {project.sourceArchive.category === "document" && (project.sourceArchive.mimeType === "application/pdf" || project.sourceArchive.name?.toLowerCase().endsWith(".pdf")) && (
+            <button type="button" className="studio-primary-button" onClick={importArchivedPdf} disabled={pdfImportBusy}>
+              {pdfImportBusy ? "READING ARCHIVED PDF..." : "CONVERT THIS ARCHIVED PDF INTO MY MANUSCRIPT →"}
+            </button>
+          )}
           <button type="button" className="studio-secondary-button" onClick={() => navigate("/world/library")}>RETURN TO MY CREATIVE ARCHIVE →</button>
         </div>
       )}
+
+      <section className="studio-pdf-import" aria-labelledby="studio-pdf-import-title">
+        <div>
+          <span className="studio-section-eyebrow">START WITH WORK YOU ALREADY HAVE</span>
+          <h3 id="studio-pdf-import-title">Turn an existing PDF into an editable book.</h3>
+          <p>Import a text-based PDF and BLINKITA Studio will extract its selectable text into editable manuscript chapters. Text is processed in your browser; the PDF itself is not uploaded to BLINKITA servers. The first import loads the PDF reading engine from cdnjs. Your original stays safely preserved in My Creative Archive.</p>
+          <label className={`studio-pdf-import-button ${pdfImportBusy ? "is-busy" : ""}`}>
+            {pdfImportBusy ? "READING YOUR PDF..." : "↑ IMPORT PDF MANUSCRIPT"}
+            <input type="file" accept=".pdf,application/pdf" disabled={pdfImportBusy} onChange={importPdf} />
+          </label>
+          {pdfImportNotice && <p className="studio-pdf-import-status" role="status">{pdfImportNotice}</p>}
+          <small>Scanned PDFs that contain only page images need OCR before their text can be edited. OCR and complex original page-layout reconstruction are planned as a separate enhancement.</small>
+        </div>
+        <div className="studio-pdf-import-mark" aria-hidden="true"><span>PDF</span><strong>→</strong><span>BOOK</span></div>
+      </section>
       <div className="studio-book-layout">
         <aside className="studio-book-sidebar">
           <span className="studio-section-eyebrow">YOUR BOOK STRUCTURE</span>
@@ -229,6 +508,59 @@ function BookWorkspace({ project, onUpdate, onClose }) {
         </aside>
 
         <div className="studio-book-main">
+          <section className="studio-book-ai" aria-labelledby="studio-book-ai-title">
+            <div className="studio-book-ai-heading">
+              <div>
+                <span className="studio-section-eyebrow">BLINKITA AI BOOK ASSISTANT</span>
+                <h3 id="studio-book-ai-title">Let your book explain itself.</h3>
+                <p>The assistant reads your editable manuscript and prepares a first draft for the book foundation, reader profile, chapter purposes and promotion kit. You stay in control of every field.</p>
+              </div>
+              <button type="button" className="studio-primary-button" onClick={prepareBookWithAI} disabled={bookAiBusy || !bookAiAvailable}>
+                {bookAiBusy ? "ANALYSING YOUR BOOK..." : "✧ PREPARE EVERYTHING WITH AI"}
+              </button>
+            </div>
+            <p className="studio-book-ai-privacy">Your manuscript text is sent securely to the configured AI provider for this analysis. Your original PDF remains in your Creative Archive and is not changed. The AI profile and accepted suggestions are saved with this Studio project in this browser.</p>
+            {bookAiAvailable === false && <p className="studio-book-ai-status" role="status">AI Book Assistant is not connected yet. Add an AI Gateway credential to the project environment to activate it. Your book and manual editing tools remain available.</p>}
+            {bookAiBusy && <p className="studio-book-ai-status" role="status">Reading {book.chapters.filter(chapter => chapter.draft?.trim()).length} manuscript section(s), identifying the book’s central ideas and preparing grounded suggestions…</p>}
+            {bookAiError && <p className="studio-book-ai-error" role="alert">{bookAiError}</p>}
+            {bookAiDraft && (
+              <div className="studio-book-ai-review">
+                <div className="studio-book-ai-profile">
+                  <span className="studio-section-eyebrow">BOOK INTELLIGENCE PROFILE · PREVIEW</span>
+                  <h4>{bookAiDraft.profile.title || project.title}</h4>
+                  <p>{bookAiDraft.profile.summary}</p>
+                  {bookAiDraft.profile.themes?.length > 0 && <p><strong>Core themes:</strong> {bookAiDraft.profile.themes.join(" · ")}</p>}
+                  {bookAiDraft.profile.readerProblems?.length > 0 && <p><strong>Reader questions:</strong> {bookAiDraft.profile.readerProblems.join(" · ")}</p>}
+                  {bookAiDraft.profile.readerOutcomes?.length > 0 && <p><strong>Reader outcomes:</strong> {bookAiDraft.profile.readerOutcomes.join(" · ")}</p>}
+                </div>
+                <div className="studio-book-ai-evidence">
+                  <span className="studio-section-eyebrow">WHY THE ASSISTANT SUGGESTS THIS</span>
+                  <p>Each evidence note points to a chapter and a short passage from your manuscript. Use these references to check whether the suggestions genuinely reflect your book.</p>
+                  {Object.entries(bookAiDraft.evidence || {}).slice(0, 6).map(([field, evidence]) => (
+                    <div className="studio-book-ai-evidence-item" key={field}>
+                      <strong>{field.replace(/[A-Z]/g, letter => " " + letter).replace(/^./, letter => letter.toUpperCase())}</strong>
+                      <span>{evidence.chapter || "Manuscript"}{evidence.quote ? " · “" + evidence.quote + "”" : ""}</span>
+                    </div>
+                  ))}
+                </div>
+                {bookAiDraft.needsAuthorInput?.length > 0 && (
+                  <div className="studio-book-ai-missing">
+                    <strong>Still needs your confirmation</strong>
+                    <ul>{bookAiDraft.needsAuthorInput.map(item => <li key={item}>{item}</li>)}</ul>
+                  </div>
+                )}
+                <label className="studio-book-ai-replace">
+                  <input type="checkbox" checked={replaceWithAiDraft} onChange={event => setReplaceWithAiDraft(event.target.checked)} />
+                  Replace existing text in the fields below with the AI draft. Leave this unchecked to fill empty fields only.
+                </label>
+                <div className="studio-book-ai-actions">
+                  <button type="button" className="studio-primary-button" onClick={applyBookAiDraft}>USE THESE SUGGESTIONS</button>
+                  <button type="button" className="studio-secondary-button" onClick={() => setBookAiDraft(null)}>DISCARD DRAFT</button>
+                  <button type="button" className="studio-secondary-button" onClick={prepareBookWithAI} disabled={bookAiBusy}>GENERATE AGAIN</button>
+                </div>
+              </div>
+            )}
+          </section>
           <details className="studio-book-planning" open>
             <summary>BOOK FOUNDATION <span>Define the heart of your book</span></summary>
             <div className="studio-book-foundation-grid">
@@ -384,6 +716,64 @@ function BookWorkspace({ project, onUpdate, onClose }) {
                 <span>WHAT SHOULD THIS CHAPTER DO?</span>
                 <textarea rows={3} value={activeChapter.purpose} onChange={event => updateChapter(activeChapter.id, { purpose: event.target.value })} placeholder="The key idea, story or question this chapter will explore..." />
               </label>
+              <section className="studio-chapter-ai" aria-label="AI chapter writing assistant">
+                <div className="studio-chapter-ai-heading">
+                  <div>
+                    <span className="studio-section-eyebrow">BLINKITA AI BOOK CREATOR</span>
+                    <h4>Develop this chapter with AI.</h4>
+                    <p>Generate one chapter at a time. The assistant uses your book foundation, chapter purpose and previous chapters to maintain continuity. Your existing text stays untouched until you choose to replace it.</p>
+                  </div>
+                  <div className="studio-chapter-ai-controls">
+                    <label>
+                      <span>APPROX. WORD COUNT</span>
+                      <select value={chapterAiTargetWords} onChange={event => setChapterAiTargetWords(Number(event.target.value))} disabled={chapterAiBusy}>
+                        <option value={800}>800 words</option>
+                        <option value={1200}>1,200 words</option>
+                        <option value={1400}>1,400 words</option>
+                        <option value={1800}>1,800 words</option>
+                        <option value={2200}>2,200 words</option>
+                        <option value={2800}>2,800 words</option>
+                      </select>
+                    </label>
+                    <button type="button" className="studio-primary-button" onClick={generateActiveChapterWithAI} disabled={chapterAiBusy || !bookAiAvailable}>
+                      {chapterAiBusy ? "WRITING THIS CHAPTER..." : "✧ GENERATE CHAPTER"}
+                    </button>
+                  </div>
+                </div>
+                {chapterAiBusy && <p className="studio-book-ai-status" role="status">Developing “{activeChapter.title}” and checking its connection to the surrounding book. Your current manuscript remains unchanged.</p>}
+                {chapterAiError && <p className="studio-book-ai-error" role="alert">{chapterAiError}</p>}
+                {chapterAiDraft?.id === activeChapter.id && (
+                  <div className="studio-chapter-ai-preview">
+                    <div className="studio-chapter-ai-preview-header">
+                      <div>
+                        <span className="studio-section-eyebrow">AI DRAFT · REVIEW BEFORE APPLYING</span>
+                        <h5>{chapterAiDraft.title || activeChapter.title}</h5>
+                        {chapterAiDraft.summary && <p>{chapterAiDraft.summary}</p>}
+                      </div>
+                      <span>{chapterAiDraft.content.trim().split(/\s+/).filter(Boolean).length.toLocaleString()} words</span>
+                    </div>
+                    <pre>{chapterAiDraft.content}</pre>
+                    {chapterAiDraft.continuityNotes?.length > 0 && (
+                      <div className="studio-chapter-ai-notes">
+                        <strong>Continuity notes for later chapters</strong>
+                        <ul>{chapterAiDraft.continuityNotes.map((item, index) => <li key={index}>{item}</li>)}</ul>
+                      </div>
+                    )}
+                    {chapterAiDraft.authorReview?.length > 0 && (
+                      <div className="studio-chapter-ai-notes">
+                        <strong>Points for your review</strong>
+                        <ul>{chapterAiDraft.authorReview.map((item, index) => <li key={index}>{item}</li>)}</ul>
+                      </div>
+                    )}
+                    <div className="studio-book-ai-actions">
+                      <button type="button" className="studio-primary-button" onClick={applyChapterAiDraft}>REPLACE CHAPTER TEXT WITH THIS DRAFT</button>
+                      <button type="button" className="studio-secondary-button" onClick={() => setChapterAiDraft(null)}>DISCARD DRAFT</button>
+                      <button type="button" className="studio-secondary-button" onClick={generateActiveChapterWithAI} disabled={chapterAiBusy}>GENERATE ANOTHER VERSION</button>
+                    </div>
+                  </div>
+                )}
+                {bookAiAvailable === false && <p className="studio-book-ai-status" role="status">Connect the server-side AI Gateway to activate chapter generation. You can continue writing and editing manually.</p>}
+              </section>
               <div className="studio-chapter-image-field">
                 <span className="studio-section-eyebrow">CHAPTER IMAGE</span>
                 {activeChapter.image?.assetId && imageUrls[activeChapter.image.assetId] ? <img className="studio-chapter-image-preview" src={imageUrls[activeChapter.image.assetId]} alt={activeChapter.imageCaption || activeChapter.title} /> : <p>Add a photograph, illustration, diagram or other visual for this chapter.</p>}
@@ -701,6 +1091,8 @@ export default function BlinkitaStudio() {
   const [showCreator, setShowCreator] = useState(false);
   const [search, setSearch] = useState("");
   const [notice, setNotice] = useState("");
+  const [pdfStartBusy, setPdfStartBusy] = useState(false);
+  const [pdfStartNotice, setPdfStartNotice] = useState("");
   const [openProjectId, setOpenProjectId] = useState(() => location.state?.openProjectId || null);
 
   const visibleProjects = useMemo(() => {
@@ -741,6 +1133,56 @@ export default function BlinkitaStudio() {
     setOpenProjectId(project.id);
     setNotice("Your project has been saved in this browser.");
     window.setTimeout(() => setNotice(""), 4200);
+  }
+
+  async function createBookFromPdf(event) {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    setPdfStartBusy(true);
+    setPdfStartNotice("Preparing your PDF and creating an editable book workspace...");
+    try {
+      const parsed = await importPdfAsChapters(file);
+      const saved = await CreativeArchive.addFiles([file], {
+        tags: "book source PDF",
+        description: "Original PDF preserved as the source for a new Book Creator project."
+      });
+      if (!saved[0]?.ok) throw new Error("The PDF could not be preserved in My Creative Archive. Check available browser storage and try again.");
+      const asset = saved[0].asset;
+      const project = StudioProjects.create({
+        title: parsed.title,
+        type: "book",
+        brief: "Imported from " + file.name + ". The original PDF is preserved in My Creative Archive.",
+        sourceArchiveAsset: asset
+      });
+      if (!project) throw new Error("The PDF is preserved, but the book workspace could not be created. Check available browser storage and try again.");
+      const updated = StudioProjects.update(project.id, {
+        book: {
+          ...project.book,
+          chapters: parsed.chapters,
+          sourceImport: {
+            type: "pdf",
+            name: file.name,
+            pageCount: parsed.pageCount,
+            extractedCharacters: parsed.extractedCharacters,
+            importedAt: new Date().toISOString()
+          }
+        }
+      });
+      if (!updated) {
+        StudioProjects.remove(project.id);
+        throw new Error("The book workspace could not save the extracted manuscript. Your original PDF remains in My Creative Archive.");
+      }
+      refreshProjects();
+      setShowCreator(false);
+      setOpenProjectId(project.id);
+      setNotice("");
+      setPdfStartNotice("");
+    } catch (error) {
+      setPdfStartNotice(error.message || "The PDF could not be converted into a book. Please try another file.");
+    } finally {
+      setPdfStartBusy(false);
+      event.target.value = "";
+    }
   }
 
   function advanceProject(project) {
@@ -795,9 +1237,15 @@ export default function BlinkitaStudio() {
               <h2 id="studio-start-title">What would you like to bring to life?</h2>
               <p>You do not need to know the process yet. Start with what you have in mind. You can shape the details as your project grows.</p>
             </div>
-            <button type="button" className="studio-primary-button" onClick={() => setShowCreator(value => !value)}>
-              {showCreator ? "CLOSE PROJECT SETUP" : "＋ START A CREATION"}
-            </button>
+            <div className="studio-start-actions">
+              <button type="button" className="studio-primary-button" onClick={() => setShowCreator(value => !value)}>
+                {showCreator ? "CLOSE PROJECT SETUP" : "＋ CREATE FROM SCRATCH"}
+              </button>
+              <label className={`studio-pdf-import-button ${pdfStartBusy ? "is-busy" : ""}`}>
+                {pdfStartBusy ? "IMPORTING PDF..." : "↑ I HAVE A PDF · MAKE IT A BOOK"}
+                <input type="file" accept=".pdf,application/pdf" disabled={pdfStartBusy} onChange={createBookFromPdf} />
+              </label>
+            </div>
           </section>
 
           {showCreator && (
@@ -833,6 +1281,8 @@ export default function BlinkitaStudio() {
               </div>
             </form>
           )}
+
+          {pdfStartNotice && <p className="studio-save-notice" role="status">{pdfStartNotice}</p>}
 
           <section className="studio-process" aria-labelledby="studio-process-title">
             <div className="studio-section-heading">
@@ -899,7 +1349,7 @@ export default function BlinkitaStudio() {
               </div>
             )}
           </section>
-          <p className="studio-foundation-note">Projects are saved in this browser. Book projects can now publish a reading edition to your Library, download a standalone HTML edition and a JSON backup, or print / save as PDF. Cloud sync, rich-text book layout, cover design, EPUB export and connected checkout are still in development.</p>
+          <p className="studio-foundation-note">Projects are saved in this browser. Book projects can now publish a reading edition to your Library, download a standalone HTML edition and a JSON backup, or print / save as PDF. Cloud sync, advanced page-level editing, drag-and-drop cover layout, EPUB export and connected checkout are still in development.</p>
         </>
       )}
     </main>
