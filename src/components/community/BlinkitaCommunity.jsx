@@ -57,6 +57,7 @@ const communityPaths = [
 export default function BlinkitaCommunity() {
     const [circles, setCircles] = React.useState(() => Circles.list());
     const [cloudCircles, setCloudCircles] = React.useState([]);
+    const [joinedCloudCircles, setJoinedCloudCircles] = React.useState([]);
     const [circleBusy, setCircleBusy] = React.useState(false);
     const [editingCircleId, setEditingCircleId] = React.useState("");
     const [editCircleName, setEditCircleName] = React.useState("");
@@ -92,10 +93,19 @@ export default function BlinkitaCommunity() {
     const [directoryError, setDirectoryError] = React.useState("");
 
     const loadMyCloudCircles = React.useCallback(async () => {
-        if (cloudConnection !== "signed-in" || !cloudAccountLinked) return;
+        if (cloudConnection !== "signed-in") {
+            setCloudCircles([]);
+            setJoinedCloudCircles([]);
+            return;
+        }
         try {
-            const rows = await PublicMultiverseCloud.listMyCircles();
-            setCloudCircles(rows);
+            const [owned, joined] = await Promise.all([
+                cloudAccountLinked ? PublicMultiverseCloud.listMyCircles() : Promise.resolve([]),
+                PublicMultiverseCloud.listMyCircleMemberships()
+            ]);
+            const ownedIds = new Set(owned.map(circle => circle.id));
+            setCloudCircles(owned);
+            setJoinedCloudCircles(joined.filter(circle => !ownedIds.has(circle.id)));
         } catch (error) {
             setNotice(error.message || "Your cloud Circles could not be loaded.");
         }
@@ -103,6 +113,12 @@ export default function BlinkitaCommunity() {
 
     React.useEffect(() => {
         loadMyCloudCircles();
+    }, [loadMyCloudCircles]);
+
+    React.useEffect(() => {
+        const refreshMemberships = () => loadMyCloudCircles();
+        window.addEventListener("blinkita-circle-membership-updated", refreshMemberships);
+        return () => window.removeEventListener("blinkita-circle-membership-updated", refreshMemberships);
     }, [loadMyCloudCircles]);
 
     const loadPublicDirectory = React.useCallback(async (isActive = () => true) => {
@@ -351,8 +367,9 @@ export default function BlinkitaCommunity() {
     }
 
     const allCircles = [
-        ...cloudCircles.map(circle => ({ ...circle, isCloud: true })),
-        ...circles.map(circle => ({ ...circle, isCloud: false }))
+        ...cloudCircles.map(circle => ({ ...circle, isCloud: true, isJoined: false })),
+        ...joinedCloudCircles.map(circle => ({ ...circle, isCloud: true, isJoined: true })),
+        ...circles.map(circle => ({ ...circle, isCloud: false, isJoined: false }))
     ];
 
     return (
@@ -532,10 +549,10 @@ export default function BlinkitaCommunity() {
                                         <h3>{circle.name}</h3>
                                         {circle.description && <p>{circle.description}</p>}
                                         <div className="community-circle-meta">
-                                            <span>{circle.isCloud ? "BLINKITA account" : `${circle.members.length} ${circle.members.length === 1 ? "member" : "members"} · this browser`}</span>
+                                            <span>{circle.isJoined ? "BLINKITA account · member" : circle.isCloud ? "BLINKITA account · owner" : `${circle.members.length} ${circle.members.length === 1 ? "member" : "members"} · this browser`}</span>
                                             <span>{circle.status}</span>
                                         </div>
-                                        {circle.isCloud && editingCircleId === circle.id ? (
+                                        {circle.isCloud && !circle.isJoined && editingCircleId === circle.id ? (
                                             <form className="community-circle-edit-form" onSubmit={event => saveCloudCircle(event, circle.id)}>
                                                 <label>CIRCLE NAME<input value={editCircleName} onChange={event => setEditCircleName(event.target.value)} maxLength={80} required /></label>
                                                 <label>DESCRIPTION<textarea value={editCircleDescription} onChange={event => setEditCircleDescription(event.target.value)} rows={2} maxLength={500} /></label>
@@ -551,8 +568,8 @@ export default function BlinkitaCommunity() {
                                             </form>
                                         ) : (
                                             <div className="community-circle-card-actions">
-                                                {circle.isCloud && <button type="button" className="community-circle-archive" onClick={() => beginEditCloudCircle(circle)}>EDIT CIRCLE</button>}
-                                                <button type="button" className="community-circle-archive" onClick={() => archiveCircle(circle.id, circle.isCloud)} disabled={circleBusy}>ARCHIVE CIRCLE</button>
+                                                {circle.isCloud && !circle.isJoined && <button type="button" className="community-circle-archive" onClick={() => beginEditCloudCircle(circle)}>EDIT CIRCLE</button>}
+                                                {!circle.isJoined && <button type="button" className="community-circle-archive" onClick={() => archiveCircle(circle.id, circle.isCloud)} disabled={circleBusy}>ARCHIVE CIRCLE</button>}
                                             </div>
                                         )}
                                     </article>
