@@ -12,6 +12,23 @@ function formatDate(value) {
   return new Intl.DateTimeFormat(undefined, { dateStyle: "medium" }).format(date);
 }
 
+function NatalProfileCard({ profile }) {
+  return (
+    <article className="blinkita-account-membership">
+      <div>
+        <span className="blinkita-account-label">{profile.archivedAt ? "ARCHIVED PROFILE" : "PERSONAL PROFILE"}</span>
+        <h3>{profile.profileName || "Untitled profile"}</h3>
+      </div>
+      <dl>
+        <div><dt>Birth date</dt><dd>{formatDate(profile.birthDate)}</dd></div>
+        <div><dt>Birth time</dt><dd>{profile.birthLocalTime || "Not specified"}</dd></div>
+        <div><dt>Birth place</dt><dd>{profile.birthPlace || "Not specified"}</dd></div>
+        <div><dt>Profile type</dt><dd>{profile.profileType || "Not specified"}</dd></div>
+      </dl>
+    </article>
+  );
+}
+
 function MembershipCard({ membership, index }) {
   return (
     <article className="blinkita-account-membership" key={`${membership.createdAt || "membership"}-${index}`}>
@@ -152,7 +169,27 @@ export default function BlinkitaAccount() {
         </>
       )}
 
-      <p className="blinkita-account-footnote">This page currently provides read-only access to your own account profile and membership records. Personal birth profiles, permissions and other private records remain protected and are not accessed here.</p>
+          <section className="blinkita-account-memberships">
+            <div className="blinkita-account-section-heading">
+              <div>
+                <span className="blinkita-account-label">YOUR EXISTING YOUNIQUE DATA</span>
+                <h2>My personal profiles</h2>
+              </div>
+            </div>
+            {loading ? (
+              <p className="blinkita-account-muted" role="status">Loading your personal profiles…</p>
+            ) : error ? (
+              <p className="blinkita-account-error" role="alert">{error}</p>
+            ) : snapshot?.natalProfiles?.length ? (
+              <div className="blinkita-account-membership-list">
+                {snapshot.natalProfiles.map(profile => <NatalProfileCard profile={profile} key={profile.id} />)}
+              </div>
+            ) : (
+              <p className="blinkita-account-muted">No personal profiles are currently available for this account.</p>
+            )}
+          </section>
+
+      <p className="blinkita-account-footnote">This page currently provides read-only access to your own account, membership and personal profile records. Permissions and other private records remain protected and are not accessed here.</p>This page currently provides read-only access to your own account profile and membership records. Personal birth profiles, permissions and other private records remain protected and are not accessed here.</p>
     </main>
   );
 }

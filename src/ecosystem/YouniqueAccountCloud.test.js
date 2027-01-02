@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
+    normalizeNatalProfile,
     normalizeYouniqueMembership,
     normalizeYouniqueProfile
 } from "./YouniqueAccountCloud.js";
@@ -71,4 +72,35 @@ test("rejects unsupported membership values and invalid account identifiers", ()
         status: "active"
     }, userId), /unsupported plan or status/);
     assert.throws(() => normalizeYouniqueProfile({ id: userId }, "not-a-uuid"), /valid signed-in account/);
+});
+
+test("normalizes only the display-safe fields from a natal profile", () => {
+    assert.deepEqual(normalizeNatalProfile({
+        id: "33333333-3333-4333-8333-333333333333",
+        profileName: "My profile",
+        birthDate: "1978-03-10",
+        birthLocalTime: "00:55:00",
+        birthPlace: "Ljubljana",
+        profileType: "personal",
+        archivedAt: null,
+        createdAt: "2027-01-01T00:00:00Z",
+        updatedAt: "2027-01-01T00:00:00Z",
+        latitude: 46.05,
+        longitude: 14.5,
+        privateExtra: "must not be exposed"
+    }), {
+        id: "33333333-3333-4333-8333-333333333333",
+        profileName: "My profile",
+        birthDate: "1978-03-10",
+        birthLocalTime: "00:55:00",
+        birthPlace: "Ljubljana",
+        profileType: "personal",
+        archivedAt: null,
+        createdAt: "2027-01-01T00:00:00Z",
+        updatedAt: "2027-01-01T00:00:00Z"
+    });
+});
+
+test("rejects natal profiles without a valid identifier", () => {
+    assert.throws(() => normalizeNatalProfile({ id: "invalid" }), /invalid profile identifier/);
 });

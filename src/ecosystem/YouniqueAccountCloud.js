@@ -55,6 +55,41 @@ async function authenticatedContext() {
     return { session, userId: requireUuid(userId) };
 }
 
+
+export function normalizeNatalProfile(row) {
+    if (!row || typeof row !== "object") return null;
+    const id = String(row.id ?? "").trim();
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id)) {
+        throw new Error("The personal profile service returned an invalid profile identifier.");
+    }
+    return {
+        id,
+        profileName: typeof row.profileName === "string" ? row.profileName : "",
+        birthDate: typeof row.birthDate === "string" ? row.birthDate : null,
+        birthLocalTime: typeof row.birthLocalTime === "string" ? row.birthLocalTime : null,
+        birthPlace: typeof row.birthPlace === "string" ? row.birthPlace : null,
+        profileType: typeof row.profileType === "string" ? row.profileType : null,
+        archivedAt: typeof row.archivedAt === "string" ? row.archivedAt : null,
+        createdAt: typeof row.createdAt === "string" ? row.createdAt : null,
+        updatedAt: typeof row.updatedAt === "string" ? row.updatedAt : null
+    };
+}
+
+async function readMyNatalProfiles(session) {
+    const response = await fetch(`${supabaseConfig.url}/functions/v1/blinkita-account`, {
+        method: "GET",
+        headers: {
+            apikey: supabaseConfig.anonKey,
+            Authorization: `Bearer ${session.access_token}`,
+            Accept: "application/json"
+        }
+    });
+    const payload = await response.json().catch(() => null);
+    if (!response.ok) throw new Error(payload?.error || "Your personal profiles could not be loaded.");
+    if (!Array.isArray(payload?.profiles)) throw new Error("The personal profile service returned an invalid response.");
+    return payload.profiles.map(normalizeNatalProfile);
+}
+
 async function readOwnRows(table, columns, ownerColumn, userId, session, order = null) {
     const params = new URLSearchParams({
         select: columns,
@@ -115,15 +150,17 @@ export const YouniqueAccountCloud = {
 
     async getMyAccountSnapshot() {
         const { session, userId } = await authenticatedContext();
-        const [profileRows, membershipRows] = await Promise.all([
+        const [profileRows, membershipRows, natalProfiles] = await Promise.all([
             readOwnRows(PROFILE_TABLE, "id,full_name,avatar_url,created_at,updated_at", "id", userId, session),
-            readOwnRows(MEMBERSHIP_TABLE, "user_id,plan,status,current_period_end,created_at,updated_at", "user_id", userId, session, "created_at.desc")
+            readOwnRows(MEMBERSHIP_TABLE, "user_id,plan,status,current_period_end,created_at,updated_at", "user_id", userId, session, "created_at.desc"),
+            readMyNatalProfiles(session)
         ]);
         if (profileRows.length > 1) throw new Error("The Younique account service returned more than one profile record.");
         return {
             userId,
             profile: normalizeYouniqueProfile(profileRows[0] || null, userId),
-            memberships: membershipRows.map(row => normalizeYouniqueMembership(row, userId))
+            memberships: membershipRows.map(row => normalizeYouniqueMembership(row, userId)),
+            natalProfiles
         };
     }
 };
