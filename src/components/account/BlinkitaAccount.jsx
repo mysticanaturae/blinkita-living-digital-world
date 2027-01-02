@@ -51,10 +51,13 @@ export default function BlinkitaAccount() {
   const [snapshot, setSnapshot] = React.useState(null);
   const [loading, setLoading] = React.useState(true);
   const [error, setError] = React.useState("");
+  const requestSequence = React.useRef(0);
 
   const loadAccount = React.useCallback(async (activeSession) => {
+    const requestId = ++requestSequence.current;
     if (!activeSession?.access_token) {
       setSnapshot(null);
+      setError("");
       setLoading(false);
       return;
     }
@@ -62,12 +65,17 @@ export default function BlinkitaAccount() {
     setError("");
     try {
       const result = await YouniqueAccountCloud.getMyAccountSnapshot();
+      if (requestId !== requestSequence.current) return;
+      if (result.userId !== activeSession.user?.id) {
+        throw new Error("The account response did not match the currently signed-in user.");
+      }
       setSnapshot(result);
     } catch (loadError) {
+      if (requestId !== requestSequence.current) return;
       setSnapshot(null);
       setError(loadError.message || "Your account information could not be loaded.");
     } finally {
-      setLoading(false);
+      if (requestId === requestSequence.current) setLoading(false);
     }
   }, []);
 
@@ -97,6 +105,7 @@ export default function BlinkitaAccount() {
     });
     return () => {
       active = false;
+      requestSequence.current += 1;
       unsubscribe();
     };
   }, [configuration.configured, loadAccount]);
