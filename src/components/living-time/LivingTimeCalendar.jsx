@@ -68,6 +68,11 @@ export default function LivingTimeCalendar() {
     const [importStatus, setImportStatus] = useState("");
     const [cloudNotes, setCloudNotes] = useState(null);
     const [cloudNoteStatus, setCloudNoteStatus] = useState("checking");
+    const [dayNoteDraft, setDayNoteDraft] = useState("");
+    const [moonNoteDraft, setMoonNoteDraft] = useState("");
+    const [noteActionStatus, setNoteActionStatus] = useState("");
+    const [noteActionError, setNoteActionError] = useState("");
+    const [savingNote, setSavingNote] = useState(false);
     const [visibleMonth, setVisibleMonth] = useState(() => {
         const [year, month] = todayKey.split("-").map(Number);
         return { year, monthIndex: month - 1 };
@@ -90,6 +95,13 @@ export default function LivingTimeCalendar() {
     } : localPersonalNotes;
     const selectedDayNote = personalNotes.day?.[selectedDate]?.text || "";
     const selectedMoonNote = personalNotes.moon?.[selectedDate]?.text || "";
+
+    useEffect(() => {
+        setDayNoteDraft(selectedDayNote);
+        setMoonNoteDraft(selectedMoonNote);
+        setNoteActionStatus("");
+        setNoteActionError("");
+    }, [selectedDate, selectedDayNote, selectedMoonNote]);
 
     useEffect(() => {
         let active = true;
@@ -196,6 +208,97 @@ export default function LivingTimeCalendar() {
             setImportPreview(null);
         } catch (error) {
             setImportError(error instanceof Error ? error.message : "The notes could not be saved to your BLINKITA account.");
+        }
+    }
+
+    function saveLocalNote(noteType, date, text) {
+        const currentState = getWorldState();
+        const creator = currentState?.creator;
+        if (!creator?.id) throw new Error("Create a Creator profile before saving personal notes.");
+        const currentNotes = creator.livingTimeNotes || {};
+        const nextCategory = { ...(currentNotes[noteType] || {}) };
+        nextCategory[date] = {
+            text,
+            source: "BLINKITA Living Calendar",
+            updatedAt: new Date().toISOString()
+        };
+        updateWorldState({
+            creator: {
+                ...creator,
+                livingTimeNotes: {
+                    ...currentNotes,
+                    [noteType]: nextCategory,
+                    updatedAt: new Date().toISOString()
+                }
+            }
+        });
+    }
+
+    function removeLocalNote(noteType, date) {
+        const currentState = getWorldState();
+        const creator = currentState?.creator;
+        if (!creator?.id) return;
+        const currentNotes = creator.livingTimeNotes || {};
+        const nextCategory = { ...(currentNotes[noteType] || {}) };
+        delete nextCategory[date];
+        updateWorldState({
+            creator: {
+                ...creator,
+                livingTimeNotes: {
+                    ...currentNotes,
+                    [noteType]: nextCategory,
+                    updatedAt: new Date().toISOString()
+                }
+            }
+        });
+    }
+
+    async function savePersonalNote(noteType, text) {
+        setSavingNote(true);
+        setNoteActionError("");
+        setNoteActionStatus("");
+        try {
+            if (typeof text !== "string" || !text.trim() || text.length > 2000) {
+                throw new Error("Write between 1 and 2,000 characters before saving.");
+            }
+            const session = await getSession().catch(() => null);
+            if (session?.user?.id) {
+                await PublicMultiverseCloud.saveMyLivingTimeNote(noteType, selectedDate, text);
+                setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
+                setCloudNoteStatus("ready");
+                setNoteActionStatus("Saved securely to your private BLINKITA account.");
+            } else {
+                setNoteActionStatus("Saved in this browser. Sign in to sync personal notes across devices.");
+            }
+            saveLocalNote(noteType, selectedDate, text);
+            if (noteType === "day") setDayNoteDraft(text);
+            else setMoonNoteDraft(text);
+        } catch (error) {
+            setNoteActionError(error instanceof Error ? error.message : "This note could not be saved.");
+        } finally {
+            setSavingNote(false);
+        }
+    }
+
+    async function clearPersonalNote(noteType) {
+        setSavingNote(true);
+        setNoteActionError("");
+        setNoteActionStatus("");
+        try {
+            const session = await getSession().catch(() => null);
+            if (session?.user?.id) {
+                await PublicMultiverseCloud.deleteMyLivingTimeNote(noteType, selectedDate);
+                setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
+                setCloudNoteStatus("ready");
+            }
+            removeLocalNote(noteType, selectedDate);
+            if (noteType === "day") setDayNoteDraft("");
+            else setMoonNoteDraft("");
+            setNoteActionStatus(session?.user?.id ? "Your note was deleted from your private account and this browser." : "Your note was deleted from this browser.");
+        } catch (error) {
+            setNoteActionError(error instanceof Error ? error.message : "This note could not be deleted.");
+        } finally {
+            setSavingNote(false);
         }
     }
 
@@ -324,14 +427,31 @@ export default function LivingTimeCalendar() {
                             </p>
                         )) : <small>No recorded constellation transition on this date.</small>}
                     </div>
-                    {(selectedDayNote || selectedMoonNote) && (
-                        <div className="living-time-calendar-personal-notes">
-                            <span className="living-time-card-label">YOUR PERSONAL NOTES</span>
-                            {selectedDayNote && <p><strong>Day note</strong><span>{selectedDayNote}</span></p>}
-                            {selectedMoonNote && <p><strong>Moon note</strong><span>{selectedMoonNote}</span></p>}
+                    <div className="living-time-calendar-personal-notes">
+                        <span className="living-time-card-label">YOUR PERSONAL NOTES</span>
+                        <p className="living-time-note-intro">Keep a private reflection for this day or its Moon rhythm. Notes are limited to 2,000 characters.</p>
+                        <label className="living-time-note-editor">
+                            <span>Day note</span>
+                            <textarea value={dayNoteDraft} maxLength={2000} rows={4} placeholder="What is alive for you today?" onChange={event => setDayNoteDraft(event.target.value)} />
+                            <span className="living-time-note-count">{dayNoteDraft.length}/2,000</span>
+                        </label>
+                        <div className="living-time-note-actions">
+                            <button type="button" disabled={savingNote || !dayNoteDraft.trim()} onClick={() => savePersonalNote("day", dayNoteDraft)}>Save day note</button>
+                            <button type="button" className="secondary" disabled={savingNote || !selectedDayNote} onClick={() => clearPersonalNote("day")}>Clear</button>
                         </div>
-                    )}
-                    <p className="living-time-calendar-note">Your personal notes are shown from this browser and, when signed in, your private BLINKITA account. The standalone calendar's original notes remain unchanged.</p>
+                        <label className="living-time-note-editor">
+                            <span>Moon note</span>
+                            <textarea value={moonNoteDraft} maxLength={2000} rows={4} placeholder="Record your Moon observation or reflection…" onChange={event => setMoonNoteDraft(event.target.value)} />
+                            <span className="living-time-note-count">{moonNoteDraft.length}/2,000</span>
+                        </label>
+                        <div className="living-time-note-actions">
+                            <button type="button" disabled={savingNote || !moonNoteDraft.trim()} onClick={() => savePersonalNote("moon", moonNoteDraft)}>Save Moon note</button>
+                            <button type="button" className="secondary" disabled={savingNote || !selectedMoonNote} onClick={() => clearPersonalNote("moon")}>Clear</button>
+                        </div>
+                        {noteActionError && <p className="living-time-import-error" role="alert">{noteActionError}</p>}
+                        {noteActionStatus && <p className="living-time-import-status" role="status">{noteActionStatus}</p>}
+                    </div>
+                    <p className="living-time-calendar-note">Signed-in notes are saved to your private BLINKITA account and this browser. When signed out, notes stay in this browser. The standalone calendar's original notes remain unchanged.</p>
                 </aside>
             </div>
         </section>
