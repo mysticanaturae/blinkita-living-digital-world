@@ -269,7 +269,7 @@ export const PublicMultiverseCloud = {
         return request("blinkita_creator_living_time_notes", {
             method: "DELETE",
             session,
-            query: \`note_type=eq.\${note.note_type}&note_date=eq.\${encodeURIComponent(note.note_date)}\`,
+            query: `note_type=eq.\${note.note_type}&note_date=eq.\${encodeURIComponent(note.note_date)}`,
             prefer: "return=minimal"
         });
     },
