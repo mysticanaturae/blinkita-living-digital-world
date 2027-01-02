@@ -164,3 +164,60 @@
     .living-time-calendar-browser,
     .living-time-calendar-detail { padding: 15px; }
 }
+
+.living-time-notes-import {
+    display: grid;
+    gap: 10px;
+    margin: 0 0 16px;
+    padding: 17px 19px;
+    border: 1px solid rgba(71, 126, 111, .18);
+    border-radius: 16px;
+    background: #f7f8f2;
+}
+.living-time-notes-import h3 {
+    margin: 5px 0;
+    color: #31584f;
+    font-size: 1rem;
+}
+.living-time-notes-import p {
+    margin: 5px 0;
+    color: #74827b;
+    font-size: .78rem;
+    line-height: 1.55;
+}
+.living-time-import-file {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    padding: 9px 13px;
+    border: 1px solid rgba(71, 126, 111, .25);
+    border-radius: 9px;
+    background: #fffefa;
+    color: #31584f;
+    font-size: .78rem;
+    font-weight: 750;
+    cursor: pointer;
+}
+.living-time-import-file input { max-width: 100%; margin-left: 10px; font-size: .72rem; }
+.living-time-import-preview {
+    padding-top: 10px;
+    border-top: 1px solid rgba(71, 126, 111, .15);
+}
+.living-time-import-preview button {
+    margin: 7px 8px 0 0;
+    padding: 9px 12px;
+    border: 1px solid #477e6f;
+    border-radius: 9px;
+    background: #31584f;
+    color: white;
+    font: inherit;
+    font-size: .76rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+.living-time-import-preview button.living-time-import-cancel {
+    background: transparent;
+    color: #31584f;
+}
+.living-time-import-error { color: #a23f36 !important; }
+.living-time-import-status { color: #31584f !important; }

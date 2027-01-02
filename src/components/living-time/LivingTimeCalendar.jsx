@@ -1,4 +1,6 @@
 import { useMemo, useState } from "react";
+import { getWorldState, updateWorldState } from "../../core/state/WorldState.js";
+import { mergeLivingTimeNotes, parseLivingTimeNotesExport } from "../../core/time/personal/LivingTimeNotes.js";
 import { calculateTzolkin } from "../../core/tzolkin/TzolkinCalculator.js";
 import { tzolkinTones } from "../../core/tzolkin/TzolkinData.js";
 import { getBlinkita13PeriodForDate } from "../../core/time/astronomy/Blinkita13Calendar.js";
@@ -55,6 +57,9 @@ function formatSolarIngress(utc) {
 export default function LivingTimeCalendar() {
     const todayKey = localTodayKey();
     const [selectedDate, setSelectedDate] = useState(todayKey);
+    const [importPreview, setImportPreview] = useState(null);
+    const [importError, setImportError] = useState("");
+    const [importStatus, setImportStatus] = useState("");
     const [visibleMonth, setVisibleMonth] = useState(() => {
         const [year, month] = todayKey.split("-").map(Number);
         return { year, monthIndex: month - 1 };
@@ -70,6 +75,49 @@ export default function LivingTimeCalendar() {
     const transitions = getAstronomicalEventsForDate(
         planetaryEvents2027, selectedDate, "America/Belize"
     );
+
+    async function handleNotesFile(event) {
+        const file = event.target.files?.[0];
+        setImportPreview(null);
+        setImportError("");
+        setImportStatus("");
+        if (!file) return;
+        try {
+            const payload = JSON.parse(await file.text());
+            const parsed = parseLivingTimeNotesExport(payload);
+            const existing = getWorldState()?.creator?.livingTimeNotes || {};
+            const merged = mergeLivingTimeNotes(existing, parsed);
+            setImportPreview({ parsed, merged });
+        } catch (error) {
+            setImportError(error instanceof Error ? error.message : "The selected file could not be read.");
+        } finally {
+            event.target.value = "";
+        }
+    }
+
+    function confirmNotesImport() {
+        if (!importPreview) return;
+        const state = getWorldState();
+        const creator = state?.creator;
+        if (!creator?.id) {
+            setImportError("A Creator profile is required before importing personal notes.");
+            return;
+        }
+        const latest = creator.livingTimeNotes || {};
+        const merged = mergeLivingTimeNotes(latest, importPreview.parsed);
+        updateWorldState({
+            creator: {
+                ...creator,
+                livingTimeNotes: {
+                    ...merged.notes,
+                    updatedAt: new Date().toISOString(),
+                    source: "BLINKITA 13 standalone calendar"
+                }
+            }
+        });
+        setImportStatus(`Imported ${merged.summary.importedDay} day notes and ${merged.summary.importedMoon} Moon notes. Existing OS notes were preserved; ${merged.summary.skippedDayConflicts + merged.summary.skippedMoonConflicts} date conflicts were skipped.`);
+        setImportPreview(null);
+    }
 
     function moveMonth(amount) {
         setVisibleMonth(current => shiftCalendarMonth(current.year, current.monthIndex, amount));
@@ -87,6 +135,29 @@ export default function LivingTimeCalendar() {
                 <span className="living-time-page-eyebrow">EXPLORE A DAY</span>
                 <h2 id="living-time-calendar-title">BLINKITA Living Calendar</h2>
                 <p>Select any date to explore its independent Tzolk'in signature, Sun constellation period, Moon phase and recorded planetary transitions.</p>
+            </div>
+            <div className="living-time-notes-import">
+                <div>
+                    <span className="living-time-card-label">PERSONAL NOTES · OPTIONAL IMPORT</span>
+                    <h3>Bring your notes into Living Time</h3>
+                    <p>Export your notes from the standalone BLINKITA 13 calendar, then select the JSON file here. Your original browser notes are not changed.</p>
+                </div>
+                <label className="living-time-import-file">
+                    Select notes export
+                    <input type="file" accept="application/json,.json" onChange={handleNotesFile} />
+                </label>
+                {importError && <p className="living-time-import-error" role="alert">{importError}</p>}
+                {importStatus && <p className="living-time-import-status" role="status">{importStatus}</p>}
+                {importPreview && (
+                    <div className="living-time-import-preview">
+                        <p><strong>Import preview</strong></p>
+                        <p>{importPreview.parsed.day.length} day notes · {importPreview.parsed.moon.length} Moon notes</p>
+                        <p>{importPreview.merged.summary.skippedDayConflicts + importPreview.merged.summary.skippedMoonConflicts} dates already have notes in this Creator profile and will be left unchanged.</p>
+                        <p>Rojstni podatki and natal profiles are not included in this file.</p>
+                        <button type="button" onClick={confirmNotesImport}>Import notes into this Creator profile</button>
+                        <button type="button" className="living-time-import-cancel" onClick={() => setImportPreview(null)}>Cancel</button>
+                    </div>
+                )}
             </div>
             <div className="living-time-calendar-layout">
                 <div className="living-time-calendar-browser">
