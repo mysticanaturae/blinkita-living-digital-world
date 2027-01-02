@@ -183,16 +183,21 @@ export default function LivingTimeCalendar() {
             let notesToMerge = importPreview.parsed;
             if (session?.user?.id) {
                 const existingCloudNotes = cloudNotes || await PublicMultiverseCloud.listMyLivingTimeNotes();
+                // A signed-in account imports against its own cloud
+                // notes only. Browser-local notes belong to a separate
+                // signed-out storage path and must not suppress account data.
                 notesToMerge = selectNonConflictingLivingTimeNotes(
                     importPreview.parsed,
-                    latest,
                     existingCloudNotes
                 );
                 await PublicMultiverseCloud.addMyLivingTimeNotes(notesToMerge);
                 setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
                 setCloudNoteStatus("ready");
             }
-            const merged = mergeLivingTimeNotes(latest, notesToMerge);
+            const mergeBase = session?.user?.id
+                ? { day: {}, moon: {} }
+                : latest;
+            const merged = mergeLivingTimeNotes(mergeBase, notesToMerge);
             if (!session?.user?.id) {
                 updateWorldState({
                     creator: {
