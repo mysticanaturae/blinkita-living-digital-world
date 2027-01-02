@@ -1,0 +1,166 @@
+.living-time-calendar {
+    margin-top: 38px;
+}
+.living-time-calendar-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
+    gap: 16px;
+    align-items: start;
+}
+.living-time-calendar-browser,
+.living-time-calendar-detail {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid rgba(71, 126, 111, .16);
+    border-radius: 18px;
+    background: linear-gradient(145deg, #fffefa, #f1f6f1);
+}
+.living-time-calendar-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+.living-time-calendar-toolbar h3 {
+    margin: 0;
+    color: #31584f;
+    font-size: 1.12rem;
+}
+.living-time-calendar-toolbar button,
+.living-time-calendar-today {
+    border: 1px solid rgba(71, 126, 111, .22);
+    border-radius: 10px;
+    background: #fffefa;
+    color: #31584f;
+    font: inherit;
+    font-weight: 750;
+    cursor: pointer;
+}
+.living-time-calendar-toolbar button {
+    width: 38px;
+    height: 38px;
+    font-size: 1.45rem;
+}
+.living-time-calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+}
+.living-time-calendar-weekday {
+    padding: 7px 0;
+    color: #8a806c;
+    text-align: center;
+    font-size: .68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+.living-time-calendar-day {
+    display: flex;
+    min-width: 0;
+    min-height: 58px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background: rgba(255,255,255,.7);
+    color: #365c53;
+    font: inherit;
+    cursor: pointer;
+}
+.living-time-calendar-day.outside {
+    color: #aab5ae;
+    background: rgba(240,243,239,.55);
+}
+.living-time-calendar-day.today {
+    border-color: rgba(189,152,88,.65);
+}
+.living-time-calendar-day.selected {
+    border-color: #477e6f;
+    background: #e2eee7;
+    box-shadow: inset 0 0 0 1px rgba(71,126,111,.18);
+    color: #214e47;
+    font-weight: 850;
+}
+.living-time-calendar-markers {
+    display: flex;
+    min-height: 5px;
+    gap: 4px;
+}
+.living-time-calendar-markers i,
+.living-time-calendar-legend i {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #bd9858;
+}
+.living-time-calendar-markers i.moon,
+.living-time-calendar-legend i.moon { background: #8879a8; }
+.living-time-calendar-markers i.event,
+.living-time-calendar-legend i.event { background: #5b91b3; }
+.living-time-calendar-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+    color: #74827b;
+    font-size: .7rem;
+}
+.living-time-calendar-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.living-time-calendar-today {
+    margin-top: 15px;
+    padding: 9px 13px;
+    font-size: .76rem;
+}
+.living-time-calendar-detail h3 {
+    margin: 8px 0 15px;
+    color: #31584f;
+    font-size: 1.15rem;
+}
+.living-time-calendar-detail-card {
+    margin-top: 9px;
+    padding: 13px;
+    border: 1px solid rgba(71,126,111,.13);
+    border-radius: 12px;
+    background: rgba(255,255,255,.72);
+}
+.living-time-calendar-detail-card strong {
+    display: block;
+    margin-top: 6px;
+    color: #31584f;
+    font-size: .92rem;
+    line-height: 1.5;
+}
+.living-time-calendar-detail-card small {
+    display: block;
+    margin-top: 5px;
+    color: #74827b;
+    font-size: .72rem;
+    line-height: 1.5;
+}
+.living-time-calendar-detail-card p {
+    margin: 7px 0 0;
+}
+.living-time-calendar-detail-card.tzolkin { border-left: 3px solid #bd9858; }
+.living-time-calendar-detail-card.sky { border-left: 3px solid #5b91b3; }
+.living-time-calendar-detail-card.moon { border-left: 3px solid #8879a8; }
+.living-time-calendar-detail-card.events { border-left: 3px solid #6a9b7e; }
+.living-time-calendar-note {
+    margin: 13px 2px 0;
+    color: #7b887f;
+    font-size: .72rem;
+    line-height: 1.55;
+}
+@media (max-width: 760px) {
+    .living-time-calendar-layout { grid-template-columns: minmax(0, 1fr); }
+    .living-time-calendar-day { min-height: 48px; }
+    .living-time-calendar-browser,
+    .living-time-calendar-detail { padding: 15px; }
+}
