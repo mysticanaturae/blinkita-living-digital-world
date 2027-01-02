@@ -1,6 +1,6 @@
 const MAX_MANUSCRIPT_CHARACTERS = 350000;
 const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
-const RATE_LIMIT_MAX_REQUESTS = 3;
+const RATE_LIMIT_MAX_REQUESTS = 12;
 const requestWindows = new Map();
 const MAX_CHAPTERS = 200;
 const MODEL = process.env.BLINKITA_BOOK_AI_MODEL || "openai/gpt-6-astra";
