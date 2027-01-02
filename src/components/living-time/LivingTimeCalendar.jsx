@@ -89,10 +89,11 @@ export default function LivingTimeCalendar() {
         planetaryEvents2027, selectedDate, "America/Belize"
     );
     const localPersonalNotes = getWorldState()?.creator?.livingTimeNotes || {};
-    const personalNotes = cloudNotes ? {
-        day: { ...(localPersonalNotes.day || {}), ...(cloudNotes.day || {}) },
-        moon: { ...(localPersonalNotes.moon || {}), ...(cloudNotes.moon || {}) }
-    } : localPersonalNotes;
+    // Local browser notes are shown only while signed out. Once an account is
+    // active, only that account's private cloud notes are displayed.
+    const personalNotes = cloudNoteStatus === "signed-out"
+        ? localPersonalNotes
+        : (cloudNotes || { day: {}, moon: {} });
     const selectedDayNote = personalNotes.day?.[selectedDate]?.text || "";
     const selectedMoonNote = personalNotes.moon?.[selectedDate]?.text || "";
 
@@ -187,20 +188,22 @@ export default function LivingTimeCalendar() {
                 setCloudNoteStatus("ready");
             }
             const merged = mergeLivingTimeNotes(latest, notesToMerge);
-            updateWorldState({
-                creator: {
-                    ...creator,
-                    livingTimeNotes: {
-                        ...merged.notes,
-                        updatedAt: new Date().toISOString(),
-                        source: "BLINKITA 13 standalone calendar"
+            if (!session?.user?.id) {
+                updateWorldState({
+                    creator: {
+                        ...creator,
+                        livingTimeNotes: {
+                            ...merged.notes,
+                            updatedAt: new Date().toISOString(),
+                            source: "BLINKITA 13 standalone calendar"
+                        }
                     }
-                }
-            });
+                });
+            }
             const skippedConflicts = importPreview.parsed.day.length
                 + importPreview.parsed.moon.length
-                - merged.summary.importedDay
-                - merged.summary.importedMoon;
+                - notesToMerge.day.length
+                - notesToMerge.moon.length;
             const accountMessage = session?.user?.id
                 ? " Non-conflicting notes were saved to your signed-in BLINKITA account."
                 : " You are signed out, so these notes are saved in this browser only.";
@@ -263,14 +266,17 @@ export default function LivingTimeCalendar() {
             }
             const session = await getSession().catch(() => null);
             if (session?.user?.id) {
-                await PublicMultiverseCloud.saveMyLivingTimeNote(noteType, selectedDate, text);
-                setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
+                const saved = await PublicMultiverseCloud.saveMyLivingTimeNote(noteType, selectedDate, text);
+                setCloudNotes(current => ({
+                    day: { ...(current?.day || {}), ...(noteType === "day" ? { [selectedDate]: { text, source: "BLINKITA Living Calendar", updatedAt: saved?.updated_at || new Date().toISOString() } } : {}) },
+                    moon: { ...(current?.moon || {}), ...(noteType === "moon" ? { [selectedDate]: { text, source: "BLINKITA Living Calendar", updatedAt: saved?.updated_at || new Date().toISOString() } } : {}) }
+                }));
                 setCloudNoteStatus("ready");
                 setNoteActionStatus("Saved securely to your private BLINKITA account.");
             } else {
+                saveLocalNote(noteType, selectedDate, text);
                 setNoteActionStatus("Saved in this browser. Sign in to sync personal notes across devices.");
             }
-            saveLocalNote(noteType, selectedDate, text);
             if (noteType === "day") setDayNoteDraft(text);
             else setMoonNoteDraft(text);
         } catch (error) {
@@ -288,13 +294,21 @@ export default function LivingTimeCalendar() {
             const session = await getSession().catch(() => null);
             if (session?.user?.id) {
                 await PublicMultiverseCloud.deleteMyLivingTimeNote(noteType, selectedDate);
-                setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
+                setCloudNotes(current => {
+                    const next = {
+                        day: { ...(current?.day || {}) },
+                        moon: { ...(current?.moon || {}) }
+                    };
+                    delete next[noteType][selectedDate];
+                    return next;
+                });
                 setCloudNoteStatus("ready");
+            } else {
+                removeLocalNote(noteType, selectedDate);
             }
-            removeLocalNote(noteType, selectedDate);
             if (noteType === "day") setDayNoteDraft("");
             else setMoonNoteDraft("");
-            setNoteActionStatus(session?.user?.id ? "Your note was deleted from your private account and this browser." : "Your note was deleted from this browser.");
+            setNoteActionStatus(session?.user?.id ? "Your note was deleted from your private BLINKITA account." : "Your note was deleted from this browser.");
         } catch (error) {
             setNoteActionError(error instanceof Error ? error.message : "This note could not be deleted.");
         } finally {
