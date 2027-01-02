@@ -86,6 +86,7 @@ export default function LivingTimeCalendar() {
         setImportStatus("");
         if (!file) return;
         try {
+            if (file.size > 2 * 1024 * 1024) throw new Error("The notes export is larger than the 2 MB import limit.");
             const payload = JSON.parse(await file.text());
             const parsed = parseLivingTimeNotesExport(payload);
             const existing = getWorldState()?.creator?.livingTimeNotes || {};
@@ -156,7 +157,7 @@ export default function LivingTimeCalendar() {
                         <p><strong>Import preview</strong></p>
                         <p>{importPreview.parsed.day.length} day notes · {importPreview.parsed.moon.length} Moon notes</p>
                         <p>{importPreview.merged.summary.skippedDayConflicts + importPreview.merged.summary.skippedMoonConflicts} dates already have notes in this Creator profile and will be left unchanged.</p>
-                        <p>Rojstni podatki and natal profiles are not included in this file.</p>
+                        <p>Birth data and natal profiles are not included in this file.</p>
                         <button type="button" onClick={confirmNotesImport}>Import notes into this Creator profile</button>
                         <button type="button" className="living-time-import-cancel" onClick={() => setImportPreview(null)}>Cancel</button>
                     </div>
