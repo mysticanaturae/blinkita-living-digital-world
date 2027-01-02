@@ -100,8 +100,6 @@ export default function LivingTimeCalendar() {
     useEffect(() => {
         setDayNoteDraft(selectedDayNote);
         setMoonNoteDraft(selectedMoonNote);
-        setNoteActionStatus("");
-        setNoteActionError("");
     }, [selectedDate, selectedDayNote, selectedMoonNote]);
 
     useEffect(() => {
@@ -321,6 +319,8 @@ export default function LivingTimeCalendar() {
     }
 
     function selectDate(dateKey) {
+        setNoteActionStatus("");
+        setNoteActionError("");
         setSelectedDate(dateKey);
         const [year, month] = dateKey.split("-").map(Number);
         setVisibleMonth({ year, monthIndex: month - 1 });
