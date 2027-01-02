@@ -12,6 +12,7 @@ declare
   invitation_update_policy boolean;
   private_anon_policy boolean;
   living_time_trigger boolean;
+  living_time_owner_policy boolean;
 begin
   select array_agg(required.table_name order by required.table_name)
   into missing_tables
@@ -121,6 +122,22 @@ begin
 
   if private_anon_policy then
     raise exception 'BLINKITA MULTIVERSE verification failed. An anon or PUBLIC policy exists on a private account, discussion or Living Time notes table.';
+  end if;
+
+  select exists (
+    select 1
+    from pg_policies
+    where schemaname = 'public'
+      and tablename = 'blinkita_creator_living_time_notes'
+      and policyname = 'Creators manage their own Living Time notes'
+      and cmd = 'ALL'
+      and 'authenticated'::name = any(roles)
+      and position('auth.uid()' in coalesce(qual, '')) > 0
+      and position('auth.uid()' in coalesce(with_check, '')) > 0
+  ) into living_time_owner_policy;
+
+  if not living_time_owner_policy then
+    raise exception 'BLINKITA MULTIVERSE verification failed. Living Time notes do not have the expected authenticated owner-only RLS policy.';
   end if;
 
   select exists (
