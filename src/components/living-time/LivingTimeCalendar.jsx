@@ -1,4 +1,6 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { getSession } from "../../lib/supabaseClient.js";
+import { PublicMultiverseCloud } from "../../ecosystem/PublicMultiverseCloud.js";
 import { getWorldState, updateWorldState } from "../../core/state/WorldState.js";
 import { mergeLivingTimeNotes, parseLivingTimeNotesExport } from "../../core/time/personal/LivingTimeNotes.js";
 import { calculateTzolkin } from "../../core/tzolkin/TzolkinCalculator.js";
@@ -60,6 +62,8 @@ export default function LivingTimeCalendar() {
     const [importPreview, setImportPreview] = useState(null);
     const [importError, setImportError] = useState("");
     const [importStatus, setImportStatus] = useState("");
+    const [cloudNotes, setCloudNotes] = useState(null);
+    const [cloudNoteStatus, setCloudNoteStatus] = useState("checking");
     const [visibleMonth, setVisibleMonth] = useState(() => {
         const [year, month] = todayKey.split("-").map(Number);
         return { year, monthIndex: month - 1 };
@@ -75,9 +79,35 @@ export default function LivingTimeCalendar() {
     const transitions = getAstronomicalEventsForDate(
         planetaryEvents2027, selectedDate, "America/Belize"
     );
-    const personalNotes = getWorldState()?.creator?.livingTimeNotes || {};
+    const localPersonalNotes = getWorldState()?.creator?.livingTimeNotes || {};
+    const personalNotes = cloudNotes ? {
+        day: { ...(localPersonalNotes.day || {}), ...(cloudNotes.day || {}) },
+        moon: { ...(localPersonalNotes.moon || {}), ...(cloudNotes.moon || {}) }
+    } : localPersonalNotes;
     const selectedDayNote = personalNotes.day?.[selectedDate]?.text || "";
     const selectedMoonNote = personalNotes.moon?.[selectedDate]?.text || "";
+
+    useEffect(() => {
+        let active = true;
+        async function loadAccountNotes() {
+            try {
+                const session = await getSession();
+                if (!session?.user?.id) {
+                    if (active) setCloudNoteStatus("signed-out");
+                    return;
+                }
+                const notes = await PublicMultiverseCloud.listMyLivingTimeNotes();
+                if (active) {
+                    setCloudNotes(notes);
+                    setCloudNoteStatus("ready");
+                }
+            } catch {
+                if (active) setCloudNoteStatus("unavailable");
+            }
+        }
+        loadAccountNotes();
+        return () => { active = false; };
+    }, []);
 
     async function handleNotesFile(event) {
         const file = event.target.files?.[0];
@@ -99,7 +129,7 @@ export default function LivingTimeCalendar() {
         }
     }
 
-    function confirmNotesImport() {
+    async function confirmNotesImport() {
         if (!importPreview) return;
         const state = getWorldState();
         const creator = state?.creator;
@@ -107,20 +137,38 @@ export default function LivingTimeCalendar() {
             setImportError("A Creator profile is required before importing personal notes.");
             return;
         }
-        const latest = creator.livingTimeNotes || {};
-        const merged = mergeLivingTimeNotes(latest, importPreview.parsed);
-        updateWorldState({
-            creator: {
-                ...creator,
-                livingTimeNotes: {
-                    ...merged.notes,
-                    updatedAt: new Date().toISOString(),
-                    source: "BLINKITA 13 standalone calendar"
-                }
+        try {
+            const session = await getSession().catch(() => null);
+            if (session?.user?.id) {
+                const existingCloudNotes = cloudNotes || await PublicMultiverseCloud.listMyLivingTimeNotes();
+                const notesToAdd = {
+                    day: importPreview.parsed.day.filter(note => !existingCloudNotes.day?.[note.date]),
+                    moon: importPreview.parsed.moon.filter(note => !existingCloudNotes.moon?.[note.date])
+                };
+                await PublicMultiverseCloud.addMyLivingTimeNotes(notesToAdd);
+                setCloudNotes(await PublicMultiverseCloud.listMyLivingTimeNotes());
+                setCloudNoteStatus("ready");
             }
-        });
-        setImportStatus(`Imported ${merged.summary.importedDay} day notes and ${merged.summary.importedMoon} Moon notes. Existing OS notes were preserved; ${merged.summary.skippedDayConflicts + merged.summary.skippedMoonConflicts} date conflicts were skipped.`);
-        setImportPreview(null);
+            const latest = creator.livingTimeNotes || {};
+            const merged = mergeLivingTimeNotes(latest, importPreview.parsed);
+            updateWorldState({
+                creator: {
+                    ...creator,
+                    livingTimeNotes: {
+                        ...merged.notes,
+                        updatedAt: new Date().toISOString(),
+                        source: "BLINKITA 13 standalone calendar"
+                    }
+                }
+            });
+            const accountMessage = session?.user?.id
+                ? " Notes were also saved to your signed-in BLINKITA account."
+                : " You are signed out, so these notes are saved in this browser only.";
+            setImportStatus(`Imported ${merged.summary.importedDay} day notes and ${merged.summary.importedMoon} Moon notes. Existing local notes were preserved; ${merged.summary.skippedDayConflicts + merged.summary.skippedMoonConflicts} local date conflicts were skipped.${accountMessage}`);
+            setImportPreview(null);
+        } catch (error) {
+            setImportError(error instanceof Error ? error.message : "The notes could not be saved to your BLINKITA account.");
+        }
     }
 
     function moveMonth(amount) {
@@ -150,6 +198,12 @@ export default function LivingTimeCalendar() {
                     Select notes export
                     <input type="file" accept="application/json,.json" onChange={handleNotesFile} />
                 </label>
+                <p className="living-time-account-note-status">
+                    {cloudNoteStatus === "ready" ? "Private account notes are connected." :
+                        cloudNoteStatus === "signed-out" ? "Sign in to sync notes across devices. You can still keep them in this browser." :
+                            cloudNoteStatus === "unavailable" ? "Account note storage is not available yet. Local notes remain available." :
+                                "Checking private account note storage…"}
+                </p>
                 {importError && <p className="living-time-import-error" role="alert">{importError}</p>}
                 {importStatus && <p className="living-time-import-status" role="status">{importStatus}</p>}
                 {importPreview && (
